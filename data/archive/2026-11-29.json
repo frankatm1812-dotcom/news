@@ -1,8 +1,633 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-28T18:55:29.520268+00:00",
-  "count": 35,
+  "generated_at": "2026-11-29T03:43:07.657188+00:00",
+  "count": 64,
   "articles": [
+    {
+      "title_original": "China insiste en que la anexión de Taiwán es «inevitable» tras las elecciones locales de la isla",
+      "title_zh": "China insiste en que la anexión de Taiwán es «inevitable» tras las elecciones locales de la isla",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRjV0RkREcFdWNS15aldGSEU5TWJzVUluOHZSNjJzOTlXVXJzaE9wbmYtX2tVLVhpWkx6Y2ZOaG1MQ2dHa05uZVdGZ2FGcTJDbVF5MXZmTXgzRElWTlVuYVpORHBsUWFtMldZTEFYTHJTdTBCc09yVDFSZUY1QWxwU0JGa2dRV0RkTHJJSVAtYXh4cVRDSHB3N2xlVWFwRUZTUWppbjNBblg2Ti1nUUJDQ3FmdXRseTRLZnE2T3dyaVLSAcYBQVVfeXFMUHdlb3hhNFRBV1JGX3pic2tzTHdiUnYxS01UZVlDRE9qSVdZeTBWQnVPYllwZVlsbjFOV2VQMjRoVGlYMHltcXVVQ1RnS2xGZnNDX3d2ci1ESnJUbzBrVmlibnVpdzRuLUV6UzluZmluX1BJRWhnM1gtY0RCOW90NVMxOTE5NExTRlBrSzF0VGdaQTRuUDd1T0Nvc1c1UDQySGtoT3hNU2RlWVBOeVF1MDU4RV9GMHdXc3JIZFBfZlhVa1ZjUVNR?oc=5",
+      "source": "El Debate",
+      "source_score": 40,
+      "published_at": "2026-11-29T03:17:52+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "China insiste en que la anexión de Taiwán es «inevitable» tras las elecciones locales de la isla    El Debate",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "El Debate"
+      ],
+      "all_titles": {
+        "es": "China insiste en que la anexión de Taiwán es «inevitable» tras las elecciones locales de la isla"
+      }
+    },
+    {
+      "title_original": "روسيا وأوكرانيا تصعّدان حرب استنزاف البنى التحتية",
+      "title_zh": "روسيا وأوكرانيا تصعّدان حرب استنزاف البنى التحتية",
+      "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxQZFNvX1ZHdU16SkFIcWtGM3ZHMTcwTDQwY1JjOWU5MHoydjJPU0NJVEZkU2wtQ29uREdyY2taR1ZWZTFuc0dLN1FoTlE0THpRTmVKOV9KMFU4amh0OWRYN18xV2h2cWNtVUpKUXNYSzJEaFF1OTh2WjN4bUpKaE1sMUNaLXFIbnZuSHlLODBZb083SGxlSnRKZzhybkxxY3pPZHhubFdfYzFGQVo0UVJqWXhtZHpkN243VGNqZjY1Q0pzUENiWk5OUDJGcnZEQXVRRkZsbkN0Vzg2bnJkU3NhRG1wUXR2aERJSDBoUTQ5UTMxelBCZ1BUX3BVNVI0MDlySGJLazFGREJwaHRxbzlTZmdSeC1JMWdPR2k2VG1EeHpLUHM3bGx1Y0I2bV9GOXpwZjZzLTRRcTI1TC1uWmRMOGVmbUhqN3RTemVBYy16RzYtTFhoSGFHRUxlSi0yREhDN0poU0t6UlVENlZKODBsRlBpYVc2UkNIMkd1VkRzMlVRS2hmcmgzUnhCYXhfNzJ3OWtvYS1FS28ySzZlTUN1YjJVc2F3cHpTbUp6eXByR3hETGgyWEFyTkpCMG1PY2xsN05RbGZxMVBobFlGWHhVVUdpa2V1VDZDTjRaUEs4VXdZN1AzdTNiOFl2LUJ4OUYyOVRzVGZJN3ZvNUNYcnBDanFyTQ?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-11-29T03:13:35+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "روسيا وأوكرانيا تصعّدان حرب استنزاف البنى التحتية    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "روسيا وأوكرانيا تصعّدان حرب استنزاف البنى التحتية"
+      }
+    },
+    {
+      "title_original": "الصين عقب انتخابات تايوان: \"إعادة التوحيد\" لا يمكن إيقافها",
+      "title_zh": "الصين عقب انتخابات تايوان: \"إعادة التوحيد\" لا يمكن إيقافها",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WU3ZNVWRHa1MxaDA1YXUyQ2tCSllIVG5qUFJCQ1VHWmszNjRYT3JVR0E5Rk9MY0hQY0xyaTBnVktHbGtSWEhqRE9ZTWlIbF92MTF0TkdpYjFCYWU1bks2UDk3b1AyT2E1QjU0eDM3Z0cxaEFIUGJ1ZnhfYw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-11-29T02:42:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "الصين عقب انتخابات تايوان: \"إعادة التوحيد\" لا يمكن إيقافها    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "الصين عقب انتخابات تايوان: \"إعادة التوحيد\" لا يمكن إيقافها"
+      }
+    },
+    {
+      "title_original": "Google halts 'illegal construction' of Belgian AI data centre",
+      "title_zh": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-11-29T02:28:05+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Google halts 'illegal construction' of Belgian AI data centre\n- Published\nGoogle has halted what Belgian authorities called the \"illegal construction\" of an artificial intelligence (AI) data centre.",
+        "The US technology company said it had paused the works in Farciennes \"pending additional guidance\".",
+        "The firm is accused of not having the correct planning permission - a \"major offence\", according to Wallonia government spokesperson Nicolas Yernaux."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Google halts 'illegal construction' of Belgian AI data centre"
+      }
+    },
+    {
+      "title_original": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "title_zh": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-11-29T02:17:31+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty\n- Published\nTaiwan's main opposition party held key mayoral seats in Taipei, but posted significant losses elsewhere in crucial local elections on Saturday.",
+        "Chiang Wan-an of the Kuomintang (KMT), which favours closer ties with China, won nearly 54% of the vote in Taipei's keenly watched race, beating the ruling party's Puma Shen, a former activist under sanctions by Beijing.",
+        "But Shen said the outcome was still a \"victory for democracy\", with his Democratic Progressive Party (DPP) winning in areas seen as KMT strongholds."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty"
+      }
+    },
+    {
+      "title_original": "ウクライナ、重要インフラの被害状況の報道を制限へ 大統領令",
+      "title_zh": "ウクライナ、重要インフラの被害状況の報道を制限へ 大統領令",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yOEJHV2JVeC1YMl96dlY4MUtleGxZQ05hR01kaXdoblNUS0xFWVRPY25QYXlWU29pTmw2OEVMNnNnbnViS0NfdTNGOEZJRjZ0SVHSAVRBVV95cUxQTThkLUplazc2aFVCNWt0SHp2SGZ5LUM5cGRCMEp1TXJGcDk5Q0E2djVnVVNtUzhtOC1QcE9QeG9TeDh1S3I1SGluWXlqLXJ4aFhzZnQ?oc=5",
+      "source": "AFPBB News",
+      "source_score": 95,
+      "published_at": "2026-11-29T01:14:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "ウクライナ、重要インフラの被害状況の報道を制限へ 大統領令    AFPBB News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "AFPBB News"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ、重要インフラの被害状況の報道を制限へ 大統領令"
+      }
+    },
+    {
+      "title_original": "イランがスターリンク利用、3月の中東の米軍基地攻撃で 米報道",
+      "title_zh": "イランがスターリンク利用、3月の中東の米軍基地攻撃で 米報道",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80VGRWOTgwVkxkVnE5N0ZiVXBKbnR0ZkxpSFhTbGh4blNOU3hOaWN5YkppTU94Z3R5TTMzbEl3eFJ6NHIxN3dPLTU3WS1PQW5qQndfWG5wMVAwYm9CVktZc0lxMWdYOW5lTFh5aA?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-11-29T00:57:34+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "イランがスターリンク利用、3月の中東の米軍基地攻撃で 米報道    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "イランがスターリンク利用、3月の中東の米軍基地攻撃で 米報道"
+      }
+    },
+    {
+      "title_original": "Watch: Flight aborts landing at LAX due to earthquake",
+      "title_zh": "Watch: Flight aborts landing at LAX due to earthquake",
+      "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-11-29T00:15:37+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Watch: Flight aborts landing at LAX due to earthquake To play this video you need to enable JavaScript in your browser.",
+        "This video can not be played Watch: Flight aborts landing at LAX due to earthquakeClose Footage from Los Angeles International Airport captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+        "Subsection US & Canada Published 3 hours ago Share close panel Share page Copy link About sharing Related topics Aviation safety Follow Aviation safety United States Follow United States Earthquakes Follow Earthquakes Read description"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Watch: Flight aborts landing at LAX due to earthquake"
+      }
+    },
+    {
+      "title_original": "ロシア、ウクライナの無人機1200機以上を一晩で撃墜と発表 写真3枚 国際ニュース",
+      "title_zh": "ロシア、ウクライナの無人機1200機以上を一晩で撃墜と発表 写真3枚 国際ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GbjhYclRFaEpEWnRKRzUtblJlWGFSeEprLU1HOHRCanFDbUg5QmwwMXVGdFZJUUQ3ODJyOHJpcmhZMHUzTGo4TThnOXkwLWhXRGc?oc=5",
+      "source": "AFPBB News",
+      "source_score": 95,
+      "published_at": "2026-11-29T00:07:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ロシア、ウクライナの無人機1200機以上を一晩で撃墜と発表 写真3枚 国際ニュース    AFPBB News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "AFPBB News"
+      ],
+      "all_titles": {
+        "ja": "ロシア、ウクライナの無人機1200機以上を一晩で撃墜と発表 写真3枚 国際ニュース"
+      }
+    },
+    {
+      "title_original": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+      "title_zh": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-11-29T00:00:53+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first\n- Published\nBenjamin Netanyahu has said he will agree to Israeli opposition leader Gadi Eisenkot becoming prime minister first as part of a rotating national unity government.",
+        "In a social media post on Saturday, Netanyahu said \"my responsibility as a leader obligates me to put everything aside, including the principle of the largest party\", adding he would initially serve as an \"alternate prime minister\".",
+        "Eisenkot, tasked earlier this month with forming a government within 28 days by Israel's President Isaac Herzog, swiftly responded by inviting caretaker Prime Minister Netanyahu to \"genuine and accelerated negotiations\"."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first"
+      }
+    },
+    {
+      "title_original": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く",
+      "title_zh": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wOHkwZXlXNk04bURrQW5Oa19zdE9vTWtrT1pNcndBUVBNVG1uNVBndTVQdFg1N1lOenM2dEphSnl4ZUJCM2MySy1OODFnM2lUTzctRFk4WXQ2bHYxcGtR?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-11-28T23:33:49+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ北部 ロシアの攻撃で7人死亡 応酬続く"
+      }
+    },
+    {
+      "title_original": "هل ينجح نتنياهو في استخدام «التناوب» سلاحاً لإبطاء آيزنكوت؟",
+      "title_zh": "هل ينجح نتنياهو في استخدام «التناوب» سلاحاً لإبطاء آيزنكوت؟",
+      "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxPS3dGcGN5MnIteW1Gd2ZMTTlEeFB0V0lvcEZnaFRBRkFTRTNJZF9uNzRHUVBBSDFKdWRLWUhoWlhZbS1TQjMtN0laQ3hfeTlrNERXbU5hME94WFhwUWtGYklhbzVwR3pUVFAwaXZyMm5ELVBpb2p2VjJSMzFUR2VtRVpQMkJZcVhXdTh6WHc0V3lFTVFDbktMLUxaQ1pJcy1pU2h4eVd4SzRBcnZpT0t0cHpVU0dxdFZUMFVSdjJXQ0lCdDd3NFdJa2VOREZUd01ULTNfRG56blhmVEZPZnp5S3JZcVQ2TGlOMG1xR2JqNnBlZkVZejZfazktSzJKNjl1bjZnUTZ3Y2JPTEJMc1F1bWhGZGFsRzVwaF9oQVFfenlpTmsxRG9nR0JkYWwyMVI2T1RTUUxnRGJuN0hiTkZRNzFWYl9FRElha3hIT2h1WWdIYVJuWmxtU3Ayb21KZGcxZDdsM1N1Vm1lMmlkaGdWYy1vbVNXcUdNSlF1M3lrYWtQQVJIaXZTb2lQZHNkdExvTWJGVHhqNUtLN0NSY0pCMjYzaXpYUUVxOVBKajlVbGRDUXVjSENPMlRCTzdyWk5mcjdnRWVUWXZiTF9PMDhRd1BYX0t6UU5qVm9tZzR6aVpZRTB6X2dDaVFDblNSVDc4dkRERFBmU25fUFZPajVILUo2WGhSc1Ywa1Vuanp0Tl9yTkpqd2UzdUV0d2toYVpmREhFMGFDeFV4WTRPYk53bnN3M3dZMEdSa3BUc2pjWWZkLVN2bzlNYURYeFdUN0s0MmVOS2k0VlVraTdsSmx1ZzJRYXpIcEhsMG0yRlB1VXNzNzUzUm1kYU1yYW5uMnoyTFJIVUlHaWxOSExNSmJwdFVpb0Z0TVpM?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-11-28T23:30:53+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "هل ينجح نتنياهو في استخدام «التناوب» سلاحاً لإبطاء آيزنكوت؟    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "هل ينجح نتنياهو في استخدام «التناوب» سلاحاً لإبطاء آيزنكوت؟"
+      }
+    },
+    {
+      "title_original": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "title_zh": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-11-28T23:14:55+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war\n- Published\nWhen the International Criminal Court opens the trial of former Philippines president Rodrigo Duterte on Monday for crimes against humanity, it will also open the lid on one of the most violent and divisive episodes in the country's history.",
+        "Duterte's supporters – and he is still popular – argue that he should not even be at The Hague, accusing the current government of President Ferdinand Marcos of selling out national sovereignty by sending him to a foreign court.",
+        "But for the families of the thousands of victims of Duterte's anti-drug campaign, the trial brings the comfort of accountability and public acknowledgement of their suffering, which they have been denied in the Philippines in the 10 years since the killings began."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war"
+      }
+    },
+    {
+      "title_original": "«أبطال أفريقيا»: مولودية الجزائر ينتزع فوزاً قاتلاً على يانغ أفريكانز",
+      "title_zh": "«أبطال أفريقيا»: مولودية الجزائر ينتزع فوزاً قاتلاً على يانغ أفريكانز",
+      "url": "https://news.google.com/rss/articles/CBMioAVBVV95cUxQMDNmSFphWmU2VFpib0ZQZVA1OXVoZGhmWnhJejcybjE0Vk9BeVoxNXBobUEwZkhoOS16Wm5Xd1ZjekhDZVdORk5WeTlWU0NleFNIQjc4RWp2dmhDaE82NlpmdHhkLTdDRzVvaTJldmNKR1dydEVPVjc0QW9fbXRDUjhQN2VIbGZlbi1OVWF0dXJBdjhlTDhaUXpLamJxbkxOVnViZ2ZGRk54LVJMcE1RczlMYWRxcGtmbm5LaHRNMlZBVFlTOWRuM3E5NTRoa185WXJtWDRNY2w4VldUdmVGQlpFYXJvaGNwdDU2bEk4WUhpWk5BdjVNUnRWSjBSN2lLOGlzUWdFMjJwVVFEQ2JXcUZ3dWlpYzhWNG9pUGR6dHJfdWNOc0FIM3JhQlhSeFdyaW1RNUtXc0VVNFprQW9FT1RVZWM5aUpZalUwLVNZd0pDU0xBWGpDOFo2OXNiN3FUcmd5c0hWSXVvVlVSVzV3Q3dUM3F6X0o0MGJrV2dqUXRfT01ERGFjMUZHcFBPRGxsWk5NR2NIWVgwc1hhUTFUaEJodnZtSDJxRElPWVlXVDVadkxUUFkxcnVOSDJRNUZGbkNLOTllOTN3Q0daU0wtYW5raUdNMDFyZW5sbHdQaHM0blFfRW1qd2k0LU40dFdUVlRtNEtGS1Z2Z2pNWklKRU9MQ1pFNFJydl9oY3pGREdEU1BEd2NjVFJTTUlrMl85ZmNRZGNkNXMwNUNYSFBEWElGd3pMSk02V3dYNlRwZVdjcU5WTENrU0U4OW5wMWRxNlF2NjZ5TXA0S3BIaTY3UnhqeVZUR2VsRHV2RzJ4cE5NZFN4VlJfVndTWVl3WG1DZ21yRGRxbHh3Q18ycEdMc0U1UjVkcFNmckpKcTVrbk4?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-11-28T22:41:34+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "«أبطال أفريقيا»: مولودية الجزائر ينتزع فوزاً قاتلاً على يانغ أفريكانز    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "«أبطال أفريقيا»: مولودية الجزائر ينتزع فوزاً قاتلاً على يانغ أفريكانز"
+      }
+    },
+    {
+      "title_original": "Taiwan's local elections could have big impact on geopolitics across the region",
+      "title_zh": "Taiwan's local elections could have big impact on geopolitics across the region",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTEs3WW9FalQ5OUpuZFRLV3dGOEpWRW5MbDJqcHVXVmJSN1JQVzNPajRiYUFrU0k0SmdlNXNoUnJPZmx0Tm4wTXE5U1V5SEhKRGFxb3lSekdxSUVKcnRYczUyM0owRWhCN1JXTFNGdEN2SzR1OFZrM21pel9NX2NmSlNuLXB5VDNqLUxMSk1nVTNGS2NlNW1GZUpndGM0dl8ydUV0eW91SUU3T1pxQ0dleUtjMjVMRTJsN2hIVTlfTWM?oc=5",
+      "source": "NPR",
+      "source_score": 40,
+      "published_at": "2026-11-28T22:24:42+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Taiwan's local elections could have big impact on geopolitics across the region    NPR",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "NPR"
+      ],
+      "all_titles": {
+        "en": "Taiwan's local elections could have big impact on geopolitics across the region"
+      }
+    },
+    {
+      "title_original": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+      "title_zh": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+      "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-11-28T21:47:53+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region.",
+        "The increased flooding, which stretched along the Pacific coast from Ecuador’s border with Colombia into northern Peru, came after weeks of heavy rain fuelled by a particularly powerful El Niño.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region"
+      }
+    },
+    {
+      "title_original": "التحالف: اعتراض وتدمير 3 صواريخ باليستية حوثية استهدفت جنوب السعودية",
+      "title_zh": "التحالف: اعتراض وتدمير 3 صواريخ باليستية حوثية استهدفت جنوب السعودية",
+      "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxPWFFxb0kzNXZjVEIzZ0RVNDgtQ21VT19HU0psaEtmRGRoRDZRangxRDFJRG5VUEhWODBwdXBOVmRTT2JEMVZVSGVZZ054ZEJiUTNqODVjMndqZnA5WkFvRmNHby1mYkNPQVhqVjVrTFV3aFdWWjJXZEtFWmRqWlhoeFlvZHlqNkFEb3ZTcy1OaXAzTm5NMVBFNWM2OXhGTkVXRUQ3S3lTNHIwdVJabllrZ2cwWEJCNUdzMlVqSTlwdHp5bWZVT2xJV1YwYVhTSlhQX2RXSUI2VW9fVEEtNVlnVTN1dHFxQVlDWnFFQlYwT3lpNENVT0VIaTdRYm1kbjFTVlc3ZnhveC03N0Fudl91czYzdlNuSG1GV2l2NW5YbHV3SjgwUFhvMlViNUJVMUVxUXlqaGNMcXNtaS1UX1JHRW1ROWFxRlNnc05hd2RwZHU1X05xdEl1amw4YjlHU2RrbmN4WWhWNGtLZ1FVX043TkhucllPOWo5bndtSG5lMDZlTjBtOTRPOTdpRzEwMXFNUVZqRkhWWkNiZ2N3TzlBa0hwNEFhb2ZseXpIbGZmR28td0dYMWtrLWtLOF9hd1FmX0pITzByMWpvTlJMbGR0TjlnYVVxdmlzQ1E0cS1yWnBlRW9FTDR6cG5JMXVhWnVQaHhNNU95dUx3aWxsZENmWHIxcVF3Xy0wZHNSeUF2TmpFZFdvSEFjeHBuY1p0aEk3dFZwOHB3UldNRzJFY1JIcnN3aGtOMG9fOXdnLUU4cGFDa1RmdDl0MFFRcjZ5QlR0QVl3bU5ZVW5qX2trUzlLNVRFVWVHVHREZW1URnkwRWZmbnk2cEY4ZGFZMlY4NUNoWmZNUTk3ZGpNai1IdUxQTUhWSzNDcWx1Tnp0Q1loUFJlbkZYalFON0pR?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-11-28T21:41:15+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "التحالف: اعتراض وتدمير 3 صواريخ باليستية حوثية استهدفت جنوب السعودية    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "التحالف: اعتراض وتدمير 3 صواريخ باليستية حوثية استهدفت جنوب السعودية"
+      }
+    },
+    {
+      "title_original": "انتخاب السعودية لرئاسة «شبكة السلامة والصحة المهنية» بـ«التعاون الإسلامي»",
+      "title_zh": "انتخاب السعودية لرئاسة «شبكة السلامة والصحة المهنية» بـ«التعاون الإسلامي»",
+      "url": "https://news.google.com/rss/articles/CBMixwVBVV95cUxQbFN0SldKUTc3N1dvX2tFNmpuLTdxVVQzdTVHa0xORW1ET29DWU5xMTBKU2xFd0N1ZFBROVlPbGVwUVNzY0hfT0VLV2wwU2ZzVXZabU5PRVpINFplZnhKMkk4ZEEzN3lFdXY3bmp0ZHYwM1JxbThSc0x3Q18yMk16MGZvZ2YzaWR4Q0pYMTlSa1o3aUlCaHZlT1NZNDVON3BBRGxlQ3JnY1VtZXMxcU1DV29zeW9KZWZHSERFYi1EbDFoNmNCMk5YTDJPRUgxZTMzZXBZSVRDUDNCWHlLMWlwaExPRGRGalZlTEpvc1lYczVNRFpOeEZtcFZ2QWlrOG42dHBJRjdaMElFYUh5Zml3NDNiMTBDeHZFVmtkWjVEUmtNU2hWcktEVXJJTnVuSDBud2hDTDhxQ2FOTWV5bDRZdHVwd2VMRlJRVHl6NnlKYXhYN3VhYmEzNXdndHVjVTY0bGlLQ1lmNG9WbF9udVVfcjF6ZTJFeXV2UElJXzJ2Z0dfQ0N0bkFpRkdOQ0RqN3JxQkI0ektXcW9VaTd4b1psd1hVU2Q4S0k4ZEdVMXAxTExlcEVwVnpxbllQZTdySGlhdWZLWmlYa3Q3UGxIUjUxc19MUlpOZGx6XzdXUzUxem0tM3BGcWhpU3p0LUsxREdvcG5fS0htOW5ZX3BPRGJwR0JnYjIyXzJGa1RuS21rbUFvaFZ3azlWU19va2JSaTRaMkNIMjlIQWVUZThmOHFaN2lrV3NSM3p2VWdMZTY3dXB2RVVURUR4dGVfSGtVMWdvSGNZc0h2ZVhiVGcydUtLM3pNdW1WRjlfZXBLUF9wNHRRYzZDbVlub3NIM0RuRVkxdE1Jcm10OWhoNFpWMkdxUzhfaHZ0S0JuUkdDYWpoSFlCNzlKcUVGZS04ZzhmalozV25rWEdmU2VwMzJqYWU5ak00aVAyMUk?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-11-28T21:40:58+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "انتخاب السعودية لرئاسة «شبكة السلامة والصحة المهنية» بـ«التعاون الإسلامي»    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "انتخاب السعودية لرئاسة «شبكة السلامة والصحة المهنية» بـ«التعاون الإسلامي»"
+      }
+    },
+    {
+      "title_original": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "title_zh": "Costa Rica bars UN Special Rapporteur from entering country for award",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-11-28T20:57:51+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Costa Rica bars UN Special Rapporteur from entering country for award"
+      }
+    },
+    {
+      "title_original": "ウクライナ、ロシア海上輸送網寸断へ領外攻撃 もろ刃の戦線拡大",
+      "title_zh": "ウクライナ、ロシア海上輸送網寸断へ領外攻撃 もろ刃の戦線拡大",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOWGRNSmhVRy01MWpRa0M3VjZwZ0pjQi1OUDdteTN5dTlhajY4bDhpM1hMRlFSZFVzdnBScF9wM3ZMRm9CZU5Nb1oyazVkb0FSM0dSWDVDcUV0NnlhYXBHUG1NaW80bURFeURXQg?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-11-28T20:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "ウクライナ、ロシア海上輸送網寸断へ領外攻撃 もろ刃の戦線拡大    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ、ロシア海上輸送網寸断へ領外攻撃 もろ刃の戦線拡大"
+      }
+    },
+    {
+      "title_original": "NATOが27年首脳会議見送り、元英外交官「緊張回避は賢明な判断」",
+      "title_zh": "NATOが27年首脳会議見送り、元英外交官「緊張回避は賢明な判断」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxVTVRRm93SkZSb0xzQVliblhEVm5hZ1BIMmNpNk5KaEZyU0tvekt6R3QtSHZQWlRFMVRXY1NFb2VrTEZDUXVYV1VnNTlsSVJDUElPREpfbnMzU2xRbEIzeGI3d0xTeUJVZ1FQVg?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-11-28T20:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "NATOが27年首脳会議見送り、元英外交官「緊張回避は賢明な判断」    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "NATOが27年首脳会議見送り、元英外交官「緊張回避は賢明な判断」"
+      }
+    },
+    {
+      "title_original": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "title_zh": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-11-28T19:54:16+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement"
+      }
+    },
+    {
+      "title_original": "El partido prochino pierde peso en Taiwán pero retiene la capital",
+      "title_zh": "El partido prochino pierde peso en Taiwán pero retiene la capital",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMHhiV1g2bS1hVnB1U3kzejJmTGJpS1dXUjVZc0Zfc0VySFRtWlNRbEllMXRBNkhzQm9wb3REaTMySzVyazhiRFU5aUl2LVc2UmFNUDNtMUF1bGlhSWdOaXRlaHM0Y3A5RGE2ZDBBNDRzUkNoZVNIRDlyNmE0emNPM2dVNnF0bEJ0Z01vSmpCaldPTDFHZG5lclF2RWJGSFdHa25QWkJqZ3NUdGVxUmd0amFmNFlJQW85bnlkWNIBwgFBVV95cUxQMjV1VTRZYm9FOFN6WmJ3ck1SNFAwV1I3ZWY1VFAxLTIwZVI0ck5YMXFDdFpuazNXSnlkeEFXNm9uNXpvSUZVSVFCVEU4Q0RFajFZQ2FWelJuVWVJY2xTcnJna29mUWNkc3Z2cnhmbF9kZ2h2dm1NbFB6T2NSbjk2cU5XejJVYm5jZ3BDOUs1UlRKemZvbFZld09rUUl5a0UtOTA5cDg5VkRSNXZreVJQX3RScDNoSnFRZ0lJYzJCM3BCdw?oc=5",
+      "source": "El Correo",
+      "source_score": 40,
+      "published_at": "2026-11-28T19:31:49+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "El partido prochino pierde peso en Taiwán pero retiene la capital    El Correo",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "El Correo"
+      ],
+      "all_titles": {
+        "es": "El partido prochino pierde peso en Taiwán pero retiene la capital"
+      }
+    },
+    {
+      "title_original": "China-freundliche Opposition regiert weiter in Taipeh",
+      "title_zh": "China-freundliche Opposition regiert weiter in Taipeh",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQzZXUlFwSHJ6dFhwWVVOdWE2T1Q2NmdWOEt6d3p2QXpEOUpVVlVjY3RWdFJ6N1REYzhEaFl2clFtQVNMR3dSUmdkOGlfQUdocFd5RloyR0hQcVpUclpoWEJZcURlYWVkYWMtNTlWNzF0TzRQb29rXzg4UjFheE1qWlR4YkM0cVRVWUpYYUhFU0RNQWx6aC0xU0FfZG9FdlZEaC04di0wLWRHLVFpSVhORHlYdzYzMHpLbUpjYldRZ2dvdTlo?oc=5",
+      "source": "SRF",
+      "source_score": 40,
+      "published_at": "2026-11-28T19:21:11+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "China-freundliche Opposition regiert weiter in Taipeh    SRF",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "SRF"
+      ],
+      "all_titles": {
+        "de": "China-freundliche Opposition regiert weiter in Taipeh"
+      }
+    },
+    {
+      "title_original": "„Da lachen uns die Russen aus“ – Reisner sieht Schwachstellen in Europas Militärhilfe",
+      "title_zh": "„Da lachen uns die Russen aus“ – Reisner sieht Schwachstellen in Europas Militärhilfe",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVGdPaGhCRkNWYnQ0UWZpNzh3cWJGRDROMzlMYlZqQ01QRXMtMnAyRF9CR1JOU2hpUWZnT1A3V1FPMzJIVi1XUHBEbW93UUx4eFVlSURXaW9yd2daMU1Ud2hjaTJxcy1sR3dQblpna1VSOTFnaWx5dndLY3dOcDFwREU4YmprY1NDY2Q3NTlFd2xRQm5VMGFNWnB3bkVRYUQ0MEdTZFRzV1ZyT1hwRFJ2LWdJcmp6VFFWS0xTbUxFWXdKb1FuSktoUnhweFRLVmFKRGUtWnNKc2hDR3EtVnQ3NktUNDE1bm1RYXlpdlZINFp6djRFcDRBN0tQTVJ4QQ?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-11-28T19:18:19+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "„Da lachen uns die Russen aus“ – Reisner sieht Schwachstellen in Europas Militärhilfe    WELT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "„Da lachen uns die Russen aus“ – Reisner sieht Schwachstellen in Europas Militärhilfe"
+      }
+    },
     {
       "title_original": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
       "title_zh": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
@@ -51,6 +676,31 @@
       ],
       "all_titles": {
         "de": "Krieg in der Ukraine: Russland greift Kiew massiv an – Selenskyj weitet Zensur aus"
+      }
+    },
+    {
+      "title_original": "北约空军司令部：正在......_7x24快讯_新浪财经",
+      "title_zh": "北约空军司令部：正在......_7x24快讯_新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1EWjdFcGJjMUFrYjkxVW9tbkFCNE1kTXFEWHRvNDhXWkN0cDZMVTdRQ0huLThsOERZelB4MDU0X2dsQnBfZ09XVHh3dw?oc=5",
+      "source": "新浪网",
+      "source_score": 40,
+      "published_at": "2026-11-28T18:28:37+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "北约空军司令部：正在......_7x24快讯_新浪财经    新浪网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "新浪网"
+      ],
+      "all_titles": {
+        "zh": "北约空军司令部：正在......_7x24快讯_新浪财经"
       }
     },
     {
@@ -154,6 +804,56 @@
       }
     },
     {
+      "title_original": "Ukraine-Krieg: SPD-Politiker warnt vor Ausweitung des Kriegs – Berlin soll Kiew zur Zurückhaltung gedrängt haben",
+      "title_zh": "Ukraine-Krieg: SPD-Politiker warnt vor Ausweitung des Kriegs – Berlin soll Kiew zur Zurückhaltung gedrängt haben",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNaFoxTjhEMkRYRXdMUG03MHhpM0ZNU2wyMzJQT0Fadm85NUl4TDVXczJ1UDRnejJEOFNYZGFRNlUyRklaY0UyYTNvT1VFbTE2TlROaFc5M0ZQSG1oUnBXRFpXTkF0aFdsTzNZQ3FxTXBvdFVZZVhYbkw4c1NHMUJYZFVra0dXS1A2QUZmR3JjZ3pJaF84TG9keVNyZHdMZHdqdGRyeVUxWXA2Zlc2S2ZzZTJ4NTg2eUp0djd0akNYaW1ucS1QRERtdmRmaFk0YmVJa2ExV2FVVHhGV3lDckxudFV2ZURCMmlvbjl5bHVrbnF3SGtIV3pZSUxoWkJVR2hRRTdTYUM4Yw?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-11-28T17:39:44+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Ukraine-Krieg: SPD-Politiker warnt vor Ausweitung des Kriegs – Berlin soll Kiew zur Zurückhaltung gedrängt haben    WELT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: SPD-Politiker warnt vor Ausweitung des Kriegs – Berlin soll Kiew zur Zurückhaltung gedrängt haben"
+      }
+    },
+    {
+      "title_original": "Taiwán respalda en referéndum el regreso de energía nuclear tras cierre de último reactor",
+      "title_zh": "Taiwán respalda en referéndum el regreso de energía nuclear tras cierre de último reactor",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPS2wzZ3lGUjVpOXBlYXM3YUtYX25iLVp5VVk5QVhUdGFEWEV1VVJlSnRuZ1Zjd01XU1FmWXNqa0xobU1KM3YzY2tDS1N4ZUk0Nk0ySERtZmRBZTJDVzFlVEpSalJDeVJhdXRaaTdEaUthTlR5NkxWYUZNdVZnMU9wZVFKOWZmZzhGb0NNdmh1UHI3Z29CWWFaRHNNOFRMaVNjdGlCa0R5OG9KZENIZDFScHNqVkwycEZIaUExQ0FwTXBnZWdfUDV0UkRzRVpZUnpXVl9XcFE1akJmcHpBMl94TXRNd2ViYkRUSUxpejJHQmFXeHB2TlHSAZICQVVfeXFMTXJ0cXJDaE5IeEc5VS1Pam9TQ21vRUxmbExkbnNuaHc1cUJtbjNma2JkX0dsWmpkZGw3eVVjY1lPeTBaZXZ0Y0Q2RmlPV095QmpzSkVtYVNBWG9zcVYxVUlQQmRwR0llWGdaaDlTb3lZUC0wd0lnODYtTEJCQTZDeGZKeTVHSmNiQkJacUV6SDBIMFh2S1hfcGVRcktmTzBfTW1ySkZ1bThoTXgteC1NVExwQWlXcEh2UTNxT19MbkRZMU9Pak5yR3JtbmlCT0pRcU9ERGF4X3RtcGFJNjBzR0lOcmxsSkRFRkE3SzNuMzh4eGs1RTF5ejZNVGhKVFpTUHBFMnBHamM3ZlQ0eXVtZVRGQQ?oc=5",
+      "source": "La Voz de Galicia",
+      "source_score": 40,
+      "published_at": "2026-11-28T17:29:42+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Taiwán respalda en referéndum el regreso de energía nuclear tras cierre de último reactor    La Voz de Galicia",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "La Voz de Galicia"
+      ],
+      "all_titles": {
+        "es": "Taiwán respalda en referéndum el regreso de energía nuclear tras cierre de último reactor"
+      }
+    },
+    {
       "title_original": "Dozens killed in Myanmar military strikes on wedding venue and school",
       "title_zh": "Dozens killed in Myanmar military strikes on wedding venue and school",
       "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
@@ -226,6 +926,31 @@
       ],
       "all_titles": {
         "es": "La oposición conserva sus bastiones, mientras el oficialismo logra avances en las elecciones locales de Taiwán"
+      }
+    },
+    {
+      "title_original": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+      "title_zh": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+      "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-11-28T16:00:44+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry.",
+        "It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all.",
+        "The maize is just a few inches tall, and some plots are completely bare."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis"
       }
     },
     {
