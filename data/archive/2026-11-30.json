@@ -1,8 +1,683 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-29T19:14:11.890608+00:00",
-  "count": 35,
+  "generated_at": "2026-11-30T04:10:58.349172+00:00",
+  "count": 66,
   "articles": [
+    {
+      "title_original": "García Mira, distinguido por la National Tsing Hua University de Taiwán",
+      "title_zh": "García Mira, distinguido por la National Tsing Hua University de Taiwán",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZWZMZTAzaHo1WXBoZW9oRVprYWctMjRGZ29CRUhfVTlicVEtMG5ESGNxQTVocXBDbExTS3Y3M0hIUEtMb0JjN2dWWnVUYU9uZjdhTGFzYVV2Ny1VbTZVUXowQ2JVLWtBT3VFNFJVa2d0Ym50MF9FRHdjalJQSzNSV0Jld290cnM2UlNGczlBN1dSZWQzS25MQ1hzVGM1QURfcVlsM2dmVkEyeDZzZnp5SEFSSnp6LTZ6LXVVZ19IbFdYQ29QeFBjbmppQ0lObWJTaE1OWF9iSy11Q1VzRy1R0gH7AUFVX3lxTE9GUmdNWGF3WG1sc1BBOHByTWo5RnR3Njl5OVA0N0VXYng2QzRya1JxYV9DM1Y3azIzY1hsdE9naHFqdjhacG55QkNkeWNDbEpkX2JWV2IzZjRlX2FtaHFKLWNEamZVeUpyYW5HYTYxWnBZVjZRbHN2Tm9iak82U1N1V3YyQ05fSnhPWjVET2hVd1dvQzZnUktGOUU2ODk3XzVNQkl2c2xieVhtcV9vcHQtanlkakFYMnYtMmRIQzBQTkhzamgxcWFsWkRLakt6OEJRS19XbjFhVFZibzctUEU1VEJkdTlFS2ZuaDlPN2FNWGxJMjM1b0NqWnRZ?oc=5",
+      "source": "La Voz de Galicia",
+      "source_score": 40,
+      "published_at": "2026-11-30T04:00:28+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "García Mira, distinguido por la National Tsing Hua University de Taiwán    La Voz de Galicia",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "La Voz de Galicia"
+      ],
+      "all_titles": {
+        "es": "García Mira, distinguido por la National Tsing Hua University de Taiwán"
+      }
+    },
+    {
+      "title_original": "Kim Jong Un to visit China, says state media",
+      "title_zh": "Kim Jong Un to visit China, says state media",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-11-30T03:37:32+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Kim Jong Un to visit China, says state media\n- Published\nNorth Korean leader Kim Jong Un is due to visit China on the invitation of President Xi Jinping, according to both countries' state media.",
+        "No further details of the state visit have been made public, including the exact dates of the visit.",
+        "Their meeting will take place weeks before Xi flies to the G20 summit in Florida where he will meet US President Donald Trump, who has repeatedly expressed interest in meeting Kim again."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Kim Jong Un to visit China, says state media"
+      }
+    },
+    {
+      "title_original": "原油相場、11月に約20％下落 中東産油国の輸出継続が重石",
+      "title_zh": "原油相場、11月に約20％下落 中東産油国の輸出継続が重石",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtcFpJOThMdzI1UE94SnRKeXI0TGJpU0FPT25LdWN3dTFYWXJXYXNWVzNlOG9oNlRyT1FjZWNJS3hleHpiQXVYSkNhRkxsSXFpMWZiajU2c0JzU0NtcTYxc0FqSGptcF9aSVRhWDNsSlFTbXBY?oc=5",
+      "source": "BigGo ファイナンス",
+      "source_score": 40,
+      "published_at": "2026-11-30T03:35:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "原油相場、11月に約20％下落 中東産油国の輸出継続が重石    BigGo ファイナンス",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "BigGo ファイナンス"
+      ],
+      "all_titles": {
+        "ja": "原油相場、11月に約20％下落 中東産油国の輸出継続が重石"
+      }
+    },
+    {
+      "title_original": "Watch: Questions remain as People's Party claims victory in Spain's election",
+      "title_zh": "Watch: Questions remain as People's Party claims victory in Spain's election",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-11-30T02:40:09+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Watch: Questions remain as People's Party claims victory in Spain's election\nFollowing a snap election, Spain's People's Party and the far-right Vox party are on track to hold a majority of seats together if they agree to a coalition.",
+        "Meanwhile, Socialist Prime Minister Pedro Sánchez has conceded.",
+        "BBC's Nick Beake unpacks what is at stake following the outcome."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Watch: Questions remain as People's Party claims victory in Spain's election"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble",
+      "title_zh": "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdldJa1F5ZG5aNWJ4YW1zSHFzWHoyQklxRUpRX3VpQloxRGFYYnhwNGh0NUlKMHNnM0hIQ2dEbVFnUEtUWEpaY0FsUEk5b2I3YXVWWHdoUDNKVWY4WnhjY1JDcmFrVGtfWkNlMUpKd2h3anlHQksycWpielhWakhHWHJ5blloWEkzSHJXUzViUDE0R2ExQlFz?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-11-30T02:15:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble    The Guardian",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Russian attacks kill five as teenager pulled alive from rubble"
+      }
+    },
+    {
+      "title_original": "原油先物続落、5カ月ぶり月間下落へ 中東の輸出継続で",
+      "title_zh": "原油先物続落、5カ月ぶり月間下落へ 中東の輸出継続で",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSEZyTnlOYnlDUlBjbDZkVlRORXB5U3NMUmN0MlZBbHFONnNXU3VZbXRiSEp3enAtNXJGMWpZV1dfZWxmRmk0TW8yWFBibHVzUGJ1VHV4bGJGWjJ6aTExTVBQTmowSTZISlcwX2xmOUlDcnQ4cnREOWZpQnRwdExUV2F0TQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-11-30T02:12:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "原油先物続落、5カ月ぶり月間下落へ 中東の輸出継続で    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "原油先物続落、5カ月ぶり月間下落へ 中東の輸出継続で"
+      }
+    },
+    {
+      "title_original": "النفط يتجه لأول خسارة شهرية في 5 أشهر بسبب صادرات الشرق الأوسط",
+      "title_zh": "النفط يتجه لأول خسارة شهرية في 5 أشهر بسبب صادرات الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1naEloakJjck1YekN5X2hCVHZXWm5XbDlJdklwTW9jNU1ab3JpWDNydElZelBQZ1VXaFVsR29ROVdsU3FqRG5PbEJBZ1ljSzdURnhNejZKdjNyaXRGclhjMnR0anBwaTVLOUhxc1NKWnpTc1VOSlVRY1pJQ2NPZ1k?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-11-30T02:02:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "النفط يتجه لأول خسارة شهرية في 5 أشهر بسبب صادرات الشرق الأوسط    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "النفط يتجه لأول خسارة شهرية في 5 أشهر بسبب صادرات الشرق الأوسط"
+      }
+    },
+    {
+      "title_original": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "title_zh": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-11-30T02:00:50+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "What you need to know about Rodrigo Duterte’s historic ICC trial"
+      }
+    },
+    {
+      "title_original": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+      "title_zh": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures",
+      "url": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-11-30T01:47:56+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "EU has condemned jailing of Au Kam San, the first person to be tried under national security laws in the Chinese special administrative region Shortly after the Macau police took him from his home last summer, Au Kam San called his daughter to remind her to take her mother to a hospital appointment that week.",
+        "“I think I’m going to be here a while,” he told her.",
+        "No one in the family, least of all Au, foresaw how much of an understatement that would be."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "‘At least give us some evidence’: family heartbroken as Macau jails one of its few major pro-democracy figures"
+      }
+    },
+    {
+      "title_original": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
+      "title_zh": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaDRpOFlsNjlHXzRFVXloUXQ4akxhRG9hWC1JVmI4ME5hTk1MczRoNm5tbm9HV3lMeUJpLXFRQVB1RjhWUUlYYkg1Y2FGY1JUTUEtRlRKQWV0Y0pMc3VqdG9ZRlNBOG1KNkZqWGVsZi0tbGNYc19ZYUZjemVMdlQtTEFCLWQzUThTbG0tTGNJd2RXd2NYN2dIdmhlZm9vb2V2TDZEWGFOS1RPUdIBrwFBVV95cUxQbmRINVZFUjBKN1NoVld2aldlYnhFZ0ozbnRidlhlT0RrOVNWMEVIWXc1MmI0QlJlcnBOWThteWVJdHhTRDdwdzhqbl9vanRSbzlrWm4yckNma09FZ1o1a3lJcTBZZWZ6M21zZDFVLTRkN1BYQVhDRDM4V0N4UDh2OTdLVEdYeC1xRjl6c3JXb21ZakNYLVQ0aUM4VVNNNTFPWHQ1QUlZRTZFTTJEeTFJ?oc=5",
+      "source": "Fox News",
+      "source_score": 40,
+      "published_at": "2026-11-30T01:08:58+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port    Fox News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "Fox News"
+      ],
+      "all_titles": {
+        "en": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port"
+      }
+    },
+    {
+      "title_original": "قاليباف: بلغنا الردع العسكري ونريد توسيعه",
+      "title_zh": "قاليباف: بلغنا الردع العسكري ونريد توسيعه",
+      "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxQVF9kbUp2eTYyYVVsblJDWW5IUU9RSmtXZ3RRWWZDUTdLM0xCSEUtN3JTelVicjM0T1lYaHVDMElYYjhKTFBDTjY5V1htN1FtTDlKcXVCT28zVzRtcmZ2ck9OSkhvYVNxNEVjdFJ1cEZYRVpmRTM2WGZJWW1GSVdOZFJhRFcxR1B1S2dhSzRaTk5hQVc3NDRuRTZfR0plblV0UGY3eW5BMS1wclpiUDZvM1V1Tnc2TDhCVmZYU1hhWllMWTB1V3JxbUpiLTJJM1R0NHMxUm90UnI1c19xVC1NekY2b0RUUTNYQ0R3LWE4cmxRbm9wc3RPTmZMc3RUODE3TlhHaU82Rngtb0ozTFJScWU4eWlUS3dHR3A5bGdGTXZXaGlOb2d4UTRqemhxcjl5NEQ0NHBTWXY3aW1ndnF6NFlSNk4xSzk3RWJlZEw4LThwMjlDTEJadm9uTTdyc1hBenNIbzVHSzQ2dlBLdDZBY2U2Q2t3dnlVbDFXeGtMU0hLLXpwOFhSSlMtOXg2RXkzRFFKcHc0ek5CbHZxMUt6RVFZZGlBYVc0SEl3X1FDS2NYVHBGSXZSTHNB?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-11-30T01:06:36+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "قاليباف: بلغنا الردع العسكري ونريد توسيعه    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "قاليباف: بلغنا الردع العسكري ونريد توسيعه"
+      }
+    },
+    {
+      "title_original": "إسرائيل توافق على «مهمة محدودة» لقوة دولية لتحقيق الاستقرار بغزة",
+      "title_zh": "إسرائيل توافق على «مهمة محدودة» لقوة دولية لتحقيق الاستقرار بغزة",
+      "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxQUzVJeFlVbm9jRm1xT0stSTB2ZG5zeFB0WS1Cb2w2WE1DZmtOTmhNSnA0WlE5WmdvSE5MS0lJMjVrQ1JXb0gxWld1QnRaWDZlcmZhWXd5SEhXZGI0UVRMQXBNSkNxQnNsY3Ixa1NwOHZ2V0REMFlnbXBLcWRjX1hURnVxT3ZHRHVOaTY4Q2RJZ05haFpRNjNhNVotNThEYmh3T0Zjb1NCMWpIWFpZWFJfZGJwSTFaMDFuTmhNdkNxWnZERGhkeGk4Y2p1OS1aXzhxOU51TGRJb2RaNHBvQ1doWnNsVWFHeFdmaGdyaW5SSkttMDhER2puUjRmbGZsMG5jd0tCSVNGbzE1T3gtOHAyTW44MFhWNDVlZklSQ2Z4NUxDN1dCUVJQZUV4WmZaWlJzNVFsUlE4X21DaFNNYmhSMFV5dGhGTzh3MUJpWFlZZGdrdGtlNmtfNWk5NEY2ekR1Ry12U1dEUEZNRFR3NXNWOGwwM1BHNnMzTGJKLUM3elFUZGJKZUhvczZ3ZkltV0FvdWhCdTc5TnpWd3A5RjFDS19LYXVuTXRaWFBQa3MwRVJReUQzdHVCMHg0cHRlR2FrNHVPaUlIc3ZqMGlzTTZYbmFEdGdIMFVncDlfNHpISzNxTnVHZzNaNlBKY0VqZUhfRjc5NzRTWTdMcmVXS1h0Y1ZsdVg1WEpFUGtPOWJ4ME53T0dvSExIUTR5ODZVSkNnSW5PRV9ialNkNlRQTjdLVndrdDdWeEJuVmpUekNDTnVuOWZfZzJmNURUNGhnMVE?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-11-30T01:02:23+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "إسرائيل توافق على «مهمة محدودة» لقوة دولية لتحقيق الاستقرار بغزة    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "إسرائيل توافق على «مهمة محدودة» لقوة دولية لتحقيق الاستقرار بغزة"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Lawrow: Europa ist an allem schuld",
+      "title_zh": "Ukraine-Krieg: Lawrow: Europa ist an allem schuld",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOW5rb3h5QmN3bnNZZ1NMYWFyV2ktWV9zZkgxb0FvZnVsemVPcmpmZHpFS2w1VDZuSmJKNWJlWEpibXBrQzF6S25NZ2taN09BRzRldHBhTnd0aWtQU3ZpZE5qeGxSNzJjbkk3bzNIdTAwSmhUYWc4dEVEQVFHbWV3SEJxaWtxTldmNlN6TndUTi1JMlcyb3RDTlB6V3RldXdMd185dVJYNEFTSnJCRWc?oc=5",
+      "source": "T-Online",
+      "source_score": 40,
+      "published_at": "2026-11-29T23:58:12+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Ukraine-Krieg: Lawrow: Europa ist an allem schuld    T-Online",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "T-Online"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Lawrow: Europa ist an allem schuld"
+      }
+    },
+    {
+      "title_original": "失業や心身の障害、ウクライナの退役軍人が抱える課題 政府は社会復帰支援へ",
+      "title_zh": "失業や心身の障害、ウクライナの退役軍人が抱える課題 政府は社会復帰支援へ",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoUlpnN3N1QlRiXzFlU2EtclBIbTJIOVNCZzM2c2h5TFl2bDktZ1U1RE8tbFBKRmtkMDhEbHRtSlprdTlER1pwYXJZUXlWLTZZZHRud3hxVy05UQ?oc=5",
+      "source": "Forbes JAPAN",
+      "source_score": 55,
+      "published_at": "2026-11-29T23:45:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "失業や心身の障害、ウクライナの退役軍人が抱える課題 政府は社会復帰支援へ    Forbes JAPAN",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "Forbes JAPAN"
+      ],
+      "all_titles": {
+        "ja": "失業や心身の障害、ウクライナの退役軍人が抱える課題 政府は社会復帰支援へ"
+      }
+    },
+    {
+      "title_original": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "title_zh": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-11-29T23:19:35+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "North Korean barbecue boom points to cash influx from war and cyber-crime\n- Published\nIf state media is anything to go by, there's a lot more grilled meat to go around in North Korea.",
+        "More than a dozen swanky restaurants serving bulgogi - which in North Korea refers to barbecue - have opened since September, according to the Rodong Sinmun, the official newspaper of the hermitic regime.",
+        "Photos show palatial dining halls filled with tables of spotless grills."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "North Korean barbecue boom points to cash influx from war and cyber-crime"
+      }
+    },
+    {
+      "title_original": "波兰批量接收F‑35战机，看重北约协同能力，放弃欧洲机型有隐情",
+      "title_zh": "波兰批量接收F‑35战机，看重北约协同能力，放弃欧洲机型有隐情",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5UYVVYTjJjdnduSlVYRUp3ZnJhVmpRcFpOVTd5OC1mVE1OZENJc19VdDMwUXU5V09EanI0VjNGdjk2S09TM2NKMm5pRQ?oc=5",
+      "source": "凤凰网",
+      "source_score": 40,
+      "published_at": "2026-11-29T22:57:09+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "波兰批量接收F‑35战机，看重北约协同能力，放弃欧洲机型有隐情    凤凰网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "凤凰网"
+      ],
+      "all_titles": {
+        "zh": "波兰批量接收F‑35战机，看重北约协同能力，放弃欧洲机型有隐情"
+      }
+    },
+    {
+      "title_original": "بعد التعادل في «ديربي ميرسيسايد»... إيراولا محبط ومويز سعيد بردة الفعل",
+      "title_zh": "بعد التعادل في «ديربي ميرسيسايد»... إيراولا محبط ومويز سعيد بردة الفعل",
+      "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxNZkhQaVo4NzJhMGFxWjh6TnZnd0pjVDJoalJLZldPUEhzaGJaMS1pYnNjXzk1MWcxYnJlLWNkd2ZuQXdxN1FlaVVCcjVMVnR5eXk4eFZSUVZzdU9MSlliYkJuQWFVM3JXRjd4TEhnbm9RaW5kTDRYVE8yd1FQOUNvUUtudTJ4LUd6RTJrZVliSW1OR3lua3lERkduWXB4a3U3S1NZbUFPVmhvbFB5WXNEbTA5eGRxMF9QbENaQnRvZU8tc1VCQlJ5QlRySWhLaG50YWt6S2tPdFBxM2l0cFVkOHlqanQ0VVRRM0tJRzZCQy1JcHpMLXdDaTBiVG94REdmVFROTmlHV3Ywb3NSQlIxdW5sRWI1cnpKUmMyb1QzVkVLZi1IT0tBeVdObW5HWFFxaXhoTWxVeFVmQ3IwemxfdnRmbmNBWjRBRnRYa1FsWk1LTmZiZUJxWmx5OGFkcVZMcm1JN0dLZkdfTEtHb1I3MzB4TVdYMkpIYS1GcGRoMVZvd2pNNFRScjJsV1pfZW5JYk9hOU9yd2ljWEFFb3Rvd21ZY1BEWXMtUl9NNVh1RFRzQnpzTmltbHk5OGtOQUJGMU9QNWtISjFfV2hxZWlzWEhjMnA0Yk9SNE8tS3Y2cVlRSGR0V0VZZXYwTnNzajJnT3Q0MTVkMUZYSlZ5NGhEVmV4RkliMzFzMFJDWFozOTJBbWE3RldzNlVWa1lYRXhjdDRndFJkNi1vcE5lWUJnaS12LVdvTjU2OHE2cXNEa1FISHhQV09hZmJyOTNEM1ZkRm5UTDVScWNBQ19oaEhlb3FFc2p5bWIzWHU4VmlGakFwbnY1QnFRVjQweDRsM0hpSWVSOFpwNFZqQXJUVFkyR09qTGFjdWJrVXc?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-11-29T22:40:55+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "بعد التعادل في «ديربي ميرسيسايد»...",
+        "إيراولا محبط ومويز سعيد بردة الفعل    الشرق الأوسط",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "بعد التعادل في «ديربي ميرسيسايد»... إيراولا محبط ومويز سعيد بردة الفعل"
+      }
+    },
+    {
+      "title_original": "الصين ترد على انتخابات تايوان بدعوة جديدة إلى «إعادة التوحيد»",
+      "title_zh": "الصين ترد على انتخابات تايوان بدعوة جديدة إلى «إعادة التوحيد»",
+      "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxOcFdpcWZVbVE0TkVnUExra1AzVml4RXo4emQxeThpV2Y2RE8tNFBmNjY1RERrYkZZYWd1VGpJT2tWVkVPZS1mWE1LemZQd0lacW52YXlJWkNfNnVKOHltWkhxeHRZYlpwd2dxelYxbGRwVTlvNFdJQV9lbjl3cDBpZWtURDFpSFpGdzZKNFEzS1Zndk5qNXVvRUVBMG1ENm95YVlGM19lMTI5cGh4NU5hU3FBU1JBNURTVU5NckpSRFozQ01SaGt4bndHYWt4Tmw2VlBYaUl4b0pvcmxnZW1BUXJ2MnJwdURqTWFUcXZ1cVpPOFhNdFBWYl9Wa1U0cXVXWXNTRGExeHlyUkZ5RFNoVU1tYUdKcC1Xc3VfREJmck9ZWnZwekRDa1V4U0xWc0loN2pfYVZ4YzNWZE93SDE4MWlnTm9nSUQwb1JrU05HTmlBaUh2VnpJanNJRm5HZmJVb3ZDc0hzTkdfR21jZjNUd3RJd25FSEdzN3NRcmkwVVo3ZmVjSXV3SUZvc0dJcktIWngtS2pnS0xtbzNhUGRXN3J5amhFN214RTBJX05nZFh1VEp2aXQ5T2FNWG5LbFV1eEZoWU9BZXJKN0szWjJQTUJFSzJqSl9aN3dTSXBUTVFqVkpVZEhHNVVHaUg5OUtMQndmWHRwZ3B5VHYwOV85UVFwb3B3WGYycDRwTXVVT0t1RzNNWnFReVUxVzBzY1BDX0ZIWC1jemZNb3BMMlVscFVtUklpbmh3N0VrU1V4aE50SzRfQTQ0Ym5RdFRaRVhJQ0FlVWVqLXE0QzhQ?oc=5",
+      "source": "صحيفة الخليج",
+      "source_score": 40,
+      "published_at": "2026-11-29T22:40:51+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "الصين ترد على انتخابات تايوان بدعوة جديدة إلى «إعادة التوحيد»    صحيفة الخليج",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "صحيفة الخليج"
+      ],
+      "all_titles": {
+        "ar": "الصين ترد على انتخابات تايوان بدعوة جديدة إلى «إعادة التوحيد»"
+      }
+    },
+    {
+      "title_original": "Trump wraps up five-day Palm Beach trip with golf, NATO talks, Florida disaster relief",
+      "title_zh": "Trump wraps up five-day Palm Beach trip with golf, NATO talks, Florida disaster relief",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0hHZmE3SHdzbzBTX0xha0I0QndQbE81M0ttOVUxdS1RTWQ0S1NEanJzSDhrZ0ktcWZELWxXRXhXY1M1eU1NeVBiaEVBOGdQWFp1aW9EZVZxVmQ3RTV4RURtTEkzNmZubkk2dlYyd0ZIQlphWGY1ZV8tSHVPdWN0QkdpSExRV1lBNlZJYjNaMmc5c1VneG54Q010N3pWUF8wdWE1c2cySjg0NlVGeENLbnQwYw?oc=5",
+      "source": "WPEC",
+      "source_score": 40,
+      "published_at": "2026-11-29T21:34:24+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Trump wraps up five-day Palm Beach trip with golf, NATO talks, Florida disaster relief    WPEC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "WPEC"
+      ],
+      "all_titles": {
+        "en": "Trump wraps up five-day Palm Beach trip with golf, NATO talks, Florida disaster relief"
+      }
+    },
+    {
+      "title_original": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "title_zh": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-11-29T21:25:49+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Houthis say they targeted Saudi gas facilities and port of Jeddah\n- Published\nYemen's Houthis say they have attacked the port of Jeddah, gas facilities and other targets in Saudi Arabia.",
+        "There has been no Saudi confirmation of the attacks and it is unclear if there was any damage, but Saudi-led forces said they had attacked Houthi sites at the Yemeni port of Ras Isa and intercepted three cruise missiles.",
+        "The Houthis have been engaged in a years-long conflict with the internationally recognised Yemeni government, backed by a Saudi-led coalition."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Houthis say they targeted Saudi gas facilities and port of Jeddah"
+      }
+    },
+    {
+      "title_original": "النيابة العامة العسكرية الإسرائيلية ستطلب لأول مرة إعدام فلسطيني قتل مستوطناً",
+      "title_zh": "النيابة العامة العسكرية الإسرائيلية ستطلب لأول مرة إعدام فلسطيني قتل مستوطناً",
+      "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxQSmJJM1lsc2ZYMHdlbGNpSFRuOFZDQ1dLUVB3Q1JsSzNyVnpIMXRsS3JvSmJJWFNXVFN3LVNWVFl3MDhiLTFmLWdRbHg4QzNuWjVUb0pFczltNE11NmRiOVNQbEpZVjVTdURKQXY2X1B5M19GbFdBYVh0N3dFem5lMHhGX2o0aU1QdXc3OE4yUnY5SXlFNXVFYTBxQ3JUbmJUb18wZE1aRGRGOEFLWThPSDRuaW5kSll6SkxoaGJlX2kyY2VWbU9hTlNncFcyNWgtN2VsX1Q5SnJ6d1dHcTZ2YzJ4RUJLaDIzX2tMMHY3bWJOa2I2eF9QVnBUZ3NVaXJOazc5eHRBZU5GZklNa24zdjEybmVzTHc2N09Ub2tjLVlXbmNOTnhMTWt3dXRWakRaOVlOMjBCalhVTWdsS2UzNXlaS0J4LTV5TnJMRnB0SVdCajZXeEppUTJoOUQ1Zm1PUk1ZZE9FNktXYVJMTDhzZURFMWFfZXhWMUhHU1RkT0I2dUdSMzQ1Y096czdUcTJUakRwLXpRTnlIUUU5UERMbG0xNmdYNG5zXzBOZ0FDeHlBRlhSbElFX1pOTlRWMVJYZmFGcUswd0N4andqcWlDazdwSmFaZTNsay1IMC1RXzU3Nl9zdlZaR2JLVDB3UC1MXzRFblUtWWlhTlNySUFVczF2UVRoYlFSN200WUlpNTBjbTFhQThBbjJtdDVFVDNrUFRRRjZFZ0t4NFhyT1BVZmZZZWowTWJSU2pFYm8xVEFqd3duU3BhRTBtZm1lNWtoV0d5YURwdVZHLXFuQTF1LUdYZmpma2VnRnA2SUdNN0VzMFMta3VxUGZoNktQbUhTSXU2RndZN2ZsYUM5aE9DaFktTF8zOTg?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-11-29T21:16:05+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "النيابة العامة العسكرية الإسرائيلية ستطلب لأول مرة إعدام فلسطيني قتل مستوطناً    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "النيابة العامة العسكرية الإسرائيلية ستطلب لأول مرة إعدام فلسطيني قتل مستوطناً"
+      }
+    },
+    {
+      "title_original": "Taiwan: Ambivalentes Signal für China-Kurs der KMT",
+      "title_zh": "Taiwan: Ambivalentes Signal für China-Kurs der KMT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZVRpUUJRWFNTTXFQbktYRW9HbXVQdW51MUJfdm5zZ1JFa1h6Y082eHVLeEtIVUFwbEltOEtraV9fUUI1dWRVbWRiVnNTX1U1OFVvSW1ZcXdhQzV1TlRIdFJSd3ZzLVZILUprVHE4RHRkUHZCVERUWkNNQmdBaFpyV3hNczdOREVT?oc=5",
+      "source": "Table.Briefings",
+      "source_score": 40,
+      "published_at": "2026-11-29T21:07:29+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Taiwan: Ambivalentes Signal für China-Kurs der KMT    Table.Briefings",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "Table.Briefings"
+      ],
+      "all_titles": {
+        "de": "Taiwan: Ambivalentes Signal für China-Kurs der KMT"
+      }
+    },
+    {
+      "title_original": "L'Iran a utilisé Starlink lors d'attaques contre les forces américaines, selon le Washington Post",
+      "title_zh": "L'Iran a utilisé Starlink lors d'attaques contre les forces américaines, selon le Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNHpXNThGUDh4TVhZRU9EMlljem1mVFJ4cWlMQ3c4R0JWa3dvemhoMjg1dWZ2MFctWXhZLXVHUUc3VWZqY3NLT0l3V2thT3BQN2pkMm8wS2l0OXViR2xwSUNFQnVSTFBxY3E1VElWRERKazNSYTRJdldZbk5ydkxIdXNuVVRPNlVXUU5fLXF1eWd4emp2akp0QVdDUUxhSFdaaVZXb2hkTnI2Z0cyTkU5TUNBOUVhVUNPQUQwOW5yalR4cno0SG1heVBRUHJMQUR2R0o3Y1ZZY1BzVF9CYUxIcTRjazA?oc=5",
+      "source": "RFI",
+      "source_score": 40,
+      "published_at": "2026-11-29T21:04:49+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "L'Iran a utilisé Starlink lors d'attaques contre les forces américaines, selon le Washington Post    RFI",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "RFI"
+      ],
+      "all_titles": {
+        "fr": "L'Iran a utilisé Starlink lors d'attaques contre les forces américaines, selon le Washington Post"
+      }
+    },
+    {
+      "title_original": "Harry Styles fan injured after falling from balcony at concert",
+      "title_zh": "Harry Styles fan injured after falling from balcony at concert",
+      "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-11-29T21:00:57+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Harry Styles fan injured after falling from balcony at concert\n- Published\nA Harry Styles fan is in hospital with multiple injuries after falling from a balcony after the singer's concert in Melbourne, Australia, on Saturday night.",
+        "Video footage captured the moment the young woman lost her balance after climbing on to a railing while posing for photos, and then fell several metres on to a row of seats below.",
+        "There were screams from the crowd \"and people were nearly vomiting and collapsing from what they witnessed\", concert-goer Bianca Vicino told 7News."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Harry Styles fan injured after falling from balcony at concert"
+      }
+    },
+    {
+      "title_original": "ゼレンスキー氏、インフラ被害や修復に関する報道を規制の方針…ロシア軍による攻撃助長を警戒",
+      "title_zh": "ゼレンスキー氏、インフラ被害や修復に関する報道を規制の方針…ロシア軍による攻撃助長を警戒",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhbDJBMFJyX25RNW9WVWtmck9DcHNqdnV3dHhGdlc5VzVJbWlsdlRFVXZrVEU3N0dpOThnSExQUlNPR2E4QWx4T0tWT1BKVUNlc2NGWGVnS0J6OTFMS3FnZTFR?oc=5",
+      "source": "読売新聞",
+      "source_score": 40,
+      "published_at": "2026-11-29T20:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ゼレンスキー氏、インフラ被害や修復に関する報道を規制の方針…ロシア軍による攻撃助長を警戒    読売新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "読売新聞"
+      ],
+      "all_titles": {
+        "ja": "ゼレンスキー氏、インフラ被害や修復に関する報道を規制の方針…ロシア軍による攻撃助長を警戒"
+      }
+    },
+    {
+      "title_original": "Dos misiles y un dron rusos cayeron en Polonia: ¿La OTAN corre peligro?",
+      "title_zh": "Dos misiles y un dron rusos cayeron en Polonia: ¿La OTAN corre peligro?",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdjNLemlJLWs1MjJiVUNzNldMSmRzbUgzUG9wSWpXcTdCT3FkTllrenF1S1lpY09waXItbHoyWk5WQUJzRjRUQ3hWQ2lPMUNSOHhwVzN0VTdyT010NnpMSHJMaXZ0SGZnOE5ESTJWeVhvQjJ5M1ZTM2VVVnhNMWJxOGdRQXlKa1VwSmQtWWd1NENuOExSRDRjTzFWVUdoSHFCZFVzajhyd1JwYm5fSjNR?oc=5",
+      "source": "DefOnline",
+      "source_score": 40,
+      "published_at": "2026-11-29T19:39:10+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Dos misiles y un dron rusos cayeron en Polonia: ¿La OTAN corre peligro?",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "DefOnline"
+      ],
+      "all_titles": {
+        "es": "Dos misiles y un dron rusos cayeron en Polonia: ¿La OTAN corre peligro?"
+      }
+    },
+    {
+      "title_original": "El partido prochino pierde peso en Taiwán, pero retiene la capital",
+      "title_zh": "El partido prochino pierde peso en Taiwán, pero retiene la capital",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUUNQR2swTVlJc3ZVd3lCOHMwM3RIZFhycm5zbm51bnRkcXJZZmM5UlV3VFVVdE9EaUJraDVra0dIa1RIZnkyT1U0bHhNOC02emxkX2tnanNRaEk5bE1pRU1la3hWdEgwVi1KM2xBTDZ5WE1NRDJJX01mZV95eWRBR0JrLS1XaENxVWhPNlQ4VjFDaXpyNHBjaTc4MmVCUF83U2pmZ28wc2huZDBWNmplOENBWTB4emtxbkk1am1QSEFfdGpqVF9TV0dVdFMxSXBadkF0MGVR0gHyAUFVX3lxTE9EZzFhdkY5RmpMdm1aN0pvdFQyaXprcEJ0d0hoZGZkTC1iUXhxYm9ianpyaGJwM0RJMnN6bjNzQTU2c3RpQ3d6V3JGVGo4Nk1paEsyWU9sMDJyN19VbC1zNjRpbFd6c2xnN1hkcDl2bGtmQXpGMFRDM1FPY19kTUNuWmRLV1ZBUERxSjRGMGttTy1Eb1IwdE42Sm52WHRCR09oN0ZDTDZybDVTSmYzUDVyVG9IaV9OSHNoTE1pRTdnUDdxQ2dHMldnUHZKWXM1Nm1rSDZyRm5mVkhKUVFGcTZuNUZGVDJ6eWRMVVhCTFVCNE53?oc=5",
+      "source": "La Voz de Galicia",
+      "source_score": 40,
+      "published_at": "2026-11-29T19:39:04+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "El partido prochino pierde peso en Taiwán, pero retiene la capital    La Voz de Galicia",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "La Voz de Galicia"
+      ],
+      "all_titles": {
+        "es": "El partido prochino pierde peso en Taiwán, pero retiene la capital"
+      }
+    },
     {
       "title_original": "Guerre au Moyen-Orient : SpaceX dément l’utilisation de ses satellites Starlink par l’Iran",
       "title_zh": "Guerre au Moyen-Orient : SpaceX dément l’utilisation de ses satellites Starlink par l’Iran",
@@ -26,6 +701,31 @@
       ],
       "all_titles": {
         "fr": "Guerre au Moyen-Orient : SpaceX dément l’utilisation de ses satellites Starlink par l’Iran"
+      }
+    },
+    {
+      "title_original": "El Ministerio de Defensa lo confirma: la OTAN pide a España que envíe a cuatro expertos militares para reforzar las capacidades de defensa de Jordania",
+      "title_zh": "El Ministerio de Defensa lo confirma: la OTAN pide a España que envíe a cuatro expertos militares para reforzar las capacidades de defensa de Jordania",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPblhKaExRc2tVRW1adTJNUnJrNVQxTHRPUmp5QXN2TExTblc1U2J1SHFibXJCc3BOQ1FxQUNsX1NGYldLN0UyU0pDZFJEbzlkMXBhb2pUeDJwcFI0MTJMRW45c1N2b1otSlJoVTNsaS1EVVlEVlR2djVaT1NvRlJmNFRLWjR2eHNYMFNvaUlicEV4SmpOaHFoRVkxeXhSRmUzTjYwSFB1SVBIOHJnT0g3WmZYZG00dEZ1QjFFMHdSTTluVEVpUkxTU0EybUlxVldzQXZ1d1pQX2dmLUU1YUpfN0MyeGRJSzYyV2xMMThYeDQtbG5yM050ZTBXVElWNU9FUlUzVnNzUEt1Qm03NjFkYXJCZHNBNk9n0gGmAkFVX3lxTE0yZTJ0RDF5ZDhnbFdQcjFvZ3lhQ01NdE5LRGJESlJvN3hHeHNPRUt6Vm5zTFlCUy1FZkNNeVZ3NW85TjN6NTk0RmNLWUtESVg2dnA2NDVZTHF3eTJ1RXNDNUhFTENBMTNwRWM3aDJyalpwaHBycDl5ZHkyWUZZTVBzX0VtdmZHNTFOWXV1dXlHMldFV0lQWGZwS1ZOR3Z2THBUOTVkVWkxbnVhajFFcmZlUWtuYWxOQ2tockJvU1huNGRkMjg4YlNIdGk0c2Nqb3owTFpwTG5SMzZibngxeW83aDlJUzRQb0wxS1IzOHkyRlh1Yk1XVk5RU0NYREc0Y0xrSjdveko1Y1ptY29XOVFtb292cUYtQkgwLXNIR29lVXVFNUtoQQ?oc=5",
+      "source": "Mundo Deportivo",
+      "source_score": 55,
+      "published_at": "2026-11-29T19:00:41+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "El Ministerio de Defensa lo confirma: la OTAN pide a España que envíe a cuatro expertos militares para reforzar las capacidades de defensa de Jordania    Mundo Deportivo",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "Mundo Deportivo"
+      ],
+      "all_titles": {
+        "es": "El Ministerio de Defensa lo confirma: la OTAN pide a España que envíe a cuatro expertos militares para reforzar las capacidades de defensa de Jordania"
       }
     },
     {
@@ -76,6 +776,31 @@
       ],
       "all_titles": {
         "fr": "Sur France 5, un doc ambitieux mais politiquement biaisé sur la géopolitique des mers"
+      }
+    },
+    {
+      "title_original": "Wahlen: Die Taiwaner lassen sich von China nicht einschüchtern",
+      "title_zh": "Wahlen: Die Taiwaner lassen sich von China nicht einschüchtern",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZDlrMVBfYmlDWG9UMjZkTU5EZ0pPM0ZpYXVwc1FYZUVmb25UTXlkaDZRRWo4VFpEcTVtQkI0R2JmZC1UTjJkTVBBaWZHenhTeWlSQld0QlNfbEo2WGV1WnpSVE5yQzNNb0pEVG8xTmJscEJiUkJSTk1rUkpYQ2xUcG9qdmhCcDlPVldjS1U4T3VMUTBTeHpKcWJPdEl5cjVXZXlSQlhQWVZoOG1YT1dPVTgteHFkMWY2d3ZXWDNn?oc=5",
+      "source": "FAZ",
+      "source_score": 40,
+      "published_at": "2026-11-29T18:21:46+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Wahlen: Die Taiwaner lassen sich von China nicht einschüchtern    FAZ",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "FAZ"
+      ],
+      "all_titles": {
+        "de": "Wahlen: Die Taiwaner lassen sich von China nicht einschüchtern"
       }
     },
     {
@@ -154,6 +879,31 @@
       }
     },
     {
+      "title_original": "En 2012 Taiwán inició un programa para construir corbetas lanzamisiles: 14 años después, completó una flota de 12 buques frente a China",
+      "title_zh": "En 2012 Taiwán inició un programa para construir corbetas lanzamisiles: 14 años después, completó una flota de 12 buques frente a China",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVmpBaGlSQk0xNmxjS0R2dFdoYkMwdlhXVDZ3WnZKZ3dnY2lRd21BM3N1YzItMTZqRkp0YV9GX1Y2ckJNR1A5cFB4ck5kU0IybHBrMkFjQmktQUFQelJtNHQzRWFUc2E2VnFISlcyRGZVU0tpcFFsUWpDeXlva2xsUkRtYUJtblgzNXlpY3ZNZnNyS0UxNzl6Um9CTmdna01XWmNuR19Dd3d4Y0tMdzFLVlREdndhUV9QeVJVR1RvbjhPMERwT012c3Q2akVKVTJVMS1TUW92Y0lpZmlRMzViQkVLQnMxMHBQVEZIRXBMWFdpeTJpRVRUcmhYcHQ0eXo3dlBKam56emd5UdIBkgJBVV95cUxOaUdRdFFqU1ZHX0VVa1oxVEpRQXlXdTJkMk9tamZKdGtWU0Exb0hKX3hrNHM0MVlhbWpDWlY0bGFXOGlzT19QZFNzeDd1SnVRUHRMQ1dkdWtjbzhmT2g5QXUtQXI3dThDWWVzTEhuS0huUzZjQzhaNDgyam1ldU1USXNaYlFXSUN3cE5IN0JSOWd3RC1La05uT0llVTZ3SEVwMXYwNEgwWkl3cFJfVk44VmM0YjJCSnd1MURROERwcXpUbDktRlRQdXRTQk5ORXd1MmdKNmxXbzBBWmdJTDdWck9pU2doV2ZEcGd1YWswWUpidlZrdzk1T1ZJRnBSRmNsX0RVckMwcVEtT1Nxb3ZYVk1B?oc=5",
+      "source": "Escenario Mundial",
+      "source_score": 40,
+      "published_at": "2026-11-29T17:06:06+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "En 2012 Taiwán inició un programa para construir corbetas lanzamisiles: 14 años después, completó una flota de 12 buques frente a China    Escenario Mundial",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "Escenario Mundial"
+      ],
+      "all_titles": {
+        "es": "En 2012 Taiwán inició un programa para construir corbetas lanzamisiles: 14 años después, completó una flota de 12 buques frente a China"
+      }
+    },
+    {
       "title_original": "الدول الـ7 في «أوبك بلس» تحذر من تداعيات تعطيل الممرات البحرية على أسواق الطاقة",
       "title_zh": "الدول الـ7 في «أوبك بلس» تحذر من تداعيات تعطيل الممرات البحرية على أسواق الطاقة",
       "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxPLUx3eXFoVUswWWZmaFU2U2lnTDFFTmFGdVhrRXhlb25JMzJxVnhUUmRMdjFHZGxSWjd5UWlFOTYxbVFMbmN2eDZ0YWMxejlHOURkbHdDWDJYQ0w4dEMtajlKRDJDQXFGc1RBdEpLaGRYQnQ2Z1pkaElNWkpoZmJGX0t0SGZycGFscDR0WUtaSXlPeXF1QmJBb0V2REtUTl9IMUdNNWNyYjVXRWRNNXZBMkFUVkNjenVlUWRZTktiRFg2VjhoZS1hc1RycVBQOVJoWXR5N3FFYXptRnRFMmhXVWljaV80Y0MxTlJFMDduaXp3M3hoZE13R205cHl6Z0dTOEdxSlZRdDlKSGtKQnZJNWdvWWRkbE53Y0htRVJ6VlNuSlA5VWM2am9ueEduTUhYdGZWaE9GTFY1TmxHbHhueXo0NUN3MTZ0cjA1WTQ2RFIzTXNCbk5pWlctMjk5ZWlnRmFOQ3hBSVJadHM4ZEJVSjRYUjRoS0ZLbkt2LW0zU0JDbVZRR3ZpNlllWVZXRGIydnZvX2h2UlBQU0hZQkdUYWZ6c0ZhUmJ0UG1YTE00dEd0eXphdVJEWlhJQ1lfdVZzcFpkVk91NldURHk1T0pNRXZjVmtOT1RsN2MxTlFjUG5fbXZUMk00OUZyalNFbjJCS2gtYU5sZ3UzeV9XcndCQmxROVhUc1A4OXVQbDZ6N0liOWJjYW1UNk5ESFFLa1liM0R6Z3U4N0ZlYzdiNUlCVEFHUmhHWXRJS19nSnlTSVVKZUNaMko0NUlDUlFtVTE3N0ZZSnNhSVgyQUZRWHVsVHRfcFNVZ3dpWVVYRzJqcGVQaUU3ak1iTzdGY2FPSDNVbTU3RDlPWjh6Tlky?oc=5",
@@ -226,6 +976,31 @@
       ],
       "all_titles": {
         "ar": "منصور عباس يصف «حماس» بـ«الإرهابية» تمهيداً للانضمام لائتلاف آيزنكوت"
+      }
+    },
+    {
+      "title_original": "La démocratie l’emporte lors des élections locales à Taïwan",
+      "title_zh": "La démocratie l’emporte lors des élections locales à Taïwan",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZXVOZnh0cG5kZFRFNjlyRUxfbDBVZVgtVmROMkdzQ0lqM213cXpaMHhkUkxKektsM3ltN1lOR3U4MTBCeDMwSEZsbXJzMWF4b0x6LUoyLXhQVzJwMTVtTUJ3WWdmUldBbXBSOFAzSDgyOVJ3dDFTYjlQaWMtb0lZamRHRU9FZDdBcnRwd2JfaFgyYnk1Q3lIRXNhR09WSnU3X0ZDMUZ1S2JlSDduQmV4MXd1UjY0WTE2?oc=5",
+      "source": "Le Vent de la Chine",
+      "source_score": 40,
+      "published_at": "2026-11-29T16:26:35+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "La démocratie l’emporte lors des élections locales à Taïwan    Le Vent de la Chine",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "Le Vent de la Chine"
+      ],
+      "all_titles": {
+        "fr": "La démocratie l’emporte lors des élections locales à Taïwan"
       }
     },
     {
