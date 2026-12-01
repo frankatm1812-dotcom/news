@@ -1,8 +1,883 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T00:03:38.625433+00:00",
-  "count": 35,
+  "generated_at": "2026-12-01T11:44:10.633197+00:00",
+  "count": 70,
   "articles": [
+    {
+      "title_original": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+      "title_zh": "Israeli extremists set fire to churches in West Bank, drawing outrage",
+      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-01T11:36:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Israeli extremists set fire to churches in West Bank, drawing outrage\n- Published\nIsraeli extremists have set fire to two Palestinian churches in the occupied West Bank, extensively damaging one of them, witnesses said.",
+        "In both cases, Hebrew graffiti was scrawled on the walls, with slogans including \"revenge\" and \"religious war\".",
+        "There has been widespread condemnation of the attacks, which took place with settler violence recently reaching an all-time high."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Israeli extremists set fire to churches in West Bank, drawing outrage"
+      }
+    },
+    {
+      "title_original": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+      "title_zh": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-01T11:29:49+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo\n- Published\nThousands of civilians have fled their homes as rebels under the command of former Democratic Republic of Congo President Joseph Kabila reportedly seized two key towns as they pushed towards the strategic city of Uvira near the Burundian border.",
+        "This is the most significant advance since Kabila was named the leader of the newly formed Front for the Refoundation of the Nation (FRN) rebel group in October.",
+        "A BBC reporter who travelled to Gatumba, a Burundian town on the opposite side of Lake Tanganyika from Uvira, witnessed waves of people fleeing across the border."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo"
+      }
+    },
+    {
+      "title_original": "NATO Opposes Shooting Down Russian Missiles Over Ukraine",
+      "title_zh": "NATO Opposes Shooting Down Russian Missiles Over Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc1huX3R1U01WeUFzek1IUjc5YllubnFLd3BYLVo4R0FnQ0pPdG81azlVbDRHY3VZdWJIYWN4R1VsN205ZGJPVGNuZnZGZzA5b0F2UzRaQ2hhb2NoUV9ZUGV4OVBMSDVYWkdNV2xVc3JOcjl0b3VGS3liNkhfbldyOFlXeWNhN2xvU3YtYW9SZzNoQV9rUXFRbDU0djJYeFo4VkdUUTB3VXVRMlk?oc=5",
+      "source": "Bloomberg.com",
+      "source_score": 95,
+      "published_at": "2026-12-01T11:21:38+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "NATO Opposes Shooting Down Russian Missiles Over Ukraine    Bloomberg.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "Bloomberg.com"
+      ],
+      "all_titles": {
+        "en": "NATO Opposes Shooting Down Russian Missiles Over Ukraine"
+      }
+    },
+    {
+      "title_original": "「ウクライナから連れ去られた子ども3万8600人超」米大学 報告",
+      "title_zh": "「ウクライナから連れ去られた子ども3万8600人超」米大学 報告",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9udC0zWU9YZkItVUgtZTZsenpCYTdReGltSWEwVVZWRU9zXzhqRmlaUUxPdWFnZGI5MzV5clZPcWhOUFlrUjc3ZWd0X1RLZ19Ob2ppelBoWmhTc2tQYnVj?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-01T10:35:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "「ウクライナから連れ去られた子ども3万8600人超」米大学 報告    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "「ウクライナから連れ去られた子ども3万8600人超」米大学 報告"
+      }
+    },
+    {
+      "title_original": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
+      "title_zh": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
+      "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-01T10:31:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'\n- Published\nFormer U2 manager Paul McGuinness, who managed the band for 35 years, has died aged 75.",
+        "McGuinness took on the band in 1978 and managed them as they went from playing in Dublin to touring stadiums around the world.",
+        "U2 members Bono, the Edge, Larry Mullen and Adam Clayton described his death as \"an incalculable loss\"."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'"
+      }
+    },
+    {
+      "title_original": "Why is Estonia closing all border crossings with Russia?",
+      "title_zh": "Why is Estonia closing all border crossings with Russia?",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDM0Z2pUR2ltZWpwajM0cDVPX1dBY3hiOC1rcWtrNXM1bF9RYk4xTWtBX0haeS1rQ0l0bHAySWRsTktkOTd3OG5FbUo1OUFsRVdheDJWRlpUSERnemFEeVpWa2VYaGpUWmRQXy13Qm10d2NQZEpNOTZZVHVoaU1JaVZqM1dPTW1SZHhKUEp2b3pJTGotblBwTW8tX2vSAaIBQVVfeXFMTldscFBxYlFtU21pbEZ1MllzcENrYXNOQ01BekRqY1p4SUN0RlBuMkZPTDFSQWMyZHZqT2VYUE5qZVBMakJKX0JmbmcxbUEySFpfVWw5Q2lCa3k5OTBDVHhkR0hDSU5TR3J1LVEyZ2RnMUFaUFd5am1HYlZEWFpwMi1fcEdNSzFzaWJwMzAyRHpHY3dJUC1GY0d0MHppTEJocFR3?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-01T10:07:30+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Why is Estonia closing all border crossings with Russia?",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Why is Estonia closing all border crossings with Russia?"
+      }
+    },
+    {
+      "title_original": "Naher Osten/Nordafrika: Algeriens neues geopolitisches Selbstbewusstsein",
+      "title_zh": "Naher Osten/Nordafrika: Algeriens neues geopolitisches Selbstbewusstsein",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMS1QZ3ZkWGkyaU85Y0U5Vkl5cjlpbHF2TzRiQVY4azhoQUh2VldwS1ZmZmxpMEhVMGgxcWFRbDNZOW1QRUJNaThFR2wxU196QVJCVDRlNGszMGw1MUJPdmhCcGJHVm0yejZjaFN0RzRIWXJfcHE4X2R3cXltYWl4ZEE0aGJQWVFJNkE?oc=5",
+      "source": "IPG Journal",
+      "source_score": 40,
+      "published_at": "2026-12-01T09:41:13+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Naher Osten/Nordafrika: Algeriens neues geopolitisches Selbstbewusstsein    IPG Journal",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "IPG Journal"
+      ],
+      "all_titles": {
+        "de": "Naher Osten/Nordafrika: Algeriens neues geopolitisches Selbstbewusstsein"
+      }
+    },
+    {
+      "title_original": "斯里兰卡地缘政治制图师智库执行主任瑞山：广州是可以和纽约媲美的国际大都市｜读懂中国",
+      "title_zh": "斯里兰卡地缘政治制图师智库执行主任瑞山：广州是可以和纽约媲美的国际大都市｜读懂中国",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQWtfQkdyak0wYXV3ck5EWWIxNmt2c2RHd2tNRGprZkZ1ZzBVWXZsSG5nMExCYkxZeG93OEx3VjJEdW5vMmQyQWFYS1QyWlREYzloMThKUEY4dWh4M2h4anB3UXBnSW9UVzBReWR2bHhQWThUcW5lQ283Y0VfV25qb1lnNmktbjlsZEE?oc=5",
+      "source": "广州日报新花城",
+      "source_score": 40,
+      "published_at": "2026-12-01T09:38:10+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "斯里兰卡地缘政治制图师智库执行主任瑞山：广州是可以和纽约媲美的国际大都市｜读懂中国    广州日报新花城",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "广州日报新花城"
+      ],
+      "all_titles": {
+        "zh": "斯里兰卡地缘政治制图师智库执行主任瑞山：广州是可以和纽约媲美的国际大都市｜读懂中国"
+      }
+    },
+    {
+      "title_original": "Un piloto de caza español lidera una misión de disuasión de la OTAN en Rumanía con 10 países participantes y 20 aeronaves",
+      "title_zh": "Un piloto de caza español lidera una misión de disuasión de la OTAN en Rumanía con 10 países participantes y 20 aeronaves",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWUtlTnpYLWxDQ2EzM1Q2ZDlFVjFTRlNObmxocmQyMjJtN1F5S1hhZEtUME9jU056dHdIMk5JcV9hcTd5NkhUcTFKc1V0NGhyZjJ2bDl6dmVmaFNUbzl1Qlg2NXJFdk93MExobDlpLVB0ZDZubzF2S3N3dU4yTE9QVHZPNmk2OEoxNlFFV250OXctYi1sc3FleE1VQmUtZ3ozWWJSWVM5U2R0ZGZZclRfaUJLLVNRQWdieTdiUzBYZmZBbjRwaDZHcDZwUDl0aC1TVkpZeTlIQ2E?oc=5",
+      "source": "Business Insider España",
+      "source_score": 55,
+      "published_at": "2026-12-01T09:07:07+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Un piloto de caza español lidera una misión de disuasión de la OTAN en Rumanía con 10 países participantes y 20 aeronaves    Business Insider España",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "Business Insider España"
+      ],
+      "all_titles": {
+        "es": "Un piloto de caza español lidera una misión de disuasión de la OTAN en Rumanía con 10 países participantes y 20 aeronaves"
+      }
+    },
+    {
+      "title_original": "Anthropic says it has found potential flaws in encryption technology",
+      "title_zh": "Anthropic says it has found potential flaws in encryption technology",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-01T08:40:34+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Anthropic says it has found theoretical weaknesses in encryption technology\n- Published\nAnthropic says that one of its latest models has found potential flaws in some of the world's most sophisticated encryption technology.",
+        "The AI firm said the breakthrough posed no practical threat for \"today's security systems\" but did undermine its long-term confidence in the tech which underpins encryption, known as lattices.",
+        "Encryption is fundamental to the security of the internet and communications, vital for keeping information private, from bank transfers to diplomatic cables."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Anthropic says it has found potential flaws in encryption technology"
+      }
+    },
+    {
+      "title_original": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "title_zh": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-01T07:59:30+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Nvidia's Huang faces national security questions from Congress over alleged China spy\n- Published\nNvidia CEO Jensen Huang is headed to Capitol Hill to face questions over his affair with an alleged spy for China and whether it may have compromised US national security.",
+        "Huang will also be asked by members of two congressional committees about whether and how his company's advanced computer chips ended up in the hands of the US's geopolitical rival China.",
+        "The embattled boss returned to the helm of one of the world's most valuable companies after being forced to resign when news of his extramarital affairs, one with Alice Huang and another with an employee, became public."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Nvidia's Huang faces national security questions from Congress over alleged China spy"
+      }
+    },
+    {
+      "title_original": "China se reúne con la oposición de Taiwán tras el revés electoral y llama a la \"reunificación\"",
+      "title_zh": "China se reúne con la oposición de Taiwán tras el revés electoral y llama a la \"reunificación\"",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUXpXeEw2T2RZZGR3cmlDdF9sM3RDSGs4Z0hjZ0hfSEhEOWJnbng4U0lTMGgzaDdGRXRsU01CdHN4aEIzOWdqeVBIcXVOcEVJU0IxZXgwY1NLTTZZRFBwMXozeXZtMVF1WTlZeFpmTnd6TlZQUUFfTC1GRE1MaTVmWlFvRDdfekRmR1dkeVM4bk54c0FmYUdNc0ZVNEZuLU4wTTg4Qg?oc=5",
+      "source": "Yahoo",
+      "source_score": 55,
+      "published_at": "2026-12-01T07:44:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "China se reúne con la oposición de Taiwán tras el revés electoral y llama a la \"reunificación\"    Yahoo",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "Yahoo"
+      ],
+      "all_titles": {
+        "es": "China se reúne con la oposición de Taiwán tras el revés electoral y llama a la \"reunificación\""
+      }
+    },
+    {
+      "title_original": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+      "title_zh": "Pakistan asks Netflix to block Indian content in tit-for-tat move",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70e4g3r7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-01T07:33:52+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Pakistan asks Netflix to block Indian content in tit-for-tat move\n- Published\nPakistan has asked Netflix to suspend access to Indian-origin content streaming in the country in what is being seen as a retaliatory move after curbs in India.",
+        "It comes days after a controversy erupted in India over Netflix's first Pakistani original series Jo Bachay Hain Sang Samait Lo (All the Love Our Hearts Carry), set to premiere this week.",
+        "The BBC has learnt that the series will not be available to stream in India."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Pakistan asks Netflix to block Indian content in tit-for-tat move"
+      }
+    },
+    {
+      "title_original": "【随時更新】ロシア ウクライナに軍事侵攻（12月1日の動き）",
+      "title_zh": "【随時更新】ロシア ウクライナに軍事侵攻（12月1日の動き）",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4cDhRRjc4MjBEZ05GNDg0SXFWWUpRQ3o0TWN3d2RlbGNEUVJZTWRWYV9nRTZLWkFxcldNQ2xMb3V0b0wxam5ncEFNTFVmakZNMl9PLXNlMjh6M19LTWpn?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-01T07:20:24+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "【随時更新】ロシア ウクライナに軍事侵攻（12月1日の動き）    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "【随時更新】ロシア ウクライナに軍事侵攻（12月1日の動き）"
+      }
+    },
+    {
+      "title_original": "Estonia closes border with Russia, alleging sabotage amid Ukraine war",
+      "title_zh": "Estonia closes border with Russia, alleging sabotage amid Ukraine war",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmdqZU5fNEJDMXkwQjVuVUJCbTFrdkhHa052azZXUW00U1JSWDhlQVdmWmJFWTBhQUZobS1KdFNkSndBS0VpY1RBaWpmejVNTjRYN0RYelNLaGFSMERvQmlxYnRObTVmY252TDV6dm1sc2ViS0d0d29CSDMxQWR3QzcxYlNZLWJXcEp1OVFYQndJa3BFTjJpUjlVQzNfTTZlQjgwdm5BbVd4NTTSAbABQVVfeXFMT283MHZMVVlDLTFhTllSTXNwc2tsaFZHUVh0cWw5TFNMbUVNaDNLbXpiX1luaHJzVDlHQlRvUTdXbDN2YUZZaXE5QnNLaWtKQTFKcTVlWk1QQ01CTzhRYmN3Unl2NXY5MW02VU9YRC1pMDAwWGhndEV1cW0xTHVzN1A5LUdVaHdFU1pxb1VNaG1UQS0xMjUwdUI3eEl3bFFvUHhxdEotYjAyd2lQT2NXTTM?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-01T06:59:45+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Estonia closes border with Russia, alleging sabotage amid Ukraine war    Al Jazeera",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Estonia closes border with Russia, alleging sabotage amid Ukraine war"
+      }
+    },
+    {
+      "title_original": "ウクライナ、ロシアの攻撃に関する報道制限する大統領令を発布、権利団体が批判",
+      "title_zh": "ウクライナ、ロシアの攻撃に関する報道制限する大統領令を発布、権利団体が批判",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yV2FibW1Jbjl2YURDWi1mSGlROWJlOG5ubHRaTkNqVHJDSlBuLXFFVmlXd1MwNFhRTDY0dzcwM1JVY1NyOWliR19RTHl2a3RJR1Fyc2Y1QmpwMHlPQTlXLdIBZkFVX3lxTE1tOUFFRVRZdDF6cm1jd3A1alNmTk5GVlpYQnVCWGhrN1YyNjBJSktSekd3bWdfV3JYcTRidkp0cS1SUkllLUI1Um1BaWluMUJxTGFBYnZjS19GM3k5SG5YOEZ0THNOdw?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-01T06:30:19+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ウクライナ、ロシアの攻撃に関する報道制限する大統領令を発布、権利団体が批判    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ、ロシアの攻撃に関する報道制限する大統領令を発布、権利団体が批判"
+      }
+    },
+    {
+      "title_original": "Claves del cierre de la frontera entre Estonia y Rusia: más tensión con la UE y la OTAN, pero no un punto de inflexión",
+      "title_zh": "Claves del cierre de la frontera entre Estonia y Rusia: más tensión con la UE y la OTAN, pero no un punto de inflexión",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTmlZbEo3dUlzQUg1MEFMR1UxeVNnR1VHb3RnNll6SVV6TFFvQXlXMDRNZHJEak5tTXV5MktLT3NmZXRIcFF5LTV3TXpnRFlOV29yc3dLZGJidzBpRWkwb1FrV2xVOUVFM05ZUnhDQzhTY1FXWUxad0pFVHBieEZ2N2VEMks2LXQ3UUszU1ZfTm5aM041eUg0QkNZbVVnUQ?oc=5",
+      "source": "RTVE.es",
+      "source_score": 55,
+      "published_at": "2026-12-01T06:15:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Claves del cierre de la frontera entre Estonia y Rusia: más tensión con la UE y la OTAN, pero no un punto de inflexión    RTVE.es",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "RTVE.es"
+      ],
+      "all_titles": {
+        "es": "Claves del cierre de la frontera entre Estonia y Rusia: más tensión con la UE y la OTAN, pero no un punto de inflexión"
+      }
+    },
+    {
+      "title_original": "ロシア、占領下ウクライナで住宅数千戸を接収 国連が警告",
+      "title_zh": "ロシア、占領下ウクライナで住宅数千戸を接収 国連が警告",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNS1sRWY1UEZiOF9SdDR0TEJmZ2s1Nm1DYWNKMVZPTFlESHEzVTBKQzV6VFRYNnlvYWRhYU9zZmJ5Zng5VXNwcVVNUzQ5Vk1BZlFneVloMTFjTlBTdzFzMXl2NjZyNWdNcXZUWGd0dnpFMklWRm1WdWw3amYzalN5Sk90VmpsQQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-01T05:54:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ロシア、占領下ウクライナで住宅数千戸を接収 国連が警告    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ロシア、占領下ウクライナで住宅数千戸を接収 国連が警告"
+      }
+    },
+    {
+      "title_original": "Rubio Heads To NATO Talks Amid Uncertainty Over US Military Role In Europe",
+      "title_zh": "Rubio Heads To NATO Talks Amid Uncertainty Over US Military Role In Europe",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vNGVWRmd5aEloc3h1M3YycE5XNjlqMVlZeUJ1QVdoU1FVdWxZRWRXVUJxTFdDbmpHRkZiOTRuckc5N2daQnRVZnRqMi1yeC1OQmRaaHFDNEhrNW5pR1VfdHJVTlZIa1JhQTA2cVpUQVM0MGZJa2NxTTR0UmLSAX9BVV95cUxQOTdlV0RRRlg3SXhqZENsTkQ0VnZkT1V1ekU4emdWSW5uc1ZwLUNZUGNyVzdqOFVCY0tVTFBUY01aYUQtYkxpWEpENkpVUmhyUVlHSm83YWJITkpsbm81VTJMRGpHZ0w5M2Vlb0NiWG1BdU1vaGpNSEl1aWtKVTJr?oc=5",
+      "source": "Radio Free Europe/Radio Liberty",
+      "source_score": 55,
+      "published_at": "2026-12-01T05:42:07+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Rubio Heads To NATO Talks Amid Uncertainty Over US Military Role In Europe    Radio Free Europe/Radio Liberty",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "Radio Free Europe/Radio Liberty"
+      ],
+      "all_titles": {
+        "en": "Rubio Heads To NATO Talks Amid Uncertainty Over US Military Role In Europe"
+      }
+    },
+    {
+      "title_original": "ウクライナ最高会議対日友好議員連盟一行による中曽根外務副大臣への表敬｜外務省",
+      "title_zh": "ウクライナ最高会議対日友好議員連盟一行による中曽根外務副大臣への表敬｜外務省",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvYUhMSHk4LUxCMEw5LVVLVk1iY3pqS3FHVWpLOVNmMDV3Tk42SmxJQzYwaHc2RnpFdVNKRlhDa2RUbzZaRUprclk0TEc0dTNVTHV4eU1fdE4zNHVreHh0VEx6ZzNFT0FjT0ZTQ05kQVpaQVE?oc=5",
+      "source": "Ministry of Foreign Affairs of Japan",
+      "source_score": 75,
+      "published_at": "2026-12-01T05:25:16+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "ウクライナ最高会議対日友好議員連盟一行による中曽根外務副大臣への表敬｜外務省    Ministry of Foreign Affairs of Japan",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "Ministry of Foreign Affairs of Japan"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ最高会議対日友好議員連盟一行による中曽根外務副大臣への表敬｜外務省"
+      }
+    },
+    {
+      "title_original": "NATO-Ostflanke - Verteidigungsminister Pistorius besucht heute deutsche Panzerbrigade in Litauen",
+      "title_zh": "NATO-Ostflanke - Verteidigungsminister Pistorius besucht heute deutsche Panzerbrigade in Litauen",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMU1CWkd2dVBuQ2NpY0ZHU3VCOWdUVEZvREV4NkZJYko4dmRkQ2hScjM3YzdlakxDeDZEQTZyYzFfZkdLZklOUTNrclFyQnpJY2JlR1FzRFRoZE9jZ1d5MlBkSU9PM1ZzRk5IUDg1V1pSYTM2cXZiMG45WWlMYXBoX2ZpaTlickJ0akRsdFRPTWZ2aWVGeDctaklLbEhILURLUUF1Q1BuVTlOV3lXZGpxR3lVOEIzdzBUV0Jz?oc=5",
+      "source": "Deutschlandfunk",
+      "source_score": 40,
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "NATO-Ostflanke - Verteidigungsminister Pistorius besucht heute deutsche Panzerbrigade in Litauen    Deutschlandfunk",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "Deutschlandfunk"
+      ],
+      "all_titles": {
+        "de": "NATO-Ostflanke - Verteidigungsminister Pistorius besucht heute deutsche Panzerbrigade in Litauen"
+      }
+    },
+    {
+      "title_original": "«فيفو» تطلق 3 هواتف من سلسلة «X500» في الشرق الأوسط",
+      "title_zh": "«فيفو» تطلق 3 هواتف من سلسلة «X500» في الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WaXV0dzdjX3Z3R3lvb1VrYTB6UXBjYS1hVkcyd3puU3J3VWdnTWY1ZTdTM1VBclZwMVhhZkN6WXctdi1YR3FfcUZCQmVXZkhCb2pMbUZSY2ZaeXNFZ2M2cFF0ZmxqMFVqZmZGZmptUUZiQ3N6S1E?oc=5",
+      "source": "البيان",
+      "source_score": 40,
+      "published_at": "2026-12-01T04:55:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "«فيفو» تطلق 3 هواتف من سلسلة «X500» في الشرق الأوسط    البيان",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "البيان"
+      ],
+      "all_titles": {
+        "ar": "«فيفو» تطلق 3 هواتف من سلسلة «X500» في الشرق الأوسط"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Warum die Menschen auf der Krim nichts von Putin erwarten",
+      "title_zh": "Ukraine-Krieg: Warum die Menschen auf der Krim nichts von Putin erwarten",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFlWVXRYTFNRLWFCbWlwelNZdVR6WTBwOFE4SDQzU00wT1dqSEZySGNUdktEa0RWeUptcHpyV0hpa3lVdVRtTnBRQ0hkWGZfMHd4bkJkMWlMU1pMeGhIX3JRSnQ0Y0dCc1FKSmFka1hRX2xxVE1OOWx4RTREelR0UGVxV2VZb0F6VkZkNg?oc=5",
+      "source": "MDR.de",
+      "source_score": 40,
+      "published_at": "2026-12-01T04:00:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg: Warum die Menschen auf der Krim nichts von Putin erwarten    MDR.de",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "MDR.de"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Warum die Menschen auf der Krim nichts von Putin erwarten"
+      }
+    },
+    {
+      "title_original": "中国蓝观察丨俄乌冲突“双外溢” 意大利总理：“我真受够了”",
+      "title_zh": "中国蓝观察丨俄乌冲突“双外溢” 意大利总理：“我真受够了”",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1icy1HZUVJdTZCYnZEZDROcEl6WHFDVUszWWdXZENDMGV0NEo4dUd2Y0Q2U1hKdUhDZFMwc3lLZGxrWGI3SGdNQWwtS1VQSFU?oc=5",
+      "source": "新蓝网",
+      "source_score": 40,
+      "published_at": "2026-12-01T03:42:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "中国蓝观察丨俄乌冲突“双外溢” 意大利总理：“我真受够了”    新蓝网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "新蓝网"
+      ],
+      "all_titles": {
+        "zh": "中国蓝观察丨俄乌冲突“双外溢” 意大利总理：“我真受够了”"
+      }
+    },
+    {
+      "title_original": "“كليفلاند كلينك أبوظبي” يضع حجر الأساس لأول منشأة للعلاج بالأيونات الثقيلة في الشرق الأوسط",
+      "title_zh": "“كليفلاند كلينك أبوظبي” يضع حجر الأساس لأول منشأة للعلاج بالأيونات الثقيلة في الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9Pb1JxOHo5LUhfOVhSME5HZVVHOVN4b3A1NmxjdWdabWdaVEM3bEQ2WWdQSng0czhYZFVJZFRyWW43M1JxU1FF?oc=5",
+      "source": "alwatannewspaper.ae",
+      "source_score": 40,
+      "published_at": "2026-12-01T03:37:06+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "“كليفلاند كلينك أبوظبي” يضع حجر الأساس لأول منشأة للعلاج بالأيونات الثقيلة في الشرق الأوسط    alwatannewspaper.ae",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "alwatannewspaper.ae"
+      ],
+      "all_titles": {
+        "ar": "“كليفلاند كلينك أبوظبي” يضع حجر الأساس لأول منشأة للعلاج بالأيونات الثقيلة في الشرق الأوسط"
+      }
+    },
+    {
+      "title_original": "中东局势再度升温，煤炭冬储需求逐步释放，广汇能源、中国石化涨近2%，能源ETF汇添富(159930)指数逆市飘红，连续吸金",
+      "title_zh": "中东局势再度升温，煤炭冬储需求逐步释放，广汇能源、中国石化涨近2%，能源ETF汇添富(159930)指数逆市飘红，连续吸金",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iVmktaGNtWG50cndEWlY4NjVUSS1IUENrYlZiLWxhVndhY0FQM0d4VGJUWDdqM0Z1OVF5bjYwalJRa2RkY2FUNDJlQVpxdUp5d3VPUXZLTDg?oc=5",
+      "source": "Jiemian.com",
+      "source_score": 40,
+      "published_at": "2026-12-01T03:35:40+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "中东局势再度升温，煤炭冬储需求逐步释放，广汇能源、中国石化涨近2%，能源ETF汇添富(159930)指数逆市飘红，连续吸金    Jiemian.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "Jiemian.com"
+      ],
+      "all_titles": {
+        "zh": "中东局势再度升温，煤炭冬储需求逐步释放，广汇能源、中国石化涨近2%，能源ETF汇添富(159930)指数逆市飘红，连续吸金"
+      }
+    },
+    {
+      "title_original": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "title_zh": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-01T03:19:08+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline.",
+        "The Office of the Chief Information Officer said the activity was detected over the past several weeks, adding that any shutdowns would be precautionary while security patches are installed, it said.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Canada warns some public websites may go offline after detecting AI enabled cyber attack"
+      }
+    },
+    {
+      "title_original": "النفط يرتفع وسط اضطرابات الشرق الأوسط ومخاوف تخمة المعروض",
+      "title_zh": "النفط يرتفع وسط اضطرابات الشرق الأوسط ومخاوف تخمة المعروض",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SQ2NEWG5lc1Jyd0tRd25RRkdudnNFbnA0azJrSDVlSVExVzI1ampXRy1tUng1WW5zRVFlYjVUSHVmbDFxdzVVYTJleGlBRVBTOTdUNzN0WWZYZl9NYTd3eTNMemVVTmxXSWZnVEZWeENXdWJsRVFIT2xUaU1zU0k?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-01T02:25:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "النفط يرتفع وسط اضطرابات الشرق الأوسط ومخاوف تخمة المعروض    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "النفط يرتفع وسط اضطرابات الشرق الأوسط ومخاوف تخمة المعروض"
+      }
+    },
+    {
+      "title_original": "[中国新闻]俄称北约备战是丧失理智 俄将回击侵略",
+      "title_zh": "[中国新闻]俄称北约备战是丧失理智 俄将回击侵略",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5COEVqTHpWZTd3WDF3SHlLTGpyTkV3UkpsV1R4alVpTUZrZ3JxNUZKNWZ2VHZueXY1aU1vdWtIMmgtVm5MQ0d2RjNMcXcydG9JQmwzQ0xnTjYtYTAzQnN5WmNnamFKdWl4aWtHTFZfMHR3akhrR3c?oc=5",
+      "source": "央视网",
+      "source_score": 40,
+      "published_at": "2026-12-01T02:00:45+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "[中国新闻]俄称北约备战是丧失理智 俄将回击侵略    央视网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "央视网"
+      ],
+      "all_titles": {
+        "zh": "[中国新闻]俄称北约备战是丧失理智 俄将回击侵略"
+      }
+    },
+    {
+      "title_original": "泽连斯基：与欧盟及北约官员举行会晤，呼吁美欧再给拦截弹应对俄方攻击",
+      "title_zh": "泽连斯基：与欧盟及北约官员举行会晤，呼吁美欧再给拦截弹应对俄方攻击",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc01rdHdNM3g3el9ZaUhiLUlyOUxPd0N6bXIzQ292TTRRWHA4WEFEeS01bVh5RzRUbTNxR041bUdqeUtDODd6ZGF4cG9Bd2Y3MVNNZDN1M0lpNE9EenB0QVF1MVUtV3NfLV82UDZ1QUVKYzFlMmJfQjc1RENiaTRyUHpXalpfT04xNWNZNw?oc=5",
+      "source": "Sohu",
+      "source_score": 40,
+      "published_at": "2026-12-01T01:12:05+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "泽连斯基：与欧盟及北约官员举行会晤，呼吁美欧再给拦截弹应对俄方攻击    Sohu",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "Sohu"
+      ],
+      "all_titles": {
+        "zh": "泽连斯基：与欧盟及北约官员举行会晤，呼吁美欧再给拦截弹应对俄方攻击"
+      }
+    },
+    {
+      "title_original": "ドイツ首相、ウクライナに戦域拡大の自制要請",
+      "title_zh": "ドイツ首相、ウクライナに戦域拡大の自制要請",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkOHNTRWMzMGhKZHVSR2JuSFRxVUdfVHBXRWJ2WG8xSmhPT3dkM0VmVFhJX2MwTV9iOHNDdm5QVU5xamh0R0g1bFpIX21ZTXRwVEHSAVRBVV95cUxOdXRnVEJQVnNsUk92RmgyVVM4VXc3a3U5eVF2VG03Z3BwUGl0MThqUWJwQ2xpYmd3WTFOUThLUllRNWRGbWVVTGc4cDVndW9OcDkzbUQ?oc=5",
+      "source": "AFPBB News",
+      "source_score": 95,
+      "published_at": "2026-12-01T01:01:54+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "ドイツ首相、ウクライナに戦域拡大の自制要請    AFPBB News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "AFPBB News"
+      ],
+      "all_titles": {
+        "ja": "ドイツ首相、ウクライナに戦域拡大の自制要請"
+      }
+    },
+    {
+      "title_original": "ドイツ首相、ウクライナに戦域拡大の自制要請（ＡＦＰ＝時事）",
+      "title_zh": "ドイツ首相、ウクライナに戦域拡大の自制要請（ＡＦＰ＝時事）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uWElrVlUwRnJWaUVtUVl5dEJiM3J6U0EwakhDUmM2MjEyT3BSQ0lSVDc1aEhjU2dYOHh4dWx4SVNqWkNSS2pPVTFqWW5fQ2oxbDhLdFJyRG5kd0phUWh0aDZkV09GV2FRZGxGSWNmSE5vYk9hdFR3NkJKTGFkZDA?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-01T01:01:44+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "ドイツ首相、ウクライナに戦域拡大の自制要請（ＡＦＰ＝時事）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ドイツ首相、ウクライナに戦域拡大の自制要請（ＡＦＰ＝時事）"
+      }
+    },
+    {
+      "title_original": "【ウクライナ】「避難したら終わり」ではない。長期化する避難生活を支える活動",
+      "title_zh": "【ウクライナ】「避難したら終わり」ではない。長期化する避難生活を支える活動",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OV0ctN0lnX1NKYUxyMUF6T3RrQ2VPREE2dTRHb2xXUkF6WjlDSXd6MVV6X250NFlfekwzZ1ZfNHhyNl82YWlWcXExS0l4QjRTemQ4enJuVG42TnQwR3RCM2xBRQ?oc=5",
+      "source": "Peace Winds Japan",
+      "source_score": 40,
+      "published_at": "2026-12-01T01:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "【ウクライナ】「避難したら終わり」ではない。長期化する避難生活を支える活動    Peace Winds Japan",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "Peace Winds Japan"
+      ],
+      "all_titles": {
+        "ja": "【ウクライナ】「避難したら終わり」ではない。長期化する避難生活を支える活動"
+      }
+    },
+    {
+      "title_original": "波兰官员：不必等北约决定，波兰可直接对俄开战",
+      "title_zh": "波兰官员：不必等北约决定，波兰可直接对俄开战",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53bnFsZkpYY2NCamo5RDZ5WDZ2cTVRMXB0YUZ4VGZTMEJuZWVzYnFuak1zMlg1UHJsbHRwMHhNVWJWZVdRUDJlbnFKQzlyZ2h2SUtzb1NKVzVqcXRhODhkdEFMNzhLZ3dKcExKUlhNNkRPTms?oc=5",
+      "source": "观察者网",
+      "source_score": 40,
+      "published_at": "2026-12-01T00:42:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "波兰官员：不必等北约决定，波兰可直接对俄开战    观察者网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "观察者网"
+      ],
+      "all_titles": {
+        "zh": "波兰官员：不必等北约决定，波兰可直接对俄开战"
+      }
+    },
+    {
+      "title_original": "ウクライナ、ベラルーシ経由で穀物の鉄道輸送を検討＝情報筋",
+      "title_zh": "ウクライナ、ベラルーシ経由で穀物の鉄道輸送を検討＝情報筋",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRVk3VFNyUHpxcmdNYUt2YkMtcjNRRzU4bHhqeUdBRDRNZXlJTEs2Ukw3ZmVTTi0yVzRxV20tbExobmdFSHJtRFRzWXlWWEQxWlFZTFVOWkY2YTAtaVhoTU1tSDdOVUo5UGRyaW9aZWJVNXVTWHBWZEV2RFpsSjJSTmJ2SjRadw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-01T00:38:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ウクライナ、ベラルーシ経由で穀物の鉄道輸送を検討＝情報筋    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ、ベラルーシ経由で穀物の鉄道輸送を検討＝情報筋"
+      }
+    },
     {
       "title_original": "ゼレンスキー氏、ＮＡＴＯ欧州軍司令官と安全の保証巡り協議",
       "title_zh": "ゼレンスキー氏、ＮＡＴＯ欧州軍司令官と安全の保証巡り協議",
