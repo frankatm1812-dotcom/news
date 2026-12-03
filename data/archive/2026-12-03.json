@@ -1,8 +1,858 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-02T18:10:56.120963+00:00",
-  "count": 35,
+  "generated_at": "2026-12-03T13:20:45.196531+00:00",
+  "count": 69,
   "articles": [
+    {
+      "title_original": "深度 | 西方使馆遭袭，北约军演连场，俄乌冲突如何熬过第五个战火寒冬？",
+      "title_zh": "深度 | 西方使馆遭袭，北约军演连场，俄乌冲突如何熬过第五个战火寒冬？",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KNmJXYmE0LUY0MFJhQXlUcVQxaTdOSGdEZWJXdm1lcFJUYlczWmoySlJVbWctTVA1U0xvUnloX19LTlcxVDkwRGUtNDhob3h6SGNNZl84dEZOZmhZTVE?oc=5",
+      "source": "上观新闻",
+      "source_score": 40,
+      "published_at": "2026-12-03T13:07:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "深度 | 西方使馆遭袭，北约军演连场，俄乌冲突如何熬过第五个战火寒冬？",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "上观新闻"
+      ],
+      "all_titles": {
+        "zh": "深度 | 西方使馆遭袭，北约军演连场，俄乌冲突如何熬过第五个战火寒冬？"
+      }
+    },
+    {
+      "title_original": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "title_zh": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-03T12:24:39+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv\n- Published\nAt least four people were killed in a strike on a Kyiv shopping centre on Thursday morning, as Russia maintained its campaign of deadly daytime attacks on Ukraine.",
+        "Kyiv Mayor Vitali Klitschko said the roof of a shopping centre was hit in the Obolon area to the north-west of the centre, after 25 people were killed across Ukraine the day before.",
+        "The heart of Kyiv was among several areas targeted in the capital on Wednesday, and President Volodymyr Zelensky condemned \"absolutely deliberate, brazen and vile Russian terror\"."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv"
+      }
+    },
+    {
+      "title_original": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "title_zh": "Botswana investigates deaths of over 40 elephants after water pump failure",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-03T11:58:17+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Botswana investigates deaths of over 40 elephants after water pump failure\n- Published\nIn the vast, dry wilderness of Botswana's Kalahari Desert, even the world's largest land animals can depend on a simple piece of machinery for survival – a water pump.",
+        "At least 41 elephants are suspected to have died after a water-pumping system broke down in a remote part of the Central Kalahari Game Reserve, cutting off a vital source of water for wildlife.",
+        "Wildlife officers discovered the carcasses near a diamond mine in Gope, where animals rely on water pumped from underground to watering holes to survive prolonged dry spells."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Botswana investigates deaths of over 40 elephants after water pump failure"
+      }
+    },
+    {
+      "title_original": "Bedrohungen durch Russland: Russische Raketen: Wie weit soll die Nato gehen?",
+      "title_zh": "Bedrohungen durch Russland: Russische Raketen: Wie weit soll die Nato gehen?",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOREZZZjctTENQS29kZElaVWdHNUd5WVNqdWZReGdjaWRGR0diQW1rNjh0cTJvREtjNFMzUlNZRmxXbFFsalVzQlBWS1lGcDAtNU9kekllbTRZQnpqdTRpTy1IMTNhZE8xR25ENmI3elpfM2tzOTlGUjM0emREZG1RdGtzTnBTclZEOXFabEVWNVBMQTBreWk5R3h6VFJIV1A1bzVNNnBpQmJMQzA2cDByeXQxRUE4TXBWMl9YQW5qWDJvNk9kVGZ2QTVPeHhEdVhC?oc=5",
+      "source": "Tagesspiegel",
+      "source_score": 75,
+      "published_at": "2026-12-03T11:40:18+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Bedrohungen durch Russland: Russische Raketen: Wie weit soll die Nato gehen?",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "Tagesspiegel"
+      ],
+      "all_titles": {
+        "de": "Bedrohungen durch Russland: Russische Raketen: Wie weit soll die Nato gehen?"
+      }
+    },
+    {
+      "title_original": "Umstrittener Vorstoß aus Polen Sollte die Nato russische Raketen schon über der Ukraine abschießen?",
+      "title_zh": "Umstrittener Vorstoß aus Polen Sollte die Nato russische Raketen schon über der Ukraine abschießen?",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcld4aU5ONk9wRjdvRTlIRHVnV1RIem1DV1JLRTBFVU13WnZDUFl1QVhfNE96Y1RXX1NFZ0txd1I0WFdaUWNSRG1XRVFfcWhQZ3F5Mi1WZlp5MTJhdFd3RlpjNGx5MzhiUVlGN0ZDVE1rUUhDa2xRQWtXQnRzMGJoWTdxUDZnRGliejVONnJHUS1wWVY5aVd1dUdkcFJaX0dLRzBmemI5NXhva1dPSU4tWWpucXdZX055QnMxcHUyY3B4bzByaEhiRlVrU2dNSS1vck13bWhVa2poQ081ZFdvYjZyZUtXT080VkJzQ0lCbUtYWTdt?oc=5",
+      "source": "Tagesspiegel",
+      "source_score": 75,
+      "published_at": "2026-12-03T11:40:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Umstrittener Vorstoß aus Polen Sollte die Nato russische Raketen schon über der Ukraine abschießen?",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "Tagesspiegel"
+      ],
+      "all_titles": {
+        "de": "Umstrittener Vorstoß aus Polen Sollte die Nato russische Raketen schon über der Ukraine abschießen?"
+      }
+    },
+    {
+      "title_original": "Tech companies issue urgent call for advanced security over AI threat",
+      "title_zh": "Tech companies issue urgent call for advanced security over AI threat",
+      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-03T10:52:23+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Tech companies issue urgent call for advanced security over AI threat\n- Published\nA group of some of the world's biggest tech companies has urged organisations to update their security systems \"as soon as possible\".",
+        "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards - the technology used to keep data like bank transfers and WhatsApp conversations safe and private.",
+        "The call comes after the US National Security Agency (NSA) warned, external recent, but undisclosed, discoveries by leading AI companies could pose \"a significant threat\" to encryption systems protecting sensitive information."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Tech companies issue urgent call for advanced security over AI threat"
+      }
+    },
+    {
+      "title_original": "Huang takes the hot seat",
+      "title_zh": "Huang takes the hot seat",
+      "url": "https://www.politico.com/video/2026/12/03/huang-takes-the-hot-seat-2245408",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-03T05:45:00-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Huang takes the hot seat",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "Politico"
+      ],
+      "all_titles": {
+        "en": "Huang takes the hot seat"
+      }
+    },
+    {
+      "title_original": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "title_zh": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-03T10:41:17+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Modi's bills to dramatically expand parliament cleared by lawmakers\n- Published\nThe upper House of India's parliament has passed a package of bills to expand the size of the national and state legislatures and redraw the country's electoral map.",
+        "The bills, considered one of the most significant electoral reforms in decades, got the required two-thirds majority with 177 voting in favour and 65 against.",
+        "They seek to expand the lower house by 50%, from 543 to up to 850 seats, and fast-track plans to reserve a third of seats for women."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Modi's bills to dramatically expand parliament cleared by lawmakers"
+      }
+    },
+    {
+      "title_original": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "title_zh": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+      "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-03T10:18:30+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker\n- Published\nThe alleged Chinese spy with whom Nvidia boss Jensen Huang had an affair is said to have asked for a job at the firm in China around that time.",
+        "Alice Huang, who is no relation, asked the company to give her a government relations job in the country, according to statements from Nvidia's top lawyer that were recounted by a US congressman.",
+        "The lawyer, Tim Teter, is quoted saying he urged Huang to turn down Alice Huang's request."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker"
+      }
+    },
+    {
+      "title_original": "British charity runner in critical condition after Colombia road incident",
+      "title_zh": "British charity runner in critical condition after Colombia road incident",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/03/british-charity-runner-critical-condition-colombia-road-incident-mike-humphreys",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-03T10:06:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Mike Humphreys was 150 miles from end of challenge to run length of South America when he was seriously injured A British endurance athlete who is running the length of South America for charity is in a critical condition in hospital after being involved in a road incident in Riohacha, Colombia.",
+        "Mike Humphreys, 40, was only five days and 150 miles from the finish when he was injured, his support team said.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "British charity runner in critical condition after Colombia road incident"
+      }
+    },
+    {
+      "title_original": "Record-breaking El Niño pushes global temperatures to new heights",
+      "title_zh": "Record-breaking El Niño pushes global temperatures to new heights",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-03T09:49:12+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Record-breaking El Niño pushes global temperatures to new heights\n- Published\nThis year's El Niño phenomenon is now the strongest since records began, the UN's weather and climate agency has declared.",
+        "In recent weeks, sea temperatures in parts of the tropical Pacific - a crucial indicator of El Niño - have been higher than ever before, scrambling weather patterns from severe flooding in Peru to drought in Central America.",
+        "On top of long-term warming due to human activities, the extra heat from El Niño is boosting global air temperatures to new records too."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Record-breaking El Niño pushes global temperatures to new heights"
+      }
+    },
+    {
+      "title_original": "Kein Konsens im Bündnis: Warum die Abwehr russischer Raketen die Nato vor Probleme stellt",
+      "title_zh": "Kein Konsens im Bündnis: Warum die Abwehr russischer Raketen die Nato vor Probleme stellt",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcUdzTFlMYkUtZ3NiM0hPMzNJcmZVeUNyZTRjTG9zRERwbzZUOFdSMnBzZGtBbVp2TFFWbnZ3SlQ2SzhIcUgwRXc4RTBtazNVZ3U0XzAyMC1vbTJTdmVfUUJHeEQ2OW5JN2RzZHc3S2hpQmVBWTA0WmF4Q2YwSDNPM2k5Q0dOMEhtT0tsX0tEVndXczllSThWTGp6MkRQRVBTbFpOT0Y3dDg1VUtn?oc=5",
+      "source": "n-tv.de",
+      "source_score": 40,
+      "published_at": "2026-12-03T09:03:20+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Kein Konsens im Bündnis: Warum die Abwehr russischer Raketen die Nato vor Probleme stellt    n-tv.de",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "n-tv.de"
+      ],
+      "all_titles": {
+        "de": "Kein Konsens im Bündnis: Warum die Abwehr russischer Raketen die Nato vor Probleme stellt"
+      }
+    },
+    {
+      "title_original": "美国国务卿在北约外长会的表态，有何深意？",
+      "title_zh": "美国国务卿在北约外长会的表态，有何深意？",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE92WF9hTWx1dDRKLWhFOTBNUkdrR2RSRTZtUzQxTmNYcnpadE5nTVRiQ0Q5WGphX0FjY0JFRENINGpVNWw5VGtET3RIZUFvTXNOMFNKeHRoa3FNNmxWUGs5VW1KUWtqRkpmU3NRamc3eVJSZw?oc=5",
+      "source": "京报网",
+      "source_score": 40,
+      "published_at": "2026-12-03T08:49:09+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "美国国务卿在北约外长会的表态，有何深意？",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "京报网"
+      ],
+      "all_titles": {
+        "zh": "美国国务卿在北约外长会的表态，有何深意？"
+      }
+    },
+    {
+      "title_original": "台湾とウクライナ、「戦後」の経済協力について話し合うフォーラム",
+      "title_zh": "台湾とウクライナ、「戦後」の経済協力について話し合うフォーラム",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1peGZMZlZsWHJsYjkzQk1EaGViM3BXQTZZSm5MWDU1SS1Ya1ZJci1leUdhZktYOVhuT3gxY21LMjQzSnpwb1Y2MTJZQjA4a2hxWl85X3Y2VC13eDNFWFE?oc=5",
+      "source": "ROC-Taiwan.org",
+      "source_score": 40,
+      "published_at": "2026-12-03T08:46:20+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "台湾とウクライナ、「戦後」の経済協力について話し合うフォーラム    ROC-Taiwan.org",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "ROC-Taiwan.org"
+      ],
+      "all_titles": {
+        "ja": "台湾とウクライナ、「戦後」の経済協力について話し合うフォーラム"
+      }
+    },
+    {
+      "title_original": "原创丨北约要惹火上身？这非常危险！",
+      "title_zh": "原创丨北约要惹火上身？这非常危险！",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tMjZoTXZDd05fQ3NiSkQyVjlaOGZSLVcxazZ5MGxpb0lvdnl6R2JYUTlvZ0hTR2QySm9Na2RkUmFHbThBSS1JdXNRMktCSFVkV2lyTlBpRDZKTXM?oc=5",
+      "source": "风闻",
+      "source_score": 40,
+      "published_at": "2026-12-03T08:19:33+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "原创丨北约要惹火上身？这非常危险！",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "风闻"
+      ],
+      "all_titles": {
+        "zh": "原创丨北约要惹火上身？这非常危险！"
+      }
+    },
+    {
+      "title_original": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+      "title_zh": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+      "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-03T08:10:06+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments\n- Published\nA former media executive has resigned from a second board role days after making offensive comments about Australian child sex abuse survivor and prominent advocate Grace Tame.",
+        "Matt Handbury has resigned as chair of tech company Blueshyft and relinquished his ownership interest, the company said in a statement, while both he and his wife, Clare Strang, have quit as directors.",
+        "Handbury, a nephew of Rupert Murdoch and a former executive at his firms, had earlier this week resigned as a board member of the Sydney Retreat rehab centre."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments"
+      }
+    },
+    {
+      "title_original": "'La guerra de los vecinos': \"Reducir la geopolítica a un edificio hace que nuestros problemas parezcan ridículos\"",
+      "title_zh": "'La guerra de los vecinos': \"Reducir la geopolítica a un edificio hace que nuestros problemas parezcan ridículos\"",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYWZmaDBmUi1ocDhDMG1ZUFgzSlFENjdmUWpKUlpmWWlEYnRRMnVfLXRlVzRIQXpENG1xWGgxWk1Ta3NmcFlvMW5iNFE2eDRwWVRSOE5tRkRGVWdJZzY0VzFSbnBNTkdaYjl5SjV3WWZnUkFoNUNMdzZFaGdlWWFxdnJQakFDbzBfcXI1YVRzN0ZVMnJnTlA5LUtKZWxVVHYxSUpYb2huZG9uNGxQNHNQSVlpZWJLRkhZUFlyY2hxYjJkSEtfTHhrWnk1bURQSW9iZWlTNndaY1o?oc=5",
+      "source": "RTVE.es",
+      "source_score": 55,
+      "published_at": "2026-12-03T07:57:16+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "'La guerra de los vecinos': \"Reducir la geopolítica a un edificio hace que nuestros problemas parezcan ridículos\"    RTVE.es",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "RTVE.es"
+      ],
+      "all_titles": {
+        "es": "'La guerra de los vecinos': \"Reducir la geopolítica a un edificio hace que nuestros problemas parezcan ridículos\""
+      }
+    },
+    {
+      "title_original": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "title_zh": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+      "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-03T07:16:28+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'\n- Published\nThere is a deep sense of grief in the Senegalese coastal town of Bargny, where community elders have been visiting families mourning relatives who died in a migrant boat tragedy off the coast of Mauritania.",
+        "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground.",
+        "Local officials believe the death toll could be considerably higher."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'"
+      }
+    },
+    {
+      "title_original": "ルビオ米国務長官、ウクライナの戦争が他国に波及する危険を警告",
+      "title_zh": "ルビオ米国務長官、ウクライナの戦争が他国に波及する危険を警告",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vZ0E1bE9HYjFzdGx4WmlQRlNBMzM2aGVzMlJQc2h2TWJ3dWs4YUtMay10amhjeFFIVkx1YkJ6bFZIUkh5RUZCczZodDFGTzQyOUJfblFBOGFGY2ZBdnFCc9IBZkFVX3lxTE5LeXdnalVieVduYi1EOURUNVdqRlBic0NqYmU0N05QaFp4dFdJVnUwcldFUVRHTXBXNEVZTWtvV3Q2Rm9RS2hDMjZxRDBnakxoUDVDaTdhS1cxSnNRZVdhZEthanFfZw?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-03T07:13:40+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ルビオ米国務長官、ウクライナの戦争が他国に波及する危険を警告    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ja": "ルビオ米国務長官、ウクライナの戦争が他国に波及する危険を警告"
+      }
+    },
+    {
+      "title_original": "Rubio stützt Polens Plan: NATO soll Raketen über Ukraine abschießen",
+      "title_zh": "Rubio stützt Polens Plan: NATO soll Raketen über Ukraine abschießen",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZVVvWGJzMFlheW96dmUzSlNWbzRleDBnVEp6SW9nOWRxc3lJWThkRkMzRzZYNnAweFI5cFc1cGhWMFpBdng4VlZrY2tuemtMakNjaUpQcWthaWdrMkJHV1cxSzUwenlKMVhITGVYV0xCRUxJRGoyQ3c5Yk85SG9uR3Z1SjZJYmZHYjB3TF85aV9od0VSUC1aazl2cnlnTjA1WUVMVQ?oc=5",
+      "source": "Euronews.com",
+      "source_score": 75,
+      "published_at": "2026-12-03T06:53:23+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Rubio stützt Polens Plan: NATO soll Raketen über Ukraine abschießen    Euronews.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "Euronews.com"
+      ],
+      "all_titles": {
+        "de": "Rubio stützt Polens Plan: NATO soll Raketen über Ukraine abschießen"
+      }
+    },
+    {
+      "title_original": "La OTAN refuerza su respaldo a Ucrania ante la escalada militar rusa",
+      "title_zh": "La OTAN refuerza su respaldo a Ucrania ante la escalada militar rusa",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa25kczhBS0x4Q2N5ZDhrdUJ1NmdlWGFEWFZodkFTVUpFZTJpemY5T2NkRVl6N0xjNU5qaW54Z2gtNzE0ZGtJZWFjd1JwdFNROWRaSXpSdk54bnNfZ2VJOV8wUFdDeTVYOTZRZDBxa3BKTnhnMUdnNjBfaXF6bmV4TzlaT1E5bVV2d3htV2dHWU9zQWpJT19NV25GQWZBSWdTeWs1ZnVQS0JrblNKQkhj?oc=5",
+      "source": "Observatorio de Seguridad y Defensa",
+      "source_score": 40,
+      "published_at": "2026-12-03T06:11:16+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "La OTAN refuerza su respaldo a Ucrania ante la escalada militar rusa    Observatorio de Seguridad y Defensa",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "Observatorio de Seguridad y Defensa"
+      ],
+      "all_titles": {
+        "es": "La OTAN refuerza su respaldo a Ucrania ante la escalada militar rusa"
+      }
+    },
+    {
+      "title_original": "ウクライナ首都にロシアの攻撃、ドイツ大使館と歌劇場に被害 国内各地で20人超える死者",
+      "title_zh": "ウクライナ首都にロシアの攻撃、ドイツ大使館と歌劇場に被害 国内各地で20人超える死者",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QdzZuQ1FuR21DdGtmNDV0dFE5SGk4VlF1Rmt1b2gtSGlxWlpnWmphd3RONU45QmljRDBuNnhkVVpMQzFDNl9iTFRobGM2RWJxeXdZ?oc=5",
+      "source": "CNN.co.jp",
+      "source_score": 95,
+      "published_at": "2026-12-03T06:05:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "ウクライナ首都にロシアの攻撃、ドイツ大使館と歌劇場に被害 国内各地で20人超える死者    CNN.co.jp",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "CNN.co.jp"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ首都にロシアの攻撃、ドイツ大使館と歌劇場に被害 国内各地で20人超える死者"
+      }
+    },
+    {
+      "title_original": "ロシアがウクライナ各地を攻撃、25人死亡と　ドイツ大使館も損傷",
+      "title_zh": "ロシアがウクライナ各地を攻撃、25人死亡と　ドイツ大使館も損傷",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44M3NjbmxyYVlEOTZHQjYtZktnVmhWWG9NTmw5NE1uX2kyVGppNXNUR083WlEybzFpVkVpUUdiOHdrUkczQ3J5Tl8zMExBZ0VUc3oyLTlPOThvYU9qYzJJM9IBZkFVX3lxTFBZclh3Nnc0NldGYU5tbWVmaW5pWVIzVldMT2xick5ELUpxUmJOTUdLWHJrY3ZIUmNYOXRWXzBER3J4dVc5UVRtQ1VJZ2lSZVhFZHVvNnJZMUExb0NOUTdhYTFGdmFPdw?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-03T05:43:40+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ロシアがウクライナ各地を攻撃、25人死亡と ドイツ大使館も損傷    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ja": "ロシアがウクライナ各地を攻撃、25人死亡と　ドイツ大使館も損傷"
+      }
+    },
+    {
+      "title_original": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+      "title_zh": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-03T05:00:42+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums.",
+        "The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage.",
+        "It is also used for parliamentary elections."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process"
+      }
+    },
+    {
+      "title_original": "La OTAN se resiste a abatir misiles en Ucrania mientras EE.UU. teme que la guerra se extienda",
+      "title_zh": "La OTAN se resiste a abatir misiles en Ucrania mientras EE.UU. teme que la guerra se extienda",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlpBZkF4bGkyTUdvMzRxb19jeGx4V0MySVFQNndCeW5tc2NvUnlST0gwRV9fUGxndDVFQ01IaUJkZ3lDZUFfQWR1Z3FoZnVXbzZvc0MyNGFCU3B3aVZCdDRCVDdEUllOY1lUcjVBQTFwTU1CS3J2bENlNTZPdV9VeklmQWRZTGFnVmxwYmZJc0ZJWHJOSmNvTUI0YTVETUlzRmpCby1FU2RzYkp5V2pHRFd6ZkIwajd4Sm1VSkx4UlMwc3N5NGQwdzRpWQ?oc=5",
+      "source": "Diario de Santiago",
+      "source_score": 40,
+      "published_at": "2026-12-03T04:38:08+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "La OTAN se resiste a abatir misiles en Ucrania mientras EE.UU.",
+        "teme que la guerra se extienda    Diario de Santiago",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "Diario de Santiago"
+      ],
+      "all_titles": {
+        "es": "La OTAN se resiste a abatir misiles en Ucrania mientras EE.UU. teme que la guerra se extienda"
+      }
+    },
+    {
+      "title_original": "Los sustos y la geopolítica obligan a Europa a acelerar esfuerzos para dejar de ser una colonia digital",
+      "title_zh": "Los sustos y la geopolítica obligan a Europa a acelerar esfuerzos para dejar de ser una colonia digital",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVklraE9XMzJlN3dNZnBjbmxCVUlsLXVaSGpoU01mcm9sZWVGMGRJZVF2emhNaFlKUmJTT090NGZXU1ZzMDdyd0VuOXRqTHJSYXZTb3c4dFlnR1VfbUtocXNaZWcyVTRTbm9vYkY3SHpFWVJmdmFBeV9mbFZXbUMzYVdQaFhrdmxSNnlhM1NUUnBWemJFR3drYVdRZG1tQW1MYjFRYVZWVUpZNkRNUmFUaU9iLWpja215dWt3bmZzTEZjbk80YTJiRUtNZ2JfQXdxQThVWTNyRkxEd9IB7gFBVV95cUxPbGM1ejFFNEcwdzFsdmhMT09hakRWMktlUU1CTm41WXV4ZTltSDR0ZFZPNm9TWVhzOVh3ZUp1Q19Wd1ItRXR0Y3VhMHRZTzgyQjZWYnpRWFlQYWRmQjBISFZ2UzFLdHFOeFVKMjQ1U0dNVzJ1SkFvdVdvM191N0N5OVJlWVJ5Y2pGeFQ2dExBMXdRcFNXbXp2cS11d1dROU1IMkNUeXIzUm5fdDlhVVcwQ2hZbXRlamI3M1hGMTRJYzVKOVhYa1otTEcxSEZ4VEh4aG1ON244dXVldnJLQm95Um5peHlYZDhxejdPa2tn?oc=5",
+      "source": "EL PAÍS",
+      "source_score": 95,
+      "published_at": "2026-12-03T04:30:01+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Los sustos y la geopolítica obligan a Europa a acelerar esfuerzos para dejar de ser una colonia digital    EL PAÍS",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "EL PAÍS"
+      ],
+      "all_titles": {
+        "es": "Los sustos y la geopolítica obligan a Europa a acelerar esfuerzos para dejar de ser una colonia digital"
+      }
+    },
+    {
+      "title_original": "حرب أوكرانيا: روبيو يحذّر من اتساع رقعة الحرب ومقتل 25 شخصاً في هجمات روسية",
+      "title_zh": "حرب أوكرانيا: روبيو يحذّر من اتساع رقعة الحرب ومقتل 25 شخصاً في هجمات روسية",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yX2FhcUd0VDFHMzRjcENiU1RzaTh1Sm5VU1ZuLTIySXJnc0g2X0F5QUpVc3BlNzlBMEJmbUV6X0ZIWWoxQmZjSC01VjJ2blg0ZHhrUE0wQ3daX0RVYnfSAWNBVV95cUxNWUUwMHR2VXljWWYyTXVwdVEtdmZNN2xzUXpWcmlTVENwd2JzNWluTzB1WVB0Q0hTMW5PWkpBQUVmdE5tbm9WSlFJaUhUU3BXWDNBMkhaVTdKQkREQkN2cFZnSjg?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-03T04:03:47+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "حرب أوكرانيا: روبيو يحذّر من اتساع رقعة الحرب ومقتل 25 شخصاً في هجمات روسية    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ar": "حرب أوكرانيا: روبيو يحذّر من اتساع رقعة الحرب ومقتل 25 شخصاً في هجمات روسية"
+      }
+    },
+    {
+      "title_original": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+      "title_zh": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdnRSS1pfSlhvNjlncHh1MWpoZFByaDFTaE9icmtKOWI4S2t2QU9kc09jLWhXd3VYZ25lN3VHbUJ3c3dwcFlrOER4MEJSVWlDb2I4OFlFVG5tMjNBYm5YQkp1M0ZmWnRmQ0dEQ2o5UGIxZlMtQUNXM0lSX3c2M01feHlHRXp0Y0VhUWFwV0NlNDRHNm5WX2lHMGpjNDBjY0JTREVUUUUzU0JhTFnSAbABQVVfeXFMTUVHZW56ZC1jQ0p5YzQzaTcyTXI0cEtvU1k2aTZLYkh3ekZxbzBxQjdnaWYtbC1scFp2YnMzOW9EYUZveTAzQkljVG1pREJ1ZnNZNG9ZWVExaWprdmNrdDJtSlBWVUhteklzMnh6YnZVazdFdE92RTA1cmFMcGdWSk5pc2VmOFQ4RDdpejA2S2NKdmNoMkdKdlhFZ2hLLW13SW5iNHpmbXRLaHdsVjFlUk8?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-03T03:54:20+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?"
+      }
+    },
+    {
+      "title_original": "ウクライナ戦争拡大なら「想像を絶する」危険性、ルビオ米国務長官が警鐘 NATOへの波及に懸念高まる",
+      "title_zh": "ウクライナ戦争拡大なら「想像を絶する」危険性、ルビオ米国務長官が警鐘 NATOへの波及に懸念高まる",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96dGdadkRoVUx0QThHYjBjY2g2UHQ2WUwtczBFYkJKTC1CSnYycEZ6ZnVqM3dKRjZKaFhHanhmVHRSODZrYUlpT3QxaFBFWnd2eENV?oc=5",
+      "source": "CNN.co.jp",
+      "source_score": 95,
+      "published_at": "2026-12-03T03:06:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ウクライナ戦争拡大なら「想像を絶する」危険性、ルビオ米国務長官が警鐘 NATOへの波及に懸念高まる    CNN.co.jp",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "CNN.co.jp"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ戦争拡大なら「想像を絶する」危険性、ルビオ米国務長官が警鐘 NATOへの波及に懸念高まる"
+      }
+    },
+    {
+      "title_original": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+      "title_zh": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
+      "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-03T03:00:38+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content.",
+        "Microdramas – soap opera-like series with episodes that can last less than a minute – have become inescapable on Chinese social media and streaming apps.",
+        "Their storylines are often highly dramatic and sensationalist, full of tropes and cliffhangers written to keep viewers hooked."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas"
+      }
+    },
+    {
+      "title_original": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+      "title_zh": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests",
+      "url": "https://www.theguardian.com/world/2026/dec/03/indonesia-deadly-riots-papua-independence-anniversary",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-03T02:48:06+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Unrest follows demonstrations in several cities marking the region’s 1961 declaration of independence Violence swept across Indonesia’s Papua region on Wednesday, with angry mobs burning homes, shops and vehicles and killing at least 17 people amid heightened tensions surrounding the anniversary of Papua’s independence declaration , police said.",
+        "Unidentified attackers set fire to buildings and vehicles in Jayapura, the capital of Papua province, shortly after midnight on Wednesday, killing six people, including civilians trapped in the flames and a police officer who died while helping evacuate residents and contain the fire, Papua police spokesperson Cahyo Sukarnito said.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "At least 17 killed in Indonesia’s Papua amid violence linked to independence anniversary protests"
+      }
+    },
+    {
+      "title_original": "北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外",
+      "title_zh": "北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmZlVDUjVndW5uTDUtSTV1b2ZTbXVvN0hzczExeXRGZ0VFbzVOZHlBV1N4N0c4U0puS1RodVFLaEpOQzl6N3E2R2ZTNmk5aHpCRXloeERmRGFOSUlONVlyRjRQWWo4VVgzOU5rU2txd9IBckFVX3lxTE1YVEhaeUtrcEYwb2dLMEJoSnVsMk1FSFFVRnNRczJiY0xZVE1Jc3c0dEF5XzBBUnlkRkFGck02VkloVTlsZWUwcFBJUXJUbUZBVVVvaVZoV2dKZHh0ZVQ0R2hQZ053OUc2aHo1MHpON2JjZw?oc=5",
+      "source": "美国之音",
+      "source_score": 40,
+      "published_at": "2026-12-03T02:00:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外    美国之音",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "美国之音"
+      ],
+      "all_titles": {
+        "zh": "北约外长会晤讨论如何防止俄乌战火蔓延至乌克兰境外"
+      }
+    },
+    {
+      "title_original": "ウクライナ都市部への攻撃激化 英独など首都の外国公館も被害（AP通信）",
+      "title_zh": "ウクライナ都市部への攻撃激化 英独など首都の外国公館も被害（AP通信）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JRm8xb0paTVdkdEc1VE45WHZoRHp0cldDVW5pTTVEREs5R1JOdE15ckRVTC1YVEN1YXVsVk1lb0t3TG44NjY4U2RCTHk3Y19IRVhLS2JjaExHamxhR2RsVzVfS1IyUC1PSlpCc3pwbi1sWGRmZkZzVE5tM1RJYXc?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-03T01:51:14+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "ウクライナ都市部への攻撃激化 英独など首都の外国公館も被害（AP通信）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ都市部への攻撃激化 英独など首都の外国公館も被害（AP通信）"
+      }
+    },
+    {
+      "title_original": "¿Derribar misiles rusos sobre Ucrania? OTAN se divide propuesta de Polonia",
+      "title_zh": "¿Derribar misiles rusos sobre Ucrania? OTAN se divide propuesta de Polonia",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYm5zUkFCVlZfTHVkWUVLOWY2Nm9iUVE1dmZHckVScVE4a2RKeHRha1dMSVpTSU5rNkxXV3FISFVCeHU2Q1NUazV5QzNWRTVHNjlIYU1UeE9nR05CSG11ZUUzUEZneklyZGhHakh3V3AyNVJaZ0hmTEZ5eExzajZfZldRZEZybFI5eEQxQmdPLXZRTDJpbDVmUzNTTlBkYVVtZ1RWLVlQckFmTHI5WlJmWTJ2b21MeVRBblBVa1k1cVJWWDY30gHKAUFVX3lxTE5HRXV0d1VxSTU4RVNHZ3NzWjMtenZpUlFvVWpWYkMzQzZHVzFHZUlqaGFYOEJEV1lVSnAxRTMyN01lTEpCdTFnb2hqb0dpNk9LeGJaX29yZV90RGZWRFNxWUUweHc2THlCOUhIZ1J3RTZCbDIzeTBuQXBUMmZtSmVYd0EzSTJKUXhqZHd0TWVVWjNRME1rdUg4V2MtMTdMMDh3NEZoWjZKUUVaMWJZVHZsN3pZMmlISXFtcFN4SzZyWVRwQVgzaHFoRUE?oc=5",
+      "source": "MUNDIARIO",
+      "source_score": 40,
+      "published_at": "2026-12-03T01:32:42+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "¿Derribar misiles rusos sobre Ucrania?",
+        "OTAN se divide propuesta de Polonia    MUNDIARIO",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "MUNDIARIO"
+      ],
+      "all_titles": {
+        "es": "¿Derribar misiles rusos sobre Ucrania? OTAN se divide propuesta de Polonia"
+      }
+    },
     {
       "title_original": "Trump condemns decision to strip John Wayne's name from California airport",
       "title_zh": "Trump condemns decision to strip John Wayne's name from California airport",
