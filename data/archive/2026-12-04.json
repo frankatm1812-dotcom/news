@@ -1,8 +1,858 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-03T22:05:42.760019+00:00",
-  "count": 35,
+  "generated_at": "2026-12-04T11:31:57.278513+00:00",
+  "count": 69,
   "articles": [
+    {
+      "title_original": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
+      "title_zh": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-04T11:09:58+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate\n- Published\nThe BBC director general has said there is a \"a moment of real jeopardy\" for the British media in the face of competition from US and Chinese tech companies, as a debate rages about the BBC's future funding.",
+        "The UK Government is weighing up how to overhaul the TV licence fee, but there has been a backlash against extending it to cover streaming services.",
+        "Speaking to BBC Radio 4's Today programme on Friday, director general Matt Brittin called for \"a well-funded BBC\" in the midst of what he called \"feverish speculation\" about the corporation's funding."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "BBC boss warns of 'real jeopardy' for UK media amid BBC funding debate"
+      }
+    },
+    {
+      "title_original": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+      "title_zh": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbXFhMlNOTncyVm9lZlhSbzEyQTNTMmFhc1o1Q0NoS244VjJiQnc0dXMwRjluU3V5OHEyWm16Y1NydkhTb2hraE9mWDZBZDVlQjZPbVpEcUVGQmhUUEg2dVNBY0ppcmMyb3JQTHdncy0wZ1h0TXMwNjlrRG5YdXZqWUtUOW5zZHfSAYwBQVVfeXFMT2Q5N0J3eGpOMkVBNE1IdmV2NFJuY19aRXQzYWNqNHZULTRmSVRDV2pZZ25YaE9CZXplVG1BUmtTSmNrbi1NWjJ1a0xtTFFBVHJXeDZDM1dJcjc0Z2R0LV9sNlRRcF9UMHVFb2x1Uk12WUY0N0k2bkJhSnpuYUhTUEFSbDJLTEhFS2NBcGs?oc=5",
+      "source": "CNBC",
+      "source_score": 75,
+      "published_at": "2026-12-04T10:57:47+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint    CNBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "CNBC"
+      ],
+      "all_titles": {
+        "en": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint"
+      }
+    },
+    {
+      "title_original": "【随時更新】ロシア ウクライナに軍事侵攻（12月4日の動き）",
+      "title_zh": "【随時更新】ロシア ウクライナに軍事侵攻（12月4日の動き）",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0dkR3YlR0N291aFlFY1Q0UHlSTHJxWVFjX1ZzbHRTZVRSMlRtXzRpd01xSDVOQnFORHFJODM4ZkUyYUdtSEdBSEdyTHd1VWVKaWcwOVZaZ3ViZ3pucTE0?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-04T10:43:07+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "【随時更新】ロシア ウクライナに軍事侵攻（12月4日の動き）    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "【随時更新】ロシア ウクライナに軍事侵攻（12月4日の動き）"
+      }
+    },
+    {
+      "title_original": "The nation’s cartoonists on the week in politics",
+      "title_zh": "The nation’s cartoonists on the week in politics",
+      "url": "https://www.politico.com/gallery/2026/12/04/the-nations-cartoonists-on-the-week-in-politics-01192390",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-04T05:00:00-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Every week political cartoonists throughout the country and across the political spectrum apply their ink-stained skills to capture the foibles, memes, hypocrisies and other head-slapping events in the world of politics.",
+        "The fruits of these labors are hundreds of cartoons that entertain and enrage readers of all political stripes.",
+        "Here's an offering of the best of this week's crop, picked fresh off the Toonosphere."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "Politico"
+      ],
+      "all_titles": {
+        "en": "The nation’s cartoonists on the week in politics"
+      }
+    },
+    {
+      "title_original": "Young Africans increasingly keen to study and work in China, report shows",
+      "title_zh": "Young Africans increasingly keen to study and work in China, report shows",
+      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-04T09:59:28+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Young Africans increasingly keen to study and work in China, report shows\n- Published\nChina is now almost as popular as Western Europe among young Africans looking to move abroad for work and education, a new survey has found.",
+        "Some 16% of those considering leaving the continent named China as their preferred destination, up from 13% two years ago and just one percentage point behind Western Europe, while the US remains the most popular choice at 45%.",
+        "Young people in Ghana, Liberia and Nigeria are the most likely to consider moving abroad."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Young Africans increasingly keen to study and work in China, report shows"
+      }
+    },
+    {
+      "title_original": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "title_zh": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-04T09:35:40+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "非洲",
+      "facts_zh": [
+        "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria\n- Published\nAlgeria's traditional zellige tilework has been inscribed on the UN's list of Intangible Cultural Heritage, despite objections from neighbouring Morocco, which says the craft is an important part of its own traditions.",
+        "The decision, announced on Thursday by the UN's cultural agency Unesco, has reignited a dispute between the North African neighbours over the origins and ownership of the intricate geometric mosaic art, following decades of political tensions.",
+        "Algeria's Culture Minister Malika Bendouda welcomed a \"new victory for national identity\", while Algerian state television called the listing a diplomatic setback for Morocco."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria"
+      }
+    },
+    {
+      "title_original": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "title_zh": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-04T09:21:24+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Five dead in serious incident at Russian nuclear centre, officials say\n- Published\nFive people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, emergency officials have said.",
+        "Local officials said there was no cause for concern, after the centre spoke of \"serious consequences\" resulting from scheduled maintenance at one of its non-nuclear production sites.",
+        "Details of the accident at the site in the Nizhny Novgorod region are unclear, but the centre said there was \"no threat to people or the environment, its consequences have been cleaned up\"."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Five dead in serious incident at Russian nuclear centre, officials say"
+      }
+    },
+    {
+      "title_original": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France",
+      "title_zh": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQc1pFV3otLUpjODNCMldSZEExWFFhYjlRckZKMXJkZkNlajQ3S2hidWxyWngyUWhMQVo4bDR1LXIySUF4VkJIU3Y4ZjFTcXJWSzMyZTgwLXY3SUNxaVFWdU82bERPaDJjcnVfQU1fWGdKNXFKbDNuM21MTDdPVU5ucmt6dl8tLTYtM0x0aUVldGZKaTJFaHF5N2VwLTdUVW1idklwWkFCLWdRYlFYQmlVU0U0ZURDSUFCOTZ5NVVackNKWE0wcDFNdzJyd0RBeWlkS2lpdGhzZWQ1ajZ0NVRaNnV4SlRJaFE1MjZQLXV2SU5mM1Y5SzlHUzFEb09HeVItZWJmTVQ3aWpiM0RRaHU3d2oyUTdnQUp1MXItZEd2a3lCSnRo?oc=5",
+      "source": "Le Monde.fr",
+      "source_score": 95,
+      "published_at": "2026-12-04T09:00:05+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France    Le Monde.fr",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "Le Monde.fr"
+      ],
+      "all_titles": {
+        "fr": "Présidentielle 2027 : les déclarations sur l’OTAN de Marine Le Pen et de Jean-Luc Mélenchon inquiètent les alliés de la France"
+      }
+    },
+    {
+      "title_original": "焦点：捕虜生活1000日、帰還したウクライナ兵の戻らない日常 家族にも戦争の傷",
+      "title_zh": "焦点：捕虜生活1000日、帰還したウクライナ兵の戻らない日常 家族にも戦争の傷",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa09iRkVWT2xaZFJlOXhxeGMxRlVvdVNldnNTMWNGQVRKMW12RnNnTkxYclJIejNtT0dreTN3NEFDbEI0cnFfWXROWjJodlBkX1B0NDVzQklrTkM5YzF1NDYzY3VEVkpoQ0xnaG5wOElxZk00a3k2b3hCal8yYUl0ZjExcUVVdw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-04T08:54:50+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "焦点：捕虜生活1000日、帰還したウクライナ兵の戻らない日常 家族にも戦争の傷    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "焦点：捕虜生活1000日、帰還したウクライナ兵の戻らない日常 家族にも戦争の傷"
+      }
+    },
+    {
+      "title_original": "محتوى وإعلانات مختلفة لكل مشاهد... كيف يغيّر الذكاء الاصطناعي معادلة الإعلام والترفيه؟",
+      "title_zh": "محتوى وإعلانات مختلفة لكل مشاهد... كيف يغيّر الذكاء الاصطناعي معادلة الإعلام والترفيه؟",
+      "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxPYnJTanVSVVpDZk5qbDU3ZVJMVEdzeldvR1JUYlZiN1NVSFZUS0hzZy1XLUJrWENqYVRLSTJoZ0pUOHFQalhpWGw2VXdjS3dSYmNoUHN1dzNjQW16WHMxNGtCZEFZVEV0S1hPSkFUbUNTc3JJcENOZXFvYVlJMG13TXlyaFFrRWN0WHA3cWZIWE82MnpoNDcxXzJFN0ljS3dwQ1JtZ243dXJUZEo4cXJjWHBlbEdFd1NLbG9ySzZyNFJqdExwb1pTWjNPdWMtY0ZzYTlNby1hT0l2SkphQ3dwYXZuWVJRcUQzMG9NdWNCREdCQUZYMVhTTmVSaklOREU0WU5QWmkxSUxvdGVTQjVYQllGdHkxY3BhamtJTlFwU1M3NTdadGR5cE9aeGdxNWFVUW1nT0t2ZGl6NUtXb1JUdVJYLUJkVllJeHdSdmthUFcwNWZSOWN6bTdidDRTQ3pXZmxvX280WUlBQXkxSzgzUTBnUDd6bGF1RnNzMUJPd2RtemFodktwYm9MajRtRmpTT25HbnFiam1EUkloWFZpVnp3OEJjX0pJR3BZZDFSVmNwZFp5ZGJRWUdPQUVjdkZSbklZNWxTZUVETXdhNDJQVUFna2RpV2R4X0ZwZmp3X1ZXdkZQa1Q5ZEdRb196ZHVLM2JNVWEwUERHUW1KWTJQd1dVUVJBZWNvYW02WXBEdGRGbXgyTUlLRTd2NTB4Qnc4ZWEyc3gzejRFSU1DeDdEOVVFM01HNmJhMlBOcjVaQUdMRlYwZkt3UlhEd01JV3BBRnRYdGlkRGNtSndBejNieTRNX2J5bzlQTGY1QUxJanZRaWQtaFkybW40UlVKVzk1Vk1qUzE5c3E1ek5JUkc0?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-04T08:16:01+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "محتوى وإعلانات مختلفة لكل مشاهد...",
+        "كيف يغيّر الذكاء الاصطناعي معادلة الإعلام والترفيه؟    الشرق الأوسط",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "محتوى وإعلانات مختلفة لكل مشاهد... كيف يغيّر الذكاء الاصطناعي معادلة الإعلام والترفيه؟"
+      }
+    },
+    {
+      "title_original": "La OTAN se divide ante la propuesta de Polonia de derribar misiles rusos en Ucrania",
+      "title_zh": "La OTAN se divide ante la propuesta de Polonia de derribar misiles rusos en Ucrania",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNkJnd1ZSUEcyNG1FQ1BWaE9xZDhxYUpHYnl3ajVnb1lkQVlEUkJsNkhnV08wNlM3WXRnUnQ3aHA3ek4tUUtFVzBPTlliN3p6MmlMb1VoZHhQdi11OGNFVUhES28xN2JOX3U2X3JOXzVFT3hSMFJSelZuZDB1Z3BqbUFXdUYyTC05MVpWSG1ZemhJdHJWaUhXSG1XSmRkWXhLN0M3Rzh6S0tMTVBmRmVSNWlEMWc5Qndxb0twYkpKNVNVZw?oc=5",
+      "source": "Diario Socialista",
+      "source_score": 40,
+      "published_at": "2026-12-04T08:09:48+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "La OTAN se divide ante la propuesta de Polonia de derribar misiles rusos en Ucrania    Diario Socialista",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "Diario Socialista"
+      ],
+      "all_titles": {
+        "es": "La OTAN se divide ante la propuesta de Polonia de derribar misiles rusos en Ucrania"
+      }
+    },
+    {
+      "title_original": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+      "title_zh": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+      "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-04T07:38:20+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national police have said.",
+        "“A total of 62 people died, and then 69 people were injured – 54 civilians, two military personnel and 13 police personnel,” a police spokesperson, Johnny Isir, said at a news conference in Jayapura on Friday.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Riots linked to Papua independence movement kill at least 62 in Indonesia"
+      }
+    },
+    {
+      "title_original": "英法德官员赴美谈俄乌战争 美特使：富有成效",
+      "title_zh": "英法德官员赴美谈俄乌战争 美特使：富有成效",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNRTBvZ2c2d2pOUWZaOUtrWmswQUFLRW9Xc05XWlo4eHZCVW9nUHZWSzNQYWtKX1RmdEJoSklDTVd4V0ZfMF9LWHBLeXRJT0h1ZlpLX0ZFM212d3ZmeF9tTzVYdHc4WFBYSnhIZ3hmbWVvU2pwRHkydU1wX1g5R3MxZDJ4NFctMFJLaDlCdHY4NG8wUzZJY0U1RWFRUHUxU3c3WXFWaWJJdTZwOXV2R3hFYjladWhzZlJDZHA5WGdyYXlocXc5SnFHV0lvcDBBLUJUaENrWU1Qc1R3bFBDVFZWejdVLWpOU0o3cEc4cXZ4NkkweThhb0M3M3VWUW5mc0Y4SzZwWTZRXzMxZmtFalJseGtUUlhBWDJOemdmMkNsTnhEcHg0cGdCa21nbzF3RVNuTVBCOFJ6OVZvalB0WXdKc2RvLS1BblItNWJn?oc=5",
+      "source": "SWI swissinfo.ch",
+      "source_score": 40,
+      "published_at": "2026-12-04T07:29:06+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "英法德官员赴美谈俄乌战争 美特使：富有成效    SWI swissinfo.ch",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "SWI swissinfo.ch"
+      ],
+      "all_titles": {
+        "zh": "英法德官员赴美谈俄乌战争 美特使：富有成效"
+      }
+    },
+    {
+      "title_original": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+      "title_zh": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+      "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-04T07:00:39+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies.",
+        "Justin Heath was taken into custody on suspicion of possessing wildlife trophies of endangered species alongside unregistered weapons after a search was said to have uncovered unregistered guns and ammunition as well as two elephant tusks and a dried lion skin that investigators claimed had not been declared to the wildlife authorities .",
+        "He has not been charged to date and has made no comment on his arrest."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Arrest of wildlife reserve head sparks debate over conservation in Kenya"
+      }
+    },
+    {
+      "title_original": "“捍卫一个中国原则与维护台海和平稳定”国际研讨会举行",
+      "title_zh": "“捍卫一个中国原则与维护台海和平稳定”国际研讨会举行",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90Yk5tazZpZDQySF9YeFBZNzRhUjdTRk9WX0RjekN0c2prNHRibVFRbC05UVA0Z05GS2dhYlZrd1JHV1hpTUZnbDBJNXlEOUt1Y2hkUXMxaXNDM0lxRktNQVM2eHFySFhUeU16ZmJWVWI0UHY0Q0VqUU9PcEZhWk0?oc=5",
+      "source": "人民日报",
+      "source_score": 95,
+      "published_at": "2026-12-04T06:25:30+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "“捍卫一个中国原则与维护台海和平稳定”国际研讨会举行    人民日报",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "人民日报"
+      ],
+      "all_titles": {
+        "zh": "“捍卫一个中国原则与维护台海和平稳定”国际研讨会举行"
+      }
+    },
+    {
+      "title_original": "ロシアでガソリン不足再燃、ウクライナによる製油所攻撃再開で",
+      "title_zh": "ロシアでガソリン不足再燃、ウクライナによる製油所攻撃再開で",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbHA3V0cxNDhIbm5SSWpqelp3WXQ0b0dRVXNUZldINXpGVzh0UGFreVcxYm5HTndPblVfeTJzN1IwVVdHSlNkSDZKdzFka2hCcEZJNURPNXRSd3RCRUdSel9zcTNURk9WV1FLTE9fcnBTajg5N0sxMFVjelBxY2l1YTRlcTZLZw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-04T05:44:09+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ロシアでガソリン不足再燃、ウクライナによる製油所攻撃再開で    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ロシアでガソリン不足再燃、ウクライナによる製油所攻撃再開で"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Marco Rubio zweifelt an Russlands Friedensbereitschaft",
+      "title_zh": "Ukraine-Krieg: Marco Rubio zweifelt an Russlands Friedensbereitschaft",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVpLY1VVbEJYOHBFSzZMZGhvdVdPcFY1YkZYZWlYU0JOWk5vQjNvX2k5cDZyRVhOQlNPS3lZbHk3b2NLQ1h3NHZhYkR1a2Vnb3VOSjVKTFo1REV5aGpxbU1VUVNiX1pXMXFsYWEzLUw3dFZIQURfYjFQeV91ZVJUeDhOTnBlN3NMNjJNVVRnOUVNLXRuaTJYeDRpM3MzTk5PaHFoQXBSMkhYSUwzTUlxRno2eVRRWTZ3LWxBamJWMjZGc3BuM3BBQ09UMEhxd0R0YTRaWg?oc=5",
+      "source": "Spiegel",
+      "source_score": 75,
+      "published_at": "2026-12-04T05:40:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg: Marco Rubio zweifelt an Russlands Friedensbereitschaft    Spiegel",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "Spiegel"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Marco Rubio zweifelt an Russlands Friedensbereitschaft"
+      }
+    },
+    {
+      "title_original": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+      "title_zh": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+      "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-04T05:24:48+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "The verdict comes nearly four years after the discovery of parts of her dismembered body in the city A Hong Kong jury has found the ex-husband and former in-laws of Hong Kong influencer and socialite Abby Choi guilty of murder, nearly four years after the discovery of parts of her dismembered body at a house shocked the city.",
+        "Choi’s ex-husband Alex Kwong, his father, Kwong Kau, and his brother Anthony Kwong were accused of killing Choi in February 2023.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder"
+      }
+    },
+    {
+      "title_original": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "title_zh": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-04T05:24:32+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations.",
+        "The prime minister said on Thursday that the previous climate plan, launched after his predecessor Justin Trudeau took office in 2015, “was well intentioned and well-suited to its times”.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects"
+      }
+    },
+    {
+      "title_original": "El independentismo avanza en Taiwán",
+      "title_zh": "El independentismo avanza en Taiwán",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcWFHemVMX09sQjlVRGV5ajF1anhydWFEUEFsTDB2MTNYRDBZMm0yemtQam5nS3pGTVNzX1FuM1E4T1RIOURkUmkyM3dIZW10QndQWkZjeGNQV2U4b2R5QTVXTmNUeTdMOXlwbmZwbkJfUm92YWxpSmE2RDVEWHkwaTBYdDRGc2JkRTd2SdIBoAFBVV95cUxOaUg5TUplX2xCVXh1MWZGRjE4X0ZET0pYMGhjV3NZQWV3aFJDVm40YjlMNzRUblJrOUkySjQyaVZYaUR0bWVJaGtOaEZCR1Vtc0czNFFzc01TMDcwbGd4dVJpcHlVVlhoUE5hZy1tM2hFRVowVzE5RnFySHpZNWZyTzRGemE0dTVGRlZYRGNqYTk2SVgzVkRzWEJqclpQN0h3?oc=5",
+      "source": "EL PAÍS",
+      "source_score": 95,
+      "published_at": "2026-12-04T04:45:01+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "El independentismo avanza en Taiwán    EL PAÍS",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "EL PAÍS"
+      ],
+      "all_titles": {
+        "es": "El independentismo avanza en Taiwán"
+      }
+    },
+    {
+      "title_original": "ウクライナ外相、ポーランドによるロシアのミサイル迎撃案を「歓迎」（ＡＦＰ＝時事）",
+      "title_zh": "ウクライナ外相、ポーランドによるロシアのミサイル迎撃案を「歓迎」（ＡＦＰ＝時事）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuNEE3R21LdWlvNWdjUk10SkRjNnNzQjJZeUhyN3VGMVU5aFFXWF9pQlNDNzVOSW56NktHYnJMR1dsaWRjbUd0WEp6TkF3TXpHZ082aEthcUNOYlV5NzVMSG53Si1tSUswWVRHVEdLN1VLNnJuYUU4ZHJOX0YydGs?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-04T04:28:31+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ウクライナ外相、ポーランドによるロシアのミサイル迎撃案を「歓迎」（ＡＦＰ＝時事）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ外相、ポーランドによるロシアのミサイル迎撃案を「歓迎」（ＡＦＰ＝時事）"
+      }
+    },
+    {
+      "title_original": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "title_zh": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-04T04:22:31+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Exiled opposition leader Edmundo González returns to Venezuela\n- Published\nFormer Venezuelan presidential candidate Edmundo González Urrutia has returned to his home country ending two years in exile.",
+        "The opposition leader was seen by many as the rightful winner of 2024 elections, which were claimed by Nicolás Maduro.",
+        "The 77-year-old fled to Spain to escape persecution by the regime led by Maduro, who was forcibly removed from power by US troops in January."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Exiled opposition leader Edmundo González returns to Venezuela"
+      }
+    },
+    {
+      "title_original": "Guerre en Ukraine : « Notre riposte serait dévastatrice », Mark Rutte met en garde Vladimir Poutine en cas d’attaque contre l’Otan",
+      "title_zh": "Guerre en Ukraine : « Notre riposte serait dévastatrice », Mark Rutte met en garde Vladimir Poutine en cas d’attaque contre l’Otan",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPOEVfak5MTzUyS2JMamlqMDI0VXV4cF8zVkExeUlSeUcxVEJtMVg3ZnJ4dFdIY25qQ3VobnFXNlcwM3F6REVNOVFjREs0UWdtZHpnaTg3UVIweTdzWkNod19YWVd1b1pFUElYb3QxdjRFQnFqQzVVMUxUUHhxYWRWMkZNNWY0RVMxb1VoWmNUaTJjVGtjc1lZX0htcm92T3V2YXZzV1dud1VBVklVSThwRUVqTFpOeUY0UG9Xa0VJT1MwT01pUy1MS2JLakl2akVTY2JEX2hsYVNINC16VUExNFVRenF3TXpac3A1ODBFeXVwVWRfQ04wVGFpLWUtUDcwWGlPV09vd1h1a0FVTEl0SkFxcVJLQWdnRHR3T0FOUlpvUUtlVmJCa1FWUXFMZFdqYnhGOW53?oc=5",
+      "source": "Le Parisien",
+      "source_score": 40,
+      "published_at": "2026-12-04T04:00:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Guerre en Ukraine : « Notre riposte serait dévastatrice », Mark Rutte met en garde Vladimir Poutine en cas d’attaque contre l’Otan    Le Parisien",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "Le Parisien"
+      ],
+      "all_titles": {
+        "fr": "Guerre en Ukraine : « Notre riposte serait dévastatrice », Mark Rutte met en garde Vladimir Poutine en cas d’attaque contre l’Otan"
+      }
+    },
+    {
+      "title_original": "プーチンが進める占領地の「ロシア化」政策で、ウクライナの「おふくろの味」ボルシチが存続の危機？（ニューズウィーク日本版）",
+      "title_zh": "プーチンが進める占領地の「ロシア化」政策で、ウクライナの「おふくろの味」ボルシチが存続の危機？（ニューズウィーク日本版）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JSDliTGczamhKOHZLU3FyS3h6eWhkMkExdzYzOTh1WXZ6Ry1fZkdpbHVzTV9Neko1aUp4ZGlQYWlkMTh4MG1IQXNaOGEyQk1GVHVrSW1NOExTbzN3ZUQ2TEt5UXhaZF9HOFJpeDlIZldrOG5sQTRfanZTYU1Wck0?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-04T02:52:29+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "プーチンが進める占領地の「ロシア化」政策で、ウクライナの「おふくろの味」ボルシチが存続の危機？（ニューズウィーク日本版）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "プーチンが進める占領地の「ロシア化」政策で、ウクライナの「おふくろの味」ボルシチが存続の危機？（ニューズウィーク日本版）"
+      }
+    },
+    {
+      "title_original": "النفط يرتفع قليلا بعد انخفاض بأكثر من 2% وسط ترقب لتطورات الشرق الأوسط | رويترز",
+      "title_zh": "النفط يرتفع قليلا بعد انخفاض بأكثر من 2% وسط ترقب لتطورات الشرق الأوسط | رويترز",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uTVU4QlZVeGh6MGJfdzRjdV93eXBIbUc5TTAyajY4aDd2UzVJa2x0UDliclpzM19GMUpYTlo4dlBlN3lVOGFjYVBvdHgwRVhNT2w3TXpXUzFCTFNCY0kzWk5JYzFfSXZVZWdwQ01nZldwbjBVUTFGVk56eWh2UEU?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-04T02:26:49+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "النفط يرتفع قليلا بعد انخفاض بأكثر من 2% وسط ترقب لتطورات الشرق الأوسط | رويترز    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "النفط يرتفع قليلا بعد انخفاض بأكثر من 2% وسط ترقب لتطورات الشرق الأوسط | رويترز"
+      }
+    },
+    {
+      "title_original": "Number of billionaires hits record high, banking giant says",
+      "title_zh": "Number of billionaires hits record high, banking giant says",
+      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-04T01:51:56+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Number of billionaires hits record high, banking giant says\n- Published\nThe number of billionaires around the world has hit a record high, helped by the surging value of artificial intelligence (AI) companies and big stock market share sales, a new report shows.",
+        "There are now 3,302 billionaires, up more than 13% compared to a year ago, according to Swiss banking giant UBS.",
+        "Its Billionaires Ambitions Report 2026 also says that their combined wealth now totals almost $20tn (£14.4tn)."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Number of billionaires hits record high, banking giant says"
+      }
+    },
+    {
+      "title_original": "Carney abandons 2030 climate target as his major projects bill advances",
+      "title_zh": "Carney abandons 2030 climate target as his major projects bill advances",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-04T01:41:18+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Carney abandons 2030 climate target as his major projects bill advances"
+      }
+    },
+    {
+      "title_original": "Taïwan et les semi-conducteurs : au cœur de la rivalité Chine-États-Unis",
+      "title_zh": "Taïwan et les semi-conducteurs : au cœur de la rivalité Chine-États-Unis",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yZW1LbUUyYTl4RDBsY1gtQ0o0MnhBTGNSTWF5TGJLUUh6Xy13dEVxVFBINmxBN0VBR2ZVQXJvYXdNWTJLYVNBN294a3hSaFA4TGtpcE5iWUxxS2xRUG9qMmxiYW4zWV9GbHZOUTdfSE1fUkROWnRXbA?oc=5",
+      "source": "Lumni",
+      "source_score": 40,
+      "published_at": "2026-12-04T01:26:54+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Taïwan et les semi-conducteurs : au cœur de la rivalité Chine-États-Unis    Lumni",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "Lumni"
+      ],
+      "all_titles": {
+        "fr": "Taïwan et les semi-conducteurs : au cœur de la rivalité Chine-États-Unis"
+      }
+    },
+    {
+      "title_original": "生稲外務大臣政務官とウクライナ汚職対策機関幹部との会談｜外務省",
+      "title_zh": "生稲外務大臣政務官とウクライナ汚職対策機関幹部との会談｜外務省",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNQjlTdWJuWTQ5cFZQakxSU1RxdzhBYTdNUXl1eGlLT1lDRGplUzh5WllYTkxMLXhBWUFBY1J2Vi1nU2JvVXFrYUo3WlpOcTZQZGI4WV85bnJtUXNHOW5BcEdpZVItbGFHczlMdXBoWjBYSU5tSEpB?oc=5",
+      "source": "Ministry of Foreign Affairs of Japan",
+      "source_score": 75,
+      "published_at": "2026-12-04T01:23:11+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "生稲外務大臣政務官とウクライナ汚職対策機関幹部との会談｜外務省    Ministry of Foreign Affairs of Japan",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "Ministry of Foreign Affairs of Japan"
+      ],
+      "all_titles": {
+        "ja": "生稲外務大臣政務官とウクライナ汚職対策機関幹部との会談｜外務省"
+      }
+    },
+    {
+      "title_original": "关注俄乌冲突 佩斯科夫：英法领导人有意延长俄乌冲突",
+      "title_zh": "关注俄乌冲突 佩斯科夫：英法领导人有意延长俄乌冲突",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rU0RoLVpCcEw1WnU1VU4ySnRHeG5TRy1BSUNwblNJY2ZfVG1CVTVxSlFGQUliOGpxOGViWUJweFRqME1Nbk1xczlHRFlsMnFPWEZOQVFpNW56OFNsOEZZOVRJcV9sNS0wMUloTUk5dWswZTRnZVE?oc=5",
+      "source": "中国新闻网",
+      "source_score": 40,
+      "published_at": "2026-12-04T01:16:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "关注俄乌冲突 佩斯科夫：英法领导人有意延长俄乌冲突    中国新闻网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "中国新闻网"
+      ],
+      "all_titles": {
+        "zh": "关注俄乌冲突 佩斯科夫：英法领导人有意延长俄乌冲突"
+      }
+    },
+    {
+      "title_original": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
+      "title_zh": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
+      "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-03T20:06:55-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Johnson ousts GOP Rep.",
+        "Brad Finstad after a recount in Minnesota’s 1st District, the final race in Democrats’ historic Nov.",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "Politico"
+      ],
+      "all_titles": {
+        "en": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory"
+      }
+    },
+    {
+      "title_original": "卢比奥向北约官员表示俄罗斯并非真心寻求乌克兰和平",
+      "title_zh": "卢比奥向北约官员表示俄罗斯并非真心寻求乌克兰和平",
+      "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPWFVsTTFMOTFQRHZLNU1zMUZYdmVOQnVWZ0R2Snl6QjdGSDUteU5nTmQzc3lIZ1dqUldpQk54bC1uS21ObVpkOU1fclZKa3VZaEdWQlV6OWs3RmhsdkVRdmdaREdRUGJidkIwbmhTOWVjRWRjRDVOLWJVTFd4UU55RnUwQVhsaEFkVFRKUnd6Tms3WXNWV1ZuWXUyNmV5ODljdTRjRlpoUll0ZW1ZRnhFS3BQNTdETVR1SUY5SmVmTmxMelM2NUNYYXA3dV9HTXAyVk5tUGllcDNrV01QOTN2eW1sLWxNQmQ2U3hsTVpwX29LS0plU2RldEo2ektJYWczXzhsUTh2ZC14b1l2S0V3VUhvbFlSM2xEU3l1Z0w5TmZKMmFJd2dzajI3RndiVWpPdmUtSW5ORGxxbWV6RzNYbmctTF9aeTA1Q3FhZ1RSMFAzNWV3Zm4wbkxDMXFKNGg1REZlX29MU0VmYkR1bWc?oc=5",
+      "source": "华尔街日报中文网",
+      "source_score": 95,
+      "published_at": "2026-12-04T00:20:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "卢比奥向北约官员表示俄罗斯并非真心寻求乌克兰和平    华尔街日报中文网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "华尔街日报中文网"
+      ],
+      "all_titles": {
+        "zh": "卢比奥向北约官员表示俄罗斯并非真心寻求乌克兰和平"
+      }
+    },
+    {
+      "title_original": "ウクライナへの想いとともに、日本で切り拓く未来",
+      "title_zh": "ウクライナへの想いとともに、日本で切り拓く未来",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55Q251eHVreUZhWXM2RTBENndlVUZuUmxzTWlQV2NfWHplMFRsZlhXQjZKWGZfTVVkX2VKekx1NmlzOU5fWERSVExMSGhvRXlCQnNfRFpDMkpRcGF3YmEwSlZuemE4SmM0?oc=5",
+      "source": "関西大学",
+      "source_score": 40,
+      "published_at": "2026-12-04T00:19:34+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "ウクライナへの想いとともに、日本で切り拓く未来    関西大学",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "関西大学"
+      ],
+      "all_titles": {
+        "ja": "ウクライナへの想いとともに、日本で切り拓く未来"
+      }
+    },
+    {
+      "title_original": "New York City to ban fast e-bikes after fatal crashes",
+      "title_zh": "New York City to ban fast e-bikes after fatal crashes",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-04T00:19:25+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "New York City to ban fast e-bikes after fatal crashes"
+      }
+    },
     {
       "title_original": "فرنسا تفتح تحقيقاً في ضلوع مستشار سابق لبشار الأسد في جرائم حرب",
       "title_zh": "فرنسا تفتح تحقيقاً في ضلوع مستشار سابق لبشار الأسد في جرائم حرب",
