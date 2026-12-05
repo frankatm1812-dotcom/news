@@ -1,8 +1,608 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-04T19:43:31.103268+00:00",
-  "count": 35,
+  "generated_at": "2026-12-05T04:16:20.822275+00:00",
+  "count": 65,
   "articles": [
+    {
+      "title_original": "Wie deutsche Soldaten in Litauen den Abwehrkampf üben",
+      "title_zh": "Wie deutsche Soldaten in Litauen den Abwehrkampf üben",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcEg3Nm42SlVZUTl1UkNDaFN6dW5Md0dIOTE5LUtIbVFJUWRsSWt1d1F5aHpLVUxOc0tuUWp5OGFGNmhhcGE1WjFsNWl0Q0ZuNmVGaG5YSXlsMVZqczlINTNEZ2NmUTJNV25sdzRqNmRXWDYzc2JMeGxnWk9iOXJRSmo2Ql9CdG10TTIzR0MxM1FVbUN3d0g2c09ZYWhSUQ?oc=5",
+      "source": "FAZ",
+      "source_score": 40,
+      "published_at": "2026-12-05T04:13:09+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Wie deutsche Soldaten in Litauen den Abwehrkampf üben    FAZ",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "FAZ"
+      ],
+      "all_titles": {
+        "de": "Wie deutsche Soldaten in Litauen den Abwehrkampf üben"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours",
+      "title_zh": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPM0tTTldhRDg0ZVlyam9GbTdIVU5STFhqQ2J2NHFuX2RqOWtuSTNFTzdpVEZVQmx4bUVQWm5SV1JHVnRIRjNzNHNtYldhQWhxc3VnOXpMV1VDYzJvVUhqcGtFQzFZenlKS2trRG90M2FyRFFPWE02Z2RRdmJ5R2JnLW1VYXhnZTZiRGlqYWM2T1JpX25SSWV4dDlMQzRKYXROSjBmaFVmQ0c0ME5YNzhuN1V6ZlV0ZXNrUlpoZGZkRFRwM0xYcW5nVVI1VVY5Vlc3ZWhHNmpxOTRZbWs?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-05T03:38:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours    The Guardian",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours"
+      }
+    },
+    {
+      "title_original": "Reino Unido, la OTAN y la UE urgen a Rusia iniciar negociaciones de paz con Ucrania",
+      "title_zh": "Reino Unido, la OTAN y la UE urgen a Rusia iniciar negociaciones de paz con Ucrania",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeHpENXRFM3RXbWFwemZfNVNza25sOFozME1HUllidzdZYUFZUGhxZXVMVlhOMUFzOEE5MUx0NThyWVo1UEJKVkd2eE1iQ1AyUmtvWF9iTlNPMWdKZ0tPQXJFRmx6R01CR0E5S2tEaktkSkpiVXcySy1GY0E4a2szekZ0eVR3NTFQeFE2M21uNnBNWllwdUVoS2Q3SWhRbWVtbUhJ0gGjAUFVX3lxTFBpY0Y3UmtPMjE0emJiZTZUeVd6U2czd2dnWDhHeF9uZThPVnkwcWw5M1g0NTh6amxyaURIbUE1TlVuWkJuaVFONEswN193ZC01bTRoSEw0dXhiN0NrSXg0dEpyd3FvVU1BQ2lGbEtRVkR2RGxqeE5OU3NrZ285R0FQR0h5UnBhR2hNZ2JiQ3pPUHE1V3Rxb3h3OEt5Y2hvN2lGNUU?oc=5",
+      "source": "DW.com",
+      "source_score": 95,
+      "published_at": "2026-12-05T03:00:23+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Reino Unido, la OTAN y la UE urgen a Rusia iniciar negociaciones de paz con Ucrania    DW.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "DW.com"
+      ],
+      "all_titles": {
+        "es": "Reino Unido, la OTAN y la UE urgen a Rusia iniciar negociaciones de paz con Ucrania"
+      }
+    },
+    {
+      "title_original": "(Multimédia) Les développements autour de Kaliningrad témoignent de préparatifs de l'OTAN en vue d'une confrontation avec la Russie (responsable russe)",
+      "title_zh": "(Multimédia) Les développements autour de Kaliningrad témoignent de préparatifs de l'OTAN en vue d'une confrontation avec la Russie (responsable russe)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmbVpEdzB4cmxDelkyTkZWNFlETGJtLUdfQWFNV0E4czZNTkNvbnQzdTJ1NmM2cDRydDdBN2tYSDlOSnlNQnJRaFBxT2YtYnJ1MUdaWUpldmJlSlJMMGt3R2luQVVtYzBPYm5xdnFlQlBtb2twTzJpcngzZw?oc=5",
+      "source": "新华网",
+      "source_score": 75,
+      "published_at": "2026-12-05T02:59:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "(Multimédia) Les développements autour de Kaliningrad témoignent de préparatifs de l'OTAN en vue d'une confrontation avec la Russie (responsable russe)    新华网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "新华网"
+      ],
+      "all_titles": {
+        "fr": "(Multimédia) Les développements autour de Kaliningrad témoignent de préparatifs de l'OTAN en vue d'une confrontation avec la Russie (responsable russe)"
+      }
+    },
+    {
+      "title_original": "【随時更新】ロシア ウクライナに軍事侵攻（12月5日の動き）",
+      "title_zh": "【随時更新】ロシア ウクライナに軍事侵攻（12月5日の動き）",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05RGFlaDFvYUNBYklJMU9KN0RIRnQ3bnpKY05tV01zZXVjRGxlV3JsV0syX2F5Z2NfeHJ1cC12end6RFFBUHpmVGtTVkJTLUxPaTNZWDFyWGtEQS1tSnQw?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-05T02:18:53+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "【随時更新】ロシア ウクライナに軍事侵攻（12月5日の動き）    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "【随時更新】ロシア ウクライナに軍事侵攻（12月5日の動き）"
+      }
+    },
+    {
+      "title_original": "「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難",
+      "title_zh": "「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMb1V1STRURVQ1MjFOdEs5djc5cDlGT3hrYW5WZU1sSVdKN3dJOGlNaXdMOTJHWW9lOGNPT2V4VklMSXU5cE4xRkVtR3JJbVB4R09PQ0Noemh5WGRseEVB?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-05T02:15:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "「ウクライナの戦闘長期化を画策」英仏がロシアの偽情報と非難"
+      }
+    },
+    {
+      "title_original": "بزشكيان يريد «حلاً سلمياً»... وباكستان تدعو إلى «إجراء محادثات»",
+      "title_zh": "بزشكيان يريد «حلاً سلمياً»... وباكستان تدعو إلى «إجراء محادثات»",
+      "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOcTZ0OHd0YzlKLVJIYVhSeDM5RWNRRF9rbmV6bEd3d3FueDFkNzRLaDZjV0Q2dENOOVBMWnZ6bk9vWHBHMl8wZlBjY3pfY2JxQnFkbDkzRmRmbEVFaktIOVlqRElqaU4wLUxGUU9EcjBScDBHcjhCcXNBVVhhQlJELVhMamk0TlVidjhWVll2c2h3d2h3NDBGYTNGWEczRGdUbnNTeEIzaC1ZdXRsVlZFMHhuTk5Tajh6TG9sWlRiLVRjSXRkbUppLTgwV2s2S2ZWcnN1UldHZEVwQWRtNVk0ckU0VkZJRnQ1UEtVOWxmWEU2MUp6NVpIMl9hbHh1MUhfT3VadWFkYzRoMk04SjVmZXZYR1JmRnYxbm9vZWY1YzFXZWQwSFhBaWxrWDNKdVBWbXI0SzQtQW9UNHJnN04xVy1MSlRvTVlheHN4c01HR0w5aG5nNkFKaWtSYjZ6YVp5WFhOeUdqLXNwYmYzOWdibEF2a0Z5bW1yOGxFc0t2MU5xNDFlNGNIVWdzbG04dUtyMDBaVWNPeWtoLXo0Skg0ZE5zd1lVcVRLaVMxYl90YUJ2a2duZUtPVjRzanhmcldnWEtmZk9WVWZhRG5FaDY0TklDdHI2dUVVSTZEQXJLNFhZaDNabjF6X3NIQ2tXLXBmTzdwXzZuSVRHQTMwQXBBZzZaM1ZkbXBrVm1Wa0Q0UEM5ZUdQLWdiZHk1ek83SGRYb3NfNkJ3?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-05T01:40:10+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "بزشكيان يريد «حلاً سلمياً»...",
+        "وباكستان تدعو إلى «إجراء محادثات»    الشرق الأوسط",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "بزشكيان يريد «حلاً سلمياً»... وباكستان تدعو إلى «إجراء محادثات»"
+      }
+    },
+    {
+      "title_original": "كلفة الحرب مع إيران تعقّد حسابات الموازنة الأميركية",
+      "title_zh": "كلفة الحرب مع إيران تعقّد حسابات الموازنة الأميركية",
+      "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxOcDY1Y1NDYTdFX0puUGdjTjI2d2o5dHhNdC1JZ2c4UXlxcnczSHpHN0dEUjMydUpvWkx0RUY5akI5UUFIUTZ2cFdyYzZRVkdEUGpKTEctOTdNSTN3bUt0TzFGQkVTaTlDektfTGxnaWJnY2ZqRGNzdFNDZkk3NGp4TUc5aW94N2hqZVZ1bC1aMTd4MFE4Ulh5LVFucFh3OHNkTXVIY05OX2w4eUd6NXFPZ3RCSmpwZU1hMURzcW56UXltNzRVWHc4WDI3Q2Y5X0RyblZPeGVrcEl5WWlKdm5FSkFhYXpEWThSNWVBS1F5SWhzUWdrZ1AtOU1IR1M4WktkMXNIZ0FBOUVOcjFWNXJEai1PS0t4R2N0ZlVVYUY1NVQxYWJORFhvUlRYNGhzUTRUTHRTSUY4T2UtemppVWt1LTlkNjRyajk0MHpleUc5RVhqSjlGNDZkSzRyRU45aDhvZ29XLXJpRG5tUDZ0QWR2Q1V0WnR5MzNRZ0dFaWQxQkdULVZTUEZTOXdCZ0VadnRpM3NrVlFsWXFzQTNGazA4Uy1Ibkl2cl9kNDFkMEE4WXdKWHhFU0xCa3dFaTRBcUVHemNxXzZ3LVdXdFJId3RLMkktZWJRdzg4R2EzTTJtQ3RORXQtRVV2QnFrVkJxYnRMcXVTQVRsckpTRXFrVU1LZlZqU3U?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-05T01:39:54+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "كلفة الحرب مع إيران تعقّد حسابات الموازنة الأميركية    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "كلفة الحرب مع إيران تعقّد حسابات الموازنة الأميركية"
+      }
+    },
+    {
+      "title_original": "Conflit au Moyen-Orient | Un pilote américain de F-16 a été secouru près de l’Iran",
+      "title_zh": "Conflit au Moyen-Orient | Un pilote américain de F-16 a été secouru près de l’Iran",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeTF4VUpKYmZGTnUyWUhCSEZPS1QzTDJEb3AtT0I2dTJaV1UxekdOdVJKNmV4QW00WkdCa2NzVkpQN1dIbmttSS1OVWFFTUwtYVZFQ1B2WUozcXJleUllN0t3QUZoVUZYOWswWFFDRTBBQlk5YXpDZ29VODVkZnV4VGZ1Z3g1ZURUZzZ0Q3otQXJEcmV0azJubVIyVGlGdml6dlBVVzR6M0RKNVgydF9MUkVQbHVlU3RTblR4T3BCRXk2UlNkRVplTzE3V3VEZGt2THN2bkhXck1rTzJUOEtJ?oc=5",
+      "source": "La Presse",
+      "source_score": 40,
+      "published_at": "2026-12-05T01:03:49+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Conflit au Moyen-Orient | Un pilote américain de F-16 a été secouru près de l’Iran    La Presse",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "La Presse"
+      ],
+      "all_titles": {
+        "fr": "Conflit au Moyen-Orient | Un pilote américain de F-16 a été secouru près de l’Iran"
+      }
+    },
+    {
+      "title_original": "Japan, China, Taiwan – Für den Frieden gerüstet?",
+      "title_zh": "Japan, China, Taiwan – Für den Frieden gerüstet?",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSWduRjBQWEN2OC1VaTRmOTVWMU1neUxPa0RtUER6Wkd1bmpzZWJhdXRFNE1UVkxXRXdoaFZ5Und4VUczYkJnTkpjNjBFdVY2WTNqSzdpNEJKQVhRbzIwdFRrWmx1MnFnV3kyTDU1anMzRk5UcWtGNTlXYnk0Q29NM1FXRkxmQ3dQMHVuVFd4NHd0Ylk?oc=5",
+      "source": "ARTE.tv",
+      "source_score": 55,
+      "published_at": "2026-12-05T00:58:12+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Japan, China, Taiwan – Für den Frieden gerüstet?",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "ARTE.tv"
+      ],
+      "all_titles": {
+        "de": "Japan, China, Taiwan – Für den Frieden gerüstet?"
+      }
+    },
+    {
+      "title_original": "تميم بن حمد وترمب يبحثان جهود خفض التوتر في المنطقة",
+      "title_zh": "تميم بن حمد وترمب يبحثان جهود خفض التوتر في المنطقة",
+      "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxOd2hnVncxNktzMXdIV3FydDBWQU0yTWRYcGQxWU13b3FqbFJEZE44MFBZcThZWHRBRjR1cXZPa1Z1VldZdGxPQTNiRW91cldUanhQTnJxVi1aWlAxZjN5ejBNMjdmeWx3YWNKVGlDdWhUY0NGZVM4N2s1a3Z3ZG9PX2xUN3B4ajhqYnBUeklWQXhhVFB4Zi12aEpkNDVEQTNGcUFEeERHdU5XS0VnYjFDMkY5OXlYWmdUb0pnWWo5U2FOa2pJeFZZNHdFdV9yTmFmY29BbU1QbkpRaUFJcEtyU0JRY1ZDRkhsVW5rVnJyTnlPNDh2cGtXdW9LaS1vUlcwQXY4RUNoUW1CZTdMTHJTMllxa0Q3RG1CM0hMLWZScFVuSEttWExocWpTMFlFQzFsTjBEYVpYT3FoZFEtcm5oYVViWElhbUdaR1RseDdodUJvaC03YnhfUjdsQjlOVkV0WU5UWXcwZUdzdGx3WUwxNFQzNzhSRHFabkdhamNWcWY3UzE1VkpyUjMxanptQ2Jna1NKZ0NzQ0NZWUFJY1JscXRZNzAxeXhsaFl2aGdoSGs0aVBWV2VoTHg5UkYxNkRsNVhUckg0eHpfcVR1NnVNaHdRODVxd1hJSENWNDU5UU5wWVZZZ2MwR1BUTldFUjlidHVYcjJTNno3VEdyQURXaGh1OV9qT0VtZjhkbDhydHUxcldWbElvZTdGR3F1RTNhc1g5Y1lZMjJfT3YweVFETHJkMGE1Q00?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-04T23:55:06+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "تميم بن حمد وترمب يبحثان جهود خفض التوتر في المنطقة    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "تميم بن حمد وترمب يبحثان جهود خفض التوتر في المنطقة"
+      }
+    },
+    {
+      "title_original": "جمود يصيب الحوار الوطني الفلسطيني مع تأخر رد «حماس» على شروط عباس",
+      "title_zh": "جمود يصيب الحوار الوطني الفلسطيني مع تأخر رد «حماس» على شروط عباس",
+      "url": "https://news.google.com/rss/articles/CBMitAVBVV95cUxObnk2YkthczE2UFBaZXBGN1VNR2NTNzNNVk9rcENMTFUyeGJQSGtPSjF3ei0tWjk1V0tyanQyUXVhRk9kYU9lZGFHOWdwUXJjdDJqT0dla0FzVElROC02MzFpWVJ0VjM1SVQwZU5mYmN5c2pjMTUxaXlUOTMwb1pSNnlHRDFDQTQxaTZQR3o0Y3l0V1dUS3VxcjJNVGE5aXdvMDBnc0t0bFZ5TGx3S3hWUExGRFA4akR0MHFhUnI1QThWTEREbEtaZHVLRU0yRG1qM3hLSU9feUozZlM3ZTd4a3JuZmtMZTVYT1dLZ2E3UDJvV1FwbDFRUGtRWnBYNk5LblZJTEl0U1hkdDQ4UEM5dFQ3ME1ZY2p1WTVQcWNKdWwzLXhrdHZqQWFsZUl5UDZfeUtvZGQ3SzRhTmh6U0VKWFFMS1RPYXZQYXJ5dWVnc3BjbGhKTGhMMUhkSC1OclBnQlRmcUZJc0VXOENoaDAzaVRRMmdiTUE5d3BQcVNuQ0c1WHV2VkxpMnF0cEFEX1hITGtPMFU4UDB4NTEzUWY2RzY0QjI1NF85VXEyNkdqTXFEcm5uZVRjOHNHOFZXMlRqck5ZUVIwVlhtTkI0NFBuUEN4bi1oMl9HVXQ5OUg2ZUxkNlpSbTBqRnNzRTNmbG51QV9jbmJKN3NFN0Q3cWdXQ1RxYWNST2E1ZkxYbktva1pqSXNIRGFqbmJpZHFGZnR3X0djVTNLaVAwSXdLYk4tbjBZWUstUldRbnVQRWNsdzUyNTcyS0lKSGNaRWZZS19pYnNnNHZKUGNucEZ4YWJjZDdxWXRXbk94U3NiUHpCQ0diLWlGNmZUek9hMnFycWQ5cDFjTUVid3IyblJ6RENjZnVkcEZNbV9RdnZHM0MzR3FVRWFDaGRyN2FwWnd0TUJmTEhYLQ?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-04T23:51:44+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "جمود يصيب الحوار الوطني الفلسطيني مع تأخر رد «حماس» على شروط عباس    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "جمود يصيب الحوار الوطني الفلسطيني مع تأخر رد «حماس» على شروط عباس"
+      }
+    },
+    {
+      "title_original": "أوروبا تعزّز تدابيرها الاستخباراتية في وجه «الهجمات الهجينة»",
+      "title_zh": "أوروبا تعزّز تدابيرها الاستخباراتية في وجه «الهجمات الهجينة»",
+      "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxOR3JjYzZncDRjMWZrOG5QUUxfR1dxbzdDbHYyTTduRHRvby1nejhGVHRuNWFOTE1oVThKc2tmajFXa2p3V2dPcU8zdWt4OXk3dTJtd01raDNweG9rdVRCVUk3WFVtUWk2S3ctMUxDaWxRMDdMVkJKNlJ4U0hIZEk2a09nRHVmbnNHMTA4RDJSYmtFbC1HSnk5ZGhaTlZHQWgyNEp5M3NwaUFFN01ZMUJqa0RBemo1NnZBQ0xHOExIM2EyY0JPN0dwQmhicEp5eVBJVDZwcnJPX3ljYTczX3E1aVZUVGZrZl9ZVDNOTU9vcG5ZdGh5RUJrdE5YUWY1b1htQ2RUeTVFWDNOU1N0aGF1aFFFZC1jUzE1OWx4NHdJaWRxXzhHZW1BMzQzWTUxckswd0Z2enktV0l0VlhBaWdRY1ZsRG1vSm1EcWl6SmRUZHFXdG93eFpoRUVUWFo0THpJc2xkQ18zQk9INXBKd2V2aFRIUXNxa3hTbWJtMnUyYXFOZnBObXZBbUdEb2JuZ1VVU0VCTE5kWWdUaUZwZjNwTmk5MlFRT3BTSWRfcmVUaG1HdC1mTEkxbEZCbkNjM29BWEE2cjNMZzQtWWVTdVN6OFpiOFpUbDNKa1JZRmlMMW9vOHpnaTBfcFVrekI1V0E0Yms5MkJDZ01ZSE5NRWdMQkJwVDJzWXVZZ2p3RDNBQUw3NE5jMkFnSGNOdTNMZ1h2MWhOeG00MVRGTFc0RFUzLWVxUDlEZ1lfUkV0M0lzd0JQV25tR2VMOWZrT3o3aEhwb3Q0dGNmMjYtQ0RwN0FrVTBaaF84dWdoZU16MmxJVDQ3TzZ4WFZ3?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-04T23:49:59+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "أوروبا تعزّز تدابيرها الاستخباراتية في وجه «الهجمات الهجينة»    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "أوروبا تعزّز تدابيرها الاستخباراتية في وجه «الهجمات الهجينة»"
+      }
+    },
+    {
+      "title_original": "UE, E5, OTAN, Reino Unido y Ucrania presionan a Rusia para fijar ya una fecha de negociación",
+      "title_zh": "UE, E5, OTAN, Reino Unido y Ucrania presionan a Rusia para fijar ya una fecha de negociación",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNX0wxY1hUM3g2SnV2UmNsWFJJYkZ3Z05hZ3M0WFZPSnB6VjVDWWpUc1drRExqM0tMTUpxUVJpT3JuQWpGT2kzS0QtdUk2RDcwMGFfMk9yVzAxUFdWQ21LOVpDNXItYUhvTG1RLTRpOEFVQVh5Wl94NTh5RndaQ1BoUXJXUklqOVFJNS12cWNzZmVJVmZQcWFFUlRvRnRyUHh3bHZ3eG1wQTBYUnp4TUVOZkNVQV9SRlRMYTlGbDhDeEdyNFZ1Vk5TdNIBzgFBVV95cUxPUE5SRklHSXNfcHNzeTFBQUJNMkV1QVRtOXVDYWM4OWFqMlYzU2dmX1k5eS1MYUZiWnhidzhlcm9RV3FMUWNadzJkUllNTWNucy1tYy1yZlFEWnNrRUhKUzBKQmlMaGlDOGFpdlpmWkdGRWVFLTdfS1VvSk9XRDZWSzlaMHRpRGctWk5GaDZIOVE2QU1Qa050QnEwcVZyMFhQYmVjMURicnRRb3ZTOUdfVnJYSDZIUkx4Q29Gb2ZCMnpzZjFOT3lHOElKSkhpUQ?oc=5",
+      "source": "Demócrata",
+      "source_score": 40,
+      "published_at": "2026-12-04T23:02:30+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "UE, E5, OTAN, Reino Unido y Ucrania presionan a Rusia para fijar ya una fecha de negociación    Demócrata",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "Demócrata"
+      ],
+      "all_titles": {
+        "es": "UE, E5, OTAN, Reino Unido y Ucrania presionan a Rusia para fijar ya una fecha de negociación"
+      }
+    },
+    {
+      "title_original": "La vida bajo el talón de Aquiles de la OTAN",
+      "title_zh": "La vida bajo el talón de Aquiles de la OTAN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KTEFLdkQzVlhQbVVTc2hfMUZNcnhqdEl5MEhJMEQ5MFhzN09YX3UzM0Z4b1BZZFQzQ3A1YVRLWXYxSDBBUVBoX09Xc3BzNkN6c2YtYk5HSXVNUk5hdFE?oc=5",
+      "source": "lamarea.com",
+      "source_score": 40,
+      "published_at": "2026-12-04T23:02:23+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "La vida bajo el talón de Aquiles de la OTAN    lamarea.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "lamarea.com"
+      ],
+      "all_titles": {
+        "es": "La vida bajo el talón de Aquiles de la OTAN"
+      }
+    },
+    {
+      "title_original": "La UE, el E5, la OTAN y Ucrania urgen a Rusia a que \"acuerde una fecha\" para unas negociaciones cuanto antes",
+      "title_zh": "La UE, el E5, la OTAN y Ucrania urgen a Rusia a que \"acuerde una fecha\" para unas negociaciones cuanto antes",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdDhFblFHX0ZkVVY3REtvUEFnWWtaZDJQWWpUS2g0V0I1VkhXQml1cENuTVhXUFVibDNheEVCV1RxS0RJeUpkbEU0YUlhZFJlSVVOZ2VOZkl2bWZEWHVlZnhZQ3RkaUYyVk1ZcXlYclZFX1o1QkNFdG1GQ1hpU0I2QWw0WDZ5Y2VhOFB6RzIwdWZFZkJLVHFveG9wbENoVmo2M09Rbmg1elN3a09udjFZTktzaUViZ1Jjc0llVk9saFRJUUVFNHFMSUllWGltMVRFSzAtR0xqYw?oc=5",
+      "source": "Europa Press",
+      "source_score": 40,
+      "published_at": "2026-12-04T23:01:39+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "La UE, el E5, la OTAN y Ucrania urgen a Rusia a que \"acuerde una fecha\" para unas negociaciones cuanto antes    Europa Press",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "Europa Press"
+      ],
+      "all_titles": {
+        "es": "La UE, el E5, la OTAN y Ucrania urgen a Rusia a que \"acuerde una fecha\" para unas negociaciones cuanto antes"
+      }
+    },
+    {
+      "title_original": "Guerre en Ukraine : l'UE, l'Otan et Kiev exhortent la Russie à \"s'engager dans des négociations sans plus tarder\"",
+      "title_zh": "Guerre en Ukraine : l'UE, l'Otan et Kiev exhortent la Russie à \"s'engager dans des négociations sans plus tarder\"",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOYmJhbm5pV1duN3J2a09xc3FUY1NTRFAySGZHQ1B5T2c2Q3ZQdXE1WE83SW9HTDU4ZzJEaUY2cU1VV1FJY3J4UjZfNkE3MXVMTlFZRHpQZUp0YjdHSzBzWnVhVkRIbGdpMXIzRnMwemkwSUw1ekwwWFpGZHYyZENvYjB4bEhfd1EyUHNTTmQ1WFBaSW5pWXhNQ01YWjl3enJwS3JyWG43ME95dTNpTnhXYXZyUDE1cWdZdkViRmNlZFF5UDFQT1dRcjMtalJMYnktaUo2SE9NM18yRGlCQU9FTmRzMThYYTNxNXk5RFpremNLNWZES1pMLTZfRk5MaFpJcDZBcmpQM056YnlVbEI0VWlXc0tWNWdXUy1tdXUtUE5QZTBFdmdHVFRSMXNkcThNSDhrYnNMWWFXRE1MQ2tKN0FR?oc=5",
+      "source": "La Libre.be",
+      "source_score": 40,
+      "published_at": "2026-12-04T22:09:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Guerre en Ukraine : l'UE, l'Otan et Kiev exhortent la Russie à \"s'engager dans des négociations sans plus tarder\"    La Libre.be",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "La Libre.be"
+      ],
+      "all_titles": {
+        "fr": "Guerre en Ukraine : l'UE, l'Otan et Kiev exhortent la Russie à \"s'engager dans des négociations sans plus tarder\""
+      }
+    },
+    {
+      "title_original": "Trump posthumously pardons jazz legend Billie Holiday",
+      "title_zh": "Trump posthumously pardons jazz legend Billie Holiday",
+      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-04T21:55:57+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Trump posthumously pardons jazz legend Billie Holiday\n- Published\nUS President Donald Trump has granted a posthumous pardon to jazz singer Billie Holiday, nearly 70 years after her death in 1959 at the age of 44.",
+        "According to the US Department of Justice, the mostly symbolic pardon is for a 1947 narcotics possession charge, which ended with a sentence of one year and one day in prison.",
+        "Billie Holiday, whose real name was Eleanora Fagan, is considered one of the greatest jazz musicians in US history, and is known for the songs Strange Fruit, I'll Be Seeing You, Blue Moon, and Solitude."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Trump posthumously pardons jazz legend Billie Holiday"
+      }
+    },
+    {
+      "title_original": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "title_zh": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-04T21:14:42+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Nvidia shares tumble and US markets slide on ongoing AI concerns\n- Published\nNvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.",
+        "The tech-heavy Nasdaq Composite Index closed down 2.4% and the S&P 500 ended the day down about 1.5%.",
+        "Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Nvidia shares tumble and US markets slide on ongoing AI concerns"
+      }
+    },
+    {
+      "title_original": "ウクライナ首都キーウにロシアの弾道ミサイル、連日の攻撃続く",
+      "title_zh": "ウクライナ首都キーウにロシアの弾道ミサイル、連日の攻撃続く",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTNpSUhSenotR2dKUWpHbWlkLW9MREw5QzVsNjdrT2EtY0RaN01iTnRWdGczbTRIZk9XZTlzWVAtWmN2MlMzd2RKVXozUTdkUWVJNkRtT2R6VWYtWHNjT3Q2NmFJaTN5cDNucDFmcElldkZLWjdEY0ZoRmlPY3VheWxXRWFDZw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-04T21:06:51+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ウクライナ首都キーウにロシアの弾道ミサイル、連日の攻撃続く    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ首都キーウにロシアの弾道ミサイル、連日の攻撃続く"
+      }
+    },
+    {
+      "title_original": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "title_zh": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-04T20:54:46+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Cuba condemns plane dropping leaflets for 'violation' of its airspace\n- Published\nCuba's president has criticised a \"flagrant violation\" of his country's airspace after a small plane dropped propaganda leaflets over the capital city on Friday.",
+        "The aircraft was spotted swooping over Havana's Capitolio building.",
+        "Residents saw the plane swoop over the legislative building before dropping the leaflets and small packages to the ground."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Cuba condemns plane dropping leaflets for 'violation' of its airspace"
+      }
+    },
+    {
+      "title_original": "16th Air Force, NATO Allies Elevate Joint Defense Readiness",
+      "title_zh": "16th Air Force, NATO Allies Elevate Joint Defense Readiness",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZzIzNVRFTDd5V1NSb2lmWWZVaTNaTzF2TC1tb045T0JBUUxoRktiaU1fLXRKVUs4bGp1X3N4d1FUUlRZRlZNR09rWk9xaU9HXzFESmNtOUJQbzZaaTRQc0xDUTRUcFF5NXlLMjdGc0otRkN1MzdiY0p4Ym1CWEFKd3lKTm9GbExCbE9xVXZXeFBrV0pURkVWLVFabEM4UkdRcXppV1NyQllQOU9xY1dQQUlRYUFfWGVyMzR6V19sUjNhQQ?oc=5",
+      "source": "16th Air Force (.mil)",
+      "source_score": 40,
+      "published_at": "2026-12-04T20:10:47+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "16th Air Force, NATO Allies Elevate Joint Defense Readiness    16th Air Force (.mil)",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "16th Air Force (.mil)"
+      ],
+      "all_titles": {
+        "en": "16th Air Force, NATO Allies Elevate Joint Defense Readiness"
+      }
+    },
+    {
+      "title_original": "（書評）『青のモスクワ ウクライナ侵攻下の日々』 井奥陽子〈著〉",
+      "title_zh": "（書評）『青のモスクワ ウクライナ侵攻下の日々』 井奥陽子〈著〉",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10aEROQlZjNHJhc3VCODJ6RU5UTENFU0FZNlMwSjYzZ1FKU2tQNGdkOG11R1BsQzdEdHk5aXhvTlRyRnNyd1ZCM0dhYWxwUEw3WUJ3cEQxOTVDTl9n?oc=5",
+      "source": "朝日新聞",
+      "source_score": 40,
+      "published_at": "2026-12-04T20:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "（書評）『青のモスクワ ウクライナ侵攻下の日々』 井奥陽子〈著〉    朝日新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "朝日新聞"
+      ],
+      "all_titles": {
+        "ja": "（書評）『青のモスクワ ウクライナ侵攻下の日々』 井奥陽子〈著〉"
+      }
+    },
+    {
+      "title_original": "特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会",
+      "title_zh": "特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUHB0U1Vzb2xreHZsRWRDdjdPbkp4WDY2WG1YLWtjR0w2NFpjck9UM3Y1TDBQQ1VRN2dOaTFlTjFXUnhSNnAxU2pLeDBCNC1BU3BFYnBQSjhTYlAwYnROTHBocTAzekdEZkE3RE1FVWU1SWR1UHpiUVFWWXpjRkVTZlpfVUNXM0ROMk8wZ092VFlGMFY1WHRTTENyWFlsYVJQY00yZnBJckFzNXc4azJz0gGyAUFVX3lxTFBCWnRCWDFNZ2NqLWY3c0FQaGxRN3JnUURjOHFrR3Y5X0c5allfUF9lZUw5WE80cmpGUl9TakNabW5nOXpKT2dCM2tEZWZ1Yll0OG5HWWlCS3RPbWhQR0JvekNPa2ZVRXF4dTNaaXF5TUdubzhiNXkzXzh5Zm8teVItN01mN1FnaGVDS0MtSTkwMGEwTFplMGwwNVhRb2VNN2tIcFBkY1pRY0pnYUhidl9YdEE?oc=5",
+      "source": "美国之音",
+      "source_score": 40,
+      "published_at": "2026-12-04T19:31:34+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会    美国之音",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "美国之音"
+      ],
+      "all_titles": {
+        "zh": "特朗普总统：不预期普京会出席在佛罗里达州举行的G20峰会"
+      }
+    },
     {
       "title_original": "ウクライナ 本格的な冬を前に電力復旧へ懸命の作業続く",
       "title_zh": "ウクライナ 本格的な冬を前に電力復旧へ懸命の作業続く",
@@ -51,6 +651,31 @@
       ],
       "all_titles": {
         "en": "Ex-Trump adviser John Bolton jailed for mishandling classified material"
+      }
+    },
+    {
+      "title_original": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "title_zh": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-04T19:02:19+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "She spent millions on her ex-husband and his family - then they brutally killed her\n- Published\nWarning: this article contains details some readers might find disturbing\nAbby Choi seemed to have it all.",
+        "Aged just 28, the socialite had a glamorous social life, a wealthy partner, four young children and a massive fortune, said to be valued at as much as HK$300m (£30m; $38m).",
+        "But behind the glossy photographs and apparent fairy tale was a much more troubling story."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "She spent millions on her ex-husband and his family - then they brutally killed her"
       }
     },
     {
@@ -129,6 +754,31 @@
       }
     },
     {
+      "title_original": "Polonia pide mayor protección de su frontera oriental, pero la OTAN no quiere provocar a Rusia",
+      "title_zh": "Polonia pide mayor protección de su frontera oriental, pero la OTAN no quiere provocar a Rusia",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS3ZtVUhNcngzOWJianV6VUZnOVVrb2k0ckh6aFMxNnAyM3VadHdHQWhrdF9HaWNrX0lGZ0pTQzNsRW5ZNlhUUklYRkg3RVdDb3k0dXdHQlhuTzdPdkk3WlZuUTdzaGxJOW9CQnBXMTNxTzRrdVhmMUI3LVRLZ29oTVlvQmdNTW9KQW1XSnFaMC1ieE3SAZgBQVVfeXFMT1BLTnJVcDZESUlCLVNWa1hVV0dCSjRnLWd0RjdCSmxVSEh5QVNNaGVIem5scVpFN0EzUlVEN1BrcEtUZktxZFlvN3U3X21KZVU5amtncWpPVjh4ckdsR1AwM0Z2MHpoaXI2SUNhaldWWmFiT2h3TllnQTNITHRzQTdmNTJoWTAydDRNRFlhQWhtWG9QWTJXQ2o?oc=5",
+      "source": "ABC",
+      "source_score": 75,
+      "published_at": "2026-12-04T17:49:44+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Polonia pide mayor protección de su frontera oriental, pero la OTAN no quiere provocar a Rusia    ABC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "ABC"
+      ],
+      "all_titles": {
+        "es": "Polonia pide mayor protección de su frontera oriental, pero la OTAN no quiere provocar a Rusia"
+      }
+    },
+    {
       "title_original": "موسكو تقطع الاتصالات مع باريس ولندن وتطالب بتوضيح «نيات الأوروبيين»",
       "title_zh": "موسكو تقطع الاتصالات مع باريس ولندن وتطالب بتوضيح «نيات الأوروبيين»",
       "url": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxPUGhHanBueURYS2huR3Y5dHBiOGpzQ1d5cWFITnVLd3VkekF6X3VfNndsZHQ2cll0NTI0cGRwQlloSHFCcHFqVk9BbndhMFZnRjNwNWdKSkdoQTMwVzVFMEVxUWxGX1dPODE5d1lZYXV4NHpzVXRXa0tDd1pfU1AzRXphVC01YmpGQUl5VVI3dVo1NzVZSFRoeHlYS2xBSmFLLVpzOWpjaUpMQ0xKWVdpRlRNUVA1SzQ0UHNKbkZoOTFJdXpTelJFLVJieXhBeVdrLVdwTHdKYnRvWm4tNVlsLXZKSDBGTnRkUkxMNU9zaW1TWXUtWFB3OGowbU9HWmM5OGZhcUZ2NmE5SkhwbWxwWms2dmZNMGIwMDBKT3dHY283TnR3aWM3eS1BVzJsbEFZYVVnelR6UlR0LWpISDdISzZ1RFFWMkQtM1Q3WUdBb3djZ1pQcjZFNHZHNnpvQUlDbUIyMnA2aE00Z3J4Q2VoQ184cm4zY0lpNmdXYk5qS0hLeUc1T2RlenNOS001UGFPZkZma2tUblFzbzRMX1FFWmdMem9oempBMkx1bzc5cGNwUTBEb1VEV1dVLU1tUlBTVUF1YVFfYWticFAzLW15enpaZUV3ZnVIdm5lV3hPNV9NX0NjR3lvTExzS2dVOHpNeFAtOFY2Y3JvbmNhYndMRWJ1WVkxZldDWTZINmNEVzE3ZW1FLUJJT1Mwcm0zdks2ZlQ1bmkwWVlTZEZna1VGRzRJbWNsTldUSkZEREdMTzlIZVJlRjBqQ3JFLUlNVk9sNjQxWkhrM1N0OWhnQ3RnZzRYSmRndkZkSVVEZnlaYw?oc=5",
@@ -179,6 +829,56 @@
       }
     },
     {
+      "title_original": "«سول دي إكس بي» يحتفي بأصوات الشرق الأوسط على إيقاعات عالمية",
+      "title_zh": "«سول دي إكس بي» يحتفي بأصوات الشرق الأوسط على إيقاعات عالمية",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9faEJBUlh4UklXS3pnUTVnLTdRZ19BMUNLR3Q5UXQ1dFlxbWNCUkFjVXRlZFlDNHl6MldfU1FCVDRYODF1cWd0UWFYQ1R3aHpIQ2NSenFrNmpmXzBWM0s4?oc=5",
+      "source": "البيان",
+      "source_score": 40,
+      "published_at": "2026-12-04T16:56:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "«سول دي إكس بي» يحتفي بأصوات الشرق الأوسط على إيقاعات عالمية    البيان",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "البيان"
+      ],
+      "all_titles": {
+        "ar": "«سول دي إكس بي» يحتفي بأصوات الشرق الأوسط على إيقاعات عالمية"
+      }
+    },
+    {
+      "title_original": "El Kremlin fabrica una conspiración europea para amenazar a la OTAN con más guerra",
+      "title_zh": "El Kremlin fabrica una conspiración europea para amenazar a la OTAN con más guerra",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWDlzcEFDNlI0SFN0T2hWYTg5OHlUT3pNYXhId2o3Sjl5dUZwMnhLRzBOSklQWkZYaFIyQ09YR1hoaVVSb3M4OFZsMzVMTWpmNjhiWlJjN0tsQ1NremkxVEFiR3ZwcHpSNXJhRGtTU1hzSkhhNWN6Umg2ZFVpR253N1BnWnlFVHNvWkkycVdBWjV1cnJIUXR1RmJibGtsdDdwRzhrSExuaVQ0RktrWTd4bA?oc=5",
+      "source": "Diari ARA",
+      "source_score": 40,
+      "published_at": "2026-12-04T16:54:58+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "El Kremlin fabrica una conspiración europea para amenazar a la OTAN con más guerra    Diari ARA",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "Diari ARA"
+      ],
+      "all_titles": {
+        "es": "El Kremlin fabrica una conspiración europea para amenazar a la OTAN con más guerra"
+      }
+    },
+    {
       "title_original": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
       "title_zh": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
       "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
@@ -201,6 +901,56 @@
       ],
       "all_titles": {
         "en": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria"
+      }
+    },
+    {
+      "title_original": "Alerta máxima: Irán renueva su poder militar y tensiona el tablero geopolítico en Oriente Medio",
+      "title_zh": "Alerta máxima: Irán renueva su poder militar y tensiona el tablero geopolítico en Oriente Medio",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcXdyVkF0dGtORGwtUnJmd3ZnX3BIVFhjSG5QTW1uRElHdGM0RDAtU0RTRUFhMTZqaDZmZmNNV0xIMGc4S0ZSWW5Fdi1Dc3ZsMlBiZ3dhREJydkZVa2MtTXpRdF94MlRsZzc4Z2hSX2tTSTFjVXJlMkJKZzZ5QkxZS0pxWFJwbl90V1IyUTZ2dXBpa1kwU3FmSmhCNjN5QmhQS05QaGpmSTFoZk43SDBPLVlRTjhzZ1pnM21Ib1RCeHNQODR2QWdJWHRyM09LRjZ6SlRySGxaLWVpRkY1OUE40gHkAUFVX3lxTE9rTEhkamNZajg0T0d5cFVyUVhNUkdlbVp2eDQ3MmIwWGRaZHFNS2xNdGVuNHdwVlRsbnVJaWlvX1NkZEJhRVllZFJhZ3ZNSXJVVU9BOHM0dXRvZkhYZ0E5aG50dW5pSkdHaV96eWRBNVpCWko1ZzZsbTRXZi1JclQ2RnpWUjlJb19va2hraVQtTXNWVGdjd3owVm5RSTlVcC0wMTBwU2pCdmVQZzlwcnQzcjZkTThxWnV4cnFKWm52SmVGemkweldXT25fdDBKWDJpWXRYX0dtUGxBVWg5X1FxV2p0Yg?oc=5",
+      "source": "Negocios.com",
+      "source_score": 40,
+      "published_at": "2026-12-04T16:43:52+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Alerta máxima: Irán renueva su poder militar y tensiona el tablero geopolítico en Oriente Medio    Negocios.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "Negocios.com"
+      ],
+      "all_titles": {
+        "es": "Alerta máxima: Irán renueva su poder militar y tensiona el tablero geopolítico en Oriente Medio"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Westen will härtere Gangart gegen Russlands Schattenflotte",
+      "title_zh": "Ukraine-Krieg: Westen will härtere Gangart gegen Russlands Schattenflotte",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORS0zQ1BmNlA3LUZ0aFhfSy1jOUxETVNFZVdjeXowOUlLc3hHUDNOS05QMTd3Y3R3eUI1OE0tLVI0ZkJZWGMwMWxLd0ZYRV9vQkg2V2hoZUVtMkRuLUpGRy1DSDEtcXhROE5xenR3dGVnbGl0bWhzNkd2OHh2a3oyTVZvUng1UHpaZTU3bXY2RXVEVDFMZllJck9LalU?oc=5",
+      "source": "DIE ZEIT",
+      "source_score": 40,
+      "published_at": "2026-12-04T16:31:05+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Ukraine-Krieg: Westen will härtere Gangart gegen Russlands Schattenflotte    DIE ZEIT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "DIE ZEIT"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Westen will härtere Gangart gegen Russlands Schattenflotte"
       }
     },
     {
