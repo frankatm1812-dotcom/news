@@ -1,8 +1,83 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-05T19:15:06.024171+00:00",
-  "count": 35,
+  "generated_at": "2026-12-06T04:01:27.712780+00:00",
+  "count": 38,
   "articles": [
+    {
+      "title_original": "US military executes Fort Hood attacker by firing squad",
+      "title_zh": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-05T21:48:29+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "US military executes Fort Hood attacker by firing squad\n- Published\nA US military firing squad has executed Nidal Hasan, who shot dead 13 unarmed US military personnel at the Fort Hood army base in Texas in 2009.",
+        "Hasan, a former army psychiatrist who also injured more than 30 others in the attack, is the first person to be executed by the US military since 1961.",
+        "His execution had been the subject of a years-long legal battle which nearly reached the Supreme Court this week, where his lawyers unsuccessfully appealed for it to be postponed."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "US military executes Fort Hood attacker by firing squad"
+      }
+    },
+    {
+      "title_original": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "title_zh": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-05T20:46:13+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Luigi Mangione's lawyers ask for 25-year maximum prison sentence\n- Published\nLuigi Mangione's lawyers have asked a federal judge to sentence him to no more than 25 years in prison for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+        "In a filing submitted on Saturday, his lawyers argue that although the killing was \"deliberate and premeditated\", it \"does not reflect a cruel and violent young man who can never change, or who deserves to spend the rest of his life in prison\".",
+        "The document details Mangione's life history, including his struggles with chronic pain and mental illness, and contains letters from his loved ones."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence"
+      }
+    },
+    {
+      "title_original": "Greece tax site temporarily taken offline over cyber-attack",
+      "title_zh": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-05T20:16:36+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Greece tax site temporarily taken offline over cyber-attack\n- Published\nGreece temporarily took its tax portal down as it responds to a cyber-attack targeting the government's core digital system.",
+        "The site, used by Greek residents to manage tax payments, was taken offline for nearly three hours on Saturday afternoon to allow for an upgrade, a day after the nation's digital secretariat said its systems had been targeted.",
+        "Greek media reported that authorities were investigating whether the hack was linked to North Korea - though several outlets say this has been dismissed by officials due to a current lack of evidence."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Greece tax site temporarily taken offline over cyber-attack"
+      }
+    },
     {
       "title_original": "Wie deutsche Soldaten in Litauen den Abwehrkampf üben",
       "title_zh": "Wie deutsche Soldaten in Litauen den Abwehrkampf üben",
