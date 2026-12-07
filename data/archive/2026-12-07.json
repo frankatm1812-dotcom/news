@@ -1,8 +1,608 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-06T19:16:53.775887+00:00",
-  "count": 35,
+  "generated_at": "2026-12-07T04:13:49.954053+00:00",
+  "count": 63,
   "articles": [
+    {
+      "title_original": "La 'Hipótesis Narva': ¿puede Rusia atacar territorio de la OTAN para romper la alianza?",
+      "title_zh": "La 'Hipótesis Narva': ¿puede Rusia atacar territorio de la OTAN para romper la alianza?",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUmNXQVRSZlFlZHNGdUsxd0ZxQWU4YzA4UTBSdVBkU2NQRXNENTkzSE1kdVU0QnpPYTM1M0gwejROUUpYODRaTGZPbFdER29xUjRlVHJlUDg3ajQ2TzZhVTN3RXBxMmJ5eDJsaWxMby1JWmNGZmEtS3UxNWU3MDBOSmdJR3lpa3pSVlBwUEROZllMZkV4cFNZYVJR?oc=5",
+      "source": "El Confidencial",
+      "source_score": 40,
+      "published_at": "2026-12-07T04:00:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "La 'Hipótesis Narva': ¿puede Rusia atacar territorio de la OTAN para romper la alianza?",
+        "El Confidencial",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "El Confidencial"
+      ],
+      "all_titles": {
+        "es": "La 'Hipótesis Narva': ¿puede Rusia atacar territorio de la OTAN para romper la alianza?"
+      }
+    },
+    {
+      "title_original": "Taiwán completa su flota de 12 corbetas Tuo Chiang, los catamaranes diseñados para hundir los portaviones de China",
+      "title_zh": "Taiwán completa su flota de 12 corbetas Tuo Chiang, los catamaranes diseñados para hundir los portaviones de China",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWHhaQzI4Vy10OGluTlludklDbTdINDVzeXJ1MXNKRW4xSlFycUZmVzd1TFkycUZ3ZEEtSGFpanF3VE9ON2FJWHZKUnhYUWFrTzRacWNTYlVWN0FmR09TWlN2TmZIOUFHSXAzUXZ4cUJDMnJYaU1KOW03RVVocVhPSzVtbDA2akZTSjJuckEtMEtnb0ZIYjhEOGxtWFpDM25iaFYwdzBSTGk0SEZab25KU29zWnNqQ3VrUVpqM3hGVHdyRzNwVlpjaDBTc2hEVzd4a24wdWw5cjNCemNVbm1KaXNnd3dqUUQ1WGQ0ZU5nbDgxbzludmJwVdIB_gFBVV95cUxNdDN3RjhobUFJVF96WFEzSVlPNi1VLUZMOHZzcWJJbDJTdzVMSGxUVkVacURVWXh0WnFpWWt6bXZvN0JEdHFHQXVFQkYwZU9kajM1b2xWZktnN1p5QXZKSE13QkFHbFFOZ202ZjEyZ1lPak42NTRoX2piaXJURUNZY2VKNmpvdW5uYk1sMVlNbXc2Z1h1em84QkVXMTNmOGNuUEtsZnhOcFcxTGRabGR1dEdkcjVRMXBfaWE1cWlLUjZRRW1xVjNTa3I1QVJMQlhUU1pnd3dvR20zU1ZjOEQxVjVSX19jal9fOFRsSFZkOXhoZWd1VGkzYjRYSGI3UQ?oc=5",
+      "source": "El Español",
+      "source_score": 40,
+      "published_at": "2026-12-07T04:00:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Taiwán completa su flota de 12 corbetas Tuo Chiang, los catamaranes diseñados para hundir los portaviones de China    El Español",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "El Español"
+      ],
+      "all_titles": {
+        "es": "Taiwán completa su flota de 12 corbetas Tuo Chiang, los catamaranes diseñados para hundir los portaviones de China"
+      }
+    },
+    {
+      "title_original": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "title_zh": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-07T03:47:59+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "New 23-hour-a-day Wall Street trading kicks off in Asia\n- Published\nNear-round-the-clock trading has kicked off for shares on five US stock exchanges, including the technology-heavy Nasdaq.",
+        "Investors are now able to buy and sell shares in some of the world's biggest companies 23 hours a day, five days a week.",
+        "It means it is now easier for investors in key Asian financial hubs - like Tokyo, Shanghai, Seoul and Hong Kong - to trade US shares during their own working day."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "New 23-hour-a-day Wall Street trading kicks off in Asia"
+      }
+    },
+    {
+      "title_original": "الجيش الأميركي: «إف 16» التي سقطت قرب «هرمز» استهدفتها نيران «صديقة»",
+      "title_zh": "الجيش الأميركي: «إف 16» التي سقطت قرب «هرمز» استهدفتها نيران «صديقة»",
+      "url": "https://news.google.com/rss/articles/CBMikAVBVV95cUxNQ2g3SnBXTlZZdjNNVGhuTFVtLU16NzM3LU1nV2t2TDR1cU9OVGVEcmNaYWZIZzBRZndOZ0UwRW43QnlUaklEY1VYZm1aTTBEczBQR0dBVWp6U1JoWTlIOGhPZlBFcHZCbFN5OFlxdlZsNFN1RWxiQXVtQzZJd3BCc3RnWDlVdjh6VXV4eU01SzNuNXpLMXdybFNNenM3Q3JIZURzOG91TmpIUXkyRlY5emJfYU5LVnpQa2NUOTJqMnFRV1FaNXhJOWt3WkRUMjZmVXlGS283XzgtbzRJQXN1WU0yZzQweUQ0Ympnd0xUUGkzX0JhbDZwcUF5b2xyelRCT3BqdTRuT0tmcWZRQlg4Q01Ial9Mcm1jTXkwU2l1bmx6RllKck5KQnVCbm1uMTlpSTBsajVxakFEekhtX3lad3ZEYVllWjJnb0E0VUVhUVo1R0VIYXNGQTZGajByWmc4MXlhR2JNTldqN196MEJrcHU0S0ZJSFpIMnVmNDJnSXl3dHd1dHQ5RmxyTmItcV85Y3ZDUjVXamxSYkk3QkxteW9xa05OUXZEY3luWHVfRFpUOEF6bEJfclpfeXdjdDFiSXhabWRXay1ZajJicmw1UkpUOVVmS25DNzlPTUxDZmViLW96NXg1aUhLR0tna2pkQkdfUS0tVVc4eXFHZU93czMxTEFWaTRGZWk4cDBqbWtmRGEyeXBwRjZ3Yk93Unk2NUFsWHlfVjg1Mld2eGhlbW8xM0lsNVhOcEliSEF1TW1KNjJKS1o1MVJGazRseUxlWEUwSFU5ZmdJRTdINmdneDlMeWRMWHNkYS12Mjh1THQ0TURVaXQtd2dlY2FVLVVGNmtwamhxekF1aWEyZFRhUA?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-07T03:09:26+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "الجيش الأميركي: «إف 16» التي سقطت قرب «هرمز» استهدفتها نيران «صديقة»    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "الجيش الأميركي: «إف 16» التي سقطت قرب «هرمز» استهدفتها نيران «صديقة»"
+      }
+    },
+    {
+      "title_original": "Matières premières : un monde qui s’affole",
+      "title_zh": "Matières premières : un monde qui s’affole",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUMTRVa21GZldoTWNuQ2FGZnFtWnR1THJHSExnb0xGT09zdC1WeFlhQlBOVFZmYi1lZ1I5RDFuVzVTemVPRURNbGE3Tk1FdVhKY1I2WTRScjR3d1BQb18zTkF6QkFvZXVlVTBqYWZFcTcxOEVOaExHRm1B?oc=5",
+      "source": "Conflits : Revue de Géopolitique",
+      "source_score": 40,
+      "published_at": "2026-12-07T03:04:01+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Matières premières : un monde qui s’affole    Conflits : Revue de Géopolitique",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "Conflits : Revue de Géopolitique"
+      ],
+      "all_titles": {
+        "fr": "Matières premières : un monde qui s’affole"
+      }
+    },
+    {
+      "title_original": "ローマ教皇、ウクライナ民間人攻撃非難 ガザ洪水でも対応要請",
+      "title_zh": "ローマ教皇、ウクライナ民間人攻撃非難 ガザ洪水でも対応要請",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYUVJb2RtWlRTVE4xeE53M0t5SVp1ckhBbFMzUWhpYkFuU0R6WmlRZllULS1FZGZqWU5LNGRFaEhOTVdrR01QX19Ta0RtbTlZU1BobzhIT1c4LXlRZEFkYm1hcG9DaHZ4SHczNlJDcjF6MnFiNGx6a2RzVGdxTkV5eFN1WENfUQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-07T02:44:51+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ローマ教皇、ウクライナ民間人攻撃非難 ガザ洪水でも対応要請    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ローマ教皇、ウクライナ民間人攻撃非難 ガザ洪水でも対応要請"
+      }
+    },
+    {
+      "title_original": "ضربة أميركية تقتل شخصين يُشتبه باتجارهما بالمخدرات في الكاريبي",
+      "title_zh": "ضربة أميركية تقتل شخصين يُشتبه باتجارهما بالمخدرات في الكاريبي",
+      "url": "https://news.google.com/rss/articles/CBMiswVBVV95cUxORVlHT0pLWXc0TXBLVkJtRzBnWDRnb1JvM0lhRWk1NVp4UW1qbW1EMXZ2RWM5cENXZHpHemZ0dFZDN3ZDTGsxMzZvOWsxSTRKN1RfSDBFQldyR2RmeDd2MG5HNEhMSzdmWUJRLTZDNzk0Q0NKRGRDRzJYTHJtTnlUUEh1LXBwMGcyU2N0YmJvOG9aT0hmRmFkbTI3LUlTdjBRTTQzMWZQb1l2VnhQR0xWUEJtUlFhRnFqTWxqU0h0eXRCNjN0dGFuSDRDa1M0d21fVXhLcEYyalpEblNTMVVVZmpYOXAtUXVlMG5RQWpJMG1qZ2Nubk9jckIxZGZxMEtqSUtNQ0lGaWtpaGtfamxEUF80WjRPNGVxTnd5bzZGdW14Mml6NGFSNVVENkRhRXhibWNrZmlWdzFVWVg4VVBHdnRuOHdLTU8zclZZVzFsckNoMkVZQjRDLXJ4WWo4NFFpVzZXU3NxaElpZ1BBaXlvcHVpVVF1QWJ6UnVRcURIa2sySDVseW9OTWpqbl92aklJLWNwNlZwM2F2SUpmSFEzeE9EVGh5WlUyb1UweFgzcXRUTUFaSEZ1cFRpY1ZCX0pMQXQ0YTIycXNUWjlfRTFLcVpxME91U3FvVm5ja1BnbVF1SFVnWU43bTNwWTJ6alhsX0lSTGNtaXFqYnA0MWdxYjdRWGFnYTJDRjY1VFRmLWN4YjJadXpCamNmbVBoWXVyRmZvUm93aGh5aG1ZbjhsQjljZ0gxNktZQWNPcEQ3aXhSa2JBUWw3bndtVUMtRjJDSEI0SzRRVGxNZjBTSW1Hd2d4OXhNYXY5dTVZOWQxUEhBYkZIMVA0M1hvQlhOTklObmlMVkJXT2FCS09EZ3pwZTBJVWhROEZrUV9PbWVNd1A3MU56UGpqZUc0alloU2ZZWXFz?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-07T02:05:39+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "ضربة أميركية تقتل شخصين يُشتبه باتجارهما بالمخدرات في الكاريبي    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "ضربة أميركية تقتل شخصين يُشتبه باتجارهما بالمخدرات في الكاريبي"
+      }
+    },
+    {
+      "title_original": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "title_zh": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-07T01:35:32+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'\n- Published\nThe search for the long-missing Malaysia Airlines plane MH370 has resumed, families of the victims have said, as they expressed hope that one of aviation's greatest mysteries would finally be solved.",
+        "Numerous attempts to find MH370 have been unsuccessful.",
+        "The current search, led by exploration firm Ocean Infinity, resumed on Sunday, the families said in a statement."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'"
+      }
+    },
+    {
+      "title_original": "Eisenkot says he's ready to form Israeli government",
+      "title_zh": "Eisenkot says he's ready to form Israeli government",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-07T01:32:32+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Eisenkot says he's ready to form Israeli government\n- Published\nGadi Eisenkot has told Israel's president he is ready to form a government, putting him a step closer to replacing Benjamin Netanyahu as prime minister.",
+        "The former military chief and centrist Yashar party leader said he had \"no choice\" but to form an \"emergency government\" before continuing negotiating with other parties to broaden his coalition.",
+        "Eisenkot's declaration, hours before a deadline to gather the necessary support was due to expire, puts him on a path to forming a minority government, after days of talks with the ultra-Orthodox United Torah Judaism party did not result in a coalition deal."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Eisenkot says he's ready to form Israeli government"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Zelenskyy looks to ‘strengthen’ cooperation with UK ahead of meeting with Burnham",
+      "title_zh": "Ukraine war briefing: Zelenskyy looks to ‘strengthen’ cooperation with UK ahead of meeting with Burnham",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMEtfOFp6VlhhT2g2Mkd2S19mcEpZaWFOaWF3Z0FRUzFGX1Jka3dOcmNqTmc1bzdYWUF5VDlwaEthRzNkd0hfOTRsb1BudGw1RWJQcEREWk1vS3hWWmRiNllONGRndHVVY2R2dkVOMndzc2tLcGl4U0pqQl95NnpWbFEtV0RpMnRweXhZZExxLXFHQTVmbUhaTjNHWk8tY0hVWmVOUTBSNlZKS2VWZTVNNjAtdHRJTFNLMTlDM2JYeno5ODFzZk5QZ0ozZTZOUi1wYUJDTzdMdlhNaW80ZlF1WWNfNlhNNUotS3hLS2x4eXktZGs?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-07T00:49:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine war briefing: Zelenskyy looks to ‘strengthen’ cooperation with UK ahead of meeting with Burnham    The Guardian",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Zelenskyy looks to ‘strengthen’ cooperation with UK ahead of meeting with Burnham"
+      }
+    },
+    {
+      "title_original": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "title_zh": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-07T00:45:21+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says\n- Published\nA US fighter jet that went down near the Strait of Hormuz on Friday appears to have been targeted by another American aircraft in a so-called friendly fire incident, the US military has said.",
+        "The pilot conducted an emergency ejection from the F-16 fighter jet \"due to incorrect targeting by another US aircraft\", Central Command (Centcom) said.",
+        "A drone boat rescued the pilot from the water, and he \"remains in good condition\", according to Centcom."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says"
+      }
+    },
+    {
+      "title_original": "ウクライナ軍総司令官、前線は「安定」 和平交渉で譲歩する必要なし",
+      "title_zh": "ウクライナ軍総司令官、前線は「安定」 和平交渉で譲歩する必要なし",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pN3IzdXo4WmRYb1VMLWZIdEtjMEFsYnN3MTdiTXplYUdacW5RdFhJLVBRaFBUSDN4aFNPMDF1MU5LRERVTUhha2otVTNiT0U1TmfSAVRBVV95cUxOaEZrWENSeXVVVjVQNmY2bmkySDBCdUFMUS1WdWppU1UxUER6Ync5VEUzM3lQVmMxSkowc0NISndCNTdCR3dGb1F3N1JoSDhwUjhaZ2Q?oc=5",
+      "source": "AFPBB News",
+      "source_score": 95,
+      "published_at": "2026-12-07T00:37:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ウクライナ軍総司令官、前線は「安定」 和平交渉で譲歩する必要なし    AFPBB News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "AFPBB News"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ軍総司令官、前線は「安定」 和平交渉で譲歩する必要なし"
+      }
+    },
+    {
+      "title_original": "Naher Osten - Bundespräsident Steinmeier wirbt in Israel für Zwei-Staaten-Lösung",
+      "title_zh": "Naher Osten - Bundespräsident Steinmeier wirbt in Israel für Zwei-Staaten-Lösung",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeGUzVEdTcnl1QVAwTTE1bVI1WEM3V1d0cUpZNDFMQXF6MmtJdDE1OS1BXzM1TnQ5UHUxaDBKaXhwVjVqR24zMlJlOVlrQk9vTHZ0d3ZzZjBqVmQxUGUxYk5HczVXbVBNWG5DajYwOFNJcmtnOHJRaWNhLTZhaHFXeU5hOVIzUmFWazhBMjgzSEhzQ1c2bXpXYi11SjFMWjNHNURITWNWRElQb2kzQkE?oc=5",
+      "source": "Deutschlandfunk",
+      "source_score": 40,
+      "published_at": "2026-12-07T00:01:18+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Naher Osten - Bundespräsident Steinmeier wirbt in Israel für Zwei-Staaten-Lösung    Deutschlandfunk",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "Deutschlandfunk"
+      ],
+      "all_titles": {
+        "de": "Naher Osten - Bundespräsident Steinmeier wirbt in Israel für Zwei-Staaten-Lösung"
+      }
+    },
+    {
+      "title_original": "Armeechef: \"Absolut keinen Grund\" für Verhandlungen | Krieg in der Ukraine",
+      "title_zh": "Armeechef: \"Absolut keinen Grund\" für Verhandlungen | Krieg in der Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZlMwU0p3eG5uLVNQTWNxQUVIRTZlajdVS0swSE00dndqWUowX3NIZHBSWWpjTHNVcnlEVk9EaXIwM0c2S1VfZk1hXzJqUVBBRmlmVElNWmVyaTZtZlNKV1BKMHhEdWk5SDl6VzY5U2l3aHdHZjk5bTBZdElrUVVSR004SmVMdTF6THlfZjN4REJ4LXNtSC1kVkd2aE5rVW9lcG9MbkEtNUxrUGotdzJ1TU9iVUZzVzM5YWtyWGR5WXpraFE?oc=5",
+      "source": "T-Online",
+      "source_score": 40,
+      "published_at": "2026-12-06T23:32:37+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Armeechef: \"Absolut keinen Grund\" für Verhandlungen | Krieg in der Ukraine    T-Online",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "T-Online"
+      ],
+      "all_titles": {
+        "de": "Armeechef: \"Absolut keinen Grund\" für Verhandlungen | Krieg in der Ukraine"
+      }
+    },
+    {
+      "title_original": "勢い衰えるロシア軍、数字が示す戦場の現実（Forbes JAPAN）",
+      "title_zh": "勢い衰えるロシア軍、数字が示す戦場の現実（Forbes JAPAN）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mamQ3Nk8zbjltSHBCZGN3Y2V6WkJLUzdGZHhmZnE2UExTd04zUWZfaUQ1aHp5UDA2eS14OGdEQXFkU3BRVkhvOEIxTkJvLU5kUTNKVEpZU2puNVBoWGxUdF9RWW1ZTWUxdXJkNDdreGY1VnNOcDduV1R3WkxYUTQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-06T23:30:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "勢い衰えるロシア軍、数字が示す戦場の現実（Forbes JAPAN）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "勢い衰えるロシア軍、数字が示す戦場の現実（Forbes JAPAN）"
+      }
+    },
+    {
+      "title_original": "Taïwan collabore avec les États-Unis pour enquêter sur le transbordement de serveurs d'IA vers la Chine",
+      "title_zh": "Taïwan collabore avec les États-Unis pour enquêter sur le transbordement de serveurs d'IA vers la Chine",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mYUhseHh5YURqSTNKZGROTGkwOXZKbk1OY1N1VDc2QVc3LUVhRnJqQUM5Z1pPY2YwdVpnYjh1WUhIemJjN0luaTF1ZnhjUF9CSHFiZkFoTWp0alV2RkYxblFIdlIxWlgzWVp0NjFjbGJ0QlZ3MWg0?oc=5",
+      "source": "TradingView",
+      "source_score": 40,
+      "published_at": "2026-12-06T23:23:42+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Taïwan collabore avec les États-Unis pour enquêter sur le transbordement de serveurs d'IA vers la Chine    TradingView",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "TradingView"
+      ],
+      "all_titles": {
+        "fr": "Taïwan collabore avec les États-Unis pour enquêter sur le transbordement de serveurs d'IA vers la Chine"
+      }
+    },
+    {
+      "title_original": "التحالف يحبط مسيّرات حوثية ويصعّد استهداف قدرات الجماعة",
+      "title_zh": "التحالف يحبط مسيّرات حوثية ويصعّد استهداف قدرات الجماعة",
+      "url": "https://news.google.com/rss/articles/CBMirARBVV95cUxPRFB1dkpjaDFpenJEMS0yeEpCb2RIS25vS25YQ2N3OUstOUdBOFpXV0JkNXNjODFnRGFSZW16LU8tT3R2aDYtVThiSGVnRjNzaFYwdVBySXdUdDZnT3FBUW1VRElsLVVranBGN094VWZ5QmJ4dDlVYXVFWTdnUWZHRVlvV2ZOa0FrSTlZeXJyZzJibElsQy0xaExBblRyVmNqbk5idEMzYTlObjhYNkpHQTdKQXVfd2lRVi14VmFob0RkdklNbGVVX0V5MHhEYjRkSFNtSFp3Zmd1WHZiNWNWeU1jSTZhQzNadFJVX1VobmxuSmhmY09lR3JTS1VFQ2VWeURMQkg5Qmd4VzhKcVpCUHVzMDllMFY1M0pfTWpVRVYtT2RYa0xhbG5uMzlnNmRJc21VRmM4RjBwRG5sSDFYbUlHdFNNQ1ZLVEItSUI2NHFTSl9qTU14c24zTTBmNDNrcUNjNUp0N1lYZnVvRTRVek5uQUpMSy0tczF4dWUzNjVCZHNWSVpIWlRyc1h1MjBRa21DWHgtNVo1OHkxX2ZwMHZHSDhBWjB1WkdGazhLUGJRY0llTGp5ckxVMkRrRGJ2eHJtYUhzVDhxMnJyYnNkaDd6a05UYmNhNjZ4M1dFeVdqZ2J2cjk0UnlCQks5WXRURHM4cHZQQUszVllmQ0wyUmFfYjdrcDBlOWl3di1rdEMtNGFoamplbXhQZ09aeHFOc29lUXktaHVfUWZv?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-06T22:41:11+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "التحالف يحبط مسيّرات حوثية ويصعّد استهداف قدرات الجماعة    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "التحالف يحبط مسيّرات حوثية ويصعّد استهداف قدرات الجماعة"
+      }
+    },
+    {
+      "title_original": "«مونديال السباحة بالأحواض القصيرة»: الأرقام القياسية تتهاوى",
+      "title_zh": "«مونديال السباحة بالأحواض القصيرة»: الأرقام القياسية تتهاوى",
+      "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxONkZGdTdJNklGTTV1dWFFV21yYUxKS2xvcFpyN1VVdE9kQVdTQmxsVy1YbHNURHZXT0hpbmI2R1h5TnEtako3YnBxaGNuUl9IYTRFQWItWWJnTVhmNm8tUHdsNnRNREpERnFxNElQMThqM2EzOV8xTXpTRE82TmtBRzNQeVhpbzVlU1VzemNOWkU0eE1OeWZhVUVUS3ZrVE5sNUlJTm4tbmlpNjkxT2tTOTN5clRfSXBVMGFLS3p6cVpuTGF6a2FqV3lxXzJYWGdITnF1dWpYSlZuWHk5MDN3ODJfZTlqV25waVB5VVNyVExlY2V4RkVyOUxOYldzLUcyNF9OQVl1RW5Bak1Wa0IxWE54OGdDN0poaHVFWHFsQV9neUdlTF85SHFBa1hjWDhQN01XUzBVR0FkUUVyVzk1T3g1a0pkT09jOVgzNGNOZDNhNkktUmpRS3VJQjRzNjJaOEg3dFR2c1hVUmU0OGlrc1ZtYUV5c0NPUjFYQUZqZHZaT3lZV3E0YUlnWHBTdDAzejRsMUtXMGkyMmVOcDdyM2EwYzVlZ3FiUXdJa2FFTzZBaVBkOGl0Q1ltaGlVR0hQeEdYTldoX2lqNWhDbEZRVkJqMEFHX3BtSnA0R2ZIRHdsQXVkc0t6engxTjlNTGNxNWt0MUgxajhBSFg1NmN6SXZYTXQyZ0xFd3ZuRFJzYmRmT0RJMTZJTmFiTnBqYU5wQ0tFbE5pTVlOekc1MXVZV1NwcUI3RWhxTHp6Z2RCYUIyQTE5YTlXbkxrdWxpQi1CYkNuU3NUamozbUZ3Tk1CTk1scHhXQ1ZqOV9xOA?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-06T22:28:38+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "«مونديال السباحة بالأحواض القصيرة»: الأرقام القياسية تتهاوى    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "«مونديال السباحة بالأحواض القصيرة»: الأرقام القياسية تتهاوى"
+      }
+    },
+    {
+      "title_original": "「あらゆる場所に潜む地政学リスク」にどう備えるべきか、元米諜報・防衛幹部が明かす4つの鉄則",
+      "title_zh": "「あらゆる場所に潜む地政学リスク」にどう備えるべきか、元米諜報・防衛幹部が明かす4つの鉄則",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81Qm8wUk5OakpxOHl1Z1h6SDhKN3ZjTlE1RkZEbVVqTlhXRnFsZ29zYTNyZEQ0LVppQ0tEaGM2cG02NzQ1cjVGRm5DSHhON2dKVUIxVUZDcF9lOXhZemdiZXRMN2o4bWktN19lSWxMVEtudVhiekk5RmJsYnVzQnc?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-06T22:12:07+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "「あらゆる場所に潜む地政学リスク」にどう備えるべきか、元米諜報・防衛幹部が明かす4つの鉄則    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "「あらゆる場所に潜む地政学リスク」にどう備えるべきか、元米諜報・防衛幹部が明かす4つの鉄則"
+      }
+    },
+    {
+      "title_original": "プーチン氏はウクライナとの和平を望んでいない＝CIA長官",
+      "title_zh": "プーチン氏はウクライナとの和平を望んでいない＝CIA長官",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2xITXNwa1FIc29PTzdjcG5mOXdQc1E3bUJVbEhCVThQZnktOEIwQzFidV9OTjZNRW5TRThzTE5XOW0xeXgwTWFNLWU0WHM0YVp4ZXlZOGxRS3VBWExnTUFkNUJ0ZXFuUVF2YTRHZHA5N3RoQmhJTXhkVjhIUlNkcF9rY2lRWm9VS0V4dGpxZUpyRkF2YTRBZk43SjU4WUtZbU9iOFkxUnYwdUFlOW40LTQyb1lGcGJ6?oc=5",
+      "source": "WSJ",
+      "source_score": 40,
+      "published_at": "2026-12-06T22:07:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "プーチン氏はウクライナとの和平を望んでいない＝CIA長官    WSJ",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "WSJ"
+      ],
+      "all_titles": {
+        "ja": "プーチン氏はウクライナとの和平を望んでいない＝CIA長官"
+      }
+    },
+    {
+      "title_original": "فوز الإسبانية مانسو بـ«كأس العالم للترايثلون» في دبي",
+      "title_zh": "فوز الإسبانية مانسو بـ«كأس العالم للترايثلون» في دبي",
+      "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxQbFkyakw1c29BS1l1SFo1SFVLblZtd2RCMTdqbG9RaS1EZjNnTTJLSnNTajc3aHlzQUZxbW1qTXRSZjVVWHdMVTBnLXR5SUVCZTB2RFp5NXY5Wk9kZzdsWUxoUWxITFhiTkw0NkJjTFVJMU02Z2k1elpBNzNoTDQ2cThFbUNKczdvWmlnT0RqT1pZRnhWcGgxZ0pEcHZXaXB5SnYxcWpMcEE1eC1pOUgwSDRDTEotXzExcWJCY083WjJlRnU4TjNtRV9md01zY1l5eHpXMlc0X1JNNGZ6RVlyNFJOSG1uRjV0OXFjUE15aUFrZUlwRGN6Slc3QThrUEtDOHFsNVpZNV82WEJQeGNmbFVpcGE3WG9JV3hhVVhRQmxseENvTWdnaHhiMVlMNV9rY0Jjd1JjWUJYLUhLTUdhRkduTWhDdDhsQ1lhZnE4T2hIcUc1YlVtX21wdF94OWxHQlFXLWdsWXA2NGQ2MkJfd2NCRGFRdzZlemdhc0thVTJyREJNVzN0WlQ0UFB3OUNuVEVDbHZzbTNOOEczLW0tOS1xOHU3d0hsNFFJTmIzWlNodm0weUFxamdwemJYalIxMEE3TFpQUGJGVXp4OU1WWVRNS0xMdU5XU1JVck1ZV0hfZEhjUG1VZmVCdUxyYUw3SVh3SW4wdzdhUDVwSzRjVUZfajJ5NGVoS2cxUWhtaGluS29pZXdhVVZMV2pXSXNza0trWW5ZU2RQazBCbU4xUXNxRWRQQQ?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-06T22:06:46+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "فوز الإسبانية مانسو بـ«كأس العالم للترايثلون» في دبي    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "فوز الإسبانية مانسو بـ«كأس العالم للترايثلون» في دبي"
+      }
+    },
+    {
+      "title_original": "Revisiting NATO’s Air War over Libya: A Conversation with Alexandros Boufesis",
+      "title_zh": "Revisiting NATO’s Air War over Libya: A Conversation with Alexandros Boufesis",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qUEFaMVphRy1kLURUbE1zVWdYd0gtUzVSVnRQMUFxZUlDWUNpU2gxN1lKRHdHaEk3anFTQXNIT3k2VTQzWG1MTkotcmx6Z0RjVmhXZURya2RRMmU2bW1wZlZWM0p1V205WnNJYjhqbjJ0ekRpMXZRU0NiMA?oc=5",
+      "source": "Manara Magazine",
+      "source_score": 40,
+      "published_at": "2026-12-06T20:49:59+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Revisiting NATO’s Air War over Libya: A Conversation with Alexandros Boufesis    Manara Magazine",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "Manara Magazine"
+      ],
+      "all_titles": {
+        "en": "Revisiting NATO’s Air War over Libya: A Conversation with Alexandros Boufesis"
+      }
+    },
+    {
+      "title_original": "كالاس: مبعوث ترامب تبنى الروايات الروسية حول حرب أوكرانيا",
+      "title_zh": "كالاس: مبعوث ترامب تبنى الروايات الروسية حول حرب أوكرانيا",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGa1d6cHJyWmVSei1kejM4cnpuOW0yN0djVVhzZHdOVjRmdm5xamtzQ2NpVjQ3R19WbzJUd2pHVGdlbzZicmxDVlhMcnZLenFiQjVYOUpJYVh2Y0c4TDB5RzQyMjNJMlF1dTdfZHplU19YcFZDYTI2R2p0Zw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-06T20:30:08+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "كالاس: مبعوث ترامب تبنى الروايات الروسية حول حرب أوكرانيا    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "كالاس: مبعوث ترامب تبنى الروايات الروسية حول حرب أوكرانيا"
+      }
+    },
+    {
+      "title_original": "Ukraine War, Day 1,746: CIA Head — Putin Will Likely Accept Talks If Winter Offensive Fails",
+      "title_zh": "Ukraine War, Day 1,746: CIA Head — Putin Will Likely Accept Talks If Winter Offensive Fails",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa0k4eG50LXlrZXJjQURlckFhbkVqaGYxUUh5a0o2S2dNNWs1aFpZalIxdHZTS2hkdDg0ZDI5LTkyU3NnSjV4VkFTa1BDODJIbkdmeEs0dVQ4WXp0QkRHOXNwUjROLWpoeVJvSzRpVW9XQURQbE9sSEVNLU5TRFRodXVaT3d3R19UejNhWGphYUZkbjdlNXBCSFlRMGFZYVplX0ZzcC1Ed1VQSEhCUjZhb1Q1WHZaU0wwLW1v?oc=5",
+      "source": "EA WorldView",
+      "source_score": 40,
+      "published_at": "2026-12-06T20:24:37+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine War, Day 1,746: CIA Head — Putin Will Likely Accept Talks If Winter Offensive Fails    EA WorldView",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "EA WorldView"
+      ],
+      "all_titles": {
+        "en": "Ukraine War, Day 1,746: CIA Head — Putin Will Likely Accept Talks If Winter Offensive Fails"
+      }
+    },
     {
       "title_original": "Wie deutsche Soldaten in Litauen den Abwehrkampf üben",
       "title_zh": "Wie deutsche Soldaten in Litauen den Abwehrkampf üben",
@@ -79,6 +679,31 @@
       }
     },
     {
+      "title_original": "Shenzhen o las bases de la nueva geopolítica",
+      "title_zh": "Shenzhen o las bases de la nueva geopolítica",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMWluMnBUUVhMNC1fLXpLSTJpNURPT29KTGhINGlma2s2ZlNtRDNTOW9scVk5QjdnUmtBemdkZnhFN0ZrUDdHRTBlakZ0dVNtTFVhdTJwOENnVkNsdzloQXFLLWo5d0NBb3N3dFRwYTJiZ3JWTDBwQmMybV9iaHFxaXRBdUk4dDNoUXlEUG9Ca0Q1YVRObTZvT2Jpd2hiU1p3UDBlLU9QcFFwLUF2?oc=5",
+      "source": "Atalayar",
+      "source_score": 40,
+      "published_at": "2026-12-06T18:17:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Shenzhen o las bases de la nueva geopolítica    Atalayar",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "Atalayar"
+      ],
+      "all_titles": {
+        "es": "Shenzhen o las bases de la nueva geopolítica"
+      }
+    },
+    {
       "title_original": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "title_zh": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
@@ -101,6 +726,31 @@
       ],
       "all_titles": {
         "en": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028"
+      }
+    },
+    {
+      "title_original": "El buque de asalto anfibio estadounidense USS Makin Island llega a Oriente Medio",
+      "title_zh": "El buque de asalto anfibio estadounidense USS Makin Island llega a Oriente Medio",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5CMUdULTZqbUg2UWNnTnpkQUROVVFzTnlGTGVGdnAxemJkUkFUeGs0THQ5T001Zk1BRjJaa1J1QnpUdlVXNG1HaQ?oc=5",
+      "source": "سانا",
+      "source_score": 40,
+      "published_at": "2026-12-06T18:00:52+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "El buque de asalto anfibio estadounidense USS Makin Island llega a Oriente Medio    سانا",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "سانا"
+      ],
+      "all_titles": {
+        "es": "El buque de asalto anfibio estadounidense USS Makin Island llega a Oriente Medio"
       }
     },
     {
@@ -176,6 +826,56 @@
       ],
       "all_titles": {
         "de": "Geopolitik hat einen Preis"
+      }
+    },
+    {
+      "title_original": "وزير خارجية ألمانيا في باكستان لبحث ملفي إيران وأوكرانيا",
+      "title_zh": "وزير خارجية ألمانيا في باكستان لبحث ملفي إيران وأوكرانيا",
+      "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxOU1lER3J4MDBJRWc2M0Y2QWhrXzEwclJDYzlGaTNSUk5kelgyeWJfVXI2dE5SQ0Y4Q2ZVSXlSS29wRVY0aVZ6ZFpsZUxoUUwyZnJWeWQybnlrZ1pPSzFkdUpCQXJWRkw1YmFPMkN6ZWtKMzRtazVJenZjNlVxRGpmRjZDamlqWHBUa3c5VUNzck1pOWNlTHQxTkk4RHVlZ1hqWFFQY0tzMi03XzdGZHhjdXNrMGZad2lhZGlSbHFVcGZxWXFrQmdUOGZoRkhMd3cwV2kwRS10dmhfTUtXYThra1ZYelRsYktsdmw2UzExSUZoWnRkUVNmX0pKc0JKWjJPbUdobFVKd3NmTzlBaURsWk93eDBkMDYwLWhBS00xY1Q5VElnRF9pZldqZmEtNWZDemNPRVZ1dl9uVWl3dWtsQ296X3BmM1h0VlROaTZkU1QxMHZZa01kZ0tvVkRybGcwVDBuQVUzU1N1NEhJZTBSZVlvZE9SSzhaSl9Kdmt6UHgyb3gxdDliOVBfYms0NEJYMnEtQWtYc0hZRWxjX3pYZE9hYklUTS05STFnUjZHTHlMQVlSMkMyQ0xzSmNMRUJUU3NPT3lpa1Vqa243ZVJJTlN2NWZvLW0tSUtJaElEQjREbV9Id3VoSUZPaU5YdnVCdGtOTXlrdTVpSDk2alBRS0Nyd3Z3amdtTGxzbDFELV9MdWZZTEdYZHI0UlFSeGp1Vmpkcjcwdk9NVFRNWEE?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-06T17:04:05+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "وزير خارجية ألمانيا في باكستان لبحث ملفي إيران وأوكرانيا    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "وزير خارجية ألمانيا في باكستان لبحث ملفي إيران وأوكرانيا"
+      }
+    },
+    {
+      "title_original": "Kaliningrad, une enclave sous très haute tension",
+      "title_zh": "Kaliningrad, une enclave sous très haute tension",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYNDJSaHpWczMwOG1hckxoRUE4LVk4M3BUQ3hxRm5YYjZISnJfMVA3V2Z5WTVkOHhTX1NrajNBZWFkWFFjdGdYTEdWY1E0UzNQVGJ5bTBJYzFBV2VzRDl6dWJENnNiR2JHdzg1eDhUcDkxLWRaXzZkTEpCUzg?oc=5",
+      "source": "Le Point",
+      "source_score": 40,
+      "published_at": "2026-12-06T17:00:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Kaliningrad, une enclave sous très haute tension    Le Point",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "Le Point"
+      ],
+      "all_titles": {
+        "fr": "Kaliningrad, une enclave sous très haute tension"
       }
     },
     {
