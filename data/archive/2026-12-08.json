@@ -1,8 +1,808 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T00:38:22.337934+00:00",
-  "count": 10,
+  "generated_at": "2026-12-08T08:10:09.658680+00:00",
+  "count": 44,
   "articles": [
+    {
+      "title_original": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth",
+      "title_zh": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc24tRFJPaDVwY2dBLW5iWXR6bGFEdk9YOUxBUVRVNW9Ud3A5Z1ZMTFNXWnpSWTkwR0RwY1hJQlREd1c0UHRQMjF2dWJCdExUa25QbHJHTjNmQWdIYkpTU2hUdEF4ZXhWSWhvdmhRaWF5Nk53bDJoODl3MnZ5N2IzVlVOTjdlbVlmdlFJdXFTZGhHaHFfd0JQLUFUeDNXNk9XZURydHBJbENsTXRUb1BwTEhzeG5iemxKVUdRRW43SHQ3ZmRReUgxekJ4U3h1WGtOaXlDZDNB?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-08T07:49:19+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "en": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth"
+      }
+    },
+    {
+      "title_original": "米国防長官、政府閉鎖なら欧州から部隊撤退と　トランプ氏はアジアからの移動も警告",
+      "title_zh": "米国防長官、政府閉鎖なら欧州から部隊撤退と　トランプ氏はアジアからの移動も警告",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJMTFWMTg4cnBmS0xRZHpZMzk3WEIxUHlLeURJVmN5MU1YcGJhRlI4QmZEb3N5cl8yMkxNVWRXZE1CZkZIZTd0N3VvcFZVWTdpXzlmVU1GTFotNmZWclZtdtIBZkFVX3lxTE85TjRDSDVlQUhJS0FTYTBaT2VITnc2eGROcURiVU93WjYtV3g5MmQzT2xJOHNETzBINTVFVkFLOVVaLXFxZTRBdXR0TUR6azA1S0dOazI1Tzl1dzU2U2dmT0Zjdzd1Zw?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-08T07:26:56+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "米国防長官、政府閉鎖なら欧州から部隊撤退と トランプ氏はアジアからの移動も警告    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ja": "米国防長官、政府閉鎖なら欧州から部隊撤退と　トランプ氏はアジアからの移動も警告"
+      }
+    },
+    {
+      "title_original": "„Neun von zehn Soldaten finden dabei den Tod“ – Militärexperte sieht perfide russische Taktik",
+      "title_zh": "„Neun von zehn Soldaten finden dabei den Tod“ – Militärexperte sieht perfide russische Taktik",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeE5lZlJmV3p2Z3hDU0xfZkJJMmszaFEwOWtiVHAwUXF4Sy1jMEh0ZHVJd3A1VjJzMzhzZS12ajczTWdZVURoTDhmUkJkVkg1Um9ONG52b0ZpcDgydDg4VW0zcHl2MmtTZ045Yy1EVHBYZTBlbzY2RkJmQnNWY1hXQ2E3UTZFQjgwQ3VzYmVGSzRmZGlrRmdzRmpQNXFrTDhlZGFoSm84aWV6WmtRYnJrc3BleUhLN0czS1U5UlJwNFJGVXk0ODZ2bFJMeW5qbnF1RXhWeDByOW1mbHM2Ym50cXBncDZLMkFtX2JGZ1pxZGllbkM3aFFGY01oWl9JZWpNYl9aOER0QmQ?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-12-08T07:07:05+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "„Neun von zehn Soldaten finden dabei den Tod“ – Militärexperte sieht perfide russische Taktik    WELT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "„Neun von zehn Soldaten finden dabei den Tod“ – Militärexperte sieht perfide russische Taktik"
+      }
+    },
+    {
+      "title_original": "Retail giant Woolworths websites down after new suspected cyberattack",
+      "title_zh": "Retail giant Woolworths websites down after new suspected cyberattack",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-08T06:52:29+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Retail giant Woolworths websites down after new suspected cyberattack\n- Published\nAustralian retail giant Woolworths has said that it has temporarily shut down online shopping and loyalty programme services after detecting a suspected cyberattack.",
+        "The main Woolworths website, as well as that of Big W and the firm's corporate site, appeared to be offline when the BBC tried to access them on Tuesday afternoon.",
+        "Days earlier, the company said that a database containing the information of 14 million customers had been breached in a separate incident."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Retail giant Woolworths websites down after new suspected cyberattack"
+      }
+    },
+    {
+      "title_original": "Trump threatens to pull troops from NATO and Asia if the government shuts down",
+      "title_zh": "Trump threatens to pull troops from NATO and Asia if the government shuts down",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWnItUGpFbmZWbXh0ckxJY3RkU0JsQ1M2ZG1sQnhCZGNzaEktLXFzN1cwUFFUVVN2V1MteVFiV1M5WkZkeXFPODJBb3FTcFVWUVZhNERNV0RaaDlUbWZBb0htZ2dhNUhsclNjamthcnpLZl80aFpoeTltZjk2WmY0eDllbVRldFBtbUhxbFZWRWpNdzgzd2JCYmRzQXhzdw?oc=5",
+      "source": "Business Insider",
+      "source_score": 55,
+      "published_at": "2026-12-08T06:41:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Trump threatens to pull troops from NATO and Asia if the government shuts down    Business Insider",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "Business Insider"
+      ],
+      "all_titles": {
+        "en": "Trump threatens to pull troops from NATO and Asia if the government shuts down"
+      }
+    },
+    {
+      "title_original": "北约秘书长吕特称，美国、乌克兰和欧洲在与俄罗斯的谈判问题上立场一致。",
+      "title_zh": "北约秘书长吕特称，美国、乌克兰和欧洲在与俄罗斯的谈判问题上立场一致。",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5neG41cFFTRmJXR1A2YzFFa3dGTFpreWZGUkM0QkJXbzJHTnNQZUxoRlY4N2w5V21jd0YxZ21jb0Fyd2lvb3NJWDdqZ1RqRzQ?oc=5",
+      "source": "新浪网",
+      "source_score": 40,
+      "published_at": "2026-12-08T06:01:30+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "北约秘书长吕特称，美国、乌克兰和欧洲在与俄罗斯的谈判问题上立场一致。",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "新浪网"
+      ],
+      "all_titles": {
+        "zh": "北约秘书长吕特称，美国、乌克兰和欧洲在与俄罗斯的谈判问题上立场一致。"
+      }
+    },
+    {
+      "title_original": "Two years after Assad, optimism gives way to realism in Syria",
+      "title_zh": "Two years after Assad, optimism gives way to realism in Syria",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-08T05:53:15+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Two years after Assad, optimism gives way to realism in Syria\n- Published\nOn the outskirts of Damascus, Jobar was a front line in the civil war that devastated Syria.",
+        "Its buildings, still damaged or destroyed, are a reminder of what Bashar al-Assad, the dictator deposed by rebels two years ago, did to this country.",
+        "After the traditional noon prayers on a recent Friday, families gathered for a street market surrounded by ruins and rubble."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Two years after Assad, optimism gives way to realism in Syria"
+      }
+    },
+    {
+      "title_original": "Ukraine-Überblick: Trump droht mit Truppenabzug und Hilfen-Stopp – Lagebericht am 8. Dezember",
+      "title_zh": "Ukraine-Überblick: Trump droht mit Truppenabzug und Hilfen-Stopp – Lagebericht am 8. Dezember",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMmJULW5qczZGOTF0cXlKcHpmRUdaV2I2VmJ5R0dIT01KWk40VTI4NTNwc25HVDV0a3E5YjVVdUVzLUZfOTdMLW9uQkxHMDZMS0VWVTNLVTFOTEVlUmYxOWsxaHlZWHBMOE5Hb3hXWkRsMk9mU053Q184M0NRdGY4VUFaVXBaTGhORGZESnhlU2R6eTMzT2NNWEtB?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-08T05:25:21+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Überblick: Trump droht mit Truppenabzug und Hilfen-Stopp – Lagebericht am 8.",
+        "Dezember    Frankfurter Rundschau",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Überblick: Trump droht mit Truppenabzug und Hilfen-Stopp – Lagebericht am 8. Dezember"
+      }
+    },
+    {
+      "title_original": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "title_zh": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-08T05:00:51+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them.",
+        "The smuggler brought them to the Shabwah governorate and told them to get out.",
+        "They would have to walk the rest of the way."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen"
+      }
+    },
+    {
+      "title_original": "« L’ancrage des multinationales est devenu un enjeu géopolitique »",
+      "title_zh": "« L’ancrage des multinationales est devenu un enjeu géopolitique »",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTTZnX2thT2wyeFNpZFZTcGFVM3hzMTVwZFpJWnRIeWpFbDRTSEdORUxxOTZOV2FzeEY5NmFvQmlrbnRYenAxaHR6XzFHMkZ1Y2ppOHhfZ2pHZnB2eTU0YXFwSm5vUWV5clNJenNCNTRHVkcyS3FaaENnU1BtRmRzMDk1QTVqNTd1SDF5VlpqZ19qMTJONWZTYmZjUFU4Sk5Sa2xDcnk5UDNhRHhiNDdpblBESTE3a2FreDNKODduMWVqQnBkYm9TTmowZ016WUVFbTI3aDRzcw?oc=5",
+      "source": "Le Monde.fr",
+      "source_score": 95,
+      "published_at": "2026-12-08T05:00:38+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "« L’ancrage des multinationales est devenu un enjeu géopolitique »    Le Monde.fr",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "Le Monde.fr"
+      ],
+      "all_titles": {
+        "fr": "« L’ancrage des multinationales est devenu un enjeu géopolitique »"
+      }
+    },
+    {
+      "title_original": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+      "title_zh": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-08T05:00:20+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Ethiopian athlete Frehiwot Gesese found dead at 20\n- Published\nEthiopian athlete Frehiwot Gesese has been found dead at her home in the capital Addis Ababa.",
+        "Police say the main suspect in Gesese's death was her husband, an athlete and a former federal police officer, who was later found dead alongside a note reportedly admitting responsibility.",
+        "\"See you in heaven,\" the note read, according to Addis Ababa police spokesman Thomas Ishete."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Ethiopian athlete Frehiwot Gesese found dead at 20"
+      }
+    },
+    {
+      "title_original": "France, Moyen-Orient Soutien au Golfe face à l'Iran : Paris espère des retombées économiques jusqu'à Oman",
+      "title_zh": "France, Moyen-Orient Soutien au Golfe face à l'Iran : Paris espère des retombées économiques jusqu'à Oman",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNmpVT3RqdjlYODM3QjFaZjVpbWtGSHhCd0NjVEJ5aHJMWTdncUlUQjJiTnBhT0xoQ2d0R05GWjRTWnozbUctaGFtSUY0UDYwcExKXzJYb1Jxa3dNMk1SWGwtbGdrcUsxb1RCbG02RHNETHpSZ3hzWnRiUlV6dTBBRDJRQzZqLTNXalVacFhFUFNMV1RZV0FlMVl1Y1NRTUFZWk92MXhFVEFFTWRtT18xMmhfd3I0Y3NTR3g5c3dwZEM4VnU1QVlTVEZodkhuXzUxNFNJV1VWZHZJczI3S2t6a01mR0piM1hQR2hVankySEduYTUyOXE2SVJB?oc=5",
+      "source": "Intelligence Online",
+      "source_score": 40,
+      "published_at": "2026-12-08T04:00:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "France, Moyen-Orient Soutien au Golfe face à l'Iran : Paris espère des retombées économiques jusqu'à Oman    Intelligence Online",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "Intelligence Online"
+      ],
+      "all_titles": {
+        "fr": "France, Moyen-Orient Soutien au Golfe face à l'Iran : Paris espère des retombées économiques jusqu'à Oman"
+      }
+    },
+    {
+      "title_original": "La fragilidad del imperio de los chips: viaje a Taiwán, la isla de la que depende la IA",
+      "title_zh": "La fragilidad del imperio de los chips: viaje a Taiwán, la isla de la que depende la IA",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMW56Unp2ZVpNQXZoQTNBMHE5WjFRMl9iTzV0ODR0RkxvN25IWTI4SjJWa1NTdE5uTkMwYjRyZ0xNVko4ZjN5WW5YTUwzRDd6Ul9OX19DVUVhM2lYaEJ2aUFwTW4zc1Bkd0txYlkwaVhGOWRMbFNBdjFka1pwNzhTR3JsSXJaZ2s3bnZpaE16ck1kd0dDeTBQZjNJaW9XVzBZaWhSNXpaZllDVHM?oc=5",
+      "source": "El Confidencial",
+      "source_score": 40,
+      "published_at": "2026-12-08T04:00:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "La fragilidad del imperio de los chips: viaje a Taiwán, la isla de la que depende la IA    El Confidencial",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "El Confidencial"
+      ],
+      "all_titles": {
+        "es": "La fragilidad del imperio de los chips: viaje a Taiwán, la isla de la que depende la IA"
+      }
+    },
+    {
+      "title_original": "روته: 700 ألف جندي روسي لقوا حتفهم في حرب أوكرانيا",
+      "title_zh": "روته: 700 ألف جندي روسي لقوا حتفهم في حرب أوكرانيا",
+      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQQTdLaFI4NGxJQ1dSY0NtRmMxTk9INkl5TjlNaE1NczlyT1dXV01iUmwzcFFCeVgwZWRLc2FnNkdNWGtWSHZocEZ1anpFRnlQc0g3UzFMREZqOHlnTU52WTl5MllKMlRNVFNodmItdW5pMUswem5sSFhUZmxCVnd2V2hDdVJUSnNkWHhRV0hKQXFiVXVQeUctSkRGRVJmN1ZkTktIN3BlTThnUFV0eFJ4Z1VQMWROT1pnUHJheXl0aXQyVE12aTBYS3kxZHY4VXhFWUNKUGJfd0dzbTdxVWpDeUNpQURCY1BQM2FVWE5nRDJQRXZkUVVrRVBOMzF3YW5SYmNGa0xfR2ZvaUpCQTJQeWZXaFRMZ2dDenRFaklneU5nUkUzUnpmQUNRakVPRUFWTmh1NWtNM2phYkI5VkV5ZUk2WXV0MFdXcjdjemdnNkp3RXFtVTVtc1MzNFg4b2lLbUppbzlTWmNiUTZVOHN1ajVvSDlmdnUwQVhuZjVPcmZscHVIZ2FmUU1TSUhJd0dDaXNGS3I3MUQ1SS0xWkFaR0NWTmNYS1ZPRHN2MEtrLTRCb2NJaVd0bWpmMEJTa3hMYTRoWFY2WTlmSWFRejE5aG9mRTJsN0htMk1B?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-08T03:59:29+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "روته: 700 ألف جندي روسي لقوا حتفهم في حرب أوكرانيا    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "روته: 700 ألف جندي روسي لقوا حتفهم في حرب أوكرانيا"
+      }
+    },
+    {
+      "title_original": "米、予算不成立ならウクライナ支援停止 欧州から米軍撤退も＝文書",
+      "title_zh": "米、予算不成立ならウクライナ支援停止 欧州から米軍撤退も＝文書",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLTlOaFNLTENGd3VDRmJ6eG1TTFc1Zlprc0JaTE1pVy1PUWdXSHphOWFpUUhQYW9LTkgwdWktU3pDSHNsU1VQTjc4SGRwOHI2VjNfdl93eXY3WGI5MUw0RzhpYUJLRzlHUlF1UjI1dDM1YmtHc25VSHVKWnRJTGc5VldRel9nQQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-08T02:31:54+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "米、予算不成立ならウクライナ支援停止 欧州から米軍撤退も＝文書    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "米、予算不成立ならウクライナ支援停止 欧州から米軍撤退も＝文書"
+      }
+    },
+    {
+      "title_original": "Indigenous deaths in custody jump to record level in Australia",
+      "title_zh": "Indigenous deaths in custody jump to record level in Australia",
+      "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-08T02:28:45+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Indigenous deaths in custody jump to record level in Australia\n- Published\nThe number of Indigenous Australians who died in custody jumped to a record 39 in 2025-26, according to government data.",
+        "The number of overall deaths in custody was also the highest number since records began in 1979-80, up 30% to 147.",
+        "While Aboriginal and Torres Strait Islander people don't die at a greater rate than non-Indigenous prisoners, they are much more likely to be in prison or police lock-up to begin with."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Indigenous deaths in custody jump to record level in Australia"
+      }
+    },
+    {
+      "title_original": "バーナム氏、ウクライナへのミサイル追加供与を発表　ゼレンスキー氏は訪英し皇太子とも面会",
+      "title_zh": "バーナム氏、ウクライナへのミサイル追加供与を発表　ゼレンスキー氏は訪英し皇太子とも面会",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GdnVWemNpSUFzeTVndHJBX3NZSzJJLV9qelloZHRzaGdtU1l2eEVTY2RqZ1owR21Sbk9tR3FHLU5NdDVfRS14UTZ5X1JPUDU3eGdDcjlMSUsxb2hlbTAxcdIBZkFVX3lxTE1zOEJBdW9Xam1LVTFJTFRrdXlCZVNhMnJhcDE3UWlsSlFqdFM5TzZTUVp5Ymx3VjhHNU1NdEwtbGxKd3VoUml2VGplU1Njbm9DWmZiSmZOeTNISDBmUDBMSTAyZFlXUQ?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-08T02:16:56+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "バーナム氏、ウクライナへのミサイル追加供与を発表 ゼレンスキー氏は訪英し皇太子とも面会    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ja": "バーナム氏、ウクライナへのミサイル追加供与を発表　ゼレンスキー氏は訪英し皇太子とも面会"
+      }
+    },
+    {
+      "title_original": "油价连跌四日，波斯湾出口韧性抵消中东局势紧张影响 提供者 Investing.com",
+      "title_zh": "油价连跌四日，波斯湾出口韧性抵消中东局势紧张影响 提供者 Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VUzhFN0lzMzVDVVNOQ0VGMGMxSHFhbG54YzlWb3dBU1IxcW9wY0YzcVo5dEs0cTUzTnZhcGkwbmFORlF3TUxjMEZsTXlQYXBIVkhrenAwT215VWFKWUFNQUNiUUdXWnR2ZmU0a2tMQQ?oc=5",
+      "source": "英为财情 Investing.com",
+      "source_score": 40,
+      "published_at": "2026-12-08T01:59:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "油价连跌四日，波斯湾出口韧性抵消中东局势紧张影响 提供者 Investing.com    英为财情 Investing.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "英为财情 Investing.com"
+      ],
+      "all_titles": {
+        "zh": "油价连跌四日，波斯湾出口韧性抵消中东局势紧张影响 提供者 Investing.com"
+      }
+    },
+    {
+      "title_original": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+      "title_zh": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+      "url": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-08T01:19:54+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s skyline as its tallest skyscraper and cost more than $900m.",
+        "The Hanoi finance department documents seen by the AFP news agency outline the project branded with the name of President Donald Trump standing “approximately 360 metres” in the city’s downtown Xuan Dinh ward, with investment capital of 23,866bn dong ($919m).",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper"
+      }
+    },
+    {
+      "title_original": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "title_zh": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-08T01:09:29+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy\n- Published\nNvidia's top lawyer has said he did not know about Jensen Huang's affair with an alleged Chinese spy until the media reported it, and finding out that way was \"not good\".",
+        "Tim Teter was questioned for hours last week by a Congressional committee a day after his boss, Jensen Huang, had faced lawmakers.",
+        "A transcription of his closed-door testimony was released on Monday, showing that he contradicted or weakened aspects of Huang's testimony, including undermining his explanations and at times vague answers."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’",
+      "title_zh": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMW1TYjBCX2ZLajFNRi1ueXFIeVhuNEZCWW9oSHBDamE1c25pVE1Eck1lTHNCSmdWcDdTdmtDcUVqZ1FaTVh2VUZEY1p5dVlYVHVJekp3Vlp3bG1RalNjMnI2Rnd3SkllWGFYVUd3ckp3eF9SMUZlMGpHYjVwdkR6UHYyRk1ENldESWxfeVExanJTdTctQlZOd0R3cHlKYnI3MWF2R1FwLWZ3a0p2dHBFbHVzdWVYelAwNWRPbUxwRDVTRzZCMmYySmxlTjQtUQ?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-08T01:05:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’    The Guardian",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Zelenskyy claims ‘Russia now at its weakest on battlefield in years’"
+      }
+    },
+    {
+      "title_original": "[国防军事早报]关注俄乌冲突 俄称打击乌多处设施 乌称击退俄多次进攻",
+      "title_zh": "[国防军事早报]关注俄乌冲突 俄称打击乌多处设施 乌称击退俄多次进攻",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrZEh1S1RaZldtVVpEVWU0cU8wRTdhUHVGU3BmdTdpbWpidUFJcWxfNGJrLW1ZZlJqRVRvSUNsTGlNY3JTczlEZ0o3M0RkWGtDTUxBbl9sdjZaTkMyc0FpdkJhVkk0Yk0yOVdyLTh6eUlwX3dOSWc?oc=5",
+      "source": "CCTV节目官网",
+      "source_score": 40,
+      "published_at": "2026-12-08T00:48:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "[国防军事早报]关注俄乌冲突 俄称打击乌多处设施 乌称击退俄多次进攻    CCTV节目官网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "CCTV节目官网"
+      ],
+      "all_titles": {
+        "zh": "[国防军事早报]关注俄乌冲突 俄称打击乌多处设施 乌称击退俄多次进攻"
+      }
+    },
+    {
+      "title_original": "La OTAN elevó a 700.000 la cifra de soldados rusos muertos en Ucrania desde el comienzo de la invasión",
+      "title_zh": "La OTAN elevó a 700.000 la cifra de soldados rusos muertos en Ucrania desde el comienzo de la invasión",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZWg2d0Z3akpQS2E2LTFSWkVDd1BNVFh1SkRnNmdMT3VJQWkySHA4MmZ4TXZDYmo1Y29MUjFJZUY4TXhnb1lHWlg2aVdJa2JVUG52a3VudDJkR1EyOWxkZzY4UkxCdjZ4aXl2UVNYX0V4Q0VpR2t6WFJ2VFE4cWNfT19USUlWOUFUVWNtb1FBa2dxaUUyRTJ5anFsdW45a0VKSzNsTWRwUjdiR0lwZXpQU090TG5raWlNYjBlTmE2dHpTOEZENkxhdk9rN0JVME1ZVW9xOTcwWlJjQzVRcDcxaUtPbTlKd9IBgAJBVV95cUxQWk1RMlh0SXo2QktpUV9kQTJvTkthQ2hoSUZzTmdUZjRmTVVsVE80X0RfR3lRcENEaWRfNUx1LWxEVE41bmVfM01vdm13UWtncThma1JuVVZsMlhkbHhNUjUwcGhXWE1LM3Ryc3lqVGRaWExiOUE0d0lyZlZ6dk8tbGZEU3plM0hRQ1daVTRYOTFfMUVTeTNmczJpbmh5QWk1SGI5SXFpMFBENUFfS3laWTU4Z0RmRmd2Y1MtZWs5aGlXaTZTRVRMalRPM3NFbC1ILU9JenpNQkxCYVFUMy1NaFRFeXZ6Z2ljc1dQaTI1X3JxS2lUVGJZMERjWG90Wm5h?oc=5",
+      "source": "Infobae",
+      "source_score": 40,
+      "published_at": "2026-12-08T00:47:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "La OTAN elevó a 700.000 la cifra de soldados rusos muertos en Ucrania desde el comienzo de la invasión    Infobae",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "Infobae"
+      ],
+      "all_titles": {
+        "es": "La OTAN elevó a 700.000 la cifra de soldados rusos muertos en Ucrania desde el comienzo de la invasión"
+      }
+    },
+    {
+      "title_original": "«ناسداك» يتراجع 1.3 % مع تجدد ضغوط أسهم التكنولوجيا",
+      "title_zh": "«ناسداك» يتراجع 1.3 % مع تجدد ضغوط أسهم التكنولوجيا",
+      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQR0trQWZjc2o0eEN2TTdiM1N6dV9KSThLNmZlV3VwTGdmQmRzX3IzWnF2MmVoVnVHOE5KdmRkZ19wN21YY1FJM3ExbnllODVVVkcxM2lTZURmWnd5djUtZ2EzQmlTVGs4cGVYZm1hTWgxWlVTYVN4S29WTmZPM0RtTEpFSTJGVDhUZWl0UXFfS3A1SDkyd3hGc2U0d0taa3BteTFwQmFOY3JtZ1RJbVM4TWJjQWY1WkJ5ZlAyWHNUOGhhTWZDanZfQmFmNEdZVmtNekttV0FzS3pZMzdOX25sNkZxSEIyaWd0WlNHdUNia1A0dHRJMEZlNzNSSmFJOEhuMWQ4WUF6eExBSFBOT0ZaVE9xMUdRRFJnYlFjV2VZT3VnTml5M1pVRjFEWWVfbHBvLWdocHhTVGRTay1pMWdfMnNGSlFSS0h1SGNTWHdEYzhQRDlaTU0zd01TNTlvdTN4bUprRkp6SWdoMUxMX2JzM1NzYjlRMXpPc2g2dS04V2dhMUhYdmQyZ1ZZalJHMlRrSHJoVm1hZlg5aHhWcjBRLUdCREpEd2licmFIQ196N0VJSW41enc?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-07T23:40:40+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "«ناسداك» يتراجع 1.3 % مع تجدد ضغوط أسهم التكنولوجيا    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "«ناسداك» يتراجع 1.3 % مع تجدد ضغوط أسهم التكنولوجيا"
+      }
+    },
+    {
+      "title_original": "政府閉鎖ならウクライナ支援打ち切り、トランプ氏が警告 世界各地の米軍撤収も",
+      "title_zh": "政府閉鎖ならウクライナ支援打ち切り、トランプ氏が警告 世界各地の米軍撤収も",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IOVg5RDlJSkplSVdOUmFreXRxZFcxYjA2QTc4MUxzRldsVlVLZlZHYnd1c2w2YWNNUHppbkRPenlIQklrVGRQRmp2T21EVXF4?oc=5",
+      "source": "CNN.co.jp",
+      "source_score": 95,
+      "published_at": "2026-12-07T23:39:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "政府閉鎖ならウクライナ支援打ち切り、トランプ氏が警告 世界各地の米軍撤収も    CNN.co.jp",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "CNN.co.jp"
+      ],
+      "all_titles": {
+        "ja": "政府閉鎖ならウクライナ支援打ち切り、トランプ氏が警告 世界各地の米軍撤収も"
+      }
+    },
+    {
+      "title_original": "トランプ氏、政府機関閉鎖なら米軍撤退とウクライナ支援削減を示唆",
+      "title_zh": "トランプ氏、政府機関閉鎖なら米軍撤退とウクライナ支援削減を示唆",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NMHZ2S0VRTENSNTFtcWtWUm13SmtZQjJzT19WQUEyZ196T2FjbFU4S1NPcExsT2VlRkJaVjg5QW1uQ1RLU2ZLNVRxVEJVR1dRNnfSAVRBVV95cUxNLTJjNHhpZ19laEd6T2NOblNrUmpBVlRick9HOTYwWnZuMVdsbE13MVZZT1Mxd3pXblBNcU1lMU5FOFF3aERVOVpFcFoxU1ZHN2pvMjE?oc=5",
+      "source": "AFPBB News",
+      "source_score": 95,
+      "published_at": "2026-12-07T23:36:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "トランプ氏、政府機関閉鎖なら米軍撤退とウクライナ支援削減を示唆    AFPBB News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "AFPBB News"
+      ],
+      "all_titles": {
+        "ja": "トランプ氏、政府機関閉鎖なら米軍撤退とウクライナ支援削減を示唆"
+      }
+    },
+    {
+      "title_original": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "title_zh": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "url": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-07T23:00:49+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder\n- Published\nA 17-year-old boy is now facing murder charges in connection with the fatal beating of commuter Liang Jie Cai, known as Jacky, on the New York City subway, Brooklyn's district attorney announced on Monday.",
+        "Charges against a 13-year-old boy who is also accused of brutally beating Liang have been upgraded to murder, as well, US media report.",
+        "Liang, a 42-year-old chef and Chinese immigrant, was attacked on 25 November and died of his injuries nine days later."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder"
+      }
+    },
+    {
+      "title_original": "美民调：仅11%选民支持美派兵介入台海 过半数认同承认中国全球影响力",
+      "title_zh": "美民调：仅11%选民支持美派兵介入台海 过半数认同承认中国全球影响力",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wdHcwUUpBOUtmN0tla0FFQUNvb1djUHJJRUxzcUo0MGtxajZMOXlwVFVQT3M5ajNEbU1uandWWUVUNXVRb2xPLW4xY1gtdGVpb1g1c2xtSnYtVXI3a19UclFOSWR5NHF0cFE?oc=5",
+      "source": "财新",
+      "source_score": 75,
+      "published_at": "2026-12-07T22:59:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "美民调：仅11%选民支持美派兵介入台海 过半数认同承认中国全球影响力    财新",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "财新"
+      ],
+      "all_titles": {
+        "zh": "美民调：仅11%选民支持美派兵介入台海 过半数认同承认中国全球影响力"
+      }
+    },
+    {
+      "title_original": "« Écologismes des guerres et des conflits au Moyen-Orient », colloque à Paris",
+      "title_zh": "« Écologismes des guerres et des conflits au Moyen-Orient », colloque à Paris",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcmpSb1kxY01xS0hVUFNQa1p0SlBmMl9fQ2g3S2FlNjRVUmlCbzFTVVk0c05pbjEwOVVfMlo0WG92WEpRcDJiX1dPYXhRRUJabTVTYlo3cjBabGR5cTJwU2pqcG8yTFEyU0pIazRqWHVtTnNtbkFIS0RVM2R6d25KNzZrbDRXeGZlOHJ4Sm5rNE9Eb19waHFaTU5scw?oc=5",
+      "source": "Reporterre, le média de l'écologie",
+      "source_score": 55,
+      "published_at": "2026-12-07T22:38:48+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "« Écologismes des guerres et des conflits au Moyen-Orient », colloque à Paris    Reporterre, le média de l'écologie",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "Reporterre, le média de l'écologie"
+      ],
+      "all_titles": {
+        "fr": "« Écologismes des guerres et des conflits au Moyen-Orient », colloque à Paris"
+      }
+    },
+    {
+      "title_original": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
+      "title_zh": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRFY4aW16elBMSUsxTUR5SHNvcnUyMi12M09CVXFwQ0hHTmVXWFJ6ZG9ibzZ5aV80V1duYlVfcVRqX2pNdnpNb2tMRFJNbm90Vmw0WU02V3JmVUhUd3dCdGFtajBxNmtNS1AyOHFxcS1PWDF6VlpCanlmTWlwSTQ5dGw2Ui1HNDFGU3hrV3l1YVg1THZlX3dFRl9HVjhjM3M2LWN5TkF30gGrAUFVX3lxTE1sS21sOW9ZNnhOQmpDTkVDWmFackx1YTc1dkxQODllR0tYczU3ZjhxUXZVTlRSX3p5VFdXOWh0bWdIaEpob29jOFlUa2FvaXVQOFFhZHZGMmZ2MkEwbXNQelF4OEg4eVBvVV9hd3VTUC03LXFxcDI5aV92Z2ZZa3g3eVh0WmZVTTNvV0VsMlUxT0R5TkZUaFhIXzU3WWZMWTNzVU4yektwTzY5OA?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-07T22:07:47+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe    Al Jazeera",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Romania rejects Russia’s demands for NATO troops to leave Eastern Europe"
+      }
+    },
+    {
+      "title_original": "Nasa publishes first images of the Universe from new space telescope",
+      "title_zh": "Nasa publishes first images of the Universe from new space telescope",
+      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-07T21:42:06+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Nasa publishes first images of the Universe from new space telescope\n- Published\nThe first photos from Nasa's powerful next-generation telescope have been revealed - and they are out of this world.",
+        "The Nancy Grace Roman Telescope has been able to capture \"more of the universe than anything we've ever put into space before\", said Nasa Administrator Jared Isaacman.",
+        "The telescope has reached its first vantage point 100 days into its five-year mission."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Nasa publishes first images of the Universe from new space telescope"
+      }
+    },
+    {
+      "title_original": "Snubs and surprises from this year's Golden Globe nominations",
+      "title_zh": "Snubs and surprises from this year's Golden Globe nominations",
+      "url": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-07T21:19:41+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Snubs and surprises from this year's Golden Globe nominations\nChristopher Nolan's film epic The Odyssey leads the race for the Golden Globes with nine nominations, as Hollywood's awards season gets fully under way.",
+        "The Golden Globes also honour television, with Beef leading the small screen nominations with five.",
+        "The winners will be announced at a ceremony in Los Angeles on 10 January, a key date in the build-up to the Oscars in March."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Snubs and surprises from this year's Golden Globe nominations"
+      }
+    },
     {
       "title_original": "Nvidia shares fall further as Huang's affair delays financial filing",
       "title_zh": "Nvidia shares fall further as Huang's affair delays financial filing",
@@ -51,6 +851,56 @@
       ],
       "all_titles": {
         "en": "White House uses $300m in settlement funds for Trump's DC projects"
+      }
+    },
+    {
+      "title_original": "Trump chantajea a los Demócratas en la negociación presupuestaria: \"Si fuerzan un cierre del Gobierno, nos veremos obligados a retirar nuestras tropas, incluidas Ucrania y la OTAN\"",
+      "title_zh": "Trump chantajea a los Demócratas en la negociación presupuestaria: \"Si fuerzan un cierre del Gobierno, nos veremos obligados a retirar nuestras tropas, incluidas Ucrania y la OTAN\"",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdV9hTDUyRE9yUzVoNTNTUG81cU4tSFJIWDhfdWk3ZE90Rmk5RVZTOG9YM245TFl5alpNTl9HTGFKRWg3Sk5LRHhqQlFlM1JUZGxNdG1VSVl5XzhMU0ZxczBTSWxXV2cyVFNIY3JwcTlVNERhSHE4MHVSNDd2QlFSbWZfRdIBgwFBVV95cUxOakFGNzg4THRQbE9BV0p0V3dHTmtZUGVaM3NGak93YlVWcE4tVW9URXMzUHNMWTBmWnNGbG0xd0xsd1h2cjlQaFNoVkdXUFpwVWxfeXVmaE9FUHctZzYwSHl0SFdsd2cta0NMYUFwdTQ3dE5BVkE4TW5EUDEzajNFNlFOUQ?oc=5",
+      "source": "El Mundo",
+      "source_score": 75,
+      "published_at": "2026-12-07T20:30:48+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Trump chantajea a los Demócratas en la negociación presupuestaria: \"Si fuerzan un cierre del Gobierno, nos veremos obligados a retirar nuestras tropas, incluidas Ucrania y la OTAN\"    El Mundo",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "El Mundo"
+      ],
+      "all_titles": {
+        "es": "Trump chantajea a los Demócratas en la negociación presupuestaria: \"Si fuerzan un cierre del Gobierno, nos veremos obligados a retirar nuestras tropas, incluidas Ucrania y la OTAN\""
+      }
+    },
+    {
+      "title_original": "Trump amenaza con retirar tropas de la OTAN y cortar la ayuda a Ucrania ante un cierre federal",
+      "title_zh": "Trump amenaza con retirar tropas de la OTAN y cortar la ayuda a Ucrania ante un cierre federal",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSXRQWm5ockNRcWNMSVpNcXJTbnc5OXBZUFhOdmNLUmVHUGhxMTJuRmZPeEo1ajJFT05WckhKd3B4S2tRS3lvWFJuam1PR0ZXcV9qUGRLWG9obk9EYkk0VTJ5MS13TVV3anNobkJIWjhxTlQ0NXZ3bU5oSGpORWgzNTNzUExKcm1iUWw0TmF3SHJYeFFOZGtOODFaS0JLUHVCQ1lfV9IBqgFBVV95cUxQVXVYaVlsS1pIMlBWX2dob2FZRXRhcW9vU21EaHNObU8yV1Jfd1pGdmQtZUpXbGgxU3JVaGJBM1VpUDFUWjdKcGNqaFlsRVk2eFNzZHN6U1dIZlFsNDZVWlo5Y1Y4SzFyUzFvcjdUVHN2TDZhY00zVXQzdVFFakJQQ0djQXJFTE5kVWc4dlEtSXBWRGF4bFpvTjI5bGp2ZjltYld3Qk5LcmwyZw?oc=5",
+      "source": "Hoy",
+      "source_score": 40,
+      "published_at": "2026-12-07T20:25:39+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Trump amenaza con retirar tropas de la OTAN y cortar la ayuda a Ucrania ante un cierre federal    Hoy",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "Hoy"
+      ],
+      "all_titles": {
+        "es": "Trump amenaza con retirar tropas de la OTAN y cortar la ayuda a Ucrania ante un cierre federal"
       }
     },
     {
