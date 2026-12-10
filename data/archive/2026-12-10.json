@@ -1,8 +1,683 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T01:29:41.638012+00:00",
-  "count": 35,
+  "generated_at": "2026-12-10T11:16:05.773251+00:00",
+  "count": 66,
   "articles": [
+    {
+      "title_original": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "title_zh": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-10T10:55:51+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed\n- Published\nA Danish man who was unknowingly cast in a TV programme dubbed a real-life Truman Show has said the experience left him angry and needing professional help.",
+        "Comedian Rasmus Wallbridge spent four months filming what he thought was a documentary about himself - only for it to be revealed to be an elaborate stunt involving 149 people, including his friends.",
+        "\"I remember laughing - not because I found it funny, but because it was the only thing that could come out of my mouth,\" he said, adding that he then \"fled\" a planned reveal party."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed"
+      }
+    },
+    {
+      "title_original": "プーチン大統領 ウクライナ侵攻「成果は良好」年末記者会見",
+      "title_zh": "プーチン大統領 ウクライナ侵攻「成果は良好」年末記者会見",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FUTVMbGROa0ZFOWxGVjhUVHFwbFV1QmdpRHAxeFp1UUNIdmhvTy1qaDhaUmlTQXdyZ0tMa1dKWUZNdnFLYWlYX0w2MDZhVVVnOTI0MFNicVo4TUxhaE44?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-10T10:53:42+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "プーチン大統領 ウクライナ侵攻「成果は良好」年末記者会見    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "プーチン大統領 ウクライナ侵攻「成果は良好」年末記者会見"
+      }
+    },
+    {
+      "title_original": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+      "title_zh": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWS1CTXFIYmw5RkcyWGlqWjF4c3pRZHVVOW1Bd3JyZEJtNHdFdEVsVXcxUFdaM1dESWVYdjJxeHVvdldPdFcxaFdSbDMyQlNQaUxSeGZjcDhWMU90dnJILUxjdXRyZDQ4T2QxbFR4M20xb1VpXzdQc1g5cG1QSV9LdGJ1OEtNX1Jqem9mMGlEdzF2VlQ3LVhReWVVSEkzZW5KOXVUVGhWZk84aGw4Smk2MG5LU0pwN212TC1mVEFQU3JaTkI4SnI5OA?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-10T10:23:45+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Putin takes questions on Ukraine war at annual press conference and phone-in    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "en": "Putin takes questions on Ukraine war at annual press conference and phone-in"
+      }
+    },
+    {
+      "title_original": "Berlín adquirirá 400 misiles Patriot para Alemania, Ucrania y la OTAN",
+      "title_zh": "Berlín adquirirá 400 misiles Patriot para Alemania, Ucrania y la OTAN",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSnZmejV5WWFJemh5UER4b2FBRGhuYkVKZWIyemQzYkUzNm9UdmVFNk5qQnd1Ul9zTW50TjR4eGVQdlJHOVEyYzNvNVV4RzE2WDFVSEJSZDBiZ0QzWHZsMXlWTk13ZTRrX0MxS2VlRF9vdW9hMUpMR08tbDBkRGFDZ3MyN0I4QmRSTl83WUQtOVlxT1c3WnBDOEV0eTFBdTI0ZDZmc1o3dTBRc3FEZHQ3RHVSTTY5ZV9wODBmWEJ0M1lfRHM?oc=5",
+      "source": "Euronews.com",
+      "source_score": 75,
+      "published_at": "2026-12-10T10:11:07+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Berlín adquirirá 400 misiles Patriot para Alemania, Ucrania y la OTAN    Euronews.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "Euronews.com"
+      ],
+      "all_titles": {
+        "es": "Berlín adquirirá 400 misiles Patriot para Alemania, Ucrania y la OTAN"
+      }
+    },
+    {
+      "title_original": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+      "title_zh": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TT1B2WGZMZW9veG1rTWFUcDBBYUZ0bnBpcHAxNjJ2ZEFLb2g3OW1DTWN2VFN4WHJab196UUtZS19wbG5aVVM3U18xTDQ4VTEzYjRIWWUxbGlKaDhVd2ZmVy1MdFhaRjBGTUNNSmZjOFRwRE44NmJsdW9SVUtleG8?oc=5",
+      "source": "The New York Times",
+      "source_score": 95,
+      "published_at": "2026-12-10T10:02:08+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO    The New York Times",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "The New York Times"
+      ],
+      "all_titles": {
+        "en": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO"
+      }
+    },
+    {
+      "title_original": "As War Weighs on Russians, Putin Holds Marathon Question Session",
+      "title_zh": "As War Weighs on Russians, Putin Holds Marathon Question Session",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGRDQ0JGcVJxb0N3Mmd5MmROaldOMlh3Vy16MndPTmFuTVpBb0dRa29PWVNqS3h2Njg5Snk1SXVsTVFHY29UYm9oak11TzUyemgxR3JwR25uTHhySTA4OGJvR2hSblo1UXVjcTVtUmxISjk3cFJqLUJiVm5Yc0pWbVFBUWVoN3JrWjZmUm9B?oc=5",
+      "source": "The New York Times",
+      "source_score": 95,
+      "published_at": "2026-12-10T09:57:41+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "As War Weighs on Russians, Putin Holds Marathon Question Session    The New York Times",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "The New York Times"
+      ],
+      "all_titles": {
+        "en": "As War Weighs on Russians, Putin Holds Marathon Question Session"
+      }
+    },
+    {
+      "title_original": "النفط يتراجع بفعل وفرة الإمدادات في أميركا وقوة الدولار",
+      "title_zh": "النفط يتراجع بفعل وفرة الإمدادات في أميركا وقوة الدولار",
+      "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxQV3BBVkkzWkFXYnVldExPQ2E0blplR1dnQldqSTRTb2lnc0w4QTJ2OHFVcE55ajFTd3dxdWNEVVZUV0c3YkttVWR1V2RhZGJUQjc4dWNhUlc1bjkydm4walE1MXBsVFZfOEdlTEQ1NEE1dGY2STRhU01pY01VSUgtNEFSS2gxTk1XQXdXa0x5amZUNmR3X3FSY2o5V2dCY0NSNEpWUGZseXh2YlFrTUFTQXRCUGZfazJVVzVlc2xxUkpOdDFkNWtERVotaFlkTkZYZllSbmN6VFBrX1R0U1BqRXgtVkZkZ2IxSklfek5zeWIyaXhtQk5oX3dkQ3ZZYkpWWUpvYUFKOEtMdUpLRG05eWtoaE5QRkk5TFQwTU9JeHBuVF9tR2tiODhJaWNpUTMtellEREdLODlwdU1kSXQyb2c1ZWEzQVBoUXF6blRKUjJoMHZERDZ5R0JWZzVIOTEwaWNlUWk5YUN3d2k4eEJvXzVvUnZkRW9EQ2QxYTF5ZXZqSWctZzdURlQ1eDlDNnRWbUx1ckxRT1IyaERabW41T05DM0tibVA1TldaYk5NWTVueHpjODEyck1WVUZkYkdnbFRIdjRnX2lrWFdjMl9rYV8tYm9peWpTOTQtNlhqekpOZGVweUsyYTR1cG5mQVhKeHlKbGFTaUZyTkRXWjU2bGxFUVo?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-10T09:09:13+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "النفط يتراجع بفعل وفرة الإمدادات في أميركا وقوة الدولار    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "النفط يتراجع بفعل وفرة الإمدادات في أميركا وقوة الدولار"
+      }
+    },
+    {
+      "title_original": "Major Gulf markets mixed as rate hike, geopolitics weigh",
+      "title_zh": "Major Gulf markets mixed as rate hike, geopolitics weigh",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYmJ0Y1FjQTR0YTR1d21FUkVYNkpzakJSZUhlbHdldVotZlNFUWI5cF95cTRGXzlodFRWX045UHNwNGlzaEpaLWhrVlB3VGlxYmtaNEhqMy01VVR3eFp6LU5STG1LSHd6dV9lM2Jsa1NJWGw4N0VHSmZQdFpVZnhZNEYwNE5SelJKZUR1N2RmaXdjSmZjZ1JQWmExbWkydUFMYnpJTDQtR2FaZw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-10T08:53:43+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Major Gulf markets mixed as rate hike, geopolitics weigh    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "en": "Major Gulf markets mixed as rate hike, geopolitics weigh"
+      }
+    },
+    {
+      "title_original": "La Unión Europea alcanza acuerdo para acelerar la movilidad de sus tropas",
+      "title_zh": "La Unión Europea alcanza acuerdo para acelerar la movilidad de sus tropas",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM2FzRUxvZVV5dU92T2FXQXZfRzBRM2dXaHpsRzJfdDJNbG95d2R6TTRrc3hxVWo3WTRsVHVSYmV5a1FDUmtnWUNXRjJqTlNTQ19vd3dIZDNFUGcyQ2NqOEROcGNFSTVQdUJLbWF3UnFIZ2xwTkxrcFZ1OWFfOU82NzJsYjM0S1BYa3BJcFFwUjVPV3Q3S2J2OHVIWdIBmwFBVV95cUxPQmx6TklzbFJYd2hBZkthY1NEX0ZVb2RETE82TXF1SGdMU3NIYkhrZXpUMFo4WmtCREJNY2pkektzTzhSOHhSNDJPTDlaVHh3WEN1X1FJWXF4ZWFYRmdFZE5paTRkNVJlOXhVY2pkNGkxMnZxc2xTNk5IaHNEdFFxbGdGTkhtNWpJQWRqZWRaU3BHNkwxM1JLMW9WTQ?oc=5",
+      "source": "DW.com",
+      "source_score": 95,
+      "published_at": "2026-12-10T08:47:47+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "La Unión Europea alcanza acuerdo para acelerar la movilidad de sus tropas    DW.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "DW.com"
+      ],
+      "all_titles": {
+        "es": "La Unión Europea alcanza acuerdo para acelerar la movilidad de sus tropas"
+      }
+    },
+    {
+      "title_original": "中東情勢、東北・新潟企業の8割「マイナス影響」 燃料費高騰など",
+      "title_zh": "中東情勢、東北・新潟企業の8割「マイナス影響」 燃料費高騰など",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uOWZ0UDc4VFNpRVRaSWk1YXhJQlVoWFNCcWNuXy1VUE9xODhEWTAxMFZLR0pPeDllNFpXb3lhOW5CcHlWaGJ4N0UtUXktYVBqQ3IybHg5eEhyU3NSQmtUVDZaaEt5cUM2d3Y4Rw?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-10T08:00:03+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "中東情勢、東北・新潟企業の8割「マイナス影響」 燃料費高騰など    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "中東情勢、東北・新潟企業の8割「マイナス影響」 燃料費高騰など"
+      }
+    },
+    {
+      "title_original": "中東の日系企業の黒字割合、8.5ポイント低下 ホルムズ危機が影響",
+      "title_zh": "中東の日系企業の黒字割合、8.5ポイント低下 ホルムズ危機が影響",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OWllFRXJyazR2UTU1RUZqdzItZGdncGxyTk5mUTMwMlJ1ZW9WcnIwUHcxajRITTdEbXhtenA1QV90dWN1aUJUU3V4NjR4OE1wMnpwWG5tLTdaUm54cmV0OUJlZk45aHkwRWZ2Qg?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-10T07:31:50+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "中東の日系企業の黒字割合、8.5ポイント低下 ホルムズ危機が影響    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "中東の日系企業の黒字割合、8.5ポイント低下 ホルムズ危機が影響"
+      }
+    },
+    {
+      "title_original": "„Eine ganz klare Inszenierung“ – Wanner über Putins angebliche Erfolge an der Front",
+      "title_zh": "„Eine ganz klare Inszenierung“ – Wanner über Putins angebliche Erfolge an der Front",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTU05dmc2NDd2MG92U2s0M2tfOVpzcW5SVTFyQTZtR1JPNGxvU3MzVkNqV3FheWpQXy02ZXVkRVpIYjRaaUVIam13UEc5YUNCYlhQVFp1Y3IzWmJlS3FodFBmLVJ6aTBHbWpxS09iM2V6NkJOUGNaMVlLQ0NHVURwVDNnUHZpcU5xNDFyS0dGTFFycVRWM1E2YXQ2MUtMOUdibTVsWWlheHBPZVo3eFBlOVJ0cnhVUGxQUWVNZTZjSmtZbXhBLXY2ekJzdGtjMkN6OS13andOc2VtUVozYnliNHRRaVJ2UGt0SnczdlRwMVY2ay1VSHFUcA?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-12-10T07:14:04+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "„Eine ganz klare Inszenierung“ – Wanner über Putins angebliche Erfolge an der Front    WELT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "„Eine ganz klare Inszenierung“ – Wanner über Putins angebliche Erfolge an der Front"
+      }
+    },
+    {
+      "title_original": "Indian state races to fight spread of deadly Nipah virus",
+      "title_zh": "Indian state races to fight spread of deadly Nipah virus",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-10T07:08:53+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Indian state races to fight spread of deadly Nipah virus\n- Published\nAuthorities in India's southern state of Telangana are racing to contain an outbreak of the deadly Nipah virus that has killed five people.",
+        "Nearly 700 people have been placed under either home quarantine or in hospital isolation, authorities say.",
+        "One person who has tested positive for the virus is currently undergoing treatment."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Indian state races to fight spread of deadly Nipah virus"
+      }
+    },
+    {
+      "title_original": "【随時更新】ロシア ウクライナに軍事侵攻（12月10日の動き）",
+      "title_zh": "【随時更新】ロシア ウクライナに軍事侵攻（12月10日の動き）",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05dFJhZmlIUmNxTEd5c1h1bnFDYnNTYnVFTHd0TWNIemI4U3NXQVh5WU9hQmdUMktEU3dfc0cyYlIyQU1lUWNPdDRIcHpUTDM5b3NOTEdMc3Z2d05YcjZF?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-10T06:32:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "【随時更新】ロシア ウクライナに軍事侵攻（12月10日の動き）    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "【随時更新】ロシア ウクライナに軍事侵攻（12月10日の動き）"
+      }
+    },
+    {
+      "title_original": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "title_zh": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-10T06:07:39+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Colombian president says his helicopter was targeted in drone attack that killed woman\n- Published\nColombia's President Abelardo de la Espriella has said his helicopter was targeted in a drone attack near the border with Ecuador.",
+        "De La Erpriella added that the drone did not hit his helicopter but instead fell a few blocks from the helipad, hitting a house in the city of Pasto where it killed a woman and injured another person.",
+        "He described Wednesday's incident in Nariño as a \"terrorist attack\", blaming Jacobo Arenas, a faction of the former guerrilla army known as the Farc, which has been accused of a series of drone attacks, car bombings and murders in recent months."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Colombian president says his helicopter was targeted in drone attack that killed woman"
+      }
+    },
+    {
+      "title_original": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+      "title_zh": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+      "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-10T06:00:20+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Exclusive: documents seen by Guardian renew controversy over UAE diplomat Lana Nusseibeh’s bid to lead UN The United Arab Emirates tried to “bully” a UN investigator who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations.",
+        "The documents, seen by the Guardian, show that Emirati officials urged the UN to investigate an independent expert who had collated data of suspicious flights from the UAE to Chad, where illegal weapons trafficking into Sudan had been monitored.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan"
+      }
+    },
+    {
+      "title_original": "NATO Cyber Chief Urges Governments and Citizens to Go Offline",
+      "title_zh": "NATO Cyber Chief Urges Governments and Citizens to Go Offline",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSlBDYVlZMjlDazh5U1JRRlZxVXNQTmNUZHFwUi1QSk5UdGJSZ0NlMGVFSlNtOTNpOVJWTlRNX0tac214a3J5LXkxczlGeU81aXc0LUp0Q2UtYWxEbjU4VFJ5dXh0RGFCQXBvb01nSWxaSVp4Y3pJNlMwWk9DSFg0SFNUaEhSNzhOVHJ1SENOVnVRWnJKR0w3NEpENng3R1Ewdk5kd0FuOERfa0tGMlBNUHJn?oc=5",
+      "source": "Bloomberg.com",
+      "source_score": 95,
+      "published_at": "2026-12-10T06:00:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "NATO Cyber Chief Urges Governments and Citizens to Go Offline    Bloomberg.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "Bloomberg.com"
+      ],
+      "all_titles": {
+        "en": "NATO Cyber Chief Urges Governments and Citizens to Go Offline"
+      }
+    },
+    {
+      "title_original": "Guerre au Moyen-Orient : l’Iran utiliserait Starlink, un gratte-ciel de Riyad frappé par les Houthistes… Le point sur la nuit",
+      "title_zh": "Guerre au Moyen-Orient : l’Iran utiliserait Starlink, un gratte-ciel de Riyad frappé par les Houthistes… Le point sur la nuit",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNS3VXVVJ1T2dQUVY2MExTUVFucC0yQTVRUHdyV0RJby1pcjdzRHlFa0pPc0ZpajJ2eFQzb3R6TzFHLVYtaXdNaW8tQ0FjZXpua0xNQm5kNXFpQzg4QVdRc3VGOXNNcE52UVlNSnpXVTF4aEF0NzlBZ243YnZfNGVERERZSXE0VXdrMUdOZ2pqZWxsNktoNk9VWE51V1N4LXhNRjFvWHNlRHhxejd1X0tTZEZIUTAyWnB2S1AzYkRocVdlNG5oZnJzZ2lVTEhybjFvd3FXN3N2WnpsUHRNSklkUUxlNDBac2p2bENNLWpYZlM5RjU3S081TWRjanotamY3YmItOWxrcmxicEh6dUxVdFNpTXdaR1I4cHdNa1d1SFpCUQ?oc=5",
+      "source": "Ouest-France",
+      "source_score": 40,
+      "published_at": "2026-12-10T05:07:36+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Guerre au Moyen-Orient : l’Iran utiliserait Starlink, un gratte-ciel de Riyad frappé par les Houthistes… Le point sur la nuit    Ouest-France",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "Ouest-France"
+      ],
+      "all_titles": {
+        "fr": "Guerre au Moyen-Orient : l’Iran utiliserait Starlink, un gratte-ciel de Riyad frappé par les Houthistes… Le point sur la nuit"
+      }
+    },
+    {
+      "title_original": "Suecia releva a Países Bajos con un sistema antiaéreo Patriot para proteger el centro logístico de la OTAN en Polonia",
+      "title_zh": "Suecia releva a Países Bajos con un sistema antiaéreo Patriot para proteger el centro logístico de la OTAN en Polonia",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTjk1RVN6S2FfN1VmMm16YXdfeVZQZ002aDdWcUZ0dDNHM3dSOEo0T3VOVzlrVUozcUpTVzRWY3hWeUFqMm1IdDY2ZmQ3QmFPc0ltc09RZDBXc3F6Qm9NdHc2dWpVS1RCdlVaVmp4Q1pUWTQyZXdiVVJ6M1FlOVVTWkFFbV9ES2w2RWxQZ18yMDFxbUNfdnVhTlRWMmdDOUMtNzNpb2hjXzdLTnF3UFRrUGxXd1FGcDhUZkFvWHB5eW9wc1RwWldwUkhWRm9XUUpLVWkycEZYMkM5SHlGdTJTRll3?oc=5",
+      "source": "Infodefensa",
+      "source_score": 40,
+      "published_at": "2026-12-10T05:04:50+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Suecia releva a Países Bajos con un sistema antiaéreo Patriot para proteger el centro logístico de la OTAN en Polonia    Infodefensa",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "Infodefensa"
+      ],
+      "all_titles": {
+        "es": "Suecia releva a Países Bajos con un sistema antiaéreo Patriot para proteger el centro logístico de la OTAN en Polonia"
+      }
+    },
+    {
+      "title_original": "Taïwan : la Kuma Academy forme les civils face à une potentielle invasion chinoise",
+      "title_zh": "Taïwan : la Kuma Academy forme les civils face à une potentielle invasion chinoise",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTEQ1UDFPbzVFX2c0dW14V2pBRVh5MnFJZVlGLUlUZWlkM0VQSk1sT1o2WFF1bVNWLWlxdGZwRnlHMVVWRzY3M2Z6ZEtleWd4MkIxdE85N2tCT3lLTlVUV1ljSEpyLVdhZURXbTkyT0thWklFS3NTSE5OLWY5bnZQbHFoQzluS1ZCZHVLajdDTzdHOXBRRUVsb1NGc3ZhLVJtbU5DOWdrR08wblgtVDB2UF9BaFRhakExN3lpaFpUZWJHdHJrYVZPa2RIUjhtdkFOalpZ?oc=5",
+      "source": "franceinfo",
+      "source_score": 40,
+      "published_at": "2026-12-10T05:00:07+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Taïwan : la Kuma Academy forme les civils face à une potentielle invasion chinoise    franceinfo",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "franceinfo"
+      ],
+      "all_titles": {
+        "fr": "Taïwan : la Kuma Academy forme les civils face à une potentielle invasion chinoise"
+      }
+    },
+    {
+      "title_original": "Mit offenen Karten – Im Fokus",
+      "title_zh": "Mit offenen Karten – Im Fokus",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxObjY2RG82MDY0V1NLWWJLYktFWUwxa1hLdWwxT1d0S3RnUU5aeEdoaHJ0YTJaNmZ4bndGWEtWbWh3dTM0bHA5dWgydkJKdk9jNEVuYWlJNlkyNHRuQklJa3BULXVtclZLOElqNDJtT21wQVlhWHc0UDVJbldWc0JwcUx2OG1sZmppOWwzOUxxNnlLeWRXOExfT2x4QXZFQ0liMEhWZEhyVm9seHdTX2s5dFdxaEhhSWVEd0xWbjJaU3B0RmlIZnhXVlhSQjhVb041MkVUbGIwTGVYUUUxSWJqM3ByZUVsalhFMkJVNHhUV0dZblY4d1Z0cGpHeXVvSDZld3BibE1IRmJjVEFIWjFYUlYzMkQ3WGhDTEhsZTBURV80SXc?oc=5",
+      "source": "ZDF",
+      "source_score": 40,
+      "published_at": "2026-12-10T04:07:30+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Mit offenen Karten – Im Fokus    ZDF",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "ZDF"
+      ],
+      "all_titles": {
+        "de": "Mit offenen Karten – Im Fokus"
+      }
+    },
+    {
+      "title_original": "États-Unis, Moyen-Orient Le petit prestataire qui concocte en urgence les ventes d'armes américaines au Moyen-Orient",
+      "title_zh": "États-Unis, Moyen-Orient Le petit prestataire qui concocte en urgence les ventes d'armes américaines au Moyen-Orient",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPa2t3aV9La0k1LU81aF8zc0NheElBQTFiTEZMRUtvblAzNnRrUlFIV2EzaUNaOW1vNXpWVURjSTIyUHJiYk9KYWNpYTVrRlB1QnNtRmhoOTQ0cmpZTTV0cVBBNXp5Vk9xbjJTVWZHcW9QV25faEkzbFlyNE9wNXg5T3o3bDhPLUgtUnJtY3l3anZVSm55V0tKUXpUSEQyTUt4WWFETWVDbEk3YUR5bTNoS2poVU5nSTBnUUU5bzFTWXQxUTVLQi1PSE1LVF8xRWtYMnVhWXNSNnpQZjI2TmFJQXNZM3lBazc5V0lSNU5jOUNjWXg4N1I3Ty1iSkNpaWpEU3QxOQ?oc=5",
+      "source": "Intelligence Online",
+      "source_score": 40,
+      "published_at": "2026-12-10T04:00:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "États-Unis, Moyen-Orient Le petit prestataire qui concocte en urgence les ventes d'armes américaines au Moyen-Orient    Intelligence Online",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "Intelligence Online"
+      ],
+      "all_titles": {
+        "fr": "États-Unis, Moyen-Orient Le petit prestataire qui concocte en urgence les ventes d'armes américaines au Moyen-Orient"
+      }
+    },
+    {
+      "title_original": "ルビオ米国務長官、ゼレンスキー氏は「恩知らず」と　トランプ氏のウクライナ支援を疑問視したことを非難",
+      "title_zh": "ルビオ米国務長官、ゼレンスキー氏は「恩知らず」と　トランプ氏のウクライナ支援を疑問視したことを非難",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoNlNQNkV6c19yTlhmdF9IUVZjNXJwS1pxdnAtdEJKTmZRS2EyLS16TXBGb2JlTFJHX19WM2Rjekl0LUZxR1MtQUlGS296cF9GUmVwWmkyTktDTEVBWXVEN9IBZkFVX3lxTE91Z2VCckhYQkhaUDM3TlNjTUwyVDluRlp4VllvdkRBbVF5WFBiZW1PcHRCWDYxTVNsQmxUNDJvSHFFYmlVWGFGeFFkd3dUZ3JHZGRfa0tNb3hRZEJTRUNVemNnbWc4Zw?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-10T03:38:10+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "ルビオ米国務長官、ゼレンスキー氏は「恩知らず」と トランプ氏のウクライナ支援を疑問視したことを非難    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ja": "ルビオ米国務長官、ゼレンスキー氏は「恩知らず」と　トランプ氏のウクライナ支援を疑問視したことを非難"
+      }
+    },
+    {
+      "title_original": "鲁比奥：俄乌冲突难以速决，泽连斯基对美“忘恩负义”",
+      "title_zh": "鲁比奥：俄乌冲突难以速决，泽连斯基对美“忘恩负义”",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvbVRMWFdCOWZhSkhaWVhKZGpGQW1xRnFCa05fOUpoOXJUdWpwc2c1QWpoVW0zcnRCXzVWUVY0VFVTWTREazJOYnJRWQ?oc=5",
+      "source": "凤凰网",
+      "source_score": 40,
+      "published_at": "2026-12-10T02:48:46+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "鲁比奥：俄乌冲突难以速决，泽连斯基对美“忘恩负义”    凤凰网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "凤凰网"
+      ],
+      "all_titles": {
+        "zh": "鲁比奥：俄乌冲突难以速决，泽连斯基对美“忘恩负义”"
+      }
+    },
+    {
+      "title_original": "Ukraine, US and Europe weigh peace talks with Russia",
+      "title_zh": "Ukraine, US and Europe weigh peace talks with Russia",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcGtWb1ZiSE9wdDJIUDU3bFoyVkZYeFVZbkJzVmszV1pabFhPc1FMVG1KNDRQRGR0OVRTSnhabWpiRURVWFRQa1VZLTNkeDhkQVZlQWFqa1JFWVEyODZpWVhiSlBmSUUyU3g5eWp3RDNNa09aelhWbTVwNUtrTDhaS180bnB5QTd3TnRVcmx2RXBUVGVhSEVLM9IBngFBVV95cUxQc1R1XzVsTVpVUUo5Ujktc2ZwQVhzMHRyVHNtdy1OSGRxb2lVcXdUeXlfRE5fRU5Pd1NRWEFIMFZSWnZWejVPQklWUF8yVU5FaloxZXZMNXpWRnlKQ0ZGcTBkemVPOGJsaXlXQUlUVktReTJLRnhja2dNVkNzREY3RzNhNVY3d3NsM25wWE9Pb1Rqck5saHNkX2JGNzJrZw?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-10T02:09:51+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Ukraine, US and Europe weigh peace talks with Russia    Al Jazeera",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Ukraine, US and Europe weigh peace talks with Russia"
+      }
+    },
+    {
+      "title_original": "100 دولة تبحث ضمان الملاحة في هرمز... وطهران تلوح بـ«أسلحة ردعية»",
+      "title_zh": "100 دولة تبحث ضمان الملاحة في هرمز... وطهران تلوح بـ«أسلحة ردعية»",
+      "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxQbTFtVFBfaHRtMW5STklJV0tUZGFaYmZUNFB1eHI3UHNtNE9veUVSRm9GSG1BT1VDdzBTZzZCT2ppRmt0YjNneHB2LUw3Mnc4LUZjZ0JSN3hiMk1DYjNyOGxyRzRWelZJZjJBS0ppTHRlVjh0WUV1M2o4aTNvbi02Yks0c3FjVmNKU1UtajI0cGhSSUhKRkZMNnB1VW4tMXNvX2t4djNEZzlUa2ZucFZSS3FCSm5faEtLSzhMQ2dtVlBnYUsySTI4bUNtZHY5T2NOOGgzVWxOejZJc2pTcThXQVBNUnZRS2V5eS05UWU5QTcyT3VTUDBIMnhQRVlBeF9rYXFEVnJGVElJZUF6WUN3Uk1HX01SY2wtbU5aVF9GeWJ6aGZlbm5NdjRNNWlnYjFiUjZLWUdLMWF2Z2tabjBsb2xrOHhjeTJwSzdIckFnbXI5eXNLeThFVkdEc29EcGhGSG9JWXRLaDFDelJHUmFkR3M1TWJpamotdUFnVURqa0Vrd2Y3RUdhSnhucjVUOVU0T3NJY0dQVlJEWnc1MGR5cWVESl8zNVpvamJvc1kyS29BVng4aFlST29zQTFDSmh6a0k4a0loQnJ0Z2x6VkUzSTJPTURQMTdZbEcyeDZGaUJLUEZJemVlbjhFaXNwMnFXWlVGOE1HMTlkVG9iVUpmNURxbzdISUxYRTlsMGVmRU9hN2M3OFRwOWotczVzQU1EZjJzYg?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-10T02:09:04+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "100 دولة تبحث ضمان الملاحة في هرمز...",
+        "وطهران تلوح بـ«أسلحة ردعية»    الشرق الأوسط",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "100 دولة تبحث ضمان الملاحة في هرمز... وطهران تلوح بـ«أسلحة ردعية»"
+      }
+    },
+    {
+      "title_original": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+      "title_zh": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+      "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-10T01:56:53+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from across China’s armed forces is on display this week at the country’s most important airshow.",
+        "The event in the southern city of Zhuhai has become a biennial showcase of the People’s Liberation Army (PLA)’s growing modernisation and self-sufficiency.",
+        "Dizzying aerial demonstrations and the chance to set foot on amphibious assault ships wow local crowds and reinforce state messaging around national pride and strength."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US"
+      }
+    },
     {
       "title_original": "ウクライナ北部の商業施設にロシアが攻撃、1人死亡30人超負傷",
       "title_zh": "ウクライナ北部の商業施設にロシアが攻撃、1人死亡30人超負傷",
@@ -26,6 +701,31 @@
       ],
       "all_titles": {
         "ja": "ウクライナ北部の商業施設にロシアが攻撃、1人死亡30人超負傷"
+      }
+    },
+    {
+      "title_original": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+      "title_zh": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+      "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-10T01:08:08+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Trump and Xi have discussed Youlin Chen, who has studied underground nuclear tests, twice this year with the US leader expected to raise his case again at the G20 China has put an American seismologist on trial despite US efforts to secure his release, his family confirmed, a move that comes before President Donald Trump is expected to meet Chinese leader Xi Jinping next week.",
+        "Youlin Chen , who has researched how to detect underground nuclear tests using seismological data, “had a one-day secret trial” on 20 October, his wife, Yufang Rong, said in a statement shared with AFP on Wednesday.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "US seismologist was put on ‘secret’ trial in China because he is American, wife says"
       }
     },
     {
@@ -54,6 +754,56 @@
       }
     },
     {
+      "title_original": "“中美民众对话2026”聚焦夯实中美关系民众基础",
+      "title_zh": "“中美民众对话2026”聚焦夯实中美关系民众基础",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5bjBBREg2RzJHallzdlhUcDhGbHVXbW1qV3FCNE9QYzY4dkM0c0lVbUFMQmtwZ3pWRjBfdXlBdmpmWGFKeVJ1UmFOQTl0MGNoTHdUQU9ScFdaN1psdVo1SkQ4Z3RqcTVFSWc?oc=5",
+      "source": "人民网",
+      "source_score": 40,
+      "published_at": "2026-12-10T00:59:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "“中美民众对话2026”聚焦夯实中美关系民众基础    人民网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "人民网"
+      ],
+      "all_titles": {
+        "zh": "“中美民众对话2026”聚焦夯实中美关系民众基础"
+      }
+    },
+    {
+      "title_original": "Why this super El Niño is raising new questions about our changing climate",
+      "title_zh": "Why this super El Niño is raising new questions about our changing climate",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-10T00:27:23+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Mind-blowing, jaw-dropping and unprecedented.",
+        "A whopper, a monster, and on steroids.",
+        "Climate scientists are generally quite cautious in their language."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Why this super El Niño is raising new questions about our changing climate"
+      }
+    },
+    {
       "title_original": "Vance praises Joe Gruters amid RNC chair fight",
       "title_zh": "Vance praises Joe Gruters amid RNC chair fight",
       "url": "https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573",
@@ -76,6 +826,31 @@
       ],
       "all_titles": {
         "en": "Vance praises Joe Gruters amid RNC chair fight"
+      }
+    },
+    {
+      "title_original": "美国尚未给出时间表，格陵兰总理：希望北约能来常驻",
+      "title_zh": "美国尚未给出时间表，格陵兰总理：希望北约能来常驻",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GRVpDQnp3UTZrQXZhVE9lb0dVQ3lyeUNjd0RnZlBEZUlwbGltZFctRldHV2RGM3I1d3U0UHVMRWdoYzVtcjlwWW51aklCSC1EUEtfS25ZaXBRRExlRzJNWWV4VnhJVVVEUVgxNG5TNHhKTlU?oc=5",
+      "source": "观察者网",
+      "source_score": 40,
+      "published_at": "2026-12-10T00:03:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "美国尚未给出时间表，格陵兰总理：希望北约能来常驻    观察者网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "观察者网"
+      ],
+      "all_titles": {
+        "zh": "美国尚未给出时间表，格陵兰总理：希望北约能来常驻"
       }
     },
     {
