@@ -1,8 +1,533 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T04:23:27.619432+00:00",
-  "count": 35,
+  "generated_at": "2026-12-11T12:00:53.020111+00:00",
+  "count": 63,
   "articles": [
+    {
+      "title_original": "【随時更新】ロシア ウクライナに軍事侵攻（12月11日の動き）",
+      "title_zh": "【随時更新】ロシア ウクライナに軍事侵攻（12月11日の動き）",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ISlNORGFzQlVnWGJJanRRQmJhMkMxNUNVRUw2SzJZaEpIV2JteHFWaDlxcnM0V3Nic1h5VEhzZjA4Q19fNjNBOTJDZnFORDVhellZOEE5QlhHNDAtcl9R?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-11T11:11:48+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "【随時更新】ロシア ウクライナに軍事侵攻（12月11日の動き）    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "【随時更新】ロシア ウクライナに軍事侵攻（12月11日の動き）"
+      }
+    },
+    {
+      "title_original": "CEO当下应如何界定地缘政治风险？",
+      "title_zh": "CEO当下应如何界定地缘政治风险？",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWNBTkdBRnVVMWQwM1VMeUc0ZGtnWjFwNVdwRXBabnlodzVTb1BzajdhUVlLeGJkdnlTb1FBTHFJbTFZSmM0YVM1R0ZGT0REcGZjQjNJSllONzRiNXZSaTBMTks4Q2NaYTE4eWlzdEFNakkzdTVMRXM0T1BnRHFMS0p0RTROd0d2?oc=5",
+      "source": "华尔街日报中文网",
+      "source_score": 95,
+      "published_at": "2026-12-11T11:06:50+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "CEO当下应如何界定地缘政治风险？",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "华尔街日报中文网"
+      ],
+      "all_titles": {
+        "zh": "CEO当下应如何界定地缘政治风险？"
+      }
+    },
+    {
+      "title_original": "Vance and Rubio’s Cold War?",
+      "title_zh": "Vance and Rubio’s Cold War?",
+      "url": "https://www.politico.com/video/2026/12/11/vance-and-rubios-cold-war-2252652",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-11T05:45:00-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Vance and Rubio’s Cold War?",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "Politico"
+      ],
+      "all_titles": {
+        "en": "Vance and Rubio’s Cold War?"
+      }
+    },
+    {
+      "title_original": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+      "title_zh": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+      "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-11T10:32:12+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived.",
+        "Punch, a one-year-old Japanese macaque, died on Friday at a veterinary facility at Ichikawa city zoo after falling ill this week, the zoo said on social media.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan"
+      }
+    },
+    {
+      "title_original": "Russian strikes kill six, target key infrastructure across Ukraine",
+      "title_zh": "Russian strikes kill six, target key infrastructure across Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZG9iZ2U1SHY5S3ZQdU9rTWlON3A0X1pZRTFGM3FLcUI1M2lONEJlOG5IdERoN25DUURsUVNHQXBVVlAyUGI2Q1dHczVJU1BGblN1UXV6SmprLWZJdGlSbDlES09qNHhyRWd6LUw4Uk9ZVTZRRUtKSmdUdkYzcmlsZTlKc2ZUZ3RFd1FubkozREJwM3h1QXduUEw0ejVLbVViMFdTSmc2MnNjeXPSAbABQVVfeXFMUFB6S1FwU2VwLUM5YWJ6bWRMZFdBTF9rQWxKczh3d055Q1laWnBONVM0ZEM4MGJkN0I4WkNfdHAyV1hpYmk0N3BCYWk5N0xFTkJRTFdLVl9VRVprOFkwb1ZBTUltM3BfTnBKZXpRbzAyaWcyMDhaYUtrVUVyQk5RSFBvNVpMaFlfMlpVWDdsaUtiYWlPLXVEck9ocUxJYVRqbWxab1BDTVoxOXpxWGE2Skk?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-11T10:29:31+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Russian strikes kill six, target key infrastructure across Ukraine    Al Jazeera",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Russian strikes kill six, target key infrastructure across Ukraine"
+      }
+    },
+    {
+      "title_original": "ロシア軍がウクライナ攻撃、キーウ近郊などで計6人死亡 橋も被害",
+      "title_zh": "ロシア軍がウクライナ攻撃、キーウ近郊などで計6人死亡 橋も被害",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZnBmYkt0MUZZYU1ySzZQZGl5cnBUaG1oRjRFV3RZc3NwWXVJNFF5WGVWaUdkb3I1ZGJvdnBRMHJOYnRsYjhzQ1ppUGhUa1VjaE11ZW5zLTREb2Vyc1BfTVZ1TnJ1OTAzMUhWb3I0Vm9LWXRvRzFNVF9mSmpINUs3bTdYMGhTQQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-11T09:20:59+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "ロシア軍がウクライナ攻撃、キーウ近郊などで計6人死亡 橋も被害    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ロシア軍がウクライナ攻撃、キーウ近郊などで計6人死亡 橋も被害"
+      }
+    },
+    {
+      "title_original": "Russian general's Ukraine war claims raise eyebrows at home and abroad",
+      "title_zh": "Russian general's Ukraine war claims raise eyebrows at home and abroad",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLXBlb0FPMWRJR0t2eEhZSFp2WDdFZDcxcVlkek1HejBvQTdEZlVRYlVfSjB2ejZSYWFlbV9ZZC1VZGZuYklGSjJLd1VHdlZoalM5Tmc5azhTWTJwSlZhaHlwbmVvdUFFSnB1MHRkbEJxUFJVeFFNNVpSNENBTE50ZzdoY0FqMHpGLTZhcVU4VG0yOTZleDJnUUc4ajd2bUtPcVIxR3J2MlhTNmp4LTlIZg?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-11T09:20:33+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Russian general's Ukraine war claims raise eyebrows at home and abroad    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "en": "Russian general's Ukraine war claims raise eyebrows at home and abroad"
+      }
+    },
+    {
+      "title_original": "IEA、27年の石油供給見通しを引き下げ 中東で攻撃激化",
+      "title_zh": "IEA、27年の石油供給見通しを引き下げ 中東で攻撃激化",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iMm9waVpBTTJKNk1ZdndkZzRPRjYzb1dHUTA3WWVNaHJ5clQ2dmxYZmFLSEI1Zm4zNW1IM1pTTHZNdWRod0RjN1pkc056b2tVNjhUTUxDaFRfN3dhMWNrWDBxM1YyY0wybGZRQw?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-11T09:19:09+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "IEA、27年の石油供給見通しを引き下げ 中東で攻撃激化    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "IEA、27年の石油供給見通しを引き下げ 中東で攻撃激化"
+      }
+    },
+    {
+      "title_original": "OPINION. « Géopolitique des Corridors et Supply Chains : enjeux et opportunités »",
+      "title_zh": "OPINION. « Géopolitique des Corridors et Supply Chains : enjeux et opportunités »",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWllGdHNoRXByU1NVRHhnTm9abUxXWDdYc0xPemtrWE9KYUV3ZDZ0ampnNFlNVEQ4Mk9CalZvRTVpVkpVMDBQdkR1YmJBajc0enROX3NqZy0wUjJQTWNEN2E4YTRzVnViNm8xS3ZZemdmMDFLVXhNVjBDVEhzdXRPOVRISW5uNGtWNTJ1UUNKOC16UlM1MGJxT1EzYlpDTTRMWnF2M2VUdWpqQl9YWTlJRlNWRzRQaUUzVHpVQ1NWUjBpRU5BeGZPVE5R?oc=5",
+      "source": "La Tribune",
+      "source_score": 40,
+      "published_at": "2026-12-11T09:00:01+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "« Géopolitique des Corridors et Supply Chains : enjeux et opportunités »    La Tribune",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "La Tribune"
+      ],
+      "all_titles": {
+        "fr": "OPINION. « Géopolitique des Corridors et Supply Chains : enjeux et opportunités »"
+      }
+    },
+    {
+      "title_original": "ما مستقبل النزاع الفلسطيني الإسرائيلي والحرب في الشرق الأوسط بعد سقوط نتانياهو؟",
+      "title_zh": "ما مستقبل النزاع الفلسطيني الإسرائيلي والحرب في الشرق الأوسط بعد سقوط نتانياهو؟",
+      "url": "https://news.google.com/rss/articles/CBMiiAZBVV95cUxOaDI2UUE5SlF6SFdrZ0pnZkNmYXBTWTNveUg0WEtXc1ZtRmpDMHRiZG5uN2ZPWnJ4eXNzWG9WU3pYc3hrZ00tQW9mcXAxYklrREJXVEFySGxCRUtXZnZEUnhiMWhTZEozaTdtYXJCSGM5UUtteEhjb1d6dGt3QjNFcUVWeDZ5U3IzU0tkeW1yTGgwMWlLQWpjbTlkdTJEb3dLYkxYYjJ1T2twYzJCc0tIRnhTQW5jcm9sMkkweVY5ckt4X29qdFV0OFl1NkZfQ2w1S3lzN24tU1pJVlU2OS1ONk9pWF96bjZzRVFlR1BKRTFYaWlOS0lGcXVha3Bhb3p2eEVNanV2ak1KUC1mZXVMZzhnUVNrRk5Qa250dHRCUDIxa2tudGtzY0VuN04xNHdaQWlnLUpKcnZNYXo3Y1NOU2VGRkxLc0NZZXI2VnlCUGo1bVZvclRUeGZCWmtKSl9ySV9JWEFMMXRCSkZFTW9UdzU2T0pTVG4yeWxOWFctLXJmd1pWMGdZZDh6XzZ0TGt1U2VpRnRHVmZYa2VobDIyN012ZFZpNGd3WDZKQlZvQUZYMEdGQWprUTdGbzVsUEtQbTZmWWhDYnUxZkhzc2dtRHN3RDdIM29Ed080ZWlrSXdraTZhdlJ4YTl3MV9ydTU4cVcwU3N6MTB5UTlrLXlCTDBKeVNjUmtSNTZxNmo2ODAwYThLMmltNmNVRnc5MzhJX2V4dUhpRk1zc1RQQ3NINkRJUUtnd283NUloWkdLSzk1eUVzY2dadXJoaDUtby1jVUxzWWtSbkstOTRqWk84ZEFBMEFaR1FNcjh4cEp2SVdxcmlpME96bDVvUWZVRkFaV3B1YXpYOUhJMDFfNHhRWms3NldPbS1IU2hqNkxGdG5lOTVFQUJwS1lfcUVlT09JLXR1bzk0OFpNdXhWU05yc2Qwb0poR1IwYkxWQVB5SXM5ZzQ5dERfeDBSQXN4RVlRa3RBTDRkWWNKNXNqVkhPblJ3aksyczV4aXd1SnBTUzN6NzhNeFBXTw?oc=5",
+      "source": "France 24",
+      "source_score": 75,
+      "published_at": "2026-12-11T08:51:20+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ما مستقبل النزاع الفلسطيني الإسرائيلي والحرب في الشرق الأوسط بعد سقوط نتانياهو؟    France 24",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "France 24"
+      ],
+      "all_titles": {
+        "ar": "ما مستقبل النزاع الفلسطيني الإسرائيلي والحرب في الشرق الأوسط بعد سقوط نتانياهو؟"
+      }
+    },
+    {
+      "title_original": "ウクライナがロシア都市を攻撃、14人死亡　南部タガンログ",
+      "title_zh": "ウクライナがロシア都市を攻撃、14人死亡　南部タガンログ",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yLUc2OFdIM3VZNVhGb0piM2ZLd0hhN1VCaFllZGZOY0xDcl9HSzhxWWJ0eWRUV3FtMFprSTJFcEt0MTJ3Y2YwQzJUS2FpbHJ0aU1aVER1MENaR0VkVTRCQ9IBZkFVX3lxTE5LRENuTjRIUTRja2pLZldFbEFSZTNYNWZYVFppM0FqZ1NhQXcxUnNmUDd4Qk1neG53b205UDFXYUxTY2FwbndSVzRhZThXb0xRYTA3SnpJSE04WFIwUEgxcU1iSk9rZw?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-11T08:04:08+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "ウクライナがロシア都市を攻撃、14人死亡 南部タガンログ    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ja": "ウクライナがロシア都市を攻撃、14人死亡　南部タガンログ"
+      }
+    },
+    {
+      "title_original": "ＥＵ、中期予算とウクライナ支援の協議を1月に先送り",
+      "title_zh": "ＥＵ、中期予算とウクライナ支援の協議を1月に先送り",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQUswLVRBQnpVV2t2RWZxYkVmUTZ3X21hMHVSRUhNRUJfYnpGbmVObV9Pa2hoMThIeGU3dVBHTTF4YnpQWmFUSDZnUzdSSTNtM3dJcWxxcmprTGV6OUlBNkdlbXhCNjliZVllTDBjSDdLVmIwLUpwbV9XZGd3OXVQYVhNemxwUU5lOWc?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-11T07:26:18+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "ＥＵ、中期予算とウクライナ支援の協議を1月に先送り    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ＥＵ、中期予算とウクライナ支援の協議を1月に先送り"
+      }
+    },
+    {
+      "title_original": "核戦力・ウクライナ情勢・メラニア夫人、プーチン氏が年末会見で語ったこと",
+      "title_zh": "核戦力・ウクライナ情勢・メラニア夫人、プーチン氏が年末会見で語ったこと",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DX19iaEVHSEFod1prWDhyc1BFWE5GYnEtZjhINzR2QlBZZXJmVkNLZ3ZKbFNPaGxrWmxQOW5palhoY3prYWY0UUt6N3BMTndiYUpv?oc=5",
+      "source": "CNN.co.jp",
+      "source_score": 95,
+      "published_at": "2026-12-11T07:03:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "核戦力・ウクライナ情勢・メラニア夫人、プーチン氏が年末会見で語ったこと    CNN.co.jp",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "CNN.co.jp"
+      ],
+      "all_titles": {
+        "ja": "核戦力・ウクライナ情勢・メラニア夫人、プーチン氏が年末会見で語ったこと"
+      }
+    },
+    {
+      "title_original": "النفط يتراجع 3% مع انحسار المخاوف الجيوسياسية في الشرق الأوسط",
+      "title_zh": "النفط يتراجع 3% مع انحسار المخاوف الجيوسياسية في الشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGh3VklVQzAwMGhOSGNleGVfSnRZWktoUU1SZ1hSLWlyV2Q3S05Bekt6WHpqQ2R2R211NGZtRGF4cDFJMWYxaWt2NzBUOXZhb0ktSUZYVURQSVlTVUxRRENLcXNYUUZYdWhELWQyTmpjMjBjVTJxbTdsRTd4QmkxblBZWG92MWM4dzBoYmlYWUVZNW84U2ppcGYzZ2RuUHlMQ0hEZG1nM3lURmpqWmpfemhB?oc=5",
+      "source": "Forbes Middle East",
+      "source_score": 55,
+      "published_at": "2026-12-11T06:50:43+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "النفط يتراجع 3% مع انحسار المخاوف الجيوسياسية في الشرق الأوسط    Forbes Middle East",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "Forbes Middle East"
+      ],
+      "all_titles": {
+        "ar": "النفط يتراجع 3% مع انحسار المخاوف الجيوسياسية في الشرق الأوسط"
+      }
+    },
+    {
+      "title_original": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+      "title_zh": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+      "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-11T06:23:16+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest drug cartel.",
+        "The operation – dubbed “Dunkirk” by the president – targeted a Gulf Clan camp in the country’s north-west, as part of De la Espriella’s offensive against criminal groups.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Colombian president says 20 Farc dissidents killed in airstrike on camp"
+      }
+    },
+    {
+      "title_original": "Putin alardea de tener más armas nucleares que todos los países de la OTAN juntos",
+      "title_zh": "Putin alardea de tener más armas nucleares que todos los países de la OTAN juntos",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMHc1M3NfdDFneWlOY3NoQV9xa29PZ0hBaWt4aVhoTTJrc0lmV3M4d0dWay1qNEd3emVJOXNra1NmMHZfaFZkb3BrZ2hocVQwMGpkeENYM3ZEWGN1Q1JQOGtNTkhleEpvdWl0bmhaVUtDSVFiOVhTUDRVNXFVSWVCWDR5eUx6TlFoOXhoRll4amJRV0JnbTB2cnM2Yi12YTQ0NnR5cU1IdVN6azh6NDV3Zi16dWhTSmVFelJRbzdsQkg?oc=5",
+      "source": "EL PAÍS",
+      "source_score": 95,
+      "published_at": "2026-12-11T05:55:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Putin alardea de tener más armas nucleares que todos los países de la OTAN juntos    EL PAÍS",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "EL PAÍS"
+      ],
+      "all_titles": {
+        "es": "Putin alardea de tener más armas nucleares que todos los países de la OTAN juntos"
+      }
+    },
+    {
+      "title_original": "Guerre au Moyen-Orient : Gadi Eisenkot, nouveau Premier ministre d’Israël, frappes saoudiennes au Yémen, … Le point sur la nuit",
+      "title_zh": "Guerre au Moyen-Orient : Gadi Eisenkot, nouveau Premier ministre d’Israël, frappes saoudiennes au Yémen, … Le point sur la nuit",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQUDMzRFB5YjhlXzZrVnVnV240NW4wU2VJU2hfLXROb2R5U1dLYmNhcWpaVHloUVlRaExxSThtU25PbEdwTlN6NzNkdGZfTk4wRXJuaDBpY3RQVEVxWTU1b2E2WWFJREdZRks0dzRlY2lNYUFKSU5yWU9RdzJfTm5pOEQ4XzdneEg3T0VJdnRFSnM3S3lMT1RTa3pxVmptWGIzWEhlRGlJVVBVU1JPbWF1QkpvMURFWThSaWx5N3J4Z3dteFY3ZUtYMGYzelZoWVVUbzB6dHJiRTRkM2RIR0lXV1JJVnB3MUlNNkxkcHc0bTJsd2FNYkt3dk9WbjZLc1ljZ2tUNVVIbUlycUJKY01XRmJiaGVIUlJxY1NIdFZneVk?oc=5",
+      "source": "Ouest-France",
+      "source_score": 40,
+      "published_at": "2026-12-11T05:53:50+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Guerre au Moyen-Orient : Gadi Eisenkot, nouveau Premier ministre d’Israël, frappes saoudiennes au Yémen, … Le point sur la nuit    Ouest-France",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "Ouest-France"
+      ],
+      "all_titles": {
+        "fr": "Guerre au Moyen-Orient : Gadi Eisenkot, nouveau Premier ministre d’Israël, frappes saoudiennes au Yémen, … Le point sur la nuit"
+      }
+    },
+    {
+      "title_original": "プーチン氏、ウクライナ東部の制圧は「必然」　恒例の年末記者会見で主張",
+      "title_zh": "プーチン氏、ウクライナ東部の制圧は「必然」　恒例の年末記者会見で主張",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54bnJNMkwtckFfaFZROVVRSnhWeUc4XzNQVklCYktSTTlVWDNVZURFdm1mNGE1OUZhM3lzNS0weEZMOFU0NWtTOUtiMlZrWFVuTktMVmRCNk5NUGlsWllYUNIBZkFVX3lxTE1lTG54YVJuOGZjdWo5Ml93YWlKN1VuNElsUEd0UGcxb1JZeW5qVVJaN1E5V2pBdkliNUdCNjZqb0RDcXpLUGlGQmJJMlRKazZrTElfeFBaWk92eUlqYTJBOUpqNlU0Zw?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-11T05:49:05+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "プーチン氏、ウクライナ東部の制圧は「必然」 恒例の年末記者会見で主張    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ja": "プーチン氏、ウクライナ東部の制圧は「必然」　恒例の年末記者会見で主張"
+      }
+    },
+    {
+      "title_original": "Why Volodymyr Zelenskyy is 'more frustrated than ever | Full Interview",
+      "title_zh": "Why Volodymyr Zelenskyy is 'more frustrated than ever | Full Interview",
+      "url": "https://www.politico.com/video/2026/12/11/why-volodymyr-zelenskyy-is-more-frustrated-than-ever-full-interview-2252251",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-11T00:00:00-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Why Volodymyr Zelenskyy is 'more frustrated than ever | Full Interview",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "Politico"
+      ],
+      "all_titles": {
+        "en": "Why Volodymyr Zelenskyy is 'more frustrated than ever | Full Interview"
+      }
+    },
+    {
+      "title_original": "À Grenoble, GEM mise sur la géopolitique, un domaine très prisé des étudiants",
+      "title_zh": "À Grenoble, GEM mise sur la géopolitique, un domaine très prisé des étudiants",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX1NKdDVLbVc5YTVsbERFd0JuYW91bDVlM2FCdkZ6akxIa1FjaE53U3dCLVRIaEY1OFhfS1dGalV4NnlWeHp0QzZ0RldWZjU0SFJobFZnVEJPSU5JTFpYN0tHN0VVLVlsUUdWcmdoNFZtMkRaN1JrcE9yaWwtN0dGZWlQc3JFdTB2SW5NdjAtWTNGVTNiZVNJbDh3WnJrRkR3RE9vQ3dmazlKWDFyMFBDZmtJclJweVRQLWxpREExWmw4b1lUblRJSQ?oc=5",
+      "source": "Le Figaro Etudiant",
+      "source_score": 40,
+      "published_at": "2026-12-11T05:00:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "À Grenoble, GEM mise sur la géopolitique, un domaine très prisé des étudiants    Le Figaro Etudiant",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "Le Figaro Etudiant"
+      ],
+      "all_titles": {
+        "fr": "À Grenoble, GEM mise sur la géopolitique, un domaine très prisé des étudiants"
+      }
+    },
+    {
+      "title_original": "英伟达丑闻搅动国际局势，欧洲重新调整与中美关系",
+      "title_zh": "英伟达丑闻搅动国际局势，欧洲重新调整与中美关系",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFUklYLThCdW9jU0tHdi0teG9mX1ZBbG1RX0dOdmVIUkV5RUJoQnBwNEJyZUlSY0xELWQ0QThDRUlKTWZkQjEzcmdVaEFIUHFOaVFBUUZUMHdqZm1pTnFBaWs2aVRJMmhPbjFnRkxjOF8?oc=5",
+      "source": "纽约时报中文网",
+      "source_score": 40,
+      "published_at": "2026-12-11T04:33:02+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "英伟达丑闻搅动国际局势，欧洲重新调整与中美关系    纽约时报中文网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "纽约时报中文网"
+      ],
+      "all_titles": {
+        "zh": "英伟达丑闻搅动国际局势，欧洲重新调整与中美关系"
+      }
+    },
     {
       "title_original": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
       "title_zh": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
@@ -29,6 +554,56 @@
       }
     },
     {
+      "title_original": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "title_zh": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-11T04:17:38+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Cyclone lashes Maldives after triggering floods in Sri Lanka\n- Published\nA cyclone has hit the Maldives on Friday, as the tiny Indian Ocean nation known for luxury tourism declared a state of national disaster.",
+        "Cyclone Kaani made landfall south of the capital Male, carrying maximum sustained winds of 65-75mph (105-121km/h) with 80mph gusts, the state weather agency said.",
+        "Maldivian President Mohamed Muizzu warned of \"significant risks\" to life and property as he placed the country under a state of national disaster on Thursday."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Cyclone lashes Maldives after triggering floods in Sri Lanka"
+      }
+    },
+    {
+      "title_original": "Putin advierte a Europa: \"Tenemos más armas atómicas que toda la OTAN\"",
+      "title_zh": "Putin advierte a Europa: \"Tenemos más armas atómicas que toda la OTAN\"",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbm16SnY5eV9WV3lKMVpSWGJjcG4zcFlqZmJReGRhNEZDdW9BR0JOLVl5M3VYb2RreXlXTFpMTUZvQjg4Y2x4UWtIWWF0T21DZDBlc0ZFVG1nZEhGYVBTZ3lNelphYmpMVzJDXzdJTnJpcEZESjVQa2p1QTJFdlRqNS1HRmxNOEdQWGtMeGdERHQ5Yk53dlZBRzNCWmJUaGRGaTdOQkNyM2p3TWdPa211dUlkeUctZFF1T3c?oc=5",
+      "source": "Heraldo de Aragón",
+      "source_score": 40,
+      "published_at": "2026-12-11T04:00:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Putin advierte a Europa: \"Tenemos más armas atómicas que toda la OTAN\"    Heraldo de Aragón",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "Heraldo de Aragón"
+      ],
+      "all_titles": {
+        "es": "Putin advierte a Europa: \"Tenemos más armas atómicas que toda la OTAN\""
+      }
+    },
+    {
       "title_original": "En Israël, Gadi Eisenkot devient Premier ministre et veut tourner la page Netanyahu",
       "title_zh": "En Israël, Gadi Eisenkot devient Premier ministre et veut tourner la page Netanyahu",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS08yS3lVZFRxR2FjWmlZd1hWU3NDa0prNjRUY1l5YkVhN0dYMkV1NGJQV1NFbHd2c1k5dDZNckVwLWRFU1liR09CRkxaWnc2MndCX2hsOW54SG1tR3hlQ0xXR25xYTdNVWtka014b3ItVExhVnRPNEVjQjkwUXdFalRKbXRxcnI2bzVaWDBDQ1dkOWJfZEdnZ1kwd1ltaUUzczNRMHBXR0V6Y2UzTmE3TU5tVDFvaFpGNnc?oc=5",
@@ -51,6 +626,56 @@
       ],
       "all_titles": {
         "fr": "En Israël, Gadi Eisenkot devient Premier ministre et veut tourner la page Netanyahu"
+      }
+    },
+    {
+      "title_original": "俄乌战争：普京声称将继续攻势-欧时大参–欧时网",
+      "title_zh": "俄乌战争：普京声称将继续攻势-欧时大参–欧时网",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMGlMNGh5ajdCQjhQcGJCNVBBVVBNeE84UWJwMjBXQ1g5SDVOM09ZckU1ajlMYW8za2FRTFFnR1lZM21yV1R3QUROMFFMQTBoVEVWbFprUVBhSmV1Q1ltSEx0b1dkRzduTWNPcm1LQ1gtOXdCYlkyZ0tNaWpnZFFmcV95QS1qd1pDcnhqcjJ3VkJtUQ?oc=5",
+      "source": "欧洲时报",
+      "source_score": 40,
+      "published_at": "2026-12-11T03:15:17+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄乌战争：普京声称将继续攻势-欧时大参–欧时网    欧洲时报",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "欧洲时报"
+      ],
+      "all_titles": {
+        "zh": "俄乌战争：普京声称将继续攻势-欧时大参–欧时网"
+      }
+    },
+    {
+      "title_original": "Anthony Albanese reassures Australians after high profile cyber attacks",
+      "title_zh": "Anthony Albanese reassures Australians after high profile cyber attacks",
+      "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-11T03:11:04+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Anthony Albanese reassures Australians after high profile cyber attacks\n- Published\nAnthony Albanese has reassured Australians his government is well prepared to deal with cyber-attacks after hacks targeted a government department and kept Australia's largest supermarket offline.",
+        "\"We have the experts, infrastructure, and systems in place right across Australia, and these systems are working well,\" the country's prime minister told reporters on Friday.",
+        "The Attorney-General's Department confirmed personal data from the family dispute resolution register had been accessed in the breach."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Anthony Albanese reassures Australians after high profile cyber attacks"
       }
     },
     {
@@ -104,6 +729,31 @@
       }
     },
     {
+      "title_original": "美俄商讨俄乌冲突后续 泽连斯基称结束后不想掌权",
+      "title_zh": "美俄商讨俄乌冲突后续 泽连斯基称结束后不想掌权",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ0JmSF8zOHl3N0hmODVBNkN1T0JDY2RjYWVFNS1XY3ZlR3lSUlk1YVFxTVUxdTU1RGs5X3pGdDVodW5SZkc2dUJFdktSSFJBZ3EtNDhxOWdZRlVGLUUxNVc2Y3g3aXU2blphLWNRVkduN2ZUNzQyOHFsNFpkdlR4ZndMZHlnRF9V?oc=5",
+      "source": "Sohu",
+      "source_score": 40,
+      "published_at": "2026-12-11T02:39:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "美俄商讨俄乌冲突后续 泽连斯基称结束后不想掌权    Sohu",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "Sohu"
+      ],
+      "all_titles": {
+        "zh": "美俄商讨俄乌冲突后续 泽连斯基称结束后不想掌权"
+      }
+    },
+    {
       "title_original": "„Terroristische Mittel“ – Russland trifft Kiewer Brücke bei Angriff mit ballistischen Raketen",
       "title_zh": "„Terroristische Mittel“ – Russland trifft Kiewer Brücke bei Angriff mit ballistischen Raketen",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOSDdYbEl3ajVNQVozQmNUN1RuaWRwNUlKZkk2RS1uZ1Q0enM2MTEtOTdNQkNWV1haY3BTQV85bEhfZzR3MUZkSHU1amdEby1lMlA0VzNZVy1kRVUteXlySjdVRkNKbDltX0JsaDJqYjgxMVdMUHA1UldlQVQ2bEFoRGYtNGYxYTRtaFpEcUd0cmpYRVdvZ1F3ZnNHWkNhbVZpdUs2VFg4WTRJQlNxNlB4eTgwbUdZR043c2NvX3d0b0U2N1c1SXRmRFJMUlJIWDN6anJsVi1lUUVJSFVxUnk3QXFrS0NmcXlxUmg3UGhheTlBNmZqakwyZlR0SmFHY0d4VmEwekFXbWk?oc=5",
@@ -126,6 +776,31 @@
       ],
       "all_titles": {
         "de": "„Terroristische Mittel“ – Russland trifft Kiewer Brücke bei Angriff mit ballistischen Raketen"
+      }
+    },
+    {
+      "title_original": "给俄乌冲突火上浇油：德国情报人员将潜入乌克兰协同作战",
+      "title_zh": "给俄乌冲突火上浇油：德国情报人员将潜入乌克兰协同作战",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yNEVoLWlWbENXWVpWdVZrcHQ2OFRzbmxfNHZvM3FjOTUwZ09pYnVmYm1LZnZHOWdidExNX1FXRGp2TlFhTFAxbmtaSQ?oc=5",
+      "source": "凤凰网",
+      "source_score": 40,
+      "published_at": "2026-12-11T02:26:23+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "给俄乌冲突火上浇油：德国情报人员将潜入乌克兰协同作战    凤凰网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "凤凰网"
+      ],
+      "all_titles": {
+        "zh": "给俄乌冲突火上浇油：德国情报人员将潜入乌克兰协同作战"
       }
     },
     {
@@ -251,6 +926,31 @@
       ],
       "all_titles": {
         "ja": "ウクライナが27年予算案可決、国防費ＧＤＰ比43.5％で過去最高"
+      }
+    },
+    {
+      "title_original": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "title_zh": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-11T00:42:04+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "India-Bangladesh water treaty set to expire with no deal in sight\n- Published\nFor decades, India and Bangladesh feuded over water flowing from the Ganges.",
+        "The river - known as Ganga in India and Padma in Bangladesh - is not only considered sacred by communities on both sides of the border, but it is vital to their economies.",
+        "In 1996, the Ganges Water Treaty was the compromise, regulating how water was shared between January and May."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "India-Bangladesh water treaty set to expire with no deal in sight"
       }
     },
     {
