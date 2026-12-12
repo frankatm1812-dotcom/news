@@ -1,0 +1,882 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T04:11:01.446178+00:00",
+  "count": 35,
+  "articles": [
+    {
+      "title_original": "Senate passes funding bill to avert US government shutdown",
+      "title_zh": "Senate passes funding bill to avert US government shutdown",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-12T03:54:14+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Senate passes funding bill to avert US government shutdown\n- Published\nThe US Senate has voted to approve a spending package, helping avert a government shutdown ahead of the holidays.",
+        "In an 82-14 vote hours before the deadline, senators late on Friday approved legislation already passed by the House of Representatives.",
+        "The package will fund most federal agencies until 19 March, giving lawmakers more time to negotiate a longer-term spending agreement."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Senate passes funding bill to avert US government shutdown"
+      }
+    },
+    {
+      "title_original": "Israël: à Gaza, les Palestiniens prudents après l'arrivée au pouvoir de Gadi Eisenkot",
+      "title_zh": "Israël: à Gaza, les Palestiniens prudents après l'arrivée au pouvoir de Gadi Eisenkot",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVmFyckZvZi1odW9TUFI1Uk9UcWQwNkxLb2JIT0FqdG9zS0xhcXF5d2lkSDF3WDdULU81bl9uNlBwSklHMWFaZ3hJbTE5YTU5dm51c05VNUhQUFZxaTRBREVKWllBdmpvWi1sazBwUHJNR0gzaHR4ZEQtSC11aWRMNm93QnhoQV9Qek5wS3BVS2gxM1hSRU1aT2xTQ0p6WDF6Q0o4cmVnMjNLcURBSGlCVEFLc2Z1MXBoOFhwUC04VlJvdXV2MWVmSXlDOGRWUFZyWE4xcC1WTjlMbnNRQkpTVA?oc=5",
+      "source": "RFI",
+      "source_score": 40,
+      "published_at": "2026-12-12T03:40:12+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Israël: à Gaza, les Palestiniens prudents après l'arrivée au pouvoir de Gadi Eisenkot    RFI",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "RFI"
+      ],
+      "all_titles": {
+        "fr": "Israël: à Gaza, les Palestiniens prudents après l'arrivée au pouvoir de Gadi Eisenkot"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Feuerpausen über die Feiertage?",
+      "title_zh": "Ukraine-Krieg: Feuerpausen über die Feiertage?",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUd1ZUhyRXFZVmlEUEU5RTgxM1BRYThaeWpDUWZJQWNIblRzaXB2Q25SMUd6VXN3ODZpNDUtMVkwRlNxZTl6eDMtOEpCaWJYaWxDTHVtYldrR184cXlxdFZOV2dhMjg5ekhOQXdwUUxEQmlnSTVWdmF5Q21HQ00xXzI5X2kyTzZCdHA3WGZxblRYMlFOSmc?oc=5",
+      "source": "GN-Online",
+      "source_score": 40,
+      "published_at": "2026-12-12T03:03:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Ukraine-Krieg: Feuerpausen über die Feiertage?",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "GN-Online"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Feuerpausen über die Feiertage?"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+      "title_zh": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-12T02:56:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call    The Guardian",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call"
+      }
+    },
+    {
+      "title_original": "JT、紙巻きたばこ大国の米国に活路 巨額買収で地政学リスク分散",
+      "title_zh": "JT、紙巻きたばこ大国の米国に活路 巨額買収で地政学リスク分散",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6UEFDeVRZek5xU3NsRXVtZW1kRlVNS25ydGVMZWlyMFpiLTdjNE9Lb1JWWXkxMFJ0WU9VQXp5ZmpNNmxUdnZFaHJOT1JObkNvemdJZHF6amNzcWxJQnhEWkNsODVlaVBGMjdmNg?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-12T02:30:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "JT、紙巻きたばこ大国の米国に活路 巨額買収で地政学リスク分散    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "JT、紙巻きたばこ大国の米国に活路 巨額買収で地政学リスク分散"
+      }
+    },
+    {
+      "title_original": "طهران تترقب «اليوم التالي» لنتنياهو",
+      "title_zh": "طهران تترقب «اليوم التالي» لنتنياهو",
+      "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPcGNlS1JKS2lPcDREZm1qN0NnSktuUzFyMjc3UFA0WHU2Z2xZOFdsN0ZRMEpyS24xSEpGY3MtTXpPTl9RTmRyc080MFdOaWxOUnhIYVZINVZ4SlpPaFRGc2lrTE01SDhkRzdjNHJnX3F3LThNaWFrS0haNmdJdldVVVZVdm8yYVNNOFpOR19Oazc5X1UweVRjOHJHWEpRZGVEV3BvOWJRTS1SYzVvWUtoU1ZPbm1fNUdtMnNsSGw1bzhkQlQxd0Z0VW81bkhVWmtkamtMQ253RFdncDhaRWVXQzloSEp1OU8wQVJSclBDOHpBSlI4WmxMenl5T29YZ2VHdmtRMVU3Vy1YUHdmd2swMlZpbXJvc0VhUDcwYmVnVHRreV9FREI0ZjZnTHYtZ1I0TzNDWnl2cTlVdG5wY204ZTZCa2lJcktxclEtVzQ3LUYtb0pTSVI3MjRnTU1MZm8tUG5zV2VHLUE0alBpZUVWTU9ZcTcxaHdyTktWMldNLWJKNEJkR1g4aw?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-12T01:51:55+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "طهران تترقب «اليوم التالي» لنتنياهو    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "طهران تترقب «اليوم التالي» لنتنياهو"
+      }
+    },
+    {
+      "title_original": "プーチン氏とトランプ氏が電話 年末年始のウクライナ休戦で一致（毎日新聞）",
+      "title_zh": "プーチン氏とトランプ氏が電話 年末年始のウクライナ休戦で一致（毎日新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5wQlR1Smw3T09RMHMtaGN2d3FCQzhLZmFfQ1BWZ3BBNEtFSjFaN3RxZTBpS1dlZFpNNjdCYWprclZ0MkY1V2NSaHVNcFd0UDFhbURvel9OTVJ4S2tjY194OHVQbEQ4enVpS1JhN3AxZU1FWkR6LXdubHAwT1A1VUk?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-12T01:35:09+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "プーチン氏とトランプ氏が電話 年末年始のウクライナ休戦で一致（毎日新聞）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "プーチン氏とトランプ氏が電話 年末年始のウクライナ休戦で一致（毎日新聞）"
+      }
+    },
+    {
+      "title_original": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "title_zh": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-12T01:25:30+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque\n- Published\nA 19-year-old gunman wearing body armour with a swastika on it fatally shot one person dead and wounded another at an Islamic centre in the US state of Wisconsin.",
+        "The suspect emerged from a vehicle outside the Milwaukee mosque on Friday afternoon and began shooting, before he was shot dead by a \"heroic\" armed individual, said police.",
+        "Worshippers were gathered at the Islamic Dawah Center for a prayer service when gunfire rang out."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
+      }
+    },
+    {
+      "title_original": "「ウクライナ英雄」勲章の将校が死亡…キーウで車両爆発、4人死亡（中央日報日本語版）",
+      "title_zh": "「ウクライナ英雄」勲章の将校が死亡…キーウで車両爆発、4人死亡（中央日報日本語版）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yTWNsdl9yQ1lQdmJhZVVqb2RYM09iXzhxVUwzSEY4OGh1WXo3Zk5pLVFGQTFJeFM5cDd0YVpDTGVZeUVsdHlmQzVPZnNxMlhlRlhxX25BRWZQRUVJOURvMlVCNUJscWxfV29lTDRLYzdhQmpORGlRbHlDWlg2VkU?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-12T00:41:32+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "「ウクライナ英雄」勲章の将校が死亡…キーウで車両爆発、4人死亡（中央日報日本語版）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "「ウクライナ英雄」勲章の将校が死亡…キーウで車両爆発、4人死亡（中央日報日本語版）"
+      }
+    },
+    {
+      "title_original": "دعم مصري لـ«تمكين المؤسسات اللبنانية» وسط تصعيد سياسي وأمني",
+      "title_zh": "دعم مصري لـ«تمكين المؤسسات اللبنانية» وسط تصعيد سياسي وأمني",
+      "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxNOVh4akVyeHBTY2hMTi1aQVNGLW9YLWdTUHZVUFFPODh1Y3JsclVLdlJDRkcwd0xXaFZxdjhFR3A3ZzNKSFlCVEl1UUc0U1Fjd1U4elZxZGhYXzhLYlM5OHFWeXljRGVYQy14YkRpMHNscVhmNmJXdjV6NXFaRlBBOVh6aGo0MDZESWo4b3hGenA2OE9tbHprbnloMWhvaUFuQVVPakdiLThRMVkzZ2RQVXhNWGViVTdsekJlSFJBeDdyNk1qRzlnYUJodzQ2d0trU2pHdXJqM3pwSVc2bmc4TXVlNWFwb3owMUgtTkt0Tlk5aEZKVVRGdngxTjVIOEdwelpybGZlcnJlS2pocVh0M1oxUG90eTkyNzN3X0VOLTZWS1BHdXBsLThWMnVxYjFEZkU0UjVxVzR4SEVBaEhxbjZfbWFMYjFBZG9ranZ2RE1IRFFVQ1hBZW1haGtwUDlNcFI3dnJPNExsc1pON0tVMm5Lc3BrZ24xTDVBTWJLU1g2NVlGLVpLT1ZPcXFCcmpPcFpJWERFRTllX1dlTXdJbllUd0s1STVjZmZpa1NTUk5JTHltUmJOQkRSQmc4azdUVnNhcHp6UGFJZUF1OG15WWlBb2FocU9DWkt1UFpTYnhtTjBfd3JHNDlNTEpPZzhRS0RpLXVlUFNSXy01RF8wSnBsM0xweDI3NDhGR3d0djFuV0dmSmVrUk81Q280WTlzNTdyRWR5RHBSbEFXdmdONExYS1BHZGVBZTFGSFVZM2FiVXZOMnYtZm9YVkcyaWNzazZGQzdUZjh0cm1ETkdnbkdvbkQ3S2xjZVNPdEVQdTM4bEZTUUoyTzRPWWd3MGotalZxbGRaZDFnd2ZFZDU1cjhmMEdzbjZ4?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-12T00:31:31+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "دعم مصري لـ«تمكين المؤسسات اللبنانية» وسط تصعيد سياسي وأمني    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "دعم مصري لـ«تمكين المؤسسات اللبنانية» وسط تصعيد سياسي وأمني"
+      }
+    },
+    {
+      "title_original": "El Brent se hunde un 6% y cae por debajo de los 85 dólares ante la expectativa de desescalada en Oriente Medio",
+      "title_zh": "El Brent se hunde un 6% y cae por debajo de los 85 dólares ante la expectativa de desescalada en Oriente Medio",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNalZhOXpBT05hVEZJS1FDUXVxeXlLbFBxR21MYkFPVG5OWnJXamctdjNYdk9ETFR2eTltSEFSTVB1bGNDbUhLbWNHYUFKTm9IcDBZS0dDQnpBTmN0eEdHaV92MzlodVRRR3Q4bFpCdmFWVzBRNWxQLUQ2UnQtYXYwRlJnRjk3bGdUZG1PNVJLWXpER1lFZGVqR21VOTdDU19QTzhpUWEzV0ZHaEJ2ZUhVSnMtNWpBUVh5Y21zQ2RRNWRVTDJidFBkeU1IYmR4UXBfS0Nxd1AwRHcwaXc3V0E?oc=5",
+      "source": "El Periódico de la Energía",
+      "source_score": 40,
+      "published_at": "2026-12-12T00:31:10+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "El Brent se hunde un 6% y cae por debajo de los 85 dólares ante la expectativa de desescalada en Oriente Medio    El Periódico de la Energía",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "El Periódico de la Energía"
+      ],
+      "all_titles": {
+        "es": "El Brent se hunde un 6% y cae por debajo de los 85 dólares ante la expectativa de desescalada en Oriente Medio"
+      }
+    },
+    {
+      "title_original": "ماذا ينتظر غزة بعد تولي آيزنكوت الحكم في إسرائيل؟",
+      "title_zh": "ماذا ينتظر غزة بعد تولي آيزنكوت الحكم في إسرائيل؟",
+      "url": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxPM2VpeU9udXpCXzEtMGhGQUxFMFM1UnRlZERvYkNLb0o2ZnIwdHctbWNva3dJUEsyemR5bmwxalRIWldUTXZjaklXUzZVZk81b3BRdHhGakRQNG1ZVHlzTHIzMlFOQXJZMkMydWJiaUJnd25GM3hNdUFNaTFGOUZLZk1obVZobXFkUGpDMnNQYU9wbk1GQ0Y3ZDdDakNxYmEzdG1uUERhZDVjSHFDVlRPLXRuQWludXN6ME4yVm1TRm5WX0RwWm04dDZBLWk0V1E1NV9CTWd0RHNyOE9oTVlwTGViaFFMSzFtVUFDVmQ5cHFrSG4xOXpySGxIZl9pbmp4WWRLRm04NXpjOTJVdHZKaGtsa1djYTRGZFU3el9mMTVoRVJkV21Bbm5xQ2JNRmgtREFINjFwUFdTbTVtaHNuVzdSNFhwUDhsSmg4RjZJbm1pUm1kRXBtYVlMYlhncTA1eHRyUEYwNXRpUnVCYmdmRG8yUEVieXJMU3FjRTd2Q2RKV2xVWUNCdzEzVXluR1E5UGJxWlFGQVNVNlFmQ0pad1NKZUhsZk9Yd28zS0pFTXpBcUpuUDRpcnBsd0ZDUF9zS1QzZ0VxdUlpa2IyaVN6SS1FbExpRk5ROS14c09IU3hZTVdUTWFtZE13YXVXT0JiOVJnY2VZSHVPSHJpa285RWo3RzF6TjB4MWxMbnl1RHdrUlZRNVlwSWd0Sm1Yb2hRcHBJclNkNWtLdS1oamttVGdvMEMwV3JoeHcxcjR2QmdMZW5xQVRxSm5jSUpvRm5MTFlrVUxaeU4?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-12T00:09:28+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ماذا ينتظر غزة بعد تولي آيزنكوت الحكم في إسرائيل؟    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "ماذا ينتظر غزة بعد تولي آيزنكوت الحكم في إسرائيل؟"
+      }
+    },
+    {
+      "title_original": "ロシアがウクライナとの年末年始停戦「合意」、トランプ氏発表 ゼレンスキー氏も支持表明（産経新聞）",
+      "title_zh": "ロシアがウクライナとの年末年始停戦「合意」、トランプ氏発表 ゼレンスキー氏も支持表明（産経新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPel9XX2VOQk9RVTg2bnNVSU9UalR0TVZpcWxIVVl2c2hNMkh1T0pnWGlfWUlLZnpiRS1YcHl4YnNaR3Nack0tWU5jUG4xVy1VaWFUdGlfSmVKbUJzRnNidWFtME1fTmZqQ3FSdmxNZ0RJTkY3bUZiTno5MUhlMHM?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-11T23:30:14+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "ロシアがウクライナとの年末年始停戦「合意」、トランプ氏発表 ゼレンスキー氏も支持表明（産経新聞）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ロシアがウクライナとの年末年始停戦「合意」、トランプ氏発表 ゼレンスキー氏も支持表明（産経新聞）"
+      }
+    },
+    {
+      "title_original": "ウクライナ南部でバス2台に攻撃 25人死亡 ゼレンスキー大統領「残虐かつ常軌を逸した攻撃」",
+      "title_zh": "ウクライナ南部でバス2台に攻撃 25人死亡 ゼレンスキー大統領「残虐かつ常軌を逸した攻撃」",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5rUURDcUFEaDhBVS1FdzlOOU9rbGFQdVktVUhsU2RzaFZPNnFVZW1HNmJ4RDVHeFhGWkI5dkxoWl9UV0trYXhWN3FzMGF3Sjdrb1R1emt2VQ?oc=5",
+      "source": "TBS NEWS DIG",
+      "source_score": 40,
+      "published_at": "2026-12-11T23:28:21+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "ウクライナ南部でバス2台に攻撃 25人死亡 ゼレンスキー大統領「残虐かつ常軌を逸した攻撃」    TBS NEWS DIG",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "TBS NEWS DIG"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ南部でバス2台に攻撃 25人死亡 ゼレンスキー大統領「残虐かつ常軌を逸した攻撃」"
+      }
+    },
+    {
+      "title_original": "ウクライナのキーウ中心部でテロか、乗用車爆発し４人死亡1人けが…国軍幹部らが死亡と報道",
+      "title_zh": "ウクライナのキーウ中心部でテロか、乗用車爆発し４人死亡1人けが…国軍幹部らが死亡と報道",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43MlJFb1hiXzNuNDI0SVROZEp6b2liUGE2VFdxTy1SbFJiWTJFMVQzQ0pPdUxHakdTT2loNTY3SDZSbUhneU5jOThwMFJuUU9BRkd6YWVIWldoTUZJQUhhaTFB?oc=5",
+      "source": "読売新聞",
+      "source_score": 40,
+      "published_at": "2026-12-11T23:04:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ウクライナのキーウ中心部でテロか、乗用車爆発し４人死亡1人けが…国軍幹部らが死亡と報道    読売新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "読売新聞"
+      ],
+      "all_titles": {
+        "ja": "ウクライナのキーウ中心部でテロか、乗用車爆発し４人死亡1人けが…国軍幹部らが死亡と報道"
+      }
+    },
+    {
+      "title_original": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "title_zh": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-11T22:21:56+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine\n- Published\nTwenty-nine people were killed in Russian attacks across Ukraine on Friday, officials said, including strikes on two buses and a car bomb in Kyiv that killed three senior military officers.",
+        "One attack on a passenger bus in the southern city of Zaporizhzhia left 20 people dead and 11 injured, a local official said.",
+        "President Zelensky called it \"absolutely insane, savage\"."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine"
+      }
+    },
+    {
+      "title_original": "米ロ首脳 ウクライナでの一時停戦で合意 年末年始など",
+      "title_zh": "米ロ首脳 ウクライナでの一時停戦で合意 年末年始など",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vUThldUxaNnRBVVRYQ2lwMW9XbEJCYUVwZkZCWmY1dEFmbHhUUkRobWhFV2xwaEp3c1QxWHhUXzRGQXIzSERHbmF2aWNpU0lMRXQ4Ui1aLWhfbWJiSFBR?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-11T22:14:13+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "米ロ首脳 ウクライナでの一時停戦で合意 年末年始など    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "米ロ首脳 ウクライナでの一時停戦で合意 年末年始など"
+      }
+    },
+    {
+      "title_original": "米ロ首脳、年末年始のウクライナ停戦で一致 ゼレンスキー氏も確認",
+      "title_zh": "米ロ首脳、年末年始のウクライナ停戦で一致 ゼレンスキー氏も確認",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbl9WT1cyY3BCa25yRVBjNFQ1RU5XeUl5YmVCcUZHSFpCZ1o5U2E5T1IwS2FmUjdLMWp3RnpRU2xMYVZTejRsTFBwRElaTEExbnZ6blk0U1VCaWlsUUJmSVZ5Y0tXTW1kc2pYdFVkQkVvTnZLTWxKZ1BtTVBLV0czVVJxb0dSQQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-11T21:49:19+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "米ロ首脳、年末年始のウクライナ停戦で一致 ゼレンスキー氏も確認    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "米ロ首脳、年末年始のウクライナ停戦で一致 ゼレンスキー氏も確認"
+      }
+    },
+    {
+      "title_original": "【随時更新】ロシア ウクライナに軍事侵攻（12月12日の動き）",
+      "title_zh": "【随時更新】ロシア ウクライナに軍事侵攻（12月12日の動き）",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IMXNnVDhqcThzQzI4RHNXNHRMYlFiNHVFSmtXWDRURWZBWEw0bE1fY3kxQ1ppejNKeTFUZ3lDckgwcHhSZVJBLTZTMThaWjQ1U05SMlZnV3FlU2ZGRW00?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-11T21:31:16+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "【随時更新】ロシア ウクライナに軍事侵攻（12月12日の動き）    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "【随時更新】ロシア ウクライナに軍事侵攻（12月12日の動き）"
+      }
+    },
+    {
+      "title_original": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+      "title_zh": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSEpDMXYtZS11dDhkcDhiOVZYWVZwVG9aRVVfSkNGRlNxVTBobnBzWERQem9VZFlVZXlDMkFZQVJOUTVYWWdmbGtJbjQ3dTlVM3czV29XSVg4RFhmTFI5aXRCUGhrSkN5elZzSkZrSm9sYVlNaWxRWVBGcUt5NWFQWjBPYmc5NlRPUGpQZnZlZGk0alBNQ3l5aklseDFKdGtwb3VqNXNCdWJDcXcza3VTMUxzbG9zZ9IBuwFBVV95cUxNcDdNYmI1OU1aUnVwcUJPOUU0RWVZN0hwdlBZTWhYVS1SdjhTVjdudG5ZaU9MUGdPeW9IeU40Qk96ZGNkRzZWV1NMT1BPMEhVV1d6TE5WNTI5Wk5nS09TdWNvc3RNOWo0UTNFanRaVGlfb20xMnRTREdoUzVZdkhWZmFsS080eUtobW5LNm0xZFBOSVNnTFVYTWV0VV9MTl9UWkZKR0wySU1rUEY5a0xiRkxJUjFrZTdqczEw?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-11T21:30:37+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire    Al Jazeera",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire"
+      }
+    },
+    {
+      "title_original": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+      "title_zh": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS3UxR3ByNVNjaVFFQ09qaHJyWFg1MDJQZjB4cTFjZXZna3RWV3hlcmVTbk5DaVpjTDZxc0NmLTdFX1VRbWtiLVJVWVZZMTdHdWlkYWFDa1BlUWI2QXRCaHBacjhlZno2SFI2NENQTlZIRnNVeHpvZzBFQXo2VlE4djVwNDlkMVFtQS1UWXpmcXBoZTNIeGdKMg?oc=5",
+      "source": "The New York Times",
+      "source_score": 95,
+      "published_at": "2026-12-11T21:05:26+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Trump and Putin Announce Holiday Cease-Fire in Ukraine War    The New York Times",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "The New York Times"
+      ],
+      "all_titles": {
+        "en": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War"
+      }
+    },
+    {
+      "title_original": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "title_zh": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-11T20:56:01+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach"
+      }
+    },
+    {
+      "title_original": "Atacan a petrolero en Adén, Trump invita a Eisenkot a Washington y más noticias de Oriente Medio",
+      "title_zh": "Atacan a petrolero en Adén, Trump invita a Eisenkot a Washington y más noticias de Oriente Medio",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWEJZWklKQlM4el9LSFlwUWVhLTFyWlVubnFUQXR5UFdPSEtVcTI4c2JEZDdzRXNENDNZcXlhMk5UbHdidG0wUFlzOFk5SVVBVURBYlZMZlExSklFOHpJcjEzTkYwNVVNNjlibGtPdC1vZTRnSEJHWUJZWU02SU9WcGZjMXZYRXZpa0UwdVJybFB3THpjN1RwS3h3eVRwdw?oc=5",
+      "source": "AP News",
+      "source_score": 95,
+      "published_at": "2026-12-11T20:25:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Atacan a petrolero en Adén, Trump invita a Eisenkot a Washington y más noticias de Oriente Medio    AP News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "AP News"
+      ],
+      "all_titles": {
+        "es": "Atacan a petrolero en Adén, Trump invita a Eisenkot a Washington y más noticias de Oriente Medio"
+      }
+    },
+    {
+      "title_original": "Kushner says ‘considerable’ work left to end Ukraine war",
+      "title_zh": "Kushner says ‘considerable’ work left to end Ukraine war",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGk2ODl4em9MUkc0ZmtfY2NVdE1oVFJUYVBIN3BOV2xGcGI0bEc0eWtZenp4enJROXludERsT1VDejZzeWFlM185aGppcWt0REFTRzVvUk9fRFdDWFlyNDJOc1ZLT2ZncFhncVEyZjdKUy1McmNELUZfYTdjUGlfMFpaVFJJOVk0ZkRVd2xnS0JEMlBNYlZ3M3pTSU7SAaIBQVVfeXFMT09PNU5QaXQxV04yME5xdFBqTHd6ZjlLUjhYazV2R2FoMGZaNU9naDU3V0k5WDRmSldNQTczQXdLZmhPT3Z4aklxZjJFRS1Qbk9uZmxxRTZSU3VOTzhlQ2lhc2h4dzRoTUZVMU5sbV9kejZnY29HNi1HeUlrYzQ3azA0SEE1VFVrU3ZiTmt4UzRjRWQtbGF4RkJ4UHpyMnIzTlJ3?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-11T19:40:37+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Kushner says ‘considerable’ work left to end Ukraine war    Al Jazeera",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Kushner says ‘considerable’ work left to end Ukraine war"
+      }
+    },
+    {
+      "title_original": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing zeigt sich am Freitagabend freundlich",
+      "title_zh": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing zeigt sich am Freitagabend freundlich",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVXdWQTFUOE9EblRLanRHR0lmYkNSUW1HazEwVHZlSHJvVnNiMXI0OHJ1VmdVM2dXR2E1Wk91V3dhSU1VdTM4VUxsVTNNNUVwWlU5bklSeGdJcUh4LW5yZFRkdUhHVW5hY1g4NnhTZDk1ZTNueXFfLUhha1FQc1VDNlBXMDBPTXVBOHNSM2dUY3JvREFaeHlsWXRkWG0wLV9td0tOcTdXdXdDbFRhdHZXd3RwR0RKUQ?oc=5",
+      "source": "Finanzen.net",
+      "source_score": 40,
+      "published_at": "2026-12-11T19:27:17+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing zeigt sich am Freitagabend freundlich    Finanzen.net",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "Finanzen.net"
+      ],
+      "all_titles": {
+        "de": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing zeigt sich am Freitagabend freundlich"
+      }
+    },
+    {
+      "title_original": "El inmobiliario europeo encara una recuperación lenta por la incertidumbre geopolítica y el incremento de l...",
+      "title_zh": "El inmobiliario europeo encara una recuperación lenta por la incertidumbre geopolítica y el incremento de l...",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT3VqcGZ5MEVKUjVyckE4YURDV0NiMHk4Q29xem1kXzdxMHMzaXhiQzBqQmVheGhITWdBZGVFNnpKM2dlUXhxTlFsOFJGTkw5ajI5QlUxS0hkOGlKa2VzOXdrVHFHSWExeW1jNk1Fc0hzV29qR0hLNlRja0J1TnBFaWxDZWhUSE1iYUhYc215TkxpanE0SG1oUEtzNkFHaG5Udl84WGJXc1gtbmNQX1lTSVQwTm9tRzZteElNZWYwMFczN3NWcS14MUJoa1JBbFFnSnJRYWtid011Qi1ubVZBRTQ2cU3SAeoBQVVfeXFMTk5zYjMzc0Y4WnhWWjhySl9ScDQyc01Wd0JvQVVfT0VMaEVYdTZ0MFdFdDJpYzU1bW1qbzNCU2UzeGdBMkJobW13OUV5ZlVJX3RQWHI4S2Z1bkVkLWYxTkYzMGo2c0dVZVBDTEhaU3BtRUY1TlQ5XzUyQTJJbzhnRkFFZTFlakhmMEluZzNCM1I2QTAycmpYT09sTlMwcUxlcVE0dkJQNUJQZXFCS1JFbWowUlJ6eGJKb0RNSXFidjI1dXVsZ2R3dEdtaUV3emMxRzh3WF8wdTc4ZlJfeWtqZ0ZIU0dDX3ZfUGhB?oc=5",
+      "source": "OkDiario",
+      "source_score": 40,
+      "published_at": "2026-12-11T19:15:42+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "El inmobiliario europeo encara una recuperación lenta por la incertidumbre geopolítica y el incremento de l...",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "OkDiario"
+      ],
+      "all_titles": {
+        "es": "El inmobiliario europeo encara una recuperación lenta por la incertidumbre geopolítica y el incremento de l..."
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Putin stimmt mehrtägiger Waffenruhe zu – Gefangenenaustausch steht offenbar kurz bevor - Video",
+      "title_zh": "Ukraine-Krieg: Putin stimmt mehrtägiger Waffenruhe zu – Gefangenenaustausch steht offenbar kurz bevor - Video",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNS1FFUVNXNHprbzY3S0o3bEE4andjUE5lUjBqcno2OWZUM1ZRVWNzcHNrN1YzMnQzY0JPcDlqY0UxX04xdWxvN1Y0WlpCaGtLS1pYdzk5M3VDckswbjZsTnhFLTBDRDlFMmpJOGdlX0p1RWVyS3VyaktVX2ZPWWRKSlJHSjR6ekFVdzk1X1ZTMF96WHJGSjRlblJuQldkMVNCa1RtNHAwU0FNM0VZUjgxMGZwWlBfT0hDdEtFNnp5b3N5TWVKSmNFcm9ucXZETzU4bVRtTXlsdTRkWjY4dUNyMUUydDdOOHI4UDJ6ZjVoZmJCMGhxQ2d2aHBsYU9VeU0?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-12-11T18:49:51+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg: Putin stimmt mehrtägiger Waffenruhe zu – Gefangenenaustausch steht offenbar kurz bevor - Video    WELT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Putin stimmt mehrtägiger Waffenruhe zu – Gefangenenaustausch steht offenbar kurz bevor - Video"
+      }
+    },
+    {
+      "title_original": "さらば中東の魔術師、生き残れなかったネタニヤフ氏 誰が代償支払うか",
+      "title_zh": "さらば中東の魔術師、生き残れなかったネタニヤフ氏 誰が代償支払うか",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82d04za0xBcG9TNVkyTjhFNFJaT05ORU50cjhLWDZGLUVDUkJKd001RkkxM2IzNnVSU1RIZXlzX0JPOXB6ajBhTzhGckIzY01pS2tGaHJmS1lqajFELW0tSERQT0dsY2kwd0czaA?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-11T18:40:07+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "さらば中東の魔術師、生き残れなかったネタニヤフ氏 誰が代償支払うか    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "さらば中東の魔術師、生き残れなかったネタニヤフ氏 誰が代償支払うか"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Putin stimmt wohl zwei zeitlich begrenzten Waffenruhen zu",
+      "title_zh": "Ukraine-Krieg: Putin stimmt wohl zwei zeitlich begrenzten Waffenruhen zu",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMFdIVFpZamlfUS1UdkZyZExSaXFHZlJGZ2FhUTAyRzI2ak92VTd3Z01OdFl6M0w0Q2RCNWpUUVVqakc3dUVhY0s5emxQcTlWdnFuMFI0eklYanhHaGJLTjlwVjl3VnlaRmR1aVg4UzlEVlFaX2xtblJKYXJUeEdiRGNNVndsY0ZEam1OcWlXeG50QjhzWTVURGhTSzYyNDEzMVhZeElUM3hoNDQ5VkItdTVjc3hSU2MydjFmS1h3VQ?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_score": 55,
+      "published_at": "2026-12-11T18:16:47+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg: Putin stimmt wohl zwei zeitlich begrenzten Waffenruhen zu    WirtschaftsWoche",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "WirtschaftsWoche"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Putin stimmt wohl zwei zeitlich begrenzten Waffenruhen zu"
+      }
+    },
+    {
+      "title_original": "من سجون الأسد إلى جهود السلام.. أربعة من الشرق الأوسط يفوزون بجائزة حقوقية",
+      "title_zh": "من سجون الأسد إلى جهود السلام.. أربعة من الشرق الأوسط يفوزون بجائزة حقوقية",
+      "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxNM09xVEwtTWNRU09CcjJPMzZZOWhtTXd1LUdjdzBmSnVrdFVqNXVudGtXdjJ3VjJndTFleGVRQzM4M0o1SXBHX2VoM0xxRTFxM2ZubUlZTTV5MTVydURKSHU0OHgwaTNLN0tnUlNVWHE4WmxPVEhmQ2c5NXVZOVN4clAybFQ0U283WUVFRHFsdjYwOWNmLVZLV2ZvNjhVTUNHQjMxMWN4OFlDNFBQYjdlaEZNZllueThZTmR0NVlmSHZuM3pldGs1RWRqYS12R2RQRENXMnEyZHdtdUkwR2xFX3hzbXVodGlUVVQ4R1ZNU0VMODVRSTZZczMySkwyVTl3NFVVSmZuU2M1OFZCdkdZZl9CeDV3dDVwVi1BUFY3R29ZTGxNWXRwVm05azg3cjdaU0hPNGZueE5OQmpmQ0huWjlzNG90Ul9DWVRXMVR5RUlCamJGLVFkREVvNUd1cERNbEx2M2NvZUhVYlhSSGR0bjlnSzRrbzYxeklPTUVPZ181Z3ZiTGhiel96N1h2aU80X3FNdkh1bmdTamJLSHFOWS1NdW9IZUdMMWNOT25hZUNPYmlUY2w5QjJ6ekpGdzZYRGpjTWhxNS0xREVjdmRvYk01TFhIV0lZQ2ljNTYtTng1SDZzN3ZqN040MGLSAewDQVVfeXFMUERYU3NZSExvRkRwMnNTcFhTWEhmcFRneDdHeU84OGRmUkZFUE0wanJPVjhEYnJ3Q05Bb3Rid3N1ZFhjdW5kS1gtZ2VBdkdyLVJDVDBpcnlSSDBIZW5YOHZaYXlYQ2xmNTZIclRxbmNta3dKUzFFX1ZfaEJFdEFHclhRNUdsbUI3OWFRR0ttMVJsU2hXZ1R6N0hvUklWYVlfQ1ZnZ0x4QWJYTW5GMzR4czNCR0t4UnVxN0tpck5WY0JOeHdTS29lY2VfNUpMd0dXRWkydTExMG5pQ2FWclZfM0xaSmYwWTFBVmx6d2FQa0xraHg4YVo4ekgtX1VZSHhYRUZWa1dXTnhOTjk1SDZ1SnBKU3dfazlEZ2JPMDlEalh4bVRtNk4tNl85TXkycUZ1UTBONGJadVJOekVJRlhFa3FWX2VjTUFfUmpyUDN2dWRBblZkRlQwUmJNTnJhZGhMOEdzUXhUMmRVd2pIYXpqSTgtS29jUUxGMUdnMVphNmxNVjYzcXVDNnNEZnhYdER4OTFCN015UFNteV9fWlBlQjd6ODR1XzdsamY5M040NVI0WVgwa2xDUzlZMWJfZng4dnNDQWdiRjVRV3k4WkVnOXNNYkVORk1OMjR4eE1jOE56YXJSandDd2FsTVZE?oc=5",
+      "source": "DW.com",
+      "source_score": 95,
+      "published_at": "2026-12-11T18:09:46+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "من سجون الأسد إلى جهود السلام..",
+        "أربعة من الشرق الأوسط يفوزون بجائزة حقوقية    DW.com",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "DW.com"
+      ],
+      "all_titles": {
+        "ar": "من سجون الأسد إلى جهود السلام.. أربعة من الشرق الأوسط يفوزون بجائزة حقوقية"
+      }
+    },
+    {
+      "title_original": "ロがウクライナとの一時停戦合意と米大統領（共同通信）",
+      "title_zh": "ロがウクライナとの一時停戦合意と米大統領（共同通信）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xMDRxVFpLSTdYbVdURWItaEVCZVllUHhGME92bmxGVTVDcHEyVjhNT1dCRVZteXFIX21KdGR5M292TkZSRUJHU1dTeWRiZ2c1YWJweHlHaGViWEZXSTFsck81Uy02RGhaNl85b0ZmSnNHTXFKYVg0Zmp4Z2RqdUU?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-11T18:04:23+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "ロがウクライナとの一時停戦合意と米大統領（共同通信）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ロがウクライナとの一時停戦合意と米大統領（共同通信）"
+      }
+    },
+    {
+      "title_original": "Trump: Putin stimmt zwei kurzen Feuerpausen im Ukraine-Krieg zu",
+      "title_zh": "Trump: Putin stimmt zwei kurzen Feuerpausen im Ukraine-Krieg zu",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUkQ3TF9yQmxKZkpuTVRmOWl6WmhVNklxQWJmdVd3b0YwWDYyVXNaVl82LXpDRnB3TU5CZ1gzdDN2SC1xOUJNallPSlJMaVctcS03SVRGMFlDT0hJaEZsVFlCTnJFYXJjLXQ5WWRwMjJUZ3NTTUZWWnF6a3pIb1dCb20tZy03SHdySEFhNWlWLURDbkhUZ2ZRamFn?oc=5",
+      "source": "ZDFheute",
+      "source_score": 40,
+      "published_at": "2026-12-11T17:55:46+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Trump: Putin stimmt zwei kurzen Feuerpausen im Ukraine-Krieg zu    ZDFheute",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "ZDFheute"
+      ],
+      "all_titles": {
+        "de": "Trump: Putin stimmt zwei kurzen Feuerpausen im Ukraine-Krieg zu"
+      }
+    },
+    {
+      "title_original": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "title_zh": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-11T17:03:26+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Cyclone lashes Maldives after triggering floods in Sri Lanka\n- Published\nA cyclone hit the Maldives on Friday, as the tiny Indian Ocean nation known for luxury tourism declared a state of national disaster.",
+        "Cyclone Kaani made landfall south of the capital Male, carrying maximum sustained winds of 65-75mph (105-121km/h) with 80mph gusts, the state weather agency said.",
+        "Maldivian President Mohamed Muizzu warned of \"significant risks\" to life and property as he placed the country under a state of national disaster on Thursday."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Cyclone lashes Maldives after triggering floods in Sri Lanka"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Mindestens 25 Menschen sterben bei Angriffen auf Linienbusse in Saporischschja",
+      "title_zh": "Ukraine-Krieg: Mindestens 25 Menschen sterben bei Angriffen auf Linienbusse in Saporischschja",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSlNsdzVYYVlLX0Z4RzI3MktHbUp1RkxiSGlKYnR5MXVuZTBabHQwbk5XbGxjSDRwNy1uWWNXd3Q3aVdFVVdfTzl0ZzhwSTllTFlfTjEyRWpMUXVxYXVQYmt6QjNiMkFJck9xdzVOQzk2MldiRTBHTW5fUHlXX01hSVlwQ2VqRG04TWtZYWJDNTJPNnpKQWd1OXc2Unc5RDBCSVJFWXg5RjdjQ285OFpSU1Rkd0VEbFJGdUw0ZkQzVjhyb0VqZ3V4Tk9ZTF92VFEwU1didkFlSHY5M2NYZHcteG10c0JJOUk2U0I3QWZvM3NKYm5Z?oc=5",
+      "source": "Spiegel",
+      "source_score": 75,
+      "published_at": "2026-12-11T16:49:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg: Mindestens 25 Menschen sterben bei Angriffen auf Linienbusse in Saporischschja    Spiegel",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "Spiegel"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Mindestens 25 Menschen sterben bei Angriffen auf Linienbusse in Saporischschja"
+      }
+    },
+    {
+      "title_original": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "title_zh": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-11T16:43:48+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs\nThree senior Ukrainian military figures were among four people killed in an explosion that rocked the centre of Ukraine's capital and damaged surrounding buildings, military sources have told the BBC.",
+        "Brig Gen Serhiy Sirchenko, deputy commander of North Operational Command, Lt Col Bogdan Kalyniuk and Maj Viktor Romaniuk were caught up in an apparent targeted bombing in Velyka Zhytomyrska Street during a Russian missile attack.",
+        "As Ukraine correspondent Dan Johnson reports from the scene, it comes after a particularly deadly 24 hours across the country."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs"
+      }
+    }
+  ]
+}
