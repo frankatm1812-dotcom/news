@@ -1,8 +1,533 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T02:51:16.395749+00:00",
-  "count": 35,
+  "generated_at": "2026-12-13T09:59:38.959581+00:00",
+  "count": 61,
   "articles": [
+    {
+      "title_original": "« La Chine n’a toujours pas de politique claire au Moyen-Orient »",
+      "title_zh": "« La Chine n’a toujours pas de politique claire au Moyen-Orient »",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPN3d1ZFlOYng3U2xDUF92TnBtMDNtX2VTRkVqSlZBUnQ4NEsxaXJiRkFCSVdhVE9YV3o1aWZmZlAxdHY5QmsyWmFQZE9HN19GVUZTeC1oa25YRHZrQ053ckVocWdVdV9KcXh1elZIYUo3UHlDQl9vWkJXWFMxX0FUZHQzeVZCNExPYnVvQWJTV0RBNXRrSDBkdUxCSGQ3SlRoQXFqZnlfR1BCSWxyNHgxVFg0bVB1SkpxWWVWRmFuZ1A5YnhwR21ZcUtTdXFIaUh1UlBIMjc0QjQxamVh?oc=5",
+      "source": "Le Monde.fr",
+      "source_score": 95,
+      "published_at": "2026-12-13T09:54:30+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "« La Chine n’a toujours pas de politique claire au Moyen-Orient »    Le Monde.fr",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "Le Monde.fr"
+      ],
+      "all_titles": {
+        "fr": "« La Chine n’a toujours pas de politique claire au Moyen-Orient »"
+      }
+    },
+    {
+      "title_original": "Trump confident Putin will 'stop' escalating Ukraine war",
+      "title_zh": "Trump confident Putin will 'stop' escalating Ukraine war",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTDlvSUhqRmVzWXItN2tGYXdCRXFaa0FQWnljczZwalk2QXNtWFRvc3hmOHluelZyUTNxdmRCX1NTenltMERRUEozNzFjTDRTcEdSNjAwQ0FvWmVYUk1QSE5xTGNJTTdTYzhiSlNPZUp3ZGRWb3Z5X0k3bFFsUjkxV0VrcnZleGx3ZUZPVTNqS3pIRXU0?oc=5",
+      "source": "Euronews.com",
+      "source_score": 75,
+      "published_at": "2026-12-13T09:04:24+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Trump confident Putin will 'stop' escalating Ukraine war    Euronews.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "Euronews.com"
+      ],
+      "all_titles": {
+        "en": "Trump confident Putin will 'stop' escalating Ukraine war"
+      }
+    },
+    {
+      "title_original": "Ukraine’s European Allies See NATO Entry as Best Security Option",
+      "title_zh": "Ukraine’s European Allies See NATO Entry as Best Security Option",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQME42SzAzU1ZUS0hyVkVVUHl1TVdyQ2pPSEVHQkszV29pUWluZEY1Tm5PUEdzRFQ2aVZPZXdVeWs2WWJiRUh0Z0gxRXJxTWxrNkk2c181aS1pdWxELTNjTEtjTWNhLTF5RTJ6SG5CcUZvNEJPcWNFNlU5NHdOVjF1YkRmLWdvWFZ6enVMVU4wSDVNcGRSa1BoLWUtTDBSUkl5d01qYmlNOUJGT1FoWHRmenRPNUZsQQ?oc=5",
+      "source": "Bloomberg.com",
+      "source_score": 95,
+      "published_at": "2026-12-13T09:00:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Ukraine’s European Allies See NATO Entry as Best Security Option    Bloomberg.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "Bloomberg.com"
+      ],
+      "all_titles": {
+        "en": "Ukraine’s European Allies See NATO Entry as Best Security Option"
+      }
+    },
+    {
+      "title_original": "„Wir müssen alles tun, damit Elon Musk unser Freund bleibt“ – Ex-Verteidigungsminister über den Milliardär",
+      "title_zh": "„Wir müssen alles tun, damit Elon Musk unser Freund bleibt“ – Ex-Verteidigungsminister über den Milliardär",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPNGFXTjdKd25KQWwzMkNXV1RBdmZqVlpHZ2ZiTjRpMi15TlIwR0RKbWZZNmp4MGY3ZFdwMDFVTDNrVkhIQnhqZzRUekpIZm13T2kxN2lXSzJBZnFPeHl6eldpRF9UTFF2NXEzVWROMkZaTHZSazZsNjZZWUlGX1lkMTlPcXJ5aTlMRnM1dDNaTUxwZ0ZFMlZleXBRUURsRi1VSFJuN0hxbTBHMEpjRlowaWxsUTdCcGNIT3haMzczX0V6RXRTc2lkdXN5TkkwSVp0a3hqdk5fWHFZaGJYX25uc2oyOGoxcExONVhLdFhIT01uRnh3dVNBNWFKTW5Nd2F2bGx4VWhkYkg5MUgwT3FTNkJQaW84VmRp?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-12-13T08:57:32+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "„Wir müssen alles tun, damit Elon Musk unser Freund bleibt“ – Ex-Verteidigungsminister über den Milliardär    WELT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "„Wir müssen alles tun, damit Elon Musk unser Freund bleibt“ – Ex-Verteidigungsminister über den Milliardär"
+      }
+    },
+    {
+      "title_original": "انفجار ثلاث ناقلات مخالفة وفشل الإسناد الجوي في مضيق هرمز",
+      "title_zh": "انفجار ثلاث ناقلات مخالفة وفشل الإسناد الجوي في مضيق هرمز",
+      "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxPY0pWMlFlcnhtWTB4dXV5NVFSdzFMcXZfcHd6dElhTm56blNhVks4NFRxSktSampVR3ByMFJyZHBMWWc4eGJEdGNfeWxMLTJxYnktRi1KUEItWXNydVFHdFBWN3Q3SVFyM1VnNU9sTjVfWERlWXdtX21scnhsLXljclhyazFPOV9nNExJVkhuTzRqNWVTUnZzY3c1eEhCd0lPQXpkV2RMNUROTzgxcWRncEhua0ZCWkxueE8td1c1MVpzeUhYSFZxVmJ4cDNoc3YxaVlNQUoxclVzVzY2UXllRlNQQmp4VkdiWTA5d2h5c1Biemd2LXhWZ3prT0dxNDVPc1ZmYmdkX2pEYkxRZ2d1eDdvVnJxRlpLQ29FVjdWNmNSOUJ4cFNJRlZSOFBSczQ5SDNQcFlqcGZDRHIxZ3JITU9JMml4SGxnUFRId25xdzBaNXpVbzNQMHJOb1hKMnFvcHFMM0tUQzJjLXZlQ1lNcmxrQzFkdkh2SmcteTlKdkR5SVFOS1FRNGkyWWkxaVdqbHBzal8zandLZmJiUUh5Y0RSRFRRdUdfQWk0Y25NX2dMWHRuTkJZcjFTREI1R09aVnJJNUh5Qm5hZjJjMi1tLUp4WG96T2tEUjBjUVRzRWRWSDBWRmdlS1JJVTc1UjDSAfQDQVVfeXFMTWNWbXZySkxBLWlkZW50Wm9iTmlWTjhHNklFRXk3NThjSGpVYTZKYVN0RDVZUU1UMnVYcWQxVDc4djgtbExLNS1uZjBfR1lxRlh2S01PN1gySDNsQ09iVXBsTGZSQWZxZUZVS2NvVFJvb3o4MEY4d1hmNDlzOHcybDhQRGhEeGg4VGNJNU16a1FlUUxSNVhoVlVUNWVNc1cxTEh3RXhUZ1pXZXRpWHBIOUMzUDFNVFdLTUhzMVJsV2kyUDNhZ05mbklkYjJoSGs2TlZJcmNhVXhYTjE0Z1dUYkd4ZDF5dmRLenh1ei11emtfZ0lCeXY5Mi1OX2x0TmNmRVNDdDJXV1Z2OVdYZ0MtM0hyc3h3WnpOUGF0VzAtcVJ6b3BsOTdKQ0xkcEFZMFdXeFh3S3VsQUNPa3prX3Npazlmb3hBU0NOam5KQzdqOFNnMWtySXhEZEVrdXRlQjJpMGc1MHZKa2hzVFJraVVCdHFjZWhERHJkWmdYalA4dnhtUFQ2eTcwRTl4bjBrWWpfVHY2UGZEb242RVdPVk9KMW5ZN0hRRWl1VDRadHFOeXdMWmw1b3k1WldjLWNpLS1UY2o5bVdVT1hzZXNENjJYQWFmeXg0MndfTTVsY1pnMVFhdXhaWTZEeE1DM3dIZ2N1UnNsMkY?oc=5",
+      "source": "Tasnim",
+      "source_score": 40,
+      "published_at": "2026-12-13T08:51:24+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "انفجار ثلاث ناقلات مخالفة وفشل الإسناد الجوي في مضيق هرمز    Tasnim",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "Tasnim"
+      ],
+      "all_titles": {
+        "ar": "انفجار ثلاث ناقلات مخالفة وفشل الإسناد الجوي في مضيق هرمز"
+      }
+    },
+    {
+      "title_original": "\"La partie américaine doit prendre au sérieux ces problèmes\" : la mort d'un immigré chinois à New York prend une tournure géopolitique",
+      "title_zh": "\"La partie américaine doit prendre au sérieux ces problèmes\" : la mort d'un immigré chinois à New York prend une tournure géopolitique",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPM09TUXp3ellJYW03OVhrZ1ZvdG5LRjBPWkpnRVdLT1o3UnR6c3NXb0huTHo5dVc5UDRCOEZ3M256VWp4VDdmUl9KUWt5MldVMXZCOFZYZ3RaUGNFYnJ4WFVMM1NMdnpoWEEzZld2UGlQYWVvcWJNd19xQVdORnoyUEd1cW93LTFlemxXbWlibzJvS0pYN3Z6T05BajV2blR4SlJPRzlKak5WLS1tRTJEMkZ2TUFBYXdkUXdCZzJRYmYwbU9JU2RueTJ4QURUcTZkU24yRTBfcUhhcmdnTDhZaEtPQkN1Ry1sUFpHSlVsMW9jdmhTZHd4ZDhFTWdFbkRIMUNRekg0Z1dWQy1DRXNJbmNQdFJaRlFod29KTHByMHN5M1VBWkE?oc=5",
+      "source": "TF1 Info",
+      "source_score": 40,
+      "published_at": "2026-12-13T08:45:09+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "\"La partie américaine doit prendre au sérieux ces problèmes\" : la mort d'un immigré chinois à New York prend une tournure géopolitique    TF1 Info",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "TF1 Info"
+      ],
+      "all_titles": {
+        "fr": "\"La partie américaine doit prendre au sérieux ces problèmes\" : la mort d'un immigré chinois à New York prend une tournure géopolitique"
+      }
+    },
+    {
+      "title_original": "„Die Nato ist bereit, jeden Angriff auf das Bündnisgebiet abzuwehren“",
+      "title_zh": "„Die Nato ist bereit, jeden Angriff auf das Bündnisgebiet abzuwehren“",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPem1MandZRXVQb01NZjlmMnpLWTJidzllcWFGdUZXdEhBZ2l3V3U2T2NNeWNiRUt5MFNaanRRejlXR2lXWHVJbm4yUHl6T1ZuQ3NZMkJYalNnWVFLcXRERDZ3el8wZlI2RFJXX185WWhONjRGVU4za3AtdmZXakNnaWV0c1l3VXFCVXg2VmhTMTdHX3JoRWoxWUR2eG40cDc2N3ZiX21pN1MxVTJXUGRBcUotQXk5dGhDb1lwb0tPWG5DZ2FPQnktZE1icHRQdDd3M21EekJNZlowUWN6aFBhbXdUS1BIb09mOGE3MDd6SmFjUGwwQkE?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-12-13T07:53:42+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "„Die Nato ist bereit, jeden Angriff auf das Bündnisgebiet abzuwehren“    WELT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "„Die Nato ist bereit, jeden Angriff auf das Bündnisgebiet abzuwehren“"
+      }
+    },
+    {
+      "title_original": "ترمب يستبعد القيام بعمل عسكري ضد كوبا «في الوقت الراهن»",
+      "title_zh": "ترمب يستبعد القيام بعمل عسكري ضد كوبا «في الوقت الراهن»",
+      "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxOUmpFSFBlQXpseFl2cXRGeGdGdFVLUGFybnpsWXVlSi1Oc0ZLUkFENDgtNDJYYlhhaU4zOW9YdWlwWjhTMVBNdVVIeUJNMnBqSHZzcGZzWDQ0M3VkQ0JHV0FUVU5YNDdacUVaTHFrQUE2dFM4cGRENHlqZFF5LVVtb2h1WFVaeE5ELUtncmpfX3UzWExVREQ4YjY3Rjc2eDVQdWQ5YUQxU2Zub08xVjJlNG84Vkdib0VkcnhQQkxjTERMM2J4SkpEVW9EZkRWRWtpZ0xscjZ4dW4wSjhxY3lFb0dHNV9WaDdWRGxwMGFkSFZtd2hrd3I2VjR5T05nT2F6ZVRsaEZyUjJaV3piMUJvSGNwdGMxMlRMSmViNTlESEg3NE5MOGRBVjQyT2dHWVVsZXZCMmFiRE1aR3pNaVdWRnJXdHdIakhHclF3NExkQWh1SHJ0UFU3LV9kbDdyUDhsdXlqcDd4MzJkTWdlQzRIanZ0MXBiMkdRaE9aQWZUMlQxUWdtb095bjNtUGhucVNvVzdHN2lSRE9TLVpMcjJiXzZnSFlEbEJWczZHaUhvNGg2TU5BQkFVTVVsMWpQOG9pUzV4REtWM2pPUV85ZHpkbV9SN0tqMTVBaTc1WkJYR2R0bVNmQ04xREwxM2YwcVkzZEp4VEVWdGhRXzNmTE5YUlRwSkhUTnRoX3BGZ3EyUHFtazV6YzFMNzQ1VEc2WGtQOHF3VUNKcXg5aWVLUlltbXRDdkJTRjdDQjlaWUhLSG43NWRTbER3UW90WTV5Q0pEUkQxVFlwOHdWU0hvRThpRkpBV3Y?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-13T07:51:44+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ترمب يستبعد القيام بعمل عسكري ضد كوبا «في الوقت الراهن»    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "ترمب يستبعد القيام بعمل عسكري ضد كوبا «في الوقت الراهن»"
+      }
+    },
+    {
+      "title_original": "السلطات الهندية تنجح في الإمساك بنمر حيّاً بعد فراره (فيديو)",
+      "title_zh": "السلطات الهندية تنجح في الإمساك بنمر حيّاً بعد فراره (فيديو)",
+      "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxQQkdtZURrdVEtSlkxWllJY0tPVUo4ZEFCSWpPUkpRQ2tHcEotVGZXU29FZ211LTZaUXllU3RzcXFCMTZOT1pYZnJicTctY2JkY2hfNXlQVF94TUtTMm5TbHZKYkJzNWo4cS1CdzNYSWw1Q045S0NyNU5PUHM5ai02bDRUVE9HaVltQklOVVU2ckRtSjF0Ym52NXlURWFPX3dPbDVLaThpTmxtUXFnTjdSRzhNX0JUZ21ZY052aERhQ1FuRWt6LUJEVGo0Rng5ZkJ0Z2U0YUVJVm1ZY3hZbXJ2bkRteTdPS19faEYtT0xUc2NYbFNhNFRCeURyV0RvQnhyVXVhQXVLVU9mUVZKWnFJc3Z3T3RUSndxWTJjVjlaTjMzbHp0d2tyUkxzUFpiTUNyZjRjcURIc0d5VXB6c3BvOXdHbkl0VnQ0aW1jNGM4bUZTZVNMUzZUbGpJMWdzc1BLemtLczU2THYxQnpNSFgyc3ZVV2lxOTllVjBEUHdVYVlVazV0Tl9HS2RDMkNfM1h5TnNCazl6ZFM0QndWSnNoRGdOamVITmFWVGNrUVFfd2hvb2pYY1JXOHJ6NEdaUjY5elNjZ3RjcUdRRmVlMG1yaTloUkVmQWhLWUxGTVpGNUFDQ0c5MUF1bDh4Qnp2RlZXVXhObnBKRllDQjlpaVRqOUNfQ2otbGpvN2dfb1IyaTJWRnNmZkt4ZzRfQ0xUSWkxWDlWVEtDMVMzRmczRURV?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-13T07:40:43+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "السلطات الهندية تنجح في الإمساك بنمر حيّاً بعد فراره (فيديو)    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "السلطات الهندية تنجح في الإمساك بنمر حيّاً بعد فراره (فيديو)"
+      }
+    },
+    {
+      "title_original": "谁拿到了俄乌战争的大结果",
+      "title_zh": "谁拿到了俄乌战争的大结果",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0Sl9UYjZiR1JheUhlcEFoMjRfamxJdzVUVVYxVnNmX2thOFVYeWFoemdLbWQ2UEZsSWFKYnQwTkVfSVdYVzRWRVIxUWNvV25Yd2E3QVBkZTBwTmc?oc=5",
+      "source": "风闻",
+      "source_score": 40,
+      "published_at": "2026-12-13T06:55:21+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "谁拿到了俄乌战争的大结果    风闻",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "风闻"
+      ],
+      "all_titles": {
+        "zh": "谁拿到了俄乌战争的大结果"
+      }
+    },
+    {
+      "title_original": "«بطل حقيقي»... ماذا نعرف عن الحارس الذي أوقف مهاجم المركز الإسلامي بميلووكي؟",
+      "title_zh": "«بطل حقيقي»... ماذا نعرف عن الحارس الذي أوقف مهاجم المركز الإسلامي بميلووكي؟",
+      "url": "https://news.google.com/rss/articles/CBMingVBVV95cUxOMHFGSzlydTM3SDZsbXQ0OThpU05fMk1rVlY2c0F6QTk5MUFXamhZT2hqVHVtX2p5YW01MXNsdGdlaEVGaFZ5cWYyT3lFRGZNRE5oTHlrX0NlSlo3YXFhNGttQ0l4SFZoT2lvOEQtUjYyMmlGVzJQd1VBd3NEWHFDTTJiNmg2dG5STnMxRFJoa1F5NUxuQ1M4ZEFGaE9xbVpiNnljZEtsZ2psUUNoakVvY3o4QW1KWFBSTjBjdHNvUXY2WWhDSVlHU0hyM3BBNlJCamJnN1c0cU01N1lnRC0zM2Y5bzgwZEMwVkdJUkctZmU4SzROWTdFZVlaOTJDVGsxbHJ4S2RmaGdnTDRTX0h6eWZyMEtfejFLZmFIVkpaNnJneGhBUmhvajNoZElpTFdqRUxGZ0FweVJNdmQ2VjdoTkl2TS1xWUNpYjBaVVZxTWxfV0pXdGltOHFuNTFKTExub1lITXZ2YnVTNnp0azFaQ3dVU1h2Z1ZKWFBuY24zUEhqS25PeUxNZV9tVTNxd2hRcGZscjlEd2hWMlR1MUFkUnVRMnBtX2ZWNjRNYm5NYXNGNFhMRzljMlBSaWMxa0p0bzlDOE14Z04yQUdCOVBRamxFNUxIR3N1OVgxdEFtdGRFUk9fSDU4MkVWRVFSZ2xCdlRoX1ZHYnpVeEV2SzdvM3p6dkZUeWNpLTBxdVNueVFtYndFN3hSem9qWFRKTlNmSUljTlNKUzZjR2N2ODBNdDhLNG5JTkQ5aVI0ZFdPMnJoQVVoS1c4UTFFVkk5ZVk0bGkwY21LVG1kdFlQRXd4NnRXWUhBTk1LTEFNSkpVdXNuT1hXZ1Y4enlkLUNPaXlsM3NPa3FLUjQ3TkNpcmJzcnJFOTFtT1ppOXV0bFZ3?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-13T06:48:32+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "«بطل حقيقي»...",
+        "ماذا نعرف عن الحارس الذي أوقف مهاجم المركز الإسلامي بميلووكي؟    الشرق الأوسط",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "«بطل حقيقي»... ماذا نعرف عن الحارس الذي أوقف مهاجم المركز الإسلامي بميلووكي؟"
+      }
+    },
+    {
+      "title_original": "„Stehen wahrscheinlich auf der Speisekarte“ – Ukraine fürchtet Deal zwischen Trump und Putin",
+      "title_zh": "„Stehen wahrscheinlich auf der Speisekarte“ – Ukraine fürchtet Deal zwischen Trump und Putin",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPekN1X0pzYTdZNUdLZGRPaUJNVHRIcW5aaHFmNVl1N1ExaXItNVJ3aFRwYkRlTkFtal9NUDZXaXFNdlZTVm1YMkhyNm5jTDQzQ0ZEVEkwcFZBVzI0dzZMLU5FN3dIaU93alFFWEZNazJsOVRxMFRYWmptT1NjSkw2ZE5lYm9TVjkxNzlHRjdLNUg2LXRfUFU1dVpNRnhZbVItUXhPZktBU0RfMkMyRE1JT2o3MUNzUnNQMlZ2X3BOdV85NWNnM0JXRmhyY3A2OElsYlJ6akF6VmhFb09EUC1hcTlWX0Ewc1JIOWU5US1EVG43cWxrX0VuVEdubGUxWlFmbTdLYQ?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-12-13T06:34:17+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "„Stehen wahrscheinlich auf der Speisekarte“ – Ukraine fürchtet Deal zwischen Trump und Putin    WELT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "„Stehen wahrscheinlich auf der Speisekarte“ – Ukraine fürchtet Deal zwischen Trump und Putin"
+      }
+    },
+    {
+      "title_original": "Guerre au Moyen-Orient : en Israël, deux manifestations pro et anti-Eisenkot, plus de 70 morts au Yémen… Le point sur la nuit",
+      "title_zh": "Guerre au Moyen-Orient : en Israël, deux manifestations pro et anti-Eisenkot, plus de 70 morts au Yémen… Le point sur la nuit",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQUV96RE9xRFF4LUdWcGQ0Yk1ORnFDTm5NUlJ4WGFNZE9rYkplbDVJX0tvTEM5cWpfblN0ZDNHbWw1cXdjTDUzMlRQd1QwQnV1TUNnemVvM3BuNDR2NDB1Rl9nOWc2aTRzNHViVkJYSVFFQkJQOWtSZnVMdW1yejlXTTA3dmZXYlpLWVBYTlZueV9LazJacjY1bjJ5R29sUlZjZEwwTTRqUnNYZ2RRUEoxZmJ5WUFTTGZoTk5nSlRZYzlMOURUVjBxTVdEdzVTTzhwNlplNXNjZmFETGZ6UGw2ZmNnM2xXQnpnc1lJWmdxTXNpRUk0c2hlS25NZENPSVhWVXpCSm5fODNSUXBXaDV5eE5UZ29xTllpREM3aktpa25PS2hkVmt5N2JHWmVFZw?oc=5",
+      "source": "Ouest-France",
+      "source_score": 40,
+      "published_at": "2026-12-13T05:37:18+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Guerre au Moyen-Orient : en Israël, deux manifestations pro et anti-Eisenkot, plus de 70 morts au Yémen… Le point sur la nuit    Ouest-France",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "Ouest-France"
+      ],
+      "all_titles": {
+        "fr": "Guerre au Moyen-Orient : en Israël, deux manifestations pro et anti-Eisenkot, plus de 70 morts au Yémen… Le point sur la nuit"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Die aktuelle Lage in Karten",
+      "title_zh": "Ukraine-Krieg: Die aktuelle Lage in Karten",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeWRNM1k3Y2dCYjRDcU90T25LR0pRaWRSZWk2RWVTTDYyX3ZHWXNQYjJQaUxBVjZrYmJvMWF0NjZ2Mjl0SC0wSWVWRjhhRjhCZGFXdFF2VV9JbVFHaExhOUx2MEcxUjZSak1VUjhFZEhhOTVYSjVxWWlZYnYyMGNsaVBWeGg5R3JMdUZQekJHTVoxMkkwRXI0alp1TXpENDRJUy1wOTFnNWZab09LMnM1VlphcnBzbE5lb29DV3l5MVZqNy10QVJab0xXcmV2T3VYb1pLYlktSkk5MFpMdkIw?oc=5",
+      "source": "RND.de",
+      "source_score": 40,
+      "published_at": "2026-12-13T05:29:51+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg: Die aktuelle Lage in Karten    RND.de",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "RND.de"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Die aktuelle Lage in Karten"
+      }
+    },
+    {
+      "title_original": "トランプ氏「ゼレンスキー氏が停戦を妨害」、声荒らげ非難 英紙報道",
+      "title_zh": "トランプ氏「ゼレンスキー氏が停戦を妨害」、声荒らげ非難 英紙報道",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WbEVIRHRVcUdENnhpMDduMUNpdWRGdmlPR0h6Mm1QNFpISE14aU9VMExubVIxVmc0NnBMNFB6M2l3RE9aSGtvQWtVTi1hMUprUWItczBMZ2gwQzBVS0c4Q280ZEJWeC1VVmRpTA?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-13T05:11:11+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "トランプ氏「ゼレンスキー氏が停戦を妨害」、声荒らげ非難 英紙報道    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "トランプ氏「ゼレンスキー氏が停戦を妨害」、声荒らげ非難 英紙報道"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+      "title_zh": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-13T04:19:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call    The Guardian",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Putin agrees to holiday ceasefire and prisoner swap in ‘constructive’ Trump call"
+      }
+    },
+    {
+      "title_original": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "title_zh": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-13T04:13:21+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "'My world fell apart' - Cuban migrant deported by US to Central African Republic"
+      }
+    },
+    {
+      "title_original": "特朗普指责泽连斯基阻碍结束俄乌冲突的努力",
+      "title_zh": "特朗普指责泽连斯基阻碍结束俄乌冲突的努力",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uR3VTVW1ReTB6a211MFAxSGxLNG96ZHcyWHdnOW11TW5DT0ZuaE1LZHdNVE9WcWtBcTFLOWZxQlZoRmUxQnhzTFdGWjMydDYzVWR0QmVzZUxla29aY0E?oc=5",
+      "source": "京报网",
+      "source_score": 40,
+      "published_at": "2026-12-13T03:43:34+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "特朗普指责泽连斯基阻碍结束俄乌冲突的努力    京报网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "京报网"
+      ],
+      "all_titles": {
+        "zh": "特朗普指责泽连斯基阻碍结束俄乌冲突的努力"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
+      "title_zh": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTGxwZTJSbTRkLV8tVHFfdXBYZ2xuRDlfdl9EWm5XbjZQV2VObnJKay1GaThvcWh5T3dsUUd5WU5rVmtueU9yVjBwWGJMVlZyLXlySnBEeWNjeHY0Si1sSVZ4YklBQUVzTFRMQnR3eFRRbzdlQUdRRjl6QVczbHM4VUU5cDVGaFF1Q0tKc3hZTkhBTGxub21hREppMDB1dXpnTHRwX1NaN3hQMW5lMU00N1l5NV91RWYyRWVPNVNCQXc1ZVVpSlMtajJQYVRYUnRXLXJqNmFORjZOQXM?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-13T03:30:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence    The Guardian",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence"
+      }
+    },
+    {
+      "title_original": "トランプ氏「ウクライナが和平を妨げている」ゼレンスキー氏との電話会談で声荒げて非難 英フィナンシャル・タイムズ報じる",
+      "title_zh": "トランプ氏「ウクライナが和平を妨げている」ゼレンスキー氏との電話会談で声荒げて非難 英フィナンシャル・タイムズ報じる",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CY0pTb3ZiR2UzXzdlMTEydWVReTlFcHN3MXA1TGd4X1ZEdG9Xcko5ZXhpaFZsQXJLQmsyN2hqMzdicVU3WVR6WHhHVXcxYU1WamRZNjVmM0p1dFpQbDZnWXpuSXpZQXhpcy1GTjZVLTZUWm5f?oc=5",
+      "source": "TBS NEWS DIG",
+      "source_score": 40,
+      "published_at": "2026-12-13T03:14:23+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "トランプ氏「ウクライナが和平を妨げている」ゼレンスキー氏との電話会談で声荒げて非難 英フィナンシャル・タイムズ報じる    TBS NEWS DIG",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "TBS NEWS DIG"
+      ],
+      "all_titles": {
+        "ja": "トランプ氏「ウクライナが和平を妨げている」ゼレンスキー氏との電話会談で声荒げて非難 英フィナンシャル・タイムズ報じる"
+      }
+    },
+    {
+      "title_original": "Escaped tiger recaptured alive in India after a week on loose",
+      "title_zh": "Escaped tiger recaptured alive in India after a week on loose",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-13T02:25:54+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Escaped tiger recaptured alive in India after a week on loose\n- Published\nA Bengal tiger that escaped from a wildlife rescue centre near Chennai in southern India has been recaptured alive, officials say.",
+        "Forest minister of the state of Tamil Nadu, Ranjith Kumar, confirmed on Sunday the 12-year-old male tiger, officially identified as GFD22, was healthy and active.",
+        "The animal - which officials say killed two plantation workers in the past - triggered an intensive search using elephants, armed commandos, thermal drones and even live goats after escaping the rehabilitation centre on 5 December."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Escaped tiger recaptured alive in India after a week on loose"
+      }
+    },
     {
       "title_original": "ترامب يبحث حرب أوكرانيا مع قادة «العشرين» في ميامي",
       "title_zh": "ترامب يبحث حرب أوكرانيا مع قادة «العشرين» في ميامي",
@@ -76,6 +601,56 @@
       ],
       "all_titles": {
         "de": "Putin ordnet Ausbau russischer Siedlungen auf Nato-Gebiet an"
+      }
+    },
+    {
+      "title_original": "بوتين وترامب على الخط: مساعٍ دبلوماسية لإنهاء حرب أوكرانيا وهدنة عيد الميلاد",
+      "title_zh": "بوتين وترامب على الخط: مساعٍ دبلوماسية لإنهاء حرب أوكرانيا وهدنة عيد الميلاد",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RSkhpalZvWE9OT3RMOUtzMGZ4OUR6V0h4dVhlbXp0N3YyRXZnamlLX1BfUkZud21UMFk0VjV3S3cxMHlFNHNzbTRJTE1fRXV5TFJB?oc=5",
+      "source": "شبكة تواصل الإخبارية",
+      "source_score": 40,
+      "published_at": "2026-12-13T02:05:43+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "بوتين وترامب على الخط: مساعٍ دبلوماسية لإنهاء حرب أوكرانيا وهدنة عيد الميلاد    شبكة تواصل الإخبارية",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "شبكة تواصل الإخبارية"
+      ],
+      "all_titles": {
+        "ar": "بوتين وترامب على الخط: مساعٍ دبلوماسية لإنهاء حرب أوكرانيا وهدنة عيد الميلاد"
+      }
+    },
+    {
+      "title_original": "\"Es gibt russische Experten, die davor warnen\"",
+      "title_zh": "\"Es gibt russische Experten, die davor warnen\"",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaVBDVzItQWZxMnpmcW56VzFrMEdleVFNR2JnU2dKV3V0eXZ2Zy1kdjlqejBoVUZhcmFjX09xWEtkTDJrNDY2WDV5Rm41VUFrczVkVmVhb1dsZl9yVXN5eFdrT0R6bE9BR0NyS1o3eDktMmQ3cFY0cXBlZ0l0QWlsRUhxb3pqR3BBUzU3MFpNUWhURm5Od29MOUR3M0hOMlFrZVZOUE1YY3lkRTg3T3hSaHI1aDV3Q25VLVpMRTZkN01ENll3ZWk5SGZFbXFsTzE1V3hxY2pnWTI?oc=5",
+      "source": "T-Online",
+      "source_score": 40,
+      "published_at": "2026-12-13T01:44:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "\"Es gibt russische Experten, die davor warnen\"    T-Online",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "T-Online"
+      ],
+      "all_titles": {
+        "de": "\"Es gibt russische Experten, die davor warnen\""
       }
     },
     {
@@ -179,6 +754,31 @@
       }
     },
     {
+      "title_original": "[国防军事早报]关注俄乌冲突 俄称打击乌数据中心 乌称打击俄军指挥所",
+      "title_zh": "[国防军事早报]关注俄乌冲突 俄称打击乌数据中心 乌称打击俄军指挥所",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80cXlDdjBKQkgxTWV6UjBqU1p4UTFrTENsaVhJSFdUdk56WnVIbk94Mm44SzNKTVFIdmotTWV2ZXMyZ0VPMndzVDI1aExTZnRMTElrdmpiM1ZlbVg5c3NqNTA3SlZnREJFVFhaWWJrenExWmxYZ1E?oc=5",
+      "source": "CCTV节目官网",
+      "source_score": 40,
+      "published_at": "2026-12-13T00:32:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "[国防军事早报]关注俄乌冲突 俄称打击乌数据中心 乌称打击俄军指挥所    CCTV节目官网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "CCTV节目官网"
+      ],
+      "all_titles": {
+        "zh": "[朝闻天下]关注俄乌冲突 俄称打击乌数据中心 乌称打击俄军指挥所"
+      }
+    },
+    {
       "title_original": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
       "title_zh": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
       "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
@@ -201,6 +801,31 @@
       ],
       "all_titles": {
         "en": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US"
+      }
+    },
+    {
+      "title_original": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "title_zh": "Volunteers give mattresses and food to those displaced by Serbian blast",
+      "url": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-13T00:02:27+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Thousands of people evacuated from the area around Barič were asked late on Saturday to stay away from their homes due to a potential risk of further explosions.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Volunteers give mattresses and food to those displaced by Serbian blast"
       }
     },
     {
@@ -351,6 +976,31 @@
       ],
       "all_titles": {
         "fr": "Protocole d'accord entre Les Écologistes et LFI: \"On va proposer une sortie graduelle de l'Otan avec à chaque fois, une décision de l'Assemblée nationale\", détaille Sandrine Rousseau, députée de Paris"
+      }
+    },
+    {
+      "title_original": "谢锋谈中美关系：坚持合作是主流，竞争有边界，分歧管得住，和平可预期",
+      "title_zh": "谢锋谈中美关系：坚持合作是主流，竞争有边界，分歧管得住，和平可预期",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vaGVRNm1pSWdUSVp1LWl6Y3UtOE95ZW5SZlhEZmJRNkIwbDh0dzJ3eV9lYzlzZVdTeG94dzBKTVFxRVFEQ2Z2TEFiYzU?oc=5",
+      "source": "凤凰网",
+      "source_score": 40,
+      "published_at": "2026-12-12T22:26:40+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "谢锋谈中美关系：坚持合作是主流，竞争有边界，分歧管得住，和平可预期    凤凰网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "凤凰网"
+      ],
+      "all_titles": {
+        "zh": "谢锋谈中美关系：坚持合作是主流，竞争有边界，分歧管得住，和平可预期"
       }
     },
     {
