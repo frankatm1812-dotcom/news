@@ -1,8 +1,558 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T02:28:13.828043+00:00",
-  "count": 35,
+  "generated_at": "2026-12-14T10:41:19.022692+00:00",
+  "count": 62,
   "articles": [
+    {
+      "title_original": "Inteligencia británica dice que Rusia intensificará ataques en Ucrania y evitará guerra con la OTAN",
+      "title_zh": "Inteligencia británica dice que Rusia intensificará ataques en Ucrania y evitará guerra con la OTAN",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSVJDRFB5c2cySlBOV1ZVTDN3N0FEUG82MFVaMTc0TTd4WmZYcS1EZUpoV0lHalJHSjRNOUNiNmJabnp5QjNCUmItTXBFa0U3bDhGVTNsdXd1LUJhcDk3Rm5aWjdxR21Bb2lDWVZ6d3VvVUZWQlNDYVBLYVhoNjhfZUxkTXVya3RMVExUUkxyTmF5YW5BSXFPOENjek02WDdxS2toN3dqcTNRMS1D?oc=5",
+      "source": "AP News",
+      "source_score": 95,
+      "published_at": "2026-12-14T10:05:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Inteligencia británica dice que Rusia intensificará ataques en Ucrania y evitará guerra con la OTAN    AP News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "AP News"
+      ],
+      "all_titles": {
+        "es": "Inteligencia británica dice que Rusia intensificará ataques en Ucrania y evitará guerra con la OTAN"
+      }
+    },
+    {
+      "title_original": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says",
+      "title_zh": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnItSEVBaFJaOV9nZW1FazVPT2pic2RlT29vSlhsdGFsaUJhSUxidk10a1c2ZHFwV3FGSWdnU081aENlN1c2NzEyUHNKMU5URDBEb2RRY1V0OWZpb3hCM3dKS3M0TzFFRndQMVFMaHJCM2dJNHdtSTF2bUYzbXRLTHhzMzdjeEZsM2JkT3BxSzZrY3JEOEc5czhOTUlvYU5kbTRYbjlB0gGrAUFVX3lxTE05bFdSdDFMOVAzVTZ1MXR3aGI2NllXNTdib1N4RWN3QVN2NXhQNnZMb3cxQlU3amVkdS1OZTRsZ0Y2MnR3UjVYajUwTWRJVXl4TlpoY2l2cXJzTmtTWjFTdENIOVRkM1k4NnpEVFVTVExaamFhWjNZdHNXUDVWTW54VFJPbFdPSnJKSWwyaUJlaVp3c3pmN1NFRnNmZlBfaG1id0dXNDdkRUxLbw?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "source_score": 75,
+      "published_at": "2026-12-14T09:31:53+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says    ABC News - Breaking News, Latest News and Videos",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      "all_titles": {
+        "en": "Russia likely to escalate attacks on Ukraine and avoid war with NATO, UK intelligence says"
+      }
+    },
+    {
+      "title_original": "Scores killed as earthquake strikes mountainous Chinese region",
+      "title_zh": "Scores killed as earthquake strikes mountainous Chinese region",
+      "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-14T09:19:52+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Scores killed as earthquake strikes mountainous Chinese region\nScores of people have been killed and more than 100 injured in a magnitude 5.8 earthquake which struck Gansu province in China's north-west, state media reports.",
+        "The quake hit Huining county in Baiyin city at 05:13 local time (21:13 GMT) Monday.",
+        "It had a depth of 10km, Chinese authorities say."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Scores killed as earthquake strikes mountainous Chinese region"
+      }
+    },
+    {
+      "title_original": "استخدام أسلحة بريطانية الصنع في هجوم سعودي دامٍ على اليمن",
+      "title_zh": "استخدام أسلحة بريطانية الصنع في هجوم سعودي دامٍ على اليمن",
+      "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxPVUFzbWNNLVZQQ1otTFhIclRSX0pqYmpyMUY2cGFUZFd5eF9HV0RaTUE4WjNMM2lPcmU2UDhNWE1rTktGdE5UbGZXTWlRbFpEX3ZGQXpMSExoaC1ZTC0xZjdidTI3aDJBTnhNMXFubE9jQ0o4ZVpRbFVabl9udzlEWGhyNWFnWkpkdVBueGo2cjJJQ0tqUVRRNk0tMDFTVEs4ZDdNeTlCbTdXRnJsMEZfN3ppeFU3Rnh4ZFI4UktQTlc3SmRuejlRU0YyUGsyVG5Ybm96SE01R015X0RwU2YteUh5Z19mOUx5eUxZaDRjVUpqWTl3ellXNjllOVVrN2ZZdXhCT1hZZzhkVGtIaDBGLVJrWEZ2WTNkVGZYTU5Deks3N2h3Q2s5dW5MWml4ZUlfbnBjRXNyU0xrM1g4eTQ0QlVoM09TSjRqT3dYXzdUeFlBei1HWWhRNmthaWJaYjlIQzBnZVZhaVllMThXTmtfSjY5YTIzRkRBVVBzUWRMY2NMVkNveFA3UDU2TDJYc1k3LUExcHBBaUEwTjRwcjBjNjhKNGEzUjJYa2oweV9IdWZTRWtNOFFoVFBnMDc4U0lLb0lhU3lBdmN6WDIzbVZOYWRkT0lCdDhmdURxbm1rQ25PanZNUnNLeVFiU2YydDTSAfQDQVVfeXFMUFlGaXVsSFlUZTdaRWg5MWlMN2I3cEhoNVQyakUxVG1OVG4xRHRMbUlUem1YMzItZS1BRXVTdnVySzlqLThRUWg3NXc5cGJKdEhTSTdvSVdhaFY4M3UwWFI1OVdac19jd0ZOLVo5NmJZODhlWVVrUXdQOWR1S2M3NHRaOWg2dTFaWWhfQ3pOcWdvQTZHdEYxSFk4bEFtYkxGTzFMT3N2TGNiYWI4VW5RNWJxMUZSdjhXLUEyTnJjZDhyaG9KM3RNa25TczlKRzlUZ256ZDIzY2VCZ0R0OFo1WWUwcnFubWdXaHBVbU82QkE3MVZYZEEwejNRTDEyYVRGYnVpSzZVb3JOc2htT0xrRlBzWmEzM0wtU0Vod1V2WkdWWW1kc1g0aWpLVmhFNW82V3lPcE16NklZT3EwdGZXbmdlZEYzZ3FfSU9lRTZBc2pEeFdvR0pGcXhHaFoyRUFUY2FzR2xWUHo4WllONVZ4ZWJCYnZYUUtpbmxKWVYySEtpd3h0QmhCeXQzYWFZWjBtUV9jaDFpNzBHVTFzREhKRVBCX2c5aFFVbWh3am5rZUxOdnRNd1BhZkZTa2VaMmJzemE3LTZRNTFCTHd1VkxnZVJMWi1kVlJ1bGxOUGVzS1M5VndtNTJFLUl4eThoeS1PNjY5VE0?oc=5",
+      "source": "Tasnim",
+      "source_score": 40,
+      "published_at": "2026-12-14T08:36:58+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "استخدام أسلحة بريطانية الصنع في هجوم سعودي دامٍ على اليمن    Tasnim",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "Tasnim"
+      ],
+      "all_titles": {
+        "ar": "استخدام أسلحة بريطانية الصنع في هجوم سعودي دامٍ على اليمن"
+      }
+    },
+    {
+      "title_original": "G20 in Trumps Golfresort Miami: Putin schaltet sich zu, Ukrainekrieg bleibt Randthema",
+      "title_zh": "G20 in Trumps Golfresort Miami: Putin schaltet sich zu, Ukrainekrieg bleibt Randthema",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSUg3V3hRa2RvVHpUQW1XY2kzLWhFVlRqS2VIMU00YndOR2NVY0RLMnRiVGJ6OGRlVEx2MWkyUDBySmt1dkRaN1lvYzZyNVlCU0RFeTN4N1l6Y0VtLWlRZVI5Z1J5U05xZHlDT3FLZFVmZmh5aFRkQUVHeXM3RnJXVG1hSGFRaTM2RDBSNEdqQUtjcmR0ZWRORllseUxpQmJaTExVTmdVNVNUdGpQakhqbVBCOVN3OHZUcmc?oc=5",
+      "source": "Euronews.com",
+      "source_score": 75,
+      "published_at": "2026-12-14T08:15:31+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "G20 in Trumps Golfresort Miami: Putin schaltet sich zu, Ukrainekrieg bleibt Randthema    Euronews.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "Euronews.com"
+      ],
+      "all_titles": {
+        "de": "G20 in Trumps Golfresort Miami: Putin schaltet sich zu, Ukrainekrieg bleibt Randthema"
+      }
+    },
+    {
+      "title_original": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "title_zh": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-14T07:54:07+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "India's biggest airline cancels more than 200 flights after Microsoft outage\n- Published\nMore than 280 flights operated by India's largest airline IndiGo have been cancelled after an outage affected Microsoft's cloud computing platform, Azure.",
+        "Passengers across India have been affected with those in capital Delhi and financial hub Mumbai being the worst hit.",
+        "The disruption comes during the busy year-end holiday season which sees high traffic."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "India's biggest airline cancels more than 200 flights after Microsoft outage"
+      }
+    },
+    {
+      "title_original": "رئيس «أنثروبيك»: لا نعرف كيف تعمل نماذج الذكاء الاصطناعي",
+      "title_zh": "رئيس «أنثروبيك»: لا نعرف كيف تعمل نماذج الذكاء الاصطناعي",
+      "url": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxOZGhZMDZjRHBMaXlXNFZIc1h1M3lWYXJGV29XS1pZVmMweXFrdmdRejVISVNzUW5BanJKOERqeVVIRTJhMERLbmtCU1paeXFmaW1BcG8yT1dUS3NDMXZobjkxR3dmMEZ2c2lxdi1Rekgxbm5nR1pTcHBrV096c1VoN280SVlIYXEwWGtsV1hucFFVYm9jaUVrb1ZDMTdtXzkzYmFjSlFNbmtmSi1vTDNTX0N0RWY1ZUN3cHExQk81Q0l1MTRZbjhTYzZqbHZBb3YtV2NoblhJZ3l5Z3hrcnkwYzVkcHo0Z0Zic081NmZCVDdPaElieFBmVGEzVGJINllPdGYzWS11SWNGdFlOUW80YndiUVlLbGtfaG1WZnlNQy1VUkZwd2FyZXdVQ2tTTXB6Q1diNlJZNUxKVGlUckI4YnhOZF8tdDFOUFBxQ05sN1Jzd2FuODZ3LThEek9PcEo2TFVPdFJyeU1uMG1jblAxZlBvSmFlTmY2OE11ak5lZzJqWWpNaEZEclF6bEJGbTJvWHBLQlJtRmk1T25VYm9UOUtDX2xpTFJEalA2dFBINDZKcDJsYkczTkJsdnluX3JsN19tS3pDT1BWd2dudWc1NmwtVWd0Q0I1dmc1VEcyb1h1TGYwTVFGUFp6QjZZUS1VNXlLRy1TZXJOekt0?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-14T07:37:45+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "رئيس «أنثروبيك»: لا نعرف كيف تعمل نماذج الذكاء الاصطناعي    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "رئيس «أنثروبيك»: لا نعرف كيف تعمل نماذج الذكاء الاصطناعي"
+      }
+    },
+    {
+      "title_original": "Race to find survivors as dozens feared trapped in India coal mine",
+      "title_zh": "Race to find survivors as dozens feared trapped in India coal mine",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-14T06:57:45+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Race to find survivors as dozens feared trapped in India coal mine\n- Published\nA race to find survivors is under way in India's eastern state of West Bengal, where at least one worker has died and more than 50 others are reported to be trapped following a coal mine explosion on Sunday.",
+        "Rescuers worked through the night, but dangerously high levels of toxic gases have hampered efforts to reach the miners, officials say.",
+        "Meanwhile, families of the trapped workers have been waiting outside the mine for news of their loved ones, with some complaining about delays."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Race to find survivors as dozens feared trapped in India coal mine"
+      }
+    },
+    {
+      "title_original": "【随時更新】ロシア ウクライナに軍事侵攻（12月14日の動き）",
+      "title_zh": "【随時更新】ロシア ウクライナに軍事侵攻（12月14日の動き）",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mT3RiVkdLUWlfNUoyaEgwb3ViYjVWcFhOOGhQcDMtMUtuenhrRTFrQVR4LUFicy0zV1Y1TTFaZGIwc1F1RDYwU0Y3d2RtQjBQQ1B2aGo3MENHVTh5S0g4?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-14T06:47:26+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "【随時更新】ロシア ウクライナに軍事侵攻（12月14日の動き）    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "【随時更新】ロシア ウクライナに軍事侵攻（12月14日の動き）"
+      }
+    },
+    {
+      "title_original": "الأسهم الآسيوية تنتعش مع ترقب قرارات الفائدة واختبار جديد لقطاع الذكاء الاصطناعي",
+      "title_zh": "الأسهم الآسيوية تنتعش مع ترقب قرارات الفائدة واختبار جديد لقطاع الذكاء الاصطناعي",
+      "url": "https://news.google.com/rss/articles/CBMiuAVBVV95cUxQYmRlTEJUZklMcEd1c0QzYmhfeUVhVHhXMnIxNWRrT0FtSC1PQXpWbnNoLU13di1JaXFSTUstTExZNlJTZ3Q1bkpXUE5mb0UzbHdjcS1CcmZxZ0ZxLXQxVWQ0XzZkS29PSG5uSzlzSVZ3T2FSOTBaeUdLYXlkZkszOHFmcDhITlpKdjBuZ2lRN1lDTkFQSHY0cE0yOER1cFNUVTNLbk9Xci1oZThFQm91bV9mWUhkT19ieXVDMVZ5dDhNaVZhdXcyU1V2TlZBYllfNEJKU0dKcWRpMFlnUjFuMzZXRW9kaTJvN2lmeExzZXhkY3R5bXJxNm5XdFBOdWZ3Vk1tQm5UQVFlWjRYRmpPNEtZOW1LYTBac0Y4TkJ2UUl0bkg2cUY3bHQwYTJLUDk4OGl6NTF3Y0xnTVlJT3d6QUpsVXllcUZEaGNTVGJzMmpkQnA5UWxEckVINTFpYW43RkdBemo4dmt3Z3F0cGNFaTdmU25OQVplRWdEa3J5bm1oeWdRbnNYMEZ6U0xoblBLV3JORTdoNkM0RVFuSnJlRndtTC1sSlgzemU3QWZmbUdJZE1tMXlHc2pJT2dCTDJmTXp6TFdQTGhZNjFQQTZCVUJIVl9UX3Zhb0ZaSXBGU3BKdkJWckRnaTRhNVlYOElxYXNrMFNnbEw3STJ0cEFCQWtpSHhoUi1RZFBod2F0aEpOTzEtb1E3OVowQXVpMDdoU2tVSDJSOUhmSlN3cEVqamNyUXNaMWtBbGhYWW5sa0xHaTBEUTd3SU11Q1Q5T0hRejFCNXNkOXlYalRPTU1aZjZWTjJaY3pTdXNaNi1GbTNrRnhRU25jUG9MVVNNOXYzeXZ6eVNaam9ubmhkU2FFVjBlOG9FS28ySmJQNGwyVEhRcC05bndpdUpRdE9rcTY0enhPUk5SZVA?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-14T06:27:15+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "الأسهم الآسيوية تنتعش مع ترقب قرارات الفائدة واختبار جديد لقطاع الذكاء الاصطناعي    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "الأسهم الآسيوية تنتعش مع ترقب قرارات الفائدة واختبار جديد لقطاع الذكاء الاصطناعي"
+      }
+    },
+    {
+      "title_original": "مصر: «تحقيق إعلامي» مع 26 صفحة «سوشيالية» روّجت لـ«مقاطع مسيئة»",
+      "title_zh": "مصر: «تحقيق إعلامي» مع 26 صفحة «سوشيالية» روّجت لـ«مقاطع مسيئة»",
+      "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxNbFoxN3pBMXhwcFJDR2RhMXRiUEpxQno1Z1FtRzg1UjhpY1BXTktkZER2ZEJ3N2szOWc2dDZQblEyRDlJbGtmMFpqOV9MWE8wdUZqY29lZWxfZjVxeWlOU3lJT0hteW55QVJQRVBjN0Ntb0hfV0ViZmFSbjQ1SkozQ0Fxdi1QSUtub2xqU2UxM3JGcTJhNE1XWG1VN1J3a3RBQXJjS2ZBWGtkWkFMQ0RMUFFOWFU5TUFVQ0lhYzFuZ1VxNF80UkdsSDRXZG9raDFyNkVWZDNsWWs4UHMwSmgxbzl0VVNsYVZmUmdoTkVKUjhtUlI4a0lSMGNBTlpwZnRyN05ObDZHdUd5OVdtbmh0ZzBGX0QyeERtZjc0ZUlEU200N2IwLUNxbzhhVnhSUkQ2RFRnbm5BOC1BRE9PTmRCQ1RsRXVaa1ZoNUhOcFlfbHpEMExabDIyaENnWHdENzhmYlBYbDNrdWZxcDVQcDczRjdjTTFPTktKSGVGQUJvTjFhTE9SSVY3UHNNTW53SXp3TWU5X2YtamdNdVdSd2ZkR1VEYnZ5cGtlQlZ5cll5dHBvcF9kdlJJX0k0OERpaEVJRVhKNFMzNUFISFJzcllyMlBjXzZDa0tObU1UQjI3X05CRVd0ZTUxeS1yVmxiMV9MSU1rSU91NzktWDBYTVlJYTQ5cDB2MERucWhrWFN4VmhsUQ?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-14T06:25:48+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "مصر: «تحقيق إعلامي» مع 26 صفحة «سوشيالية» روّجت لـ«مقاطع مسيئة»    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "مصر: «تحقيق إعلامي» مع 26 صفحة «سوشيالية» روّجت لـ«مقاطع مسيئة»"
+      }
+    },
+    {
+      "title_original": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "title_zh": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-14T06:00:27+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation.",
+        "Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years.",
+        "Disruption is expected to increase in the run-up to elections in August."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians"
+      }
+    },
+    {
+      "title_original": "Russland: Großbritannien fürchtet mehr hybride Angriffe auf die Nato",
+      "title_zh": "Russland: Großbritannien fürchtet mehr hybride Angriffe auf die Nato",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR3BWNm1qMmpRSXFxQXJSLUUxVHE2eU9zQnZ3ZW9SeU9uakdNbjN0Sko5YkJMbUlBckdhSllfTW8xdXRoVFE4MWIyWmhNdE5GQ20tZTEwaGh4Rzk0bHVEXzVta2ZrT2loV19EYlh4YXNQTFlaVFV2WnRsRnM2UmQwdVNpOVdkTXdkWkpyWHBjRlhsTU5MYVQ0eExRdXhiUTliZmxsem10UmNpTldWQmpTM0g1UzNsWUNWS2trdGdjX013RV9zdkY3Ukp1TzhyNGJvM1JIdEZDbw?oc=5",
+      "source": "Spiegel",
+      "source_score": 75,
+      "published_at": "2026-12-14T05:27:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Russland: Großbritannien fürchtet mehr hybride Angriffe auf die Nato    Spiegel",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "Spiegel"
+      ],
+      "all_titles": {
+        "de": "Russland: Großbritannien fürchtet mehr hybride Angriffe auf die Nato"
+      }
+    },
+    {
+      "title_original": "Somalia's national airline takes off again after 35 years on the ground",
+      "title_zh": "Somalia's national airline takes off again after 35 years on the ground",
+      "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-14T05:18:43+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Somalia's national airline takes off again after 35 years on the ground\n- Published\nSomalia's national airline has taken to the skies again after more than three decades, as the country seeks to revive its aviation industry and attract more foreign tourists despite persistent security concerns.",
+        "Somali Airlines was relaunched on Sunday with the arrival of a Bombardier Dash 8-400 aircraft, painted in the national flag's blue and white colours, at Aden Adde International Airport in the capital, Mogadishu.",
+        "The airline ceased operations in 1991 following the collapse of President Siad Barre's regime."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Somalia's national airline takes off again after 35 years on the ground"
+      }
+    },
+    {
+      "title_original": "Stéphane Audoin-Rouzeau, historien : « Face à ce qui pourrait se jouer entre l’OTAN et la Russie, nous demeurons dans une inconscience dangereuse »",
+      "title_zh": "Stéphane Audoin-Rouzeau, historien : « Face à ce qui pourrait se jouer entre l’OTAN et la Russie, nous demeurons dans une inconscience dangereuse »",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQblJLWm9uZ1JyUmdxcUJGblNhUWs4bG1lMERlNXgyaDJ5aTlzeFNjanpGLWhFZjZHa09IdV96OU5xX01XMW83emVXOHZMODgwaHVBSWR1V2dqdTJjamhJQ2JIVXZ2ZG5kdkwzVy1HVFViVzltYmhIdDhENnBBd1lxTTV6LWFua214MXBXMnpWQVk5UWlXaXBmTnNaR1VvTzE4YXNiWUhDaW13TXZQUUJLekJKMmVJWThuZ0dIM0UwVjZReS1vTFFPeTBjXy0zQ29QS2g0UzhmdzJNbkozZ1BDSDNNdHVQSGpzaVlHRmF5Y3ByZUtCTHh0a0dwcXU5ekVlVmo5cWgwSkNBTU41TVdpLUZfdmljSWJzaHNiUmlSeENIcG5kWVp2Zlk4OFpVZw?oc=5",
+      "source": "Le Monde.fr",
+      "source_score": 95,
+      "published_at": "2026-12-14T05:00:30+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Stéphane Audoin-Rouzeau, historien : « Face à ce qui pourrait se jouer entre l’OTAN et la Russie, nous demeurons dans une inconscience dangereuse »    Le Monde.fr",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "Le Monde.fr"
+      ],
+      "all_titles": {
+        "fr": "Stéphane Audoin-Rouzeau, historien : « Face à ce qui pourrait se jouer entre l’OTAN et la Russie, nous demeurons dans une inconscience dangereuse »"
+      }
+    },
+    {
+      "title_original": "塞尔维亚大爆炸，背后不仅有内斗因素，还有着俄乌战争",
+      "title_zh": "塞尔维亚大爆炸，背后不仅有内斗因素，还有着俄乌战争",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwUldtcFNfLXRPalhaOG00M1lBU3pwa2MxZGZ2d0g4MFgxM1hXV3VwUlV2N3VBRzNoOGFubVc1RlIySTJCQ1JZZC1Xak5UMnVyZkRJWXBiUnhhQlk?oc=5",
+      "source": "风闻",
+      "source_score": 40,
+      "published_at": "2026-12-14T04:35:37+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "塞尔维亚大爆炸，背后不仅有内斗因素，还有着俄乌战争    风闻",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "风闻"
+      ],
+      "all_titles": {
+        "zh": "塞尔维亚大爆炸，背后不仅有内斗因素，还有着俄乌战争"
+      }
+    },
+    {
+      "title_original": "バーナム英首相、G20サミットでプーチン氏を非難すると　リモートで参加なら",
+      "title_zh": "バーナム英首相、G20サミットでプーチン氏を非難すると　リモートで参加なら",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54UHpqa1I3WjZUbExzQnVGdXlwVkpQdUVfWVllT3VNQldNRXJoeWxlUEJVWFNTcWxmQlNwRE93blpTWGNtaEJIblRLUDVQamozYXdlUDUxTXNuamZoejRzUtIBZkFVX3lxTE9YS254XzlYdzJMbTZjcnBneC1SVk5EQ28tVW5YZ0pfdlp5bEp3VFVvOTVtNXRFV29ZYkxiMzR6R2oweExKQVBJeWNaZXhoalJuRVJEQXVhQW1NZWZrbWJfb1VaT0s2QQ?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-14T04:25:23+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "バーナム英首相、G20サミットでプーチン氏を非難すると リモートで参加なら    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ja": "バーナム英首相、G20サミットでプーチン氏を非難すると　リモートで参加なら"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
+      "title_zh": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTGxwZTJSbTRkLV8tVHFfdXBYZ2xuRDlfdl9EWm5XbjZQV2VObnJKay1GaThvcWh5T3dsUUd5WU5rVmtueU9yVjBwWGJMVlZyLXlySnBEeWNjeHY0Si1sSVZ4YklBQUVzTFRMQnR3eFRRbzdlQUdRRjl6QVczbHM4VUU5cDVGaFF1Q0tKc3hZTkhBTGxub21hREppMDB1dXpnTHRwX1NaN3hQMW5lMU00N1l5NV91RWYyRWVPNVNCQXc1ZVVpSlMtajJQYVRYUnRXLXJqNmFORjZOQXM?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-14T04:19:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence    The Guardian",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Putin to join G20 via video call, Trump says, as Zelenskyy slams Kyiv’s absence"
+      }
+    },
+    {
+      "title_original": "Las claves de la cumbre del G20 de Miami: de la tregua comercial entre Trump y Xi al pulso tecnológico y Taiwán",
+      "title_zh": "Las claves de la cumbre del G20 de Miami: de la tregua comercial entre Trump y Xi al pulso tecnológico y Taiwán",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbVp6T1drN2c3THZicnhaNEdBbnRReUV2VDVQdnJOYXhyRmI1Y0hEZEI2Smd4ZmctdkN1bmZUTVphSlVqNTAtclAtMjQya0pvTkZnT3JlWHpFRnk5VFczeTVSWHcwZzE2dW5RaXZtV2t6d3I0TXh2UGRNeFJLelAycTl6cC1Dczdod3NDTm9JMlE3RU1iNGNMOHlHcDNIYWprWUxvZFpIUnRSbUNoZlprTVp1aXNXYWpyTWxOV1lJMzFVd3JpVDdISUpQOVNqX1ZnVGZialo2QdIB3AFBVV95cUxQbUNoQzVGTUNhREtuZVV1UldocFlxNFRWLV9kWDY5NVNfVGthWW9QS1lPTkxtVTBlYWxUNkFEV21PWm1PenFaM2p3OHhKd1pNS1ZBQjl1TWQ5QlFHLS1Kbjg5YkV6Q0xuR085Ni1rbFpLa2lMRlZlZzNqc2F5UnpKYlh5WXpfRi1VRkxLbUVCb0hLN1MtVTZLZWNsODZYQzdJMmM3Zm1fMjF4cDV3QlBiNkRMMW9oX3lTbDgxemNJN1lnTC1TY3dzaTZsOWhDRGpjZmdCTzdCd3d1ZnBf?oc=5",
+      "source": "El Debate",
+      "source_score": 40,
+      "published_at": "2026-12-14T03:25:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Las claves de la cumbre del G20 de Miami: de la tregua comercial entre Trump y Xi al pulso tecnológico y Taiwán    El Debate",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "El Debate"
+      ],
+      "all_titles": {
+        "es": "Las claves de la cumbre del G20 de Miami: de la tregua comercial entre Trump y Xi al pulso tecnológico y Taiwán"
+      }
+    },
+    {
+      "title_original": "美推动“北约3.0”加快转型，恐难实现“欧洲主责”新模式",
+      "title_zh": "美推动“北约3.0”加快转型，恐难实现“欧洲主责”新模式",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XdHFTbzA5Ql9LUUpIQWFuOWhWa3V2MkdOejhoaVVmZWZOYi0tNUp3TmJlODZ0TzFLOTFfNEktX01kbi1ENHppdXpKMW4zakd4cUdEcWFPQlNCVldiVmltZlNHNlY5ekF0MTJsSUdCQQ?oc=5",
+      "source": "中华军事",
+      "source_score": 40,
+      "published_at": "2026-12-14T03:16:14+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "美推动“北约3.0”加快转型，恐难实现“欧洲主责”新模式    中华军事",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "中华军事"
+      ],
+      "all_titles": {
+        "zh": "美推动“北约3.0”加快转型，恐难实现“欧洲主责”新模式"
+      }
+    },
+    {
+      "title_original": "『狭間国家の地政学──ロシア近隣国に学ぶ4つの生き残り戦略』",
+      "title_zh": "『狭間国家の地政学──ロシア近隣国に学ぶ4つの生き残り戦略』",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeEdxU080TjZ6cnhKa2RiVUpreVQzS2pjS0ZaRWVHN3hyRjVJSnM0SkMxcTBEeEJHc0hlcU9Bd0hYN05QN1ZXRFF6RkhqMVlacXQyaWFjQkMwTlhBUjRfLWEyZ0FGbEtZUHlqZVQwZFcwNW8yaU8wYUJQTExFN09EMGcya3V6Sk9XM3lPSHpnVnhzUQ?oc=5",
+      "source": "慶應義塾",
+      "source_score": 40,
+      "published_at": "2026-12-14T03:16:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "『狭間国家の地政学──ロシア近隣国に学ぶ4つの生き残り戦略』    慶應義塾",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "慶應義塾"
+      ],
+      "all_titles": {
+        "ja": "『狭間国家の地政学──ロシア近隣国に学ぶ4つの生き残り戦略』"
+      }
+    },
+    {
+      "title_original": "Gipfeltreffen in Florida: Merz bittet Xi: Beim Ukraine-Krieg Einfluss geltend machen",
+      "title_zh": "Gipfeltreffen in Florida: Merz bittet Xi: Beim Ukraine-Krieg Einfluss geltend machen",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWpFN29vdEZQOEl1dmlUNzY5ZUZwbTJ2YmRuMkhFX1pvTVZ1b0xGeThLUFVta2l2eEVwUVdXNXE1MVFPYWxuZDExTlJzblhpMUpCZVVoemo1YUt3dWxMSzROaUdoUWZHQ2xiUFluaWxNYWVfaFR4dDdMZ3RtRkYwd0I3YVZFTDRPc2lOZmxaeW9CeW91cVdLVw?oc=5",
+      "source": "DIE ZEIT",
+      "source_score": 40,
+      "published_at": "2026-12-14T02:33:23+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Gipfeltreffen in Florida: Merz bittet Xi: Beim Ukraine-Krieg Einfluss geltend machen    DIE ZEIT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "DIE ZEIT"
+      ],
+      "all_titles": {
+        "de": "Gipfeltreffen in Florida: Merz bittet Xi: Beim Ukraine-Krieg Einfluss geltend machen"
+      }
+    },
     {
       "title_original": "16 dead in earthquake in north-west China - state media",
       "title_zh": "16 dead in earthquake in north-west China - state media",
@@ -26,6 +576,31 @@
       ],
       "all_titles": {
         "en": "16 dead in earthquake in north-west China - state media"
+      }
+    },
+    {
+      "title_original": "ロシア、2027年にNATO加盟国へのハイブリッド攻撃強化か 英軍トップ",
+      "title_zh": "ロシア、2027年にNATO加盟国へのハイブリッド攻撃強化か 英軍トップ",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KdW0tSDNjM0t5cUk1ckt3SzZZcGUxeUhuU2RlLTVuYm4zSm5VeXpValFVNjUxWGlKMmdEb3RzdUpvZElwREp0Z0xIWFUybXI4TGfSAVRBVV95cUxPQnFxcEJya3ViY09hZEhuZHhUN1RsbWRzSFZJTll2NXFySXZiTDNZdHBnbDM4MFYwRlBvSE94Uy1OcE0wam1HQU9JN2dHR3lHU1BUY2I?oc=5",
+      "source": "AFPBB News",
+      "source_score": 95,
+      "published_at": "2026-12-14T02:22:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ロシア、2027年にNATO加盟国へのハイブリッド攻撃強化か 英軍トップ    AFPBB News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "AFPBB News"
+      ],
+      "all_titles": {
+        "ja": "ロシア、2027年にNATO加盟国へのハイブリッド攻撃強化か 英軍トップ"
       }
     },
     {
@@ -154,6 +729,31 @@
       }
     },
     {
+      "title_original": "U.S.-China relations face new strains as Trump and Xi meet in Florida",
+      "title_zh": "U.S.-China relations face new strains as Trump and Xi meet in Florida",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVZWei1ETzJhR25PSnRMWGZYZnVEMXZ3ZlRTWVdEUlN3QklOd0F5elQzR1BZWHZSRFlIQ2R1NTdObkFUNnpyMld2akNsc0FpNHBqZWMyZHEtemRXb3JxZUI5eGRla09kYV9peGZNQklnQ1pOT01XY0tsb3doMF9vY0NiNXRnLWl2RFJRWktDcGlOUVY0XzNFSjFwRmFyXzdTWmc5X0N3?oc=5",
+      "source": "NBC News",
+      "source_score": 75,
+      "published_at": "2026-12-14T01:00:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "U.S.-China relations face new strains as Trump and Xi meet in Florida    NBC News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "NBC News"
+      ],
+      "all_titles": {
+        "en": "U.S.-China relations face new strains as Trump and Xi meet in Florida"
+      }
+    },
+    {
       "title_original": "شلقم: سخر صدام من القذافي وسأله عن العنوان الكامل لـ«الجماهيرية»",
       "title_zh": "شلقم: سخر صدام من القذافي وسأله عن العنوان الكامل لـ«الجماهيرية»",
       "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxQNUlwMl9DUDAyQkhnamd6RjhlWkRsdXA0d21zdDVhUnlUYlo0VENtTFUyc3ZqMUQtQjZUNzc2RTR1cHh2NGpkNG80S0M5aHpHR3lod0lvWGZRZ28wYmFEcDl2anBGMy1GWjdFbVRKMnVlSmhkaDhmaURONFJUSXB1RmRKckhSSXVYeHRuSU1PdHNHR2Y5bzVMWHBVU2F2RmtwVnc4Rk5SOVRpdlVKNlFWbjF4RXhhWmQ3UlZ3b0JOQnZtTHpmRWE2Tm83WndFckg2YU14Q3E4d0s4OHFET05xYzJYWUNWYVhFQmRLa2RXZGd0RGxlYzBZcEx2VUhqZXF0ZEhHaXhfR0ZXblI3VmFiX2RDOVZkUXA0VlZmbW5TSmZCX1R4QWtrRUFqMHpnV2lJVDJTWWVzTWwzaXpocWpmcWI1ZEZzeVI3RXFhdElvVDhldW5ETDFTeGhEX0t1OVpHT193Zk9ORjNJM1RsYjlWcGVLdUwxQW0zNUhreXd0TkJMaC0wVzNBWXJzQV9uV3lBMTJaNnpyYkE0bHcyOW96cVhWdmNmQW02OHpXQTVKWHRGWTZEelFTQTEzckNPWGVQRFhiT3V0NlpndkFUVkRSdE9uSDBNMjlxTGl5dE1aWWdGOFp1WUNZZnlWMlNqajFDekNwcnRVdnhuQjV0VklXelVLbDRkbFRPc3NNWTd3d1JXcHRjam9HLWw5WHo3V2t5dnliOE1kWng5dzY2WFd1eldnZzNYTHl2U01La3NGMXg4ZG1FVFVaY3JXREdlS0I5ZzFjU2ZEQ2NwS1RRZ0R2WkwyQWNYR0xDNFhaWVg0S29mV2pqMXVqdUhnWWlYRjNhckV2NmlSWElLVkQtYmU0aFY0VGVUdm9ReWRvOGE1SEVnRzBNOUY5d0F3?oc=5",
@@ -229,6 +829,56 @@
       }
     },
     {
+      "title_original": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
+      "title_zh": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkwyT2V3bUk1dDk0ZUZVckZNRFBxMmFiZVNYY0cteGwwSEI4aDlPM2dNTXJTeENyMUtkSUtxZkRlRGEzalN3ai1ZZE9sVWtpTnRqSGJRSlNzd0daYXN3T05xamVtVGJnYWMwdVdCN3pDT1VqQlV5dGEtdlpwekdDeVdteno?oc=5",
+      "source": "The New York Times",
+      "source_score": 95,
+      "published_at": "2026-12-14T00:01:05+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Russia Aims to Intensify Sabotage Attacks on Europe, U.K.",
+        "Defense Chief To Warn    The New York Times",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "The New York Times"
+      ],
+      "all_titles": {
+        "en": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn"
+      }
+    },
+    {
+      "title_original": "英媒：特朗普指责泽连斯基阻碍结束俄乌冲突的努力",
+      "title_zh": "英媒：特朗普指责泽连斯基阻碍结束俄乌冲突的努力",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB1NTBqU0lnNk1VTE90cVNJbUkxS0haZVBzaEJ0cG5SdHFVb2FFTGtHVWdQeW9mUkJHSHQzT2pSV1RJWmFsZnp1bmJQd0w?oc=5",
+      "source": "凤凰网",
+      "source_score": 40,
+      "published_at": "2026-12-13T23:34:33+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "英媒：特朗普指责泽连斯基阻碍结束俄乌冲突的努力    凤凰网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "凤凰网"
+      ],
+      "all_titles": {
+        "zh": "英媒：特朗普指责泽连斯基阻碍结束俄乌冲突的努力"
+      }
+    },
+    {
       "title_original": "«البريميرليغ»: أستون فيلا يسحق كوفنتري «بنصف دستة»",
       "title_zh": "«البريميرليغ»: أستون فيلا يسحق كوفنتري «بنصف دستة»",
       "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxOODZDUXV6b3JsajBtLWhsR29qRVJUNnVMWTlVVDBGSDdSdVFiNG02a3VFTTY3U2JIaEhPLUlPUnoySE1sVTJkTEsxRFVXMWNXY2VfdmN2TVVveGp5Yjl0c3A1U3pEdFdxY1kxUDBPemlZTUM1UUdDbm5fR1hVeEUyWHNDYVE4ZVVWRlNXZ3ltb3JXNnhfNFdGY0VrdnNldjdyY1FKM056cjlnMmhmYnd4bkxOb3djQkFwRTVBTk9aaDJyNlRLVDgxTVZOUFVJWXdZd1p4N24za1NPeGJyOGV4bEduNDFubGxzSXdhaHJLRWtvcjduUDIxeVpKd1hzekU0MEQxZFZXY3RYVkw5YlE0LWZWTzVMVlBqOWp4dWxhdzc2d2cxcnJZc2dZV2NBS3dmQ1Bvdm16RDVYa202YjJWbEQ3cjZvU1JEN2l5ZjZ6OHNEWDJleE1Kam41NE9MNDU0eVVHcXRyNnFlVF9SQmNsMVhCdkQ3V3FHbnJWNTBpQVdZcks5WGhFRzZEb1pGTXA1bWdNR3AyRHJ6NzNvb25Kam1HdXRnejh1a2k2ZGtFcjdaVl9KaFVJdWN3LWVITjJtb1VrTk1pX0E4WVNrdkVaNTBuLVJaY1NFRWxlajIza1RlTXZsV1ZNRV91aDFjdXNnMHFZQ28tWExaZUdsSDlmRTE4SUF5SW1uemMzN0xMYnE5ZnRD?oc=5",
@@ -276,6 +926,31 @@
       ],
       "all_titles": {
         "es": "Las ventas de las empresas de armamento de países fuera de la OTAN crecen más rápido que las de los aliados"
+      }
+    },
+    {
+      "title_original": "ウクライナに弾薬を供給した裏切りの代償か…セルビアの工場爆発、ロシア背後説（中央日報日本語版）",
+      "title_zh": "ウクライナに弾薬を供給した裏切りの代償か…セルビアの工場爆発、ロシア背後説（中央日報日本語版）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kaDJRNXh1cWt1SWlkNzhnSGpBLUYxZ1hCTnM2ZmpYNF9aNy1FSzIyRG5vdmUtSExKcHl5Q1ZTZTZhVTUycjB6WFl5LWpPYVdYS3QwRzRrWldCMGJkcjNBaGhCZmJxRDR6YW1TVUhDM3VrV3UzRnFWb0wwbmhTUE0?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-13T22:48:37+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "ウクライナに弾薬を供給した裏切りの代償か…セルビアの工場爆発、ロシア背後説（中央日報日本語版）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ウクライナに弾薬を供給した裏切りの代償か…セルビアの工場爆発、ロシア背後説（中央日報日本語版）"
       }
     },
     {
