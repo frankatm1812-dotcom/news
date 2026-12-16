@@ -1,8 +1,358 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T05:03:21.616965+00:00",
-  "count": 70,
+  "generated_at": "2026-12-16T10:11:54.430271+00:00",
+  "count": 93,
   "articles": [
+    {
+      "title_original": "Americans say the country is ready for a female president. Few appear to be running in 2028.",
+      "title_zh": "Americans say the country is ready for a female president. Few appear to be running in 2028.",
+      "url": "https://www.politico.com/news/2026/12/16/poll-woman-president-2028-democrats-01213480",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-16T05:00:00-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "A new POLITICO Poll shows 51% of adults believe the U.S.",
+        "is ready to elect a woman to the White House — and 52% believe she will be a Democrat.",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "Politico"
+      ],
+      "all_titles": {
+        "en": "Americans say the country is ready for a female president. Few appear to be running in 2028."
+      }
+    },
+    {
+      "title_original": "Croatia to host the next meeting of NATO Ministers of Foreign Affairs",
+      "title_zh": "Croatia to host the next meeting of NATO Ministers of Foreign Affairs",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORl83UzZseEsxaW9mMVRiMFN2TzNNT0tkWlB6VzZ0cVdQX1ZsTWdUTGNWdkNFWjVrSEo1Zm5PMkdLODg0anhXNGI5OFFmOV85LWNPRjNhWHMzNzBJbFVZOVZsUVFWTTRrQ29zWkYtdHFUaWdnN0RoNFpETEVRT1F5bDBJbTVCUG9uc0F4ZTVoZlAtbUtxX2pjaVV3c2VfWnhRV3J1allQTXRCMTJDcWZad21TbEhadkR3cjRBeGJod1pWdUEzZmRJRkJHYlYtRTQ?oc=5",
+      "source": "North Atlantic Treaty Organization | NATO",
+      "source_score": 55,
+      "published_at": "2026-12-16T09:04:50+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Croatia to host the next meeting of NATO Ministers of Foreign Affairs    North Atlantic Treaty Organization | NATO",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "North Atlantic Treaty Organization | NATO"
+      ],
+      "all_titles": {
+        "en": "Croatia to host the next meeting of NATO Ministers of Foreign Affairs"
+      }
+    },
+    {
+      "title_original": "The New Corporate Diplomacy: How Companies Can Shape the Geopolitics of Trade and Investment",
+      "title_zh": "The New Corporate Diplomacy: How Companies Can Shape the Geopolitics of Trade and Investment",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEw0c1A5ajlBZm1zQnFJTF9SS1pjOW9Sb1RFTjI4SmlYRkMzQWxld0RkRGFobW5DWkFBVmcyejhKRUlVdk1ma0p0cDlaMHcwRUhVNXdPaThxV3VZWjJ1Qy1CUFlJS1I5ZVpHNElCU0k5aUU3MTRVNkdlZlM2X2tmNzM3Q19KYmUwc3BTbDUyRTNiVEMwblI3X1dCTGxyNGpRT1B0U3lHb1hBMFVkZEZEUm41YVc0WXd2ZjBfSHBUQi1ZRm8?oc=5",
+      "source": "World Economic Forum",
+      "source_score": 40,
+      "published_at": "2026-12-16T09:02:30+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "The New Corporate Diplomacy: How Companies Can Shape the Geopolitics of Trade and Investment    World Economic Forum",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "World Economic Forum"
+      ],
+      "all_titles": {
+        "en": "The New Corporate Diplomacy: How Companies Can Shape the Geopolitics of Trade and Investment"
+      }
+    },
+    {
+      "title_original": "تقارير: تايوان تخصص أكثر من 970 مليون دولار لشراء مسيرات قتالية جديدة",
+      "title_zh": "تقارير: تايوان تخصص أكثر من 970 مليون دولار لشراء مسيرات قتالية جديدة",
+      "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxQQUZNLWtjWTJWQm1vRzBiSlVxU0FHQ2g5bUxyQWJNeGNhLTBzc0JNcUJ3Z1h6MmtvZndtNVhxWGtyUDBuamRDM0RCY0F0VTJRbkdTekpBZkotdExEMWhQZ0xaU2FRX2gzdk9nR2p3N0JTUU91UXFpYnlxamhwZWFBZlRHb2U1RWU3TWUwXzRJeDh2bkxDUm5oOEEzTWV1NmtfNm5hdEVRZDAxMHh1b05EdU0ySjVZclhtM043ZTN1bVNZbmE5aUhQNy1SUVVhcmlIR2E2QVdNYzdRLTRIeGNYTXlsaWRQNHVhS29kMXptYzVMSjlxdWJFWFJCXzBFSzBKelBvR3BEbElpRjFUYldFRmt2QWJQMUFiYlNvamozWmUyZ2lOSnI4OWdHRXNod3VJNVExdnNmQm02VlBXMlU0RUxRQTV3NkZCOWgySy1KaDAxaXQtVU1hYUxieUdtMm9TVFRVNHI5YWhtY29CWktCRWNYZWhOUHN6cFk4eXAzZV9GZ0VtYkVVeVBnWEw5bTBJVWR6a1FGUTJ1VkFtdG8yZ1J0bTR6RjU3QW12VVF2WUtuSmVQSW5pSnJkQk95OWpzcmdxZnFrX2hhc0E5T29QU2IwNHkwTTZyTVZETjhvR3FfdVQtd1RWeUNJMlROWTRUSnZUVXBNWnBhbFgzVV9RcGtfcXpNbmU2THZBZERZV0VudmxpSHZxNDBSV0FVMEVROVhLNnZn0gGrBEFVX3lxTE5yQm10c1ZBU0I2QUZwLVFIRG5EYmViaTBkcVNUcUdqVVlyaTlaR2toZEJMa3dPOERCSUZpMkoycGdpX2puVXgzTmpYcjBwdVU1VmJSMVdPWklTU1dScUp2UDZrck9WdU1CdzZiZUExV3lmS3FWbUU3NVl5OTFTU1Nud3N1dTlaWThCdXd2MkYzaXJuN2hoQ0FEMEplbjBnLVB0Q0ZhZXRMdVNpa195YkdXMDVmaTZBY1lLbEYzTmJnOVVWUEFQMV9xWEFzMmI4OUg2NElOMTZmS2V6YkZXZFZha3FEQ042UHg4Y0VCSy1YT045YjI2aGFCZ3Z5eDNnN2J4NndoWWNKVERjWk1tNkhfb1lWZDZKLTc5N3FsM3Q0RW1lTVZReDBsMmFEZUNraGdCdnJHLXR4ZHlaM2ktT3BaZjJLcUhVZ29ad29LeHB0S0RmeU9vUEJQSzhGUzViNmRMS24zSDU2aGphRlZVZXhRdTVxMDd1TjdYVUVvOVRHdmM1VXpBTXYxRURoY0RaZEVSTlhKcW5pNmZIY0lvVDZMVUhPWWpTYzFCRV9mNXJ2YXlrMjBDNFJNbmRzLVR2MFMyWXFuemU5UGdVMFYtYWxkdGdDaGNYYkJEaFdlb3o1N09ZMFJPRXlIbXlpNEJnVkN2bXVwQ1EydkF0UXQ3RzlxdklMblJDWXJnRklDSjZrejNkOE4wZlE2VVU5cGl1eUFZbGZWY1p1SXhhYw?oc=5",
+      "source": "العربية",
+      "source_score": 40,
+      "published_at": "2026-12-16T09:01:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "تقارير: تايوان تخصص أكثر من 970 مليون دولار لشراء مسيرات قتالية جديدة    العربية",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "العربية"
+      ],
+      "all_titles": {
+        "ar": "تقارير: تايوان تخصص أكثر من 970 مليون دولار لشراء مسيرات قتالية جديدة"
+      }
+    },
+    {
+      "title_original": "„Teile von Putins Machtzirkel werden immer unzufriedener“",
+      "title_zh": "„Teile von Putins Machtzirkel werden immer unzufriedener“",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMlJvQW52bFFBWm9ObDNlV0NrQmt0eVpGMTk2bjNxS0NnQTlqWUc3OE5Yc2xOX2RFTGFwcHdndHAzRFpzc1JuVFhvY2R1aDQyX0VMdlZRNkx6b3JNMkU1LURURnk2NFJWUGowVTdlOFBnMU9Tb01SOEtlS29LUlpTbDBST3YzZDd0ZUJPSTNJMkRHMF90dmZ0bEpUSEZ4MjI3cktacEZNelF2Z2FaVkttSEZUTUppWG51cWdUZXR0b2x3TFI0SEJQMDhZZldta2dQWGhzbEY0Z3FyNWdoZjNzaURXeWR2QmtTZkE?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-12-16T07:52:06+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "„Teile von Putins Machtzirkel werden immer unzufriedener“    WELT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "„Teile von Putins Machtzirkel werden immer unzufriedener“"
+      }
+    },
+    {
+      "title_original": "La Russie pourrait attaquer un pays de l'OTAN… d'ici quelques jours",
+      "title_zh": "La Russie pourrait attaquer un pays de l'OTAN… d'ici quelques jours",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbV9xTE1wV3ZndEhHdGVUbTZBNDl2ZmxjeXVyNloyNjBGY2d0MDBGaFRPWmpQZk1uaVBudmM5dl8wRmZCVWhQT3o2ZXZtcXhjc0JGSlR4d2Y0NWl3aGRiVXZnM3ZQMk4tSkZNQmZvWDFiMWstRlEtUDNDdGxjTFNsV3dxZ0o5RFV6bmswdThheXZkYV9neDFhaEUtT3ZXUQ?oc=5",
+      "source": "Blick",
+      "source_score": 40,
+      "published_at": "2026-12-16T07:45:35+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "La Russie pourrait attaquer un pays de l'OTAN… d'ici quelques jours    Blick",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "Blick"
+      ],
+      "all_titles": {
+        "fr": "La Russie pourrait attaquer un pays de l'OTAN… d'ici quelques jours"
+      }
+    },
+    {
+      "title_original": "ترمب يشكك في رغبة زيلينسكي بالتوصل لاتفاق ينهي حرب أوكرانيا",
+      "title_zh": "ترمب يشكك في رغبة زيلينسكي بالتوصل لاتفاق ينهي حرب أوكرانيا",
+      "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxOWXdnOTlMUlB2SDhvRHprYVVuVVRUOXhQOUZuaWZudEdSSGtHdkhicGg4ZWNqeXlwQlNScjhjaVA2YXVURlF3VDczLUlTRktlT0ZxVFhHTjlyMFdBd01feGpYcm5naVdlU2d5UnVXZzVidUxVcVJiUUs0cDFEQ3hCWTB0bTExVlRKU3g5V28wNjZnMWkzMlZUSFpPamxESDIyVjhMRlhETTk3dDhsSUNCaGNaUkV6bXBsZmFuSW01aTMydkgzc1FnYXZROVJOaHFWVDVfUjRHT3RRa2ZqMzFPX3BOQk9rWC1UdEZ5cmJxaHFOM2liNHBOQTF4X1NET210TjZNbEdGMC1iblV0NUk1Z1JPYWxDSHE5a2lkSzZ5Q0twNzQxa2NyeERwQmpEVm9VODllbEFfY1NpN2l4S2RXdVQxWkRkLTJhVV9hTkpYQVRObGg0TDF0Sm11NExsY21xcnFtZlU4SXFwN0tVQXN0U09SOU5CSWJhWTlJckFfSkt0aFU5QkpRbGFTYjRqRUdteFVneWxaM25BbzhRS0FnSE01UUs3dmFNQnR2WUtZLUp1WTA1eUtuNXdHbjBIWldqRmI3RjcxYzdRNFdOUUlVeEUzazhxUWh3R2lIamtvcXNzWld2T0VsLUJ0VEJ2YlRYeGdiNk9FZlBRSEEyaW8yRnM5WWxHTUdNdlB2WE1hREhFU2lQQ1dPbUl6TmUtUkVMa2JHUnowSUVXcUp5OVU0QU14cTM?oc=5",
+      "source": "قناة الغد",
+      "source_score": 40,
+      "published_at": "2026-12-16T07:37:06+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ترمب يشكك في رغبة زيلينسكي بالتوصل لاتفاق ينهي حرب أوكرانيا    قناة الغد",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "قناة الغد"
+      ],
+      "all_titles": {
+        "ar": "ترمب يشكك في رغبة زيلينسكي بالتوصل لاتفاق ينهي حرب أوكرانيا"
+      }
+    },
+    {
+      "title_original": "Trump dice a los líderes mundiales reunidos en el G-20 que EEUU rechaza la \"sobrerregulación\" de la Inteligencia Artificial",
+      "title_zh": "Trump dice a los líderes mundiales reunidos en el G-20 que EEUU rechaza la \"sobrerregulación\" de la Inteligencia Artificial",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUd6VmJkSFU1V085MGIwYnp1WmZLaHJpcXpLV2cxaVMwWk91TkJDQk1DZVJ5WFVLcU9ITEExU25FcWdmdDZKRFN0Yk04b2g4UGVURGQwWkRoRXh6NnJJUU1WZDdYZGptQWtfSU1BYVBYVFRhRHoxdWZic2JHX3M3UWozc9IBgwFBVV95cUxOTWJqYUxjY0pwOHVIdWlBcFN2bTdjWEVYaU9lOEUtUktzTGJqbzBjWG5ma3N3WU91cG93QjhVUTFaQkYyMWJxaUFwSFJvQzVjQk5rcWRpLXhheUNuU1p4NXVsLUxSOENINzc0WVFxa2VhQURKV2hOcEdyamRiVDhiTU03aw?oc=5",
+      "source": "El Mundo",
+      "source_score": 75,
+      "published_at": "2026-12-16T07:10:14+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Trump dice a los líderes mundiales reunidos en el G-20 que EEUU rechaza la \"sobrerregulación\" de la Inteligencia Artificial    El Mundo",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "El Mundo"
+      ],
+      "all_titles": {
+        "es": "Trump dice a los líderes mundiales reunidos en el G-20 que EEUU rechaza la \"sobrerregulación\" de la Inteligencia Artificial"
+      }
+    },
+    {
+      "title_original": "Trump hits out at Zelensky as Ukraine war divides G20 leaders",
+      "title_zh": "Trump hits out at Zelensky as Ukraine war divides G20 leaders",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNakF0aEY0VzU2QVQyTzdDdUZBU0Z4RzlXLUdma1hiNTdtOVV1akJ4SEJlWlZlZEM5N2hvVlJpUHRrNGd4cURHa01QN29uNGN4X0s3aDJ2ZmIyQXVLTjNfMVd4QXZMNjJOOHU5R3ZrbmlaTGszeV9Ydkg0Vzh4OGw2LWduUWc?oc=5",
+      "source": "AFP.com",
+      "source_score": 95,
+      "published_at": "2026-12-16T06:21:12+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Trump hits out at Zelensky as Ukraine war divides G20 leaders    AFP.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "AFP.com"
+      ],
+      "all_titles": {
+        "en": "Trump hits out at Zelensky as Ukraine war divides G20 leaders"
+      }
+    },
+    {
+      "title_original": "G20峰会落幕：俄乌战争、黄仁勋、高市早苗对华表态与AI监管等六大看点",
+      "title_zh": "G20峰会落幕：俄乌战争、黄仁勋、高市早苗对华表态与AI监管等六大看点",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nYy1hTm1tcUp3YjItMDA3Tk1QLWhtRFM0Qkdfa1c3bEVTR0gweHNRTlVUYW5LOHJ3N0ROenh5WERTUGJRWENVSWVJSEJXRGs3R2Z2d0FmdTROQ0dQSW9pY2tYbFhYSWPSAWxBVV95cUxOZlZLcmZWSG9zM01CX2xEeC1QODF2bnBxMGtqTGRldG5vZGNObWZwLTlUQ0xERDEteU9SWkVYSHFOWEZ3QVIyTk5FNUt5eEN3RWNpNWE3ZWtUMzl0RFRWNnBsLWNvZzM2cFViRFQ?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-16T06:19:22+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "G20峰会落幕：俄乌战争、黄仁勋、高市早苗对华表态与AI监管等六大看点    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "zh": "G20峰会落幕：俄乌战争、黄仁勋、高市早苗对华表态与AI监管等六大看点"
+      }
+    },
+    {
+      "title_original": "من تايوان إلى الرقائق.. ماذا تناول لقاء ترمب وشي في قمة العشرين؟",
+      "title_zh": "من تايوان إلى الرقائق.. ماذا تناول لقاء ترمب وشي في قمة العشرين؟",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOajhTZUQ4M1FPS21NMzRwQVBwSmlPRFI3c1g2T0ltXzFYRHZzQ3lqMmp4c08xRi02RUtwQXV4YkxDTFp1bENlaTUydWxneGpzMHhienFxdllaMllDNXFWSW9UYWVGdWNhYTg0MXRkemxGOUg5YWRaUWJ0VWFCdDh4Y2NFaklFOXdnM2gwM3VJVUJCOFlLQzg3V0xIM2hRdlhFa2FQWmhGc3ItTjN1ekhKQmxiYldtWEwwaW83SG5PaEpRVTd1YmVmQXNyT1U0blRQUlFETkhIakFkVm1mVUd2MEFHVGJEVjRsVTRqaGNTdkVqZHZpZ1hWQ2xzeTFMUnlaZnRIckRzTHI1N1ljbzgwaVBtZVpXcFVaZE1QQktLWk1YQjRhUklPYWQtblpreHc1WmFWWGZwMlRFS3czbWxrSW51WEEyWkdPc1RB?oc=5",
+      "source": "الجزيرة نت",
+      "source_score": 95,
+      "published_at": "2026-12-16T06:09:18+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "من تايوان إلى الرقائق..",
+        "ماذا تناول لقاء ترمب وشي في قمة العشرين؟    الجزيرة نت",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "الجزيرة نت"
+      ],
+      "all_titles": {
+        "ar": "من تايوان إلى الرقائق.. ماذا تناول لقاء ترمب وشي في قمة العشرين؟"
+      }
+    },
+    {
+      "title_original": "トランプ氏、和平求めているのはプーチン氏でゼレンスキー氏ではないと主張　G20閉幕",
+      "title_zh": "トランプ氏、和平求めているのはプーチン氏でゼレンスキー氏ではないと主張　G20閉幕",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ed3g2WGM0MkhkVldPTWdpQll4cUc5Tk1rWDhvT3lYa1pnX0hYVU5FYUZrbE95cEpGdks2WTF3anZQVEhsaFoyVkJ4UjBpMzRkS3Vpa28zT1VpVXJnN2VJctIBZkFVX3lxTFBqVEZqTDFONHRuWm1hNHJRM045eU9CazU0OTZmNi1PQUhUdzlWbzI4QTNxSE9pYl80NV9kMzFleDIwaWpzV2hYaUJQdjlTSml6bjlJUXk4VkJYVGNMandzQTA1S0QyZw?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-16T05:23:21+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "トランプ氏、和平求めているのはプーチン氏でゼレンスキー氏ではないと主張 G20閉幕    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ja": "トランプ氏、和平求めているのはプーチン氏でゼレンスキー氏ではないと主張　G20閉幕"
+      }
+    },
+    {
+      "title_original": "【随時更新】ロシア ウクライナに軍事侵攻（12月16日の動き）",
+      "title_zh": "【随時更新】ロシア ウクライナに軍事侵攻（12月16日の動き）",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qVjZEM1I1azl3S3gzUWdVT3dXSm9Id19rSzE1X0RMN09Wa3FQMWdyYkx6TjgzUTIxNzRoSlpxXzdPV3lRSFR3Y2JWWkRxMTBoV3Z5ekdLdU1QMzk4NlVj?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-16T05:21:01+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "【随時更新】ロシア ウクライナに軍事侵攻（12月16日の動き）    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "【随時更新】ロシア ウクライナに軍事侵攻（12月16日の動き）"
+      }
+    },
+    {
+      "title_original": "ロシア、ウクライナ占領地で愛国教育 国連調査委が「戦争犯罪」と認定",
+      "title_zh": "ロシア、ウクライナ占領地で愛国教育 国連調査委が「戦争犯罪」と認定",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZEVvYWdFN2ZSYlpyVUhUMDhDNGZQNkpUN29mRURSdHZkdmswNzBfenM5ejdYQlpxbXJ2T3lDZlh1ZFhseFVMak9mYXgzc2lFZ0NtUGpZbTN3U0FwTmc1SVJLUV9KLWNfYjRXdkhZYmFMUjRVaUlhei03S1JIQkxaNzNCSWpUdw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-16T05:03:52+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ロシア、ウクライナ占領地で愛国教育 国連調査委が「戦争犯罪」と認定    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ロシア、ウクライナ占領地で愛国教育 国連調査委が「戦争犯罪」と認定"
+      }
+    },
     {
       "title_original": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
       "title_zh": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
@@ -26,6 +376,31 @@
       ],
       "all_titles": {
         "en": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not"
+      }
+    },
+    {
+      "title_original": "习近平出席特朗普晚宴：继续把稳中美关系这艘大船的航向",
+      "title_zh": "习近平出席特朗普晚宴：继续把稳中美关系这艘大船的航向",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJbGJORkktSUJDeFJ5WF9va0NNeTFxcWxvMVBpWXlMY3dSTlpSeEYwcWRiMkR0aWFOR0FRdzVybVdrSDVvdmpDWUJpZGpiay1qQi00SDFfa2tjZW5wcENkWXZ2TGpDVU5IcEE?oc=5",
+      "source": "财新",
+      "source_score": 75,
+      "published_at": "2026-12-16T04:22:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "习近平出席特朗普晚宴：继续把稳中美关系这艘大船的航向    财新",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "财新"
+      ],
+      "all_titles": {
+        "zh": "习近平出席特朗普晚宴：继续把稳中美关系这艘大船的航向"
       }
     },
     {
@@ -154,6 +529,31 @@
       }
     },
     {
+      "title_original": "ロシア、ウクライナが過去最大規模の捕虜交換へ 初日は500人ずつ",
+      "title_zh": "ロシア、ウクライナが過去最大規模の捕虜交換へ 初日は500人ずつ",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zMEJibGlzcnNSbUcwUVd4M2FiZ3hvbWhFWjhTVjJRRi1oaVVZZTJmb293ejV3UWx4NmxYZGpQWnl4NmN4X1NoLUhxVFIza2QxeGpBRGFlSG9XZzhKM2FXZzE1S2Rhc0E?oc=5",
+      "source": "朝日新聞",
+      "source_score": 40,
+      "published_at": "2026-12-16T03:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "ロシア、ウクライナが過去最大規模の捕虜交換へ 初日は500人ずつ    朝日新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "朝日新聞"
+      ],
+      "all_titles": {
+        "ja": "ロシア、ウクライナが過去最大規模の捕虜交換へ 初日は500人ずつ"
+      }
+    },
+    {
       "title_original": "バーナム英首相、ウクライナめぐる英の対ロ政策は不変と主張　「戦略的敗北」発言が国内で物議",
       "title_zh": "バーナム英首相、ウクライナめぐる英の対ロ政策は不変と主張　「戦略的敗北」発言が国内で物議",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pRGtWVmR1dWZiR0NVWFBodUhTbElYNzFMTTcxaVJ5d3hNXzBocU5GWVFsT1Zmb0ZFWU9TMlFKQ1BaQzN2M1VBbVBKcU91WWNRWERpaEtMNm5YdzFPTEJ4RNIBZkFVX3lxTE9lRENmMlFESmJ2eUxsM2JEVVZpcnNGWXRxNGRHN3RkNHlfUm00d3JMYjJkVXV3a0dwdUFhY0l1TDcyRjdmSW5KLW9IZTdvWGJQOENqaUlPMm1CdnpESGpOTFFPSmRmQQ?oc=5",
@@ -254,6 +654,56 @@
       }
     },
     {
+      "title_original": "Ukraine-Krieg aktuell: Durchgesickerte Notiz – Botschafter spricht unverblümt über Trump",
+      "title_zh": "Ukraine-Krieg aktuell: Durchgesickerte Notiz – Botschafter spricht unverblümt über Trump",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUUFrUXRnbmlQdzE5dDBYdHpMbFZicEVCR2ljanVBRGxsMzI2Q19PNjVCVEtPOEpsT1hOSUpENTJzbDlGbE9DWXJDbzJQc00ydjdMQ1NHTnhnLXZCUWM2a2VJRjNlLTh1em9hTmJDYktxcXVIY19VcXh5R2JTOHJQaEpGa01sTEQyWFluTUV3Zi1WMjFkalJCSXhKRGRlamxhN210OERCVVNsaFVJWi1PTU5lX3VQQ292T0NB?oc=5",
+      "source": "T-Online",
+      "source_score": 40,
+      "published_at": "2026-12-16T01:45:14+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg aktuell: Durchgesickerte Notiz – Botschafter spricht unverblümt über Trump    T-Online",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "T-Online"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg aktuell: Durchgesickerte Notiz – Botschafter spricht unverblümt über Trump"
+      }
+    },
+    {
+      "title_original": "G20 exposes rifts between Trump and allies on Russia",
+      "title_zh": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-16T01:44:27+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "G20 exposes rifts between Trump and allies on Russia\nThe Russia-Ukraine war dominated G20 talks as President Donald Trump invited Vladimir Putin to participate in the summit.",
+        "Trump later said \"it takes two to tango\" to end the conflict, while the UK Prime Minister Andy Burnham said it's \"very clear that there is only one aggressor\" in the war.",
+        "The BBC's North America editor Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "G20 exposes rifts between Trump and allies on Russia"
+      }
+    },
+    {
       "title_original": "トランプ氏「ウクライナは取引に後ろ向き」 欧州と広がる温度差",
       "title_zh": "トランプ氏「ウクライナは取引に後ろ向き」 欧州と広がる温度差",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CbzI2eUU3Q2QyRUJ4Y2xzeGswZnBfZGhuLXljUGczeUZndjJzbm9qNUNvSjgyb2RTRFlOZHRLVXhTTXA2ZTJHMXRuQ3E2YTBrY0FNUUhlVGQzSzFIUHBTbGUwUVVVbW5PLTVSRg?oc=5",
@@ -279,6 +729,31 @@
       }
     },
     {
+      "title_original": "ロシアとウクライナ、捕虜500人を交換 大規模計画の第1段階",
+      "title_zh": "ロシアとウクライナ、捕虜500人を交換 大規模計画の第1段階",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzOEZ3cXdvVkN4NFZldzlGb3NxZG9EdnVPRThlbko4Q2lZMW5ERkRVYXZKa2tza1NQNmdaTW1EcFpnZ3RDXzdzVTdFbUkzbkxDeVZod1lMbjRBdDlXcXI2d05wNUV3Rmt4?oc=5",
+      "source": "毎日新聞",
+      "source_score": 40,
+      "published_at": "2026-12-16T01:03:31+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ロシアとウクライナ、捕虜500人を交換 大規模計画の第1段階    毎日新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "毎日新聞"
+      ],
+      "all_titles": {
+        "ja": "ロシアとウクライナ、捕虜500人を交換 大規模計画の第1段階"
+      }
+    },
+    {
       "title_original": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
       "title_zh": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjhnRFVfS0txUXhtdVBJeWMtaUVlX29jeWpFLVFZQjg2NndQSmk2RlB4cW4xMEJ3ejlyTFFjeEpnMXdxLVFDUGxINXdOb1BEenpCeWRGdlprWnZHU0NTb0hGbHI4Y2wyZjd4Y0FsdmpWY08yLVRZdE9MalVnelpFR0E4SWJhWlliMFRtNE9KTUJha1FqQkdSX2ZZY0xfTWZWT2tGSzdQMHhnYm4yaHk4T3J3?oc=5",
@@ -301,6 +776,31 @@
       ],
       "all_titles": {
         "en": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war"
+      }
+    },
+    {
+      "title_original": "Taïwan réceptionne ses deux premiers SeaGuardian MQ-9B",
+      "title_zh": "Taïwan réceptionne ses deux premiers SeaGuardian MQ-9B",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUDBRYU5zdG52dE5nNmdxMDlWcl9rZWUyMnhVbmJvaDJGOHZwNjdjRnM1bU4zbVF6cGIwRWZidnRUUmN5NzVvaF83ZnpCYzVDcEJ3amhXTnJQNDNWYU4xMEVDRnVicEQ3dzE1bzFWbk8xdEw4RlUwMGRmZ2JsTWh0TjdHWF82UDI2TU1NZUpYVlpORmtLbFo4a3poOTlNaUJWWXVQZQ?oc=5",
+      "source": "Avionslegendaires.net",
+      "source_score": 40,
+      "published_at": "2026-12-16T00:49:18+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Taïwan réceptionne ses deux premiers SeaGuardian MQ-9B    Avionslegendaires.net",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "Avionslegendaires.net"
+      ],
+      "all_titles": {
+        "fr": "Taïwan réceptionne ses deux premiers SeaGuardian MQ-9B"
       }
     },
     {
@@ -354,6 +854,31 @@
       }
     },
     {
+      "title_original": "[国防军事早报]关注俄乌冲突 俄乌启动迄今规模最大的换俘行动",
+      "title_zh": "[国防军事早报]关注俄乌冲突 俄乌启动迄今规模最大的换俘行动",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iRUhVb21wcXFuejlCeVV4cnIwVVZMSjlERWxTX1A4cS1xZERxdi00RS1pMjRXUE9pS0pvTjcwdnhxVUp1NUJnYUFkT1FHc0tvcTZoWWsxdENpT2ZMWlNZZktRQndIRndUTi1hbFNFZmxWR1BxWGc?oc=5",
+      "source": "CCTV节目官网",
+      "source_score": 40,
+      "published_at": "2026-12-16T00:08:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "[国防军事早报]关注俄乌冲突 俄乌启动迄今规模最大的换俘行动    CCTV节目官网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "CCTV节目官网"
+      ],
+      "all_titles": {
+        "zh": "[国防军事早报]关注俄乌冲突 俄乌启动迄今规模最大的换俘行动"
+      }
+    },
+    {
       "title_original": "الجيش الباكستاني يعلن مقتل 10 مدنيين وجندي بهجوم شنه مسلحون",
       "title_zh": "الجيش الباكستاني يعلن مقتل 10 مدنيين وجندي بهجوم شنه مسلحون",
       "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxOTkFWRUVEQzRIOVFzLUxHN1VWU0VKSmcwM0RJMG5oNjQtNEFMc0hFYzJPUUM4akxkcHJwaFFGOUV3a01zdnVTOG85d2NTUm1zQzNoQ3ByZ1pZVllER1lnN3BBWjRxM2FCbWtCVE1VbkxEVDZsZUUzVXBQeDhtZ2NYck9PVUoyeElmS2EwTHVrVTdIclB6SEswZDhqSk5uZV9HM3Nsd0thOS05WmFwU09YeFFxMU5mV3VCaUZKaTU3ZFZpWERYbHdncFRjNG9zRDNsUVQ2T2xCSGwtTkhyYXNSakRtTkJSdTBUb1lqdHJ4RVo3QzZqcl93UWkyU0o0TmxjSmxIa3BjQkFfdHRTb0xjQTFHTFh5QWpsS1RTcVZEZms1RFJJdmE0WC1iZEpBaUpDTmRhYThNY0p0TEpGVjNaQ1o2bElDMEQwRnZiQWtVNjh6MjNVMzJFUW9lX0FvbExwSWhVY1hnQ1JYeTRMUExkUlJBaV81aDNOQV9Xblp5c2FwZXhYdmlvUHdlUmZzVXE2WkVwTy1ONUltVUxGWFJLMExFRUYtZlFPMFRJdFRmazNoNmMwZmlCWnA0cEhmZE4xWUk4dkg5bTYzQ3N1OE5lRTdxZlJfZ1NDOE5VNVBhSjR6b24yYV9NTzY4UEVONFE5NVVhTnRzczh2X0NIU1EtVXk5X2VaQWlBLXFYbWxQTzFCVDJ3TnFQVUd3d3c2VmtKUUE?oc=5",
@@ -404,6 +929,31 @@
       }
     },
     {
+      "title_original": "泽连斯基：如果有助于结束俄乌冲突，愿意下台且不再寻求连任",
+      "title_zh": "泽连斯基：如果有助于结束俄乌冲突，愿意下台且不再寻求连任",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yS1NieGNYSGNyZmRiZ1E0WkNYNDM0M3V0SmE3M3hNQVRsU05zbHdRZUZOR1JrcnhicnY4SEJuTm1rMkVwX29BLVFzRU5TczFOT1AxSl93SUVVWjVJVHRDZg?oc=5",
+      "source": "ThePaper.cn",
+      "source_score": 40,
+      "published_at": "2026-12-15T23:38:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "泽连斯基：如果有助于结束俄乌冲突，愿意下台且不再寻求连任    ThePaper.cn",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "ThePaper.cn"
+      ],
+      "all_titles": {
+        "zh": "泽连斯基：如果有助于结束俄乌冲突，愿意下台且不再寻求连任"
+      }
+    },
+    {
       "title_original": "ロシア企業、外国人のウクライナ戦勧誘に生成ＡＩ悪用 米各社が活動特定",
       "title_zh": "ロシア企業、外国人のウクライナ戦勧誘に生成ＡＩ悪用 米各社が活動特定",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUYzYzVKWmh1RlhRTmxIT09ZcGM2WkNwOERlZ2JsVUcwdHBzUkdtODdHQktCWU1jbDhYeTFwY0N3bjZ2WUotMHBQaVVSUGl5bGp0bWlfbHJCZGRSczMzV1JOTGVBcGdUTjZqRWZlSXIwNEpnNklvaWRaRnJKYkNud0ZsQm5FZw?oc=5",
@@ -426,6 +976,31 @@
       ],
       "all_titles": {
         "ja": "ロシア企業、外国人のウクライナ戦勧誘に生成ＡＩ悪用 米各社が活動特定"
+      }
+    },
+    {
+      "title_original": "泽连斯基：若能结束俄乌战争 愿随时下台不再参选",
+      "title_zh": "泽连斯基：若能结束俄乌战争 愿随时下台不再参选",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56S0lRXzJpZkFEQUxBR1JWWFlYRmwtMlN2QXdFbi1DTGt0eDVJNVR6R1p2Zm5yUmhtMjl4aUpZRHk4MkJOQlF6eUJHWTlZcVBzVXpiQ0VxQzZoZG5VWVhVT1JUeWVCOFF1b3VF?oc=5",
+      "source": "联合早报",
+      "source_score": 40,
+      "published_at": "2026-12-15T23:07:33+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "泽连斯基：若能结束俄乌战争 愿随时下台不再参选    联合早报",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "联合早报"
+      ],
+      "all_titles": {
+        "zh": "泽连斯基：若能结束俄乌战争 愿随时下台不再参选"
       }
     },
     {
