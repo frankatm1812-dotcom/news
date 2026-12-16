@@ -1,8 +1,883 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-15T16:43:42.707234+00:00",
-  "count": 35,
+  "generated_at": "2026-12-16T05:03:21.616965+00:00",
+  "count": 70,
   "articles": [
+    {
+      "title_original": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "title_zh": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-16T04:49:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not"
+      }
+    },
+    {
+      "title_original": "G20与俄乌战争：唐宁街调查英国大使特朗普简报如何外泄",
+      "title_zh": "G20与俄乌战争：唐宁街调查英国大使特朗普简报如何外泄",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DeThiR29LMFlxNEtYa3Z4WEh2Y1Y2cXJHSkl6UVgxQ0hCVjhsMmk0OWROeHNrSDQxc1pPUFlBV05CVGVMUkEybWhSLXRUT1FlaTdZcnNoREFTTGhYZm0ybU9Ib0NfdVHSAWxBVV95cUxPNi1ITG5TRHo1eFIwWHhkZ2x1U0NYYlVPQUZ6ODFNZlBleXhHOW9mckJ2Tk9OSjB5VG5LTzgyaTRrSEJITU9EeEVsS3BMakpCNHpwUklfVm41NTFsSllWemNiUExfbGptUzkxNkc?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-16T04:04:56+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "G20与俄乌战争：唐宁街调查英国大使特朗普简报如何外泄    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "zh": "G20与俄乌战争：唐宁街调查英国大使特朗普简报如何外泄"
+      }
+    },
+    {
+      "title_original": "G20-Gipfel in Miami - Abschlusserklärung ohne Aussagen zu Klimawandel und Ukraine-Krieg - Brasilien stimmt nicht zu",
+      "title_zh": "G20-Gipfel in Miami - Abschlusserklärung ohne Aussagen zu Klimawandel und Ukraine-Krieg - Brasilien stimmt nicht zu",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ0RGSHROdzRiUm1OMkVla0VUeFBUZXBQU0YwNnoxMm1Bd1BTZEJkOFdUUDc4UG9lWUF6N0p5NHVyWGdQS01lSVo1Sjc2d0JBLUZ1LTBaV19ETllpWUktc0liWEV5cWptTXVmN0xOTi00UUNhRXpWU09BUW1HNTBPS190R3U5TDFkdWNna1g2dXBHYXpOS2hlclhaMmlPZWdfV0R4Y3JBVzFSWnZvdlNwQ010WThXOENaZm9scUNRN0EwVkdzS3YzRFNwVTk?oc=5",
+      "source": "Deutschlandfunk",
+      "source_score": 40,
+      "published_at": "2026-12-16T04:01:04+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "G20-Gipfel in Miami - Abschlusserklärung ohne Aussagen zu Klimawandel und Ukraine-Krieg - Brasilien stimmt nicht zu    Deutschlandfunk",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "Deutschlandfunk"
+      ],
+      "all_titles": {
+        "de": "G20-Gipfel in Miami - Abschlusserklärung ohne Aussagen zu Klimawandel und Ukraine-Krieg - Brasilien stimmt nicht zu"
+      }
+    },
+    {
+      "title_original": "أمل الرئيسي لـ«الشرق الأوسط»: تصميم قطعة أنيقة لا يعني بالضرورة تحويلها إلى مشروع تجاري قابل للاستمرار",
+      "title_zh": "أمل الرئيسي لـ«الشرق الأوسط»: تصميم قطعة أنيقة لا يعني بالضرورة تحويلها إلى مشروع تجاري قابل للاستمرار",
+      "url": "https://news.google.com/rss/articles/CBMimgVBVV95cUxOWktUUlN2c1h5Q2xValZfUGpscjlLNGRPa2EyTmNQeXBQTzV5WWdGdGlEMHR6eXg5X0JnRFExSFNVeGY4Zi1DSEpMcDRMWXNHakdacE9xb2lFUGtFVzkyN1JNRmIyemlyQ0dBYjd6SkpXY1A2Y3NDaTVyWmgyTnNldmFoRW5Ba084TDZvVU1zTVc0QWE0d25DRkRPZ0FPcXFiZjAxT2NuaFRjaGNEbkFEN0NLbVh2MzNkd3RGdTdHVkJXUUJqdHhNNUNDTzdraUtSWmg3b0dsenQweFA5OThOYUtQMkVPZmRnMlc5R2FqcG9BX0lGMHVIQVdHOHYxMGtPTUVWb0xXLXpOVkJ1SmVDMWtxejhmVXZvaGhGTW5iT1FUeTJCS184c3NJS3RzT2dqTkVqRE9lZUp4bUNfY2JjSDRfMVhyUWtNUVhiWUJwYkF2N0JOZzM2NW5mYlVFNlJjbkYyQmV0aWw4MnV2ZHpIU1U2V2JLclloS0ZPYmV1eFkyTDF5SWRZTmhTOVg2TUlfSHFJMjY3bkFyc0lYbk5oUENzNC1oY0cwQzA0RlZvX2IzUThBUW5mallfcXlLYjVYRVUtYTFHcmtZOE1JX0paZXdPWnlZYzc0Z3o5dUpCT1FuOE1sZ2JBVVJXbmk5UlF1X0FWUlBZMXFvOXJHdGNlZ1Z2MkpNMl9KaEEzRzdrWVZaTDZEeVBpTmkwNXJkM21lcDJncGh3dWF0QlBhMXBoWnhfVGFKR0drRVVWb0pzMVY0UFNyZWc5STF4S2FNRkphUUdLTkN4OUtVX0VQQlhPYXhmYmpURW1iOTBlTWlqMHdvWWxxV0pndGlidk1MUTZya2t1VDlfSWRNb01FN1RMWHNpRzgtN3pDRGc?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-16T03:53:07+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "أمل الرئيسي لـ«الشرق الأوسط»: تصميم قطعة أنيقة لا يعني بالضرورة تحويلها إلى مشروع تجاري قابل للاستمرار    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "أمل الرئيسي لـ«الشرق الأوسط»: تصميم قطعة أنيقة لا يعني بالضرورة تحويلها إلى مشروع تجاري قابل للاستمرار"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Gefangenenaustausch und Weihnachtsruhe: Naht das Kriegsende?",
+      "title_zh": "Ukraine-Krieg: Gefangenenaustausch und Weihnachtsruhe: Naht das Kriegsende?",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUGxIclp6MnBQN2RzbVZFYl9jNlFYald4Qlc0SExrN1NnbzRpRVEweXJJUG5faUxSaVJZSFNyMzZmVml4NEdGZnBsTFNCX1YyV0hqUmRiTDU0NXNhbXZfbEpUT0NiYi1obzJONy1xMmw5ZndQVUZOX1JHc1VId2tSWm5Zc3VONWlKX1hsZ2lERmlHRWs3d2szOVEtSjlOS0E3T0xuMmFGeXZ4UVI1aVNnTnRQX3NjZ3E2UVhOSVBWMjBvS2lxT19fNHFDamplY1E?oc=5",
+      "source": "Tagesspiegel",
+      "source_score": 75,
+      "published_at": "2026-12-16T03:03:06+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg: Gefangenenaustausch und Weihnachtsruhe: Naht das Kriegsende?",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "Tagesspiegel"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Gefangenenaustausch und Weihnachtsruhe: Naht das Kriegsende?"
+      }
+    },
+    {
+      "title_original": "The 10 Most Important Military Alliances Beyond NATO",
+      "title_zh": "The 10 Most Important Military Alliances Beyond NATO",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONXFjandxYlZtU3FzbVY3TWZZc284RkVyQUI2V29xSkRlZzFyZ2VhZ0ZTRnA3MUtTM0pxRGdqNjhnZXQxSlhXTV9RbW9MVTlLX0dGaWw0MlpQamxRSWFjY2kwb0NpT0hIVHFBb2g3M2dYdFFFLU4wOHFUZVlsbGVDTUJ3SUdTWm9zLXc?oc=5",
+      "source": "Modern Diplomacy",
+      "source_score": 40,
+      "published_at": "2026-12-16T03:00:28+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "The 10 Most Important Military Alliances Beyond NATO    Modern Diplomacy",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "Modern Diplomacy"
+      ],
+      "all_titles": {
+        "en": "The 10 Most Important Military Alliances Beyond NATO"
+      }
+    },
+    {
+      "title_original": "バーナム英首相、ウクライナめぐる英の対ロ政策は不変と主張　「戦略的敗北」発言が国内で物議",
+      "title_zh": "バーナム英首相、ウクライナめぐる英の対ロ政策は不変と主張　「戦略的敗北」発言が国内で物議",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pRGtWVmR1dWZiR0NVWFBodUhTbElYNzFMTTcxaVJ5d3hNXzBocU5GWVFsT1Zmb0ZFWU9TMlFKQ1BaQzN2M1VBbVBKcU91WWNRWERpaEtMNm5YdzFPTEJ4RNIBZkFVX3lxTE9lRENmMlFESmJ2eUxsM2JEVVZpcnNGWXRxNGRHN3RkNHlfUm00d3JMYjJkVXV3a0dwdUFhY0l1TDcyRjdmSW5KLW9IZTdvWGJQOENqaUlPMm1CdnpESGpOTFFPSmRmQQ?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-16T02:43:21+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "バーナム英首相、ウクライナめぐる英の対ロ政策は不変と主張 「戦略的敗北」発言が国内で物議    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ja": "バーナム英首相、ウクライナめぐる英の対ロ政策は不変と主張　「戦略的敗北」発言が国内で物議"
+      }
+    },
+    {
+      "title_original": "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War",
+      "title_zh": "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVDJOa1dEZU5lSWxrOUQ2bGVWcGgteURtN2JJd1VIemZVVG9MYlZ0Q21mTW1Cd0hOTlhLME5ZZVFXek1SaUtLV0F1QU1vZEVxNk9wX053Y2luYU1QVXN4alFvQ3JBZjBQNXR1UTI1Q3JvRDUwZlI3aEU1SVUyMGkyVkxKcENNaE0?oc=5",
+      "source": "The New York Times",
+      "source_score": 95,
+      "published_at": "2026-12-16T02:12:45+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War    The New York Times",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "The New York Times"
+      ],
+      "all_titles": {
+        "en": "As G20 Summit Ends, Trump Blames Zelensky for Ukraine War"
+      }
+    },
+    {
+      "title_original": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "title_zh": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-16T01:50:29+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "First-ever government advisory follows surge in cyber-attacks on businesses and services in New Zealand and around the globe New Zealanders have been encouraged to stock up on three days’ worth of food, toilet-paper and cash to ensure they are prepared for a significant cyber-attack as part of the government’s first-ever advisory on cyber threats.",
+        "The country’s central bank has also urged the public to set up a second account with a different bank in case an attack took financial institutions offline.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks"
+      }
+    },
+    {
+      "title_original": "ウクライナ和平巡り米ロに共通点、欧州の貢献不透明＝ロシア外相",
+      "title_zh": "ウクライナ和平巡り米ロに共通点、欧州の貢献不透明＝ロシア外相",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOd3ZSSkhJaXhNc1FOY3dzSHFJRFRtVk5CQTZzWVJvNDVBaWlsaXNDekxEdHBBVnc5ZEJodk9ZcUp1RTJLbXFKbmlUWEFhMnJrYzhCYVlMc09mWFRKTlZYZXFrRlo3OXVodXVzMVFFTExuYlVrcm05ZGtOWXQ4MlNTTDlkanY0Zw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-16T01:47:43+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ウクライナ和平巡り米ロに共通点、欧州の貢献不透明＝ロシア外相    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ和平巡り米ロに共通点、欧州の貢献不透明＝ロシア外相"
+      }
+    },
+    {
+      "title_original": "トランプ氏「ウクライナは取引に後ろ向き」 欧州と広がる温度差",
+      "title_zh": "トランプ氏「ウクライナは取引に後ろ向き」 欧州と広がる温度差",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5CbzI2eUU3Q2QyRUJ4Y2xzeGswZnBfZGhuLXljUGczeUZndjJzbm9qNUNvSjgyb2RTRFlOZHRLVXhTTXA2ZTJHMXRuQ3E2YTBrY0FNUUhlVGQzSzFIUHBTbGUwUVVVbW5PLTVSRg?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-16T01:25:41+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "トランプ氏「ウクライナは取引に後ろ向き」 欧州と広がる温度差    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "トランプ氏「ウクライナは取引に後ろ向き」 欧州と広がる温度差"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
+      "title_zh": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVjhnRFVfS0txUXhtdVBJeWMtaUVlX29jeWpFLVFZQjg2NndQSmk2RlB4cW4xMEJ3ejlyTFFjeEpnMXdxLVFDUGxINXdOb1BEenpCeWRGdlprWnZHU0NTb0hGbHI4Y2wyZjd4Y0FsdmpWY08yLVRZdE9MalVnelpFR0E4SWJhWlliMFRtNE9KTUJha1FqQkdSX2ZZY0xfTWZWT2tGSzdQMHhnYm4yaHk4T3J3?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-16T01:02:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war    The Guardian",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Zelenskyy says he would step down if it would help end the war"
+      }
+    },
+    {
+      "title_original": "ロシア軍、26年の前線攻勢に成功なし＝ゼレンスキー大統領",
+      "title_zh": "ロシア軍、26年の前線攻勢に成功なし＝ゼレンスキー大統領",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMGlJNm5UNUZhWHdIb1lRMm5MbHJOaFJUWm9BNE1ZSHFjQVpSNjNpNWVISmlaeGZIeWJsUDZqS2JraU45S0NwVHg1cFBXV2VXRTBURjJNemRGeUdhMmpqdlRtZkJhYWJxcUY1VzRnNS0yY3RZSnYzbDVuVmFaNHRjeXRKczRZUQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-16T00:27:56+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ロシア軍、26年の前線攻勢に成功なし＝ゼレンスキー大統領    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ロシア軍、26年の前線攻勢に成功なし＝ゼレンスキー大統領"
+      }
+    },
+    {
+      "title_original": "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit",
+      "title_zh": "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeGFGMnNNbnBvMFNFdy1Ga1o3ZkppNUVhT3FFdGxlS2UzejZza3FCanhrczdJN3A1RUgySDVqbkRuUEo2ZVpCa2xVUTNwY2dSQVJiOHhUa2FRRW1WYmZNcjZKNmlZekFiUWVSVnBMUHVqN3hkNGItOWhvWnBFaTZmTmJwbV9VdUN1?oc=5",
+      "source": "AFP.com",
+      "source_score": 95,
+      "published_at": "2026-12-16T00:08:05+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit    AFP.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "AFP.com"
+      ],
+      "all_titles": {
+        "en": "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit"
+      }
+    },
+    {
+      "title_original": "الجيش الباكستاني يعلن مقتل 10 مدنيين وجندي بهجوم شنه مسلحون",
+      "title_zh": "الجيش الباكستاني يعلن مقتل 10 مدنيين وجندي بهجوم شنه مسلحون",
+      "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxOTkFWRUVEQzRIOVFzLUxHN1VWU0VKSmcwM0RJMG5oNjQtNEFMc0hFYzJPUUM4akxkcHJwaFFGOUV3a01zdnVTOG85d2NTUm1zQzNoQ3ByZ1pZVllER1lnN3BBWjRxM2FCbWtCVE1VbkxEVDZsZUUzVXBQeDhtZ2NYck9PVUoyeElmS2EwTHVrVTdIclB6SEswZDhqSk5uZV9HM3Nsd0thOS05WmFwU09YeFFxMU5mV3VCaUZKaTU3ZFZpWERYbHdncFRjNG9zRDNsUVQ2T2xCSGwtTkhyYXNSakRtTkJSdTBUb1lqdHJ4RVo3QzZqcl93UWkyU0o0TmxjSmxIa3BjQkFfdHRTb0xjQTFHTFh5QWpsS1RTcVZEZms1RFJJdmE0WC1iZEpBaUpDTmRhYThNY0p0TEpGVjNaQ1o2bElDMEQwRnZiQWtVNjh6MjNVMzJFUW9lX0FvbExwSWhVY1hnQ1JYeTRMUExkUlJBaV81aDNOQV9Xblp5c2FwZXhYdmlvUHdlUmZzVXE2WkVwTy1ONUltVUxGWFJLMExFRUYtZlFPMFRJdFRmazNoNmMwZmlCWnA0cEhmZE4xWUk4dkg5bTYzQ3N1OE5lRTdxZlJfZ1NDOE5VNVBhSjR6b24yYV9NTzY4UEVONFE5NVVhTnRzczh2X0NIU1EtVXk5X2VaQWlBLXFYbWxQTzFCVDJ3TnFQVUd3d3c2VmtKUUE?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-16T00:01:21+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "الجيش الباكستاني يعلن مقتل 10 مدنيين وجندي بهجوم شنه مسلحون    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "الجيش الباكستاني يعلن مقتل 10 مدنيين وجندي بهجوم شنه مسلحون"
+      }
+    },
+    {
+      "title_original": "ロシア外相、G20でウクライナを「ナチス政権」と非難 欧州に反論、米国を称賛",
+      "title_zh": "ロシア外相、G20でウクライナを「ナチス政権」と非難 欧州に反論、米国を称賛",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBCcUNvUDdfbkZYdmVhQjIza1otQnBWQl8wVUEwYVpiZUtibHhvR1FuNWhVaEFkUmdiV242UGwyREtyLUxScHhlRUlIR0tacXZpN1HSAVRBVV95cUxObTd6Zk5Dcnh6dlJrcFR0UkFMV3ozMFc1ZFl0aU1jU0lMS3lDZEJLRXYzeGRoRTdiN012bVRVYzJuOFVWU1RMTFFZQVN3cnBwZjd1V0Y?oc=5",
+      "source": "AFPBB News",
+      "source_score": 95,
+      "published_at": "2026-12-15T23:43:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ロシア外相、G20でウクライナを「ナチス政権」と非難 欧州に反論、米国を称賛    AFPBB News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "AFPBB News"
+      ],
+      "all_titles": {
+        "ja": "ロシア外相、G20でウクライナを「ナチス政権」と非難 欧州に反論、米国を称賛"
+      }
+    },
+    {
+      "title_original": "ロシア企業、外国人のウクライナ戦勧誘に生成ＡＩ悪用 米各社が活動特定",
+      "title_zh": "ロシア企業、外国人のウクライナ戦勧誘に生成ＡＩ悪用 米各社が活動特定",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVUYzYzVKWmh1RlhRTmxIT09ZcGM2WkNwOERlZ2JsVUcwdHBzUkdtODdHQktCWU1jbDhYeTFwY0N3bjZ2WUotMHBQaVVSUGl5bGp0bWlfbHJCZGRSczMzV1JOTGVBcGdUTjZqRWZlSXIwNEpnNklvaWRaRnJKYkNud0ZsQm5FZw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-15T23:23:43+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ロシア企業、外国人のウクライナ戦勧誘に生成ＡＩ悪用 米各社が活動特定    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ロシア企業、外国人のウクライナ戦勧誘に生成ＡＩ悪用 米各社が活動特定"
+      }
+    },
+    {
+      "title_original": "ロシアとウクライナ、クリスマスを前に開戦後最大規模の捕虜交換（中央日報日本語版）",
+      "title_zh": "ロシアとウクライナ、クリスマスを前に開戦後最大規模の捕虜交換（中央日報日本語版）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIS3hTU0FuQ2ZQNkd5REZwdl96NThjQWg0d0FULVpGTlNiMHp1MGZsbHRTdVg3dmd4VlNaaHU3X3dSLXdLdTNqaGlwdk9ZU2xhbzJfck5ybG05M2xSVFFEbUkwXzNJQXlveXNUZFpCU3Ayc3VUcmhvMlprM2swYms?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-15T22:51:17+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "ロシアとウクライナ、クリスマスを前に開戦後最大規模の捕虜交換（中央日報日本語版）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ロシアとウクライナ、クリスマスを前に開戦後最大規模の捕虜交換（中央日報日本語版）"
+      }
+    },
+    {
+      "title_original": "Trump says his relationship with Putin is a 'positive' for geopolitics",
+      "title_zh": "Trump says his relationship with Putin is a 'positive' for geopolitics",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMnVwcVhqMkx0clYxdDljU1N3Tl9XUnJRSm55dHJTVU5RZlkzbWpIMzhiQjdjYlRXbEVLcjRkOTVqZUh0WG5wckpmdXlTU0JkN0Q1MUlUTzlXVEVuQW5fM1ZNb1BJVmlJVGlvaVlnZTBLSjZHMTc3TGI4V29rYXZ0WGItc1hzdG5xTHdyejhjdEh5TEVaNGpBd1U2aDJtVm8yWjdrVDRSTmlMUEY1SFJoV0V0XzFNdw?oc=5",
+      "source": "NBC News",
+      "source_score": 75,
+      "published_at": "2026-12-15T22:49:58+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Trump says his relationship with Putin is a 'positive' for geopolitics    NBC News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "NBC News"
+      ],
+      "all_titles": {
+        "en": "Trump says his relationship with Putin is a 'positive' for geopolitics"
+      }
+    },
+    {
+      "title_original": "北约一口气订下26亿7000万美元的爱国者导弹，四个国家一起拼单",
+      "title_zh": "北约一口气订下26亿7000万美元的爱国者导弹，四个国家一起拼单",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rMjN3bVR2SThDVWhwRmJjazF1SFVRYm5SUzlKb0JYZWpaZldoaDNjX0pnQjQ3aXZqRFJTMEZOLWJhQ1pZbHB5cVdBWQ?oc=5",
+      "source": "凤凰网",
+      "source_score": 40,
+      "published_at": "2026-12-15T22:41:16+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "北约一口气订下26亿7000万美元的爱国者导弹，四个国家一起拼单    凤凰网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "凤凰网"
+      ],
+      "all_titles": {
+        "zh": "北约一口气订下26亿7000万美元的爱国者导弹，四个国家一起拼单"
+      }
+    },
+    {
+      "title_original": "China: Estados Unidos no intervendrá militarmente en Taiwán",
+      "title_zh": "China: Estados Unidos no intervendrá militarmente en Taiwán",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9LRmlzdUo0b3lMdjN4cXd1MGg5NVNJZzNVVklMSjhCbUp2aXBIUnFmZ2tkdU1DbU1aWWFB?oc=5",
+      "source": "Howl.Link",
+      "source_score": 40,
+      "published_at": "2026-12-15T21:51:21+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "China: Estados Unidos no intervendrá militarmente en Taiwán    Howl.Link",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "Howl.Link"
+      ],
+      "all_titles": {
+        "es": "China: Estados Unidos no intervendrá militarmente en Taiwán"
+      }
+    },
+    {
+      "title_original": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "title_zh": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-15T21:32:38+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Russia and Ukraine begin largest prisoner exchange of the war\n- Published\nThe first stage of a large prisoner-of-war swap between Russia and Ukraine has taken place in Belarus, Moscow and Kyiv have said.",
+        "Five hundred people on each side were exchanged on Tuesday, with hundreds more due to be swapped on Wednesday, for an expected total of more than 3,000.",
+        "Ukrainian President Volodymyr Zelensky said \"seriously ill and severely wounded\" people were among the Ukrainians who were freed."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Russia and Ukraine begin largest prisoner exchange of the war"
+      }
+    },
+    {
+      "title_original": "Die Ukraine will die Mobilmachung ankurbeln: Zehntausende wehrpflichtige Männer werden betroffen sein",
+      "title_zh": "Die Ukraine will die Mobilmachung ankurbeln: Zehntausende wehrpflichtige Männer werden betroffen sein",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYTJpblBHSXFGc2Npb2hSTG9uX0REZHM5WDVENmZFdmphMFFyWUplcEkzazNub3JKTEpoc2FxTE0wUThyNEI1WXZ6NV82T0JnVllhNi1xc0FvWFYySDlTYmlxbldfUnFTTUdwejZTbkx1cWtSWVd6OVJYaFJaLUR0eGp6b0dfSTFMTGczekdGcE5TQdIBkgFBVV95cUxQejFJeHJ6cmNLcmVwWVVKYnNyRDhTM1hBdnM0SjNjaGNWR1VfTHl2ZlE2clltR0FvY3poQnVFZG5wcUQ2R2o5bmZudXdNUFczbi15QU53MU9sb2JtNjdiVlhXOC0xREhlRlJtN21KYVdiMW1JN2s4eXFQamdwR2VMbHlJLS1Ub29qNmhmU2xHdGJYUQ?oc=5",
+      "source": "DW.com",
+      "source_score": 95,
+      "published_at": "2026-12-15T21:15:35+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Die Ukraine will die Mobilmachung ankurbeln: Zehntausende wehrpflichtige Männer werden betroffen sein    DW.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "DW.com"
+      ],
+      "all_titles": {
+        "de": "Die Ukraine will die Mobilmachung ankurbeln: Zehntausende wehrpflichtige Männer werden betroffen sein"
+      }
+    },
+    {
+      "title_original": "ドローン戦は終わりアルゴリズム戦が始まった、元陸将がウクライナ戦争の新局面を解説",
+      "title_zh": "ドローン戦は終わりアルゴリズム戦が始まった、元陸将がウクライナ戦争の新局面を解説",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjTFlCc0hLZ2g0REU2SjM3c2ZuUXFEcXA5S0x5cjI4RlRqY0JQRHQ1d1k4TE5DSEdVOUNSLWYyTDcweEU5MjJpb09kN1BQeUs5SmE3Q2xR?oc=5",
+      "source": "JBpress",
+      "source_score": 40,
+      "published_at": "2026-12-15T21:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "ドローン戦は終わりアルゴリズム戦が始まった、元陸将がウクライナ戦争の新局面を解説    JBpress",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "JBpress"
+      ],
+      "all_titles": {
+        "ja": "ドローン戦は終わりアルゴリズム戦が始まった、元陸将がウクライナ戦争の新局面を解説"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: US-Unterhändler reisen für Gefangenenaustausch nach Belarus",
+      "title_zh": "Ukraine-Krieg: US-Unterhändler reisen für Gefangenenaustausch nach Belarus",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPelFONkI2XzBLQjRxNEcwTW8tSk9KOG05RXZROUF2U1lGbWVBY3VpR2hFd0ZJa0VsOGVFODBLSnVwRW1tdHk3YWVlMjBiWHpzUjVlemhTSHdJVEVkV1FUWUlySEdQT05NeFRvYWhfWi1keTc5S2FoVy1qTVpJMmpDN2ZMWHV6OFQxNGduS0l5UDFZeWNPUzVGc1RFYUU4UjJJWUF3VUdtUHMzbEJxRmc4Y3diVUxyRE5CeVFYS0lLSzlra0VQRnVlTjBCTk1ybnVs?oc=5",
+      "source": "Tagesspiegel",
+      "source_score": 75,
+      "published_at": "2026-12-15T20:35:10+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg: US-Unterhändler reisen für Gefangenenaustausch nach Belarus    Tagesspiegel",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "Tagesspiegel"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: US-Unterhändler reisen für Gefangenenaustausch nach Belarus"
+      }
+    },
+    {
+      "title_original": "هل تنتهي الحرب قريبا؟.. هذه الشروط الأربعة تجيب عن السؤال",
+      "title_zh": "هل تنتهي الحرب قريبا؟.. هذه الشروط الأربعة تجيب عن السؤال",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOWGFoU3g1d0o4Y3ljU1VTN0F5Zm5JdHk3TnZxNzd4dmJ5ODZDS29ybXFLa2dYektHUWRnbWdhTlNXYm90M25XUHdZcWNENmdaSE10ekRZSkUyNTE4Y1lqU2NySGxCa09YeHVTbG9lQnMwM3R0V3g4NFpyWHYtdWJCSEZqVnZjZjA5VVNOVHJNQ3NjUUVlRDBfaWliYzJVVlVaOWw5Zi1oLWdOdDVfWEJfVjN5MHZZcHFnSFNwamJCS1d1cEZOYW52eF9pN08wREtINVlwbGJUMEtqVVNyS0hDaWdHUS0xMlI4MGt3aDg1UG84U2FUVHN0bTlfUmVBd29jZzJxU1c5cmFpTUJBVXRwR2VRUHRkOGpFTXVpb0NjckZ5Sm92MjRYeF9BUjFlOU9mTkNvM2lVOS1CaE03M2lkd0JCNHQtX3A5?oc=5",
+      "source": "الجزيرة نت",
+      "source_score": 95,
+      "published_at": "2026-12-15T20:33:53+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "هل تنتهي الحرب قريبا؟..",
+        "هذه الشروط الأربعة تجيب عن السؤال    الجزيرة نت",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "الجزيرة نت"
+      ],
+      "all_titles": {
+        "ar": "هل تنتهي الحرب قريبا؟.. هذه الشروط الأربعة تجيب عن السؤال"
+      }
+    },
+    {
+      "title_original": "Kushner, Witkoff tout biggest prisoner swap of the Russia-Ukraine war",
+      "title_zh": "Kushner, Witkoff tout biggest prisoner swap of the Russia-Ukraine war",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQME1ybWpoOHlOUHF0RS1CTlE1d2tZYVU2cEw2cUtRTlY4NUcyczI2eWdEdGtWaHF4bDNxMmRmdThBcVdNbEdyc0J4SGZ4Vkp0NTB4b05wdFRfQnl5RWxLWnpjUjN5aldFeFJSM2NoRXRHdDRiSGlwSEVwNHBkZW5sZnNGNi1JZVpzczdDVFgtWm5JVUNRQ202dlRGQkNHdF9udWxzS05zdjhSU3JjOHp5Vw?oc=5",
+      "source": "CNN",
+      "source_score": 95,
+      "published_at": "2026-12-15T19:58:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Kushner, Witkoff tout biggest prisoner swap of the Russia-Ukraine war    CNN",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "CNN"
+      ],
+      "all_titles": {
+        "en": "Kushner, Witkoff tout biggest prisoner swap of the Russia-Ukraine war"
+      }
+    },
+    {
+      "title_original": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "title_zh": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-15T19:32:53+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive\n- Published\nThe Italian museum that houses Leonardo da Vinci's The Last Supper has announced it will increase daily admission by 200, while ticket prices are set to rise by two-thirds.",
+        "The artwork, painted by da Vinci sometime between 1494 and 1498, is also set to undergo conservation work.",
+        "It was painted on dry plaster, a technique that makes the work vulnerable to degradation."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive"
+      }
+    },
+    {
+      "title_original": "Produkte von Anthropic, OpenAI und Meta: Russische Firma soll ausländische Kämpfer mit KI angeworben haben",
+      "title_zh": "Produkte von Anthropic, OpenAI und Meta: Russische Firma soll ausländische Kämpfer mit KI angeworben haben",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSW5BX2h2X1NST2Y1d2FYaEN1MmIybnk4YlhfekVkcE56Z3dJVzc2X0Q3MjRlNjdhQm9YeWF2YnUtMHNRV3dKODJGTUk4SGlmdDFBbmZ4SS1zZjVSLW5NN2NHSXQ2Wm5LTk9UUXYzcmhnUDlqdjFBRTZBQWhsdlFsSGhCeVJGLWlDSVNvd0ZhYTVjWUQ1Nzc0aDVJSzAwT2hOSFBKbDVNSUlPSzZ3b0FOZGZpRHRRYjlqVk55OVdWWG5VTElNQ1hOUzBSeGUwUGdyUG5aYmtEbG5WMmpubGkzNnE5dWtwdFEtXzQ2Vk1R?oc=5",
+      "source": "Spiegel",
+      "source_score": 75,
+      "published_at": "2026-12-15T19:31:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Produkte von Anthropic, OpenAI und Meta: Russische Firma soll ausländische Kämpfer mit KI angeworben haben    Spiegel",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "Spiegel"
+      ],
+      "all_titles": {
+        "de": "Produkte von Anthropic, OpenAI und Meta: Russische Firma soll ausländische Kämpfer mit KI angeworben haben"
+      }
+    },
+    {
+      "title_original": "شركات ذكاء اصطناعي: شركة روسية استخدمت تقنياتنا لاستدراج أجانب لحرب أوكرانيا",
+      "title_zh": "شركات ذكاء اصطناعي: شركة روسية استخدمت تقنياتنا لاستدراج أجانب لحرب أوكرانيا",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNanpzMjJuRmVxZU5SSjczVUtNNG1rRGFhYkl6RDNpeENneVlwMzB6X2FTM1kzd1JqeTZlNHVIRzJPVUVQdTdBeFlWMGN6ME9LZ2xZRGJmQVpyUUM4dUlyUUx2aDVPQUlHVjkyU0lJZFBYZ0xfTGtXaXVtemxJaUhMSVRR?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-15T18:45:43+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "شركات ذكاء اصطناعي: شركة روسية استخدمت تقنياتنا لاستدراج أجانب لحرب أوكرانيا    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "شركات ذكاء اصطناعي: شركة روسية استخدمت تقنياتنا لاستدراج أجانب لحرب أوكرانيا"
+      }
+    },
+    {
+      "title_original": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "title_zh": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-15T18:22:58+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Trump agrees to answer questions under oath in BBC defamation lawsuit\n- Published\nUS President Donald Trump has agreed to answer questions under oath on 19 January in his $10bn (£7.8bn) defamation lawsuit against the BBC, his lawyer has said.",
+        "The decision was agreed in court on Tuesday after the president was earlier told he must give evidence by 22 January.",
+        "Trump is suing the BBC over an episode of TV programme Panorama that edited together two different sections of a speech he gave before the riot at the US Capitol in 2021."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Trump agrees to answer questions under oath in BBC defamation lawsuit"
+      }
+    },
+    {
+      "title_original": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "title_zh": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-15T18:02:43+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Point at which humans can no longer keep pace with AI has begun, Anthropic says\n- Published\nThe singularity – a hypothetical moment at which technology becomes more intelligent than humans – has arrived, according to Jack Clark, the British co-founder of the AI giant Anthropic.",
+        "\"The thing that I'm spending all of my time on at Anthropic now is preparing for the singularity, which we basically think started this summer,\" he said.",
+        "Clark offered the recent AI-enabled mathematical breakthroughs as evidence, and said that a spate of similar discoveries would now sweep through the sciences."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Point at which humans can no longer keep pace with AI has begun, Anthropic says"
+      }
+    },
+    {
+      "title_original": "UN decries Haiti raids that killed nearly 300 people",
+      "title_zh": "UN decries Haiti raids that killed nearly 300 people",
+      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-15T17:32:27+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "UN decries Haiti raids that killed nearly 300 people\n- Published\nThe UN has expressed grave concern over the killing of nearly 300 people in Haiti during a security operation against criminal gangs earlier this month.",
+        "UN human rights chief Volker Türk \"lamented the continuing grave humanitarian situation\" in the country.",
+        "The UN rights office in Haiti (Binuh) recorded 297 people killed and 150 people injured between 2 and 10 December in Carrefour, the wider area surrounding the capital, Port-au-Prince."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "UN decries Haiti raids that killed nearly 300 people"
+      }
+    },
+    {
+      "title_original": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+      "title_zh": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+      "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-15T17:31:49+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct The Eskimo curlew has been declared globally extinct by authorities in Canada, the first such confirmation of an extinction of a Canadian bird in more than a century.",
+        "The species, which was once numbered in the hundreds of thousands and found across western Canada and Alaska, was last reliably seen in 1963 when the last known individual bird was mistakenly shot at an overwintering site in Barbados.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years"
+      }
+    },
+    {
+      "title_original": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "title_zh": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-15T17:02:38+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "AfD premier plans office to organise 'remigration' from eastern German state\n- Published\nThe newly elected far-right leader of Saxony-Anhalt in eastern Germany has said he plans to immediately set up a \"co-ordination office for remigration\" to combat illegal immigration.",
+        "Ulrich Siegmund listed a string of policies based on his Alternative for Germany (AfD)'s 100-day programme in his first speech as state premier.",
+        "Remigration is a highly contentious term widely seen as relating to mass deportations, although the AfD insists its focus is on deporting foreign criminals or people who are in Germany unlawfully."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "AfD premier plans office to organise 'remigration' from eastern German state"
+      }
+    },
     {
       "title_original": "Russia and Ukraine conduct largest prisoner swap of war",
       "title_zh": "Russia and Ukraine conduct largest prisoner swap of war",
