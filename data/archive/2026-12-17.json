@@ -1,8 +1,483 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-16T20:18:12.737920+00:00",
-  "count": 35,
+  "generated_at": "2026-12-17T03:13:51.048609+00:00",
+  "count": 58,
   "articles": [
+    {
+      "title_original": "近镜头｜“中美关系历史性、标志性一年”",
+      "title_zh": "近镜头｜“中美关系历史性、标志性一年”",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tckZSanBlWU1ZOVk1V3NwOEFVT1BhR2VGQ290dzBTQi00S2VlVU4xcWxxVnFBMkJTQkdZdEhiSWZjazVwejFJZE5JbFV1TTVpSVU4VjhGYlUydUwxQXVkaVJrbDU?oc=5",
+      "source": "南京广播电视台",
+      "source_score": 40,
+      "published_at": "2026-12-17T02:50:55+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "近镜头｜“中美关系历史性、标志性一年”    南京广播电视台",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "南京广播电视台"
+      ],
+      "all_titles": {
+        "zh": "近镜头｜“中美关系历史性、标志性一年”"
+      }
+    },
+    {
+      "title_original": "俄乌冲突以来最大规模换俘，特朗普女婿现场监督：斡旋艰难但有突破",
+      "title_zh": "俄乌冲突以来最大规模换俘，特朗普女婿现场监督：斡旋艰难但有突破",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ta3FsOE5OWWhVZ2lWT2llMXgyM0NuZkRNc1RBaVZvU1FIRE80M19IY1VySnF5TU1JaC1PMUVxb0kzRkRjOFJPOEZFY3hXMWlBTHZtNHNmREIzdURySEIwag?oc=5",
+      "source": "ThePaper.cn",
+      "source_score": 40,
+      "published_at": "2026-12-17T02:32:28+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄乌冲突以来最大规模换俘，特朗普女婿现场监督：斡旋艰难但有突破    ThePaper.cn",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "ThePaper.cn"
+      ],
+      "all_titles": {
+        "zh": "俄乌冲突以来最大规模换俘，特朗普女婿现场监督：斡旋艰难但有突破"
+      }
+    },
+    {
+      "title_original": "ＥＵ首脳、ウクライナ加盟交渉の前進で合意 全分野に拡大へ",
+      "title_zh": "ＥＵ首脳、ウクライナ加盟交渉の前進で合意 全分野に拡大へ",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNenFhcmY4ZFlBMHJKNndydlBrRmhYcHQ2Tmd4WGxHTWw0YkJMVVJNUkt3WS1ueVV4WkxwQ0c0cHUtcTFlZkQ1akpIMzdPSmR0RER4TDBZUXpwSjRaSWJ1SDcyTUt2MTNCN0FaSkRHVlFBZVl4OXBuNGFmTC1mekZEZ21GbXhMZw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-17T02:09:52+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ＥＵ首脳、ウクライナ加盟交渉の前進で合意 全分野に拡大へ    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ＥＵ首脳、ウクライナ加盟交渉の前進で合意 全分野に拡大へ"
+      }
+    },
+    {
+      "title_original": "النفط يرتفع مع تجدد مخاوف الإمدادات وتصاعد هجمات الناقلات بالشرق الأوسط",
+      "title_zh": "النفط يرتفع مع تجدد مخاوف الإمدادات وتصاعد هجمات الناقلات بالشرق الأوسط",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnYTlYZXlnOE1ob1ZCQ1V1Y3Q4TFBOM2hreUNWZVk0alhneEtiUzlBdEgzVjFyaE9tN0N4ZUpBOTNoMXBMVEVyTEN4Nmo3THNHX0x1R1BjaEx5c0ktcjJkRE1LZzlXMk5KMjBNTzJtZlJhTmQ0VllzZHJJb3NmU0E?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-17T02:09:19+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "النفط يرتفع مع تجدد مخاوف الإمدادات وتصاعد هجمات الناقلات بالشرق الأوسط    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "النفط يرتفع مع تجدد مخاوف الإمدادات وتصاعد هجمات الناقلات بالشرق الأوسط"
+      }
+    },
+    {
+      "title_original": "原油先物続伸、中東のタンカー攻撃で供給懸念再燃",
+      "title_zh": "原油先物続伸、中東のタンカー攻撃で供給懸念再燃",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xRzJzU3plTFZ5VjFUMlBlN1FrLVZBVGhvUEJKYV91eWZUSlNnNHFNdlhKUVhnWVZldm41c2FCbVdNaFROcmlfeXR1bjJjdFoxRzQ3NFlvMXUtZWFsNWdYRExOVUVyN25hUUhsSC1vZUVVdmFnRHlUSlJkbUFrMU0?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-17T01:53:43+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "原油先物続伸、中東のタンカー攻撃で供給懸念再燃    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "原油先物続伸、中東のタンカー攻撃で供給懸念再燃"
+      }
+    },
+    {
+      "title_original": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "title_zh": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-17T01:00:52+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says\n- Published\nFour UN peacekeepers from Nepal were killed when their position in the Golan Heights in southern Syria was struck by Israeli artillery fire, a UN official has said.",
+        "Earlier the UN secretary general said 12 Nepalese peacekeepers from the UN Disengagement Observer Force (UNDOF) were wounded in the incident in the Mount Hermon area on Wednesday.",
+        "Israel's government expressed its \"deep regret\" to Nepal for what its military described as an \"inadvertent\" artillery strike on a UN facility."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says"
+      }
+    },
+    {
+      "title_original": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "title_zh": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-17T00:59:09+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal\n- Published\nTony Blair was \"keen to build up\" his relationship with Vladimir Putin when he became the Russian president and felt there was \"a firm basis for doing business\" with him, according to new documents released by the Cabinet Office.",
+        "The files include details of the pair's first phone call, in 1999, in which Putin was \"crisp, businesslike and sensitive to Western concerns\", according to a Downing Street official.",
+        "The conversation came as Russian forces were launching an all-out assault on the Chechen capital, Grozny, which claimed thousands of civilian lives."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal"
+      }
+    },
+    {
+      "title_original": "NATO Secretary General meets the Prime Minister of Finland",
+      "title_zh": "NATO Secretary General meets the Prime Minister of Finland",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX2YzMXJZeUxmLUZTQy13akpOUW40X1U0dmdhTlh3a1JHUnByVXQwbHlqT0V2SFJPX2ZkQllDaE1MbUoxOGgzXy1OanZJdkExWHlCTW5OeXlfQnV3Z3lEODh5YlloeUFPRXUtWkQ5b3ByWHFHLUc5T1ptclM1UEppTHhHcUxONUZ6QjlBeWdKZXVzZ0duWU5IcmlJM0FqMjhqLWNqc1d1cm92Ny0yQmxDdHl3Z1lkcjNReUR2OFlxRQ?oc=5",
+      "source": "North Atlantic Treaty Organization | NATO",
+      "source_score": 55,
+      "published_at": "2026-12-16T23:59:54+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "NATO Secretary General meets the Prime Minister of Finland    North Atlantic Treaty Organization | NATO",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "North Atlantic Treaty Organization | NATO"
+      ],
+      "all_titles": {
+        "fr": "NATO Secretary General meets the Prime Minister of Finland"
+      }
+    },
+    {
+      "title_original": "ロシア・ウクライナが捕虜交換 2日間で2千人余解放（ABEMA TIMES）",
+      "title_zh": "ロシア・ウクライナが捕虜交換 2日間で2千人余解放（ABEMA TIMES）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XX0JvSE4zUC1OeV9iTHYyejBzMUpndDNCZk1KWTQ1VEpCc2RvdmRURmVRbTFMZ19CbTFnbV9mTWRodVB4bWQ3TW5sTTRuWXRBaDgxQTFjU1ZCc3dIQ1FVVjZIUHppOVZIWV9oMElmZmJsYVVDbXhqSzFBd0dKS1k?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-16T23:39:16+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "ロシア・ウクライナが捕虜交換 2日間で2千人余解放（ABEMA TIMES）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ロシア・ウクライナが捕虜交換 2日間で2千人余解放（ABEMA TIMES）"
+      }
+    },
+    {
+      "title_original": "ウクライナなど有志国 新迎撃システム来年稼働へ（ABEMA TIMES）",
+      "title_zh": "ウクライナなど有志国 新迎撃システム来年稼働へ（ABEMA TIMES）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UVVFFenVWSHJVakZzODJhQ2JySDAwU2hnRDZCYm11dVpkNm13blh4WVY1RUVNOU5rMWwyblUxSHRFVlNtSkZZQ3V6Q2lZVlpqVjRqZTVWWVlESVVUbERRam9xMW1qNGROa2h1OFBza0hTd211WU1sY0U5MnVwQUE?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-16T23:36:18+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "ウクライナなど有志国 新迎撃システム来年稼働へ（ABEMA TIMES）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ウクライナなど有志国 新迎撃システム来年稼働へ（ABEMA TIMES）"
+      }
+    },
+    {
+      "title_original": "„Steht auf Russlands Seite“ – Selenskyj wirft Trump gefährliche Nähe zu Putin vor",
+      "title_zh": "„Steht auf Russlands Seite“ – Selenskyj wirft Trump gefährliche Nähe zu Putin vor",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUi0wX2R3Y1JVazlVTFh5OXl1RUFYa20yRkdCa2p5UW9mZldfWFVHTDUzY1ZRaHRrZDFEWkdvZkd0Wng4dE5EMUtHdTkwYkh4OEZBaG1vdkFYU0JHbjc4Z1hZVGpKcDMtUDJpUFJHdXI5NDlQdUpJVXY2WHhKN2x1cE5jNEtENnU0QnJsTXhDLVZBX0pJZ3RLVk04d2hwODRhczA1U0RBWGRURE5XbVVRQ1RxbWNJaHpNNnU4aGxJd21HT0JmLTRYWUxJMWhuQjI2S0NTcWxQRDB5aHc1eWptLWlnTWdHcm92eVFZZVgteHdzSmJ4UE4yZGhn?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-12-16T23:04:24+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "„Steht auf Russlands Seite“ – Selenskyj wirft Trump gefährliche Nähe zu Putin vor    WELT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "„Steht auf Russlands Seite“ – Selenskyj wirft Trump gefährliche Nähe zu Putin vor"
+      }
+    },
+    {
+      "title_original": "Deluzio taps former Fetterman finance director as he readies Senate challenge",
+      "title_zh": "Deluzio taps former Fetterman finance director as he readies Senate challenge",
+      "url": "https://www.politico.com/news/2026/12/16/deluzio-fetterman-finance-director-senate-01216701",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-16T17:33:54-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Chris Deluzio is gearing up to launch a bid for Fetterman’s Senate seat in January.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "Politico"
+      ],
+      "all_titles": {
+        "en": "Deluzio taps former Fetterman finance director as he readies Senate challenge"
+      }
+    },
+    {
+      "title_original": "Latvian security guard jailed for spying for Russia",
+      "title_zh": "Latvian security guard jailed for spying for Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-16T22:15:30+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Latvian security guard jailed for spying for Russia\n- Published\nA Latvian security guard has been jailed for eight years and 10 months for spying on behalf of Russia.",
+        "Igors Andrejevs was accused of gathering information on Latvia's border infrastructure and armed forces, as well as photographing and filming supporters of Ukraine who visited the store in which he worked.",
+        "Prosecutors told the court in Riga that Andrejevs then passed this information onto the Russian Federal Security Service (FSB) and through a pro-Kremlin Telegram channel called \"Baltic anti-fascists\", local press agency Leta reports."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Latvian security guard jailed for spying for Russia"
+      }
+    },
+    {
+      "title_original": "«حماس» تترقب خطوات جديدة من حكومة آيزنكوت بشأن غزة",
+      "title_zh": "«حماس» تترقب خطوات جديدة من حكومة آيزنكوت بشأن غزة",
+      "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxOMWxZZWFyeFVjOVFPZnRTMFlIOVNKbktXTW5scldjVUVTNWpqTmhITU5OX1l3YmtWemdwbVZHV1Z6YjE2bVRLWXQzdlhaektGLXI4R1BGcWl6ME1pSDkwb1ZpajNEZ2FhM0xoQ3FRVGJ6OC1RNWxQMFdJZ0lzQko3emsxRVpaRkVUc09KaUt6T2xHcm1MQlBDZ0txMzRJX3BQQlp6ZEM5MHRKaDB5ZW1rTkhoTTNnSWpma3hvVENycHgwOTNiUnpXSkl0eWpFYnlmQXhKdV9DckQtUzNsZGNnWVRsd1l0NEI4SXJYOFFKWVV2TDlLSjZtNXVFbGd0cHhhNTFNMGR6WWVWUGtVQkVzUXA3Tk1Ub3B3RE5mNXBFRjJmWXRFR2ZCejlydk1LVEZSOWNBUWNkeHN2ZFJNcENya1VabGdBTkFzWkYzeE0wWGxwLXVHYTlwQ2QxeUg4TEtDOFRibUR1NjRUS1VSaklLYXVHZ1UzSHJVMHUzRnpIUEhuVkdrYWNncUFXOXFJQmpVMzlpLXIyZzZhWnFlei0ySVBUWTdWM3RTRW93ZGdZMXVfd1Y5M3J6bmNfRzhqZUpaSFkwVGlwNEdKU2NvRnJ6T2RTRWpUSjZfNEdmUHd5V2JCZWVYcVNnd3RrSUVsdVNZcDRSUHNPZDl2WWJqbGpEcUJlRHNrVDlRTkxDMkxiWFE0VEJOU2YtQnFjV3BYdXlwZGxxYmJFSmZ6SkI0YXMxNTNtVWxfUmtORzFxSGtaSjNyOE1BZGRlZkdTLVF1ZGRY?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-16T21:58:22+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "«حماس» تترقب خطوات جديدة من حكومة آيزنكوت بشأن غزة    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "«حماس» تترقب خطوات جديدة من حكومة آيزنكوت بشأن غزة"
+      }
+    },
+    {
+      "title_original": "继续把稳中美关系这艘大船的航向",
+      "title_zh": "继续把稳中美关系这艘大船的航向",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0TGNfR19abmxSdm1BdExObDQ5MDBNbHlmbFptcVBSNEVBX2pSRFJEZERZNWZwWFdxcXJFaVhPOU1KZmhYWUJBeUNpemhYM2ZheFBSeWlZMEZVd3k3V1Fwbm5zV25jNXM2UWc?oc=5",
+      "source": "四川日报",
+      "source_score": 40,
+      "published_at": "2026-12-16T21:58:20+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "继续把稳中美关系这艘大船的航向    四川日报",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "四川日报"
+      ],
+      "all_titles": {
+        "zh": "继续把稳中美关系这艘大船的航向"
+      }
+    },
+    {
+      "title_original": "G20-Gipfel in Miami - Abschlusserklärung ohne Aussagen zu Klimawandel und Ukraine-Krieg - Brasilien stimmt nicht zu",
+      "title_zh": "G20-Gipfel in Miami - Abschlusserklärung ohne Aussagen zu Klimawandel und Ukraine-Krieg - Brasilien stimmt nicht zu",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ0RGSHROdzRiUm1OMkVla0VUeFBUZXBQU0YwNnoxMm1Bd1BTZEJkOFdUUDc4UG9lWUF6N0p5NHVyWGdQS01lSVo1Sjc2d0JBLUZ1LTBaV19ETllpWUktc0liWEV5cWptTXVmN0xOTi00UUNhRXpWU09BUW1HNTBPS190R3U5TDFkdWNna1g2dXBHYXpOS2hlclhaMmlPZWdfV0R4Y3JBVzFSWnZvdlNwQ010WThXOENaZm9scUNRN0EwVkdzS3YzRFNwVTk?oc=5",
+      "source": "Deutschlandfunk",
+      "source_score": 40,
+      "published_at": "2026-12-16T21:12:42+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "G20-Gipfel in Miami - Abschlusserklärung ohne Aussagen zu Klimawandel und Ukraine-Krieg - Brasilien stimmt nicht zu    Deutschlandfunk",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "Deutschlandfunk"
+      ],
+      "all_titles": {
+        "de": "G20-Gipfel in Miami - Abschlusserklärung ohne Aussagen zu Klimawandel und Ukraine-Krieg - Brasilien stimmt nicht zu"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg - Generalinspekteur Breuer: \"Gefährlichste Zeit in meinen 42 Dienstjahren\"",
+      "title_zh": "Ukraine-Krieg - Generalinspekteur Breuer: \"Gefährlichste Zeit in meinen 42 Dienstjahren\"",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRFpfU3JzMUJkMkN0blZBbVVwd1R4S1FZRE9PdW1LTVU0QWpLSFQ1UkRqemtWS1ljVVV4ZlJFN0JVSDR3TDVjOTd2Vm9nbUFWZmhxZ0F6YWxwYm9Xa1VuOEo4d2FBWXJzNENKVWtnc3Q2WnZ4Q0dUaDdzMFAyNGpnMHhWcWt3V3pRc2tBb2FBUG8yelREZnhBdUlrdXpReVhmQThwRGt2eVA2ak12SkRB?oc=5",
+      "source": "Deutschlandfunk",
+      "source_score": 40,
+      "published_at": "2026-12-16T21:12:42+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Ukraine-Krieg - Generalinspekteur Breuer: \"Gefährlichste Zeit in meinen 42 Dienstjahren\"    Deutschlandfunk",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "Deutschlandfunk"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg - Generalinspekteur Breuer: \"Gefährlichste Zeit in meinen 42 Dienstjahren\""
+      }
+    },
+    {
+      "title_original": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "title_zh": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-16T20:48:09+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia US politics live – latest updates The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government.",
+        "On Wednesday, the director of the Canadian Security Intelligence Service (CSIS), Dan Rogers, said a spate of drive-by shootings of synagogues, Jewish businesses and the consulate “bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly”.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate"
+      }
+    },
+    {
+      "title_original": "Watch Trump is 'Advocating for Putin,' Says Former NATO Commander",
+      "title_zh": "Watch Trump is 'Advocating for Putin,' Says Former NATO Commander",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNXhSU19vdC1Tbndtd2owdzBrVk9qenNwbFpWc2ctenV2Y2g2WHBIMTFSX2JNTmlzYzkxdW91X2NWOGRqWjJwVnE0Unc4R21Ga1A5OE14empfTDB3YkdQV0Q5eVo5ampQd3pnV2drZ25BQlFzOE9wZnEzekdLRngxOFIwdnM4VTRsamg0b3RYTnNoRURnc19Sa1F0Q2poaUpjQmpGU29pZzBaVGFLcXZiTg?oc=5",
+      "source": "Bloomberg",
+      "source_score": 95,
+      "published_at": "2026-12-16T20:05:37+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Watch Trump is 'Advocating for Putin,' Says Former NATO Commander    Bloomberg",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "Bloomberg"
+      ],
+      "all_titles": {
+        "en": "Watch Trump is 'Advocating for Putin,' Says Former NATO Commander"
+      }
+    },
     {
       "title_original": "‘It takes two to tango’: Trump says Putin wants to end Ukraine war and Zelensky doesn’t",
       "title_zh": "‘It takes two to tango’: Trump says Putin wants to end Ukraine war and Zelensky doesn’t",
@@ -129,6 +604,31 @@
       }
     },
     {
+      "title_original": "Miles de aves silvestres amenazadas se venden a la vista en los mercados de Oriente Medio",
+      "title_zh": "Miles de aves silvestres amenazadas se venden a la vista en los mercados de Oriente Medio",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGQkl4ZXVxY1dySmpxRU4tTV9LNV93a0JZakw3ZFVpbHFWVTFYRi1FZHVOTmRhZE55UjhERXhyVUoyRXlPdEppeV9hYzIyM2poR0xrYlRxNkJtdWh4Q2pLRlVjdXQ2aC1HTlY3NDVDNk5lakEwZGNB?oc=5",
+      "source": "GNDiario",
+      "source_score": 40,
+      "published_at": "2026-12-16T19:00:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Miles de aves silvestres amenazadas se venden a la vista en los mercados de Oriente Medio    GNDiario",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "GNDiario"
+      ],
+      "all_titles": {
+        "es": "Miles de aves silvestres amenazadas se venden a la vista en los mercados de Oriente Medio"
+      }
+    },
+    {
       "title_original": "［ウクライナ侵攻］捕虜交換 1002人ずつ解放 ロとウクライナ 最大規模",
       "title_zh": "［ウクライナ侵攻］捕虜交換 1002人ずつ解放 ロとウクライナ 最大規模",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RUWhtN3ByUW1uOU1hWXQwNzdLTnVLTkxvQjVjZVNQTHdOMUQ1VENORVhVT0ZWdHA5c0lhWU1GZTNaOXRTdmtCbXRMdm54UzJIOTFkODR4bzkyMkoyWXc?oc=5",
@@ -151,6 +651,31 @@
       ],
       "all_titles": {
         "ja": "［ウクライナ侵攻］捕虜交換 1002人ずつ解放 ロとウクライナ 最大規模"
+      }
+    },
+    {
+      "title_original": "Nächtlicher Raketenalarm: Ukraine trifft Pulverfabrik – Russland attackiert Gas-Anlage",
+      "title_zh": "Nächtlicher Raketenalarm: Ukraine trifft Pulverfabrik – Russland attackiert Gas-Anlage",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVo3anY1Sk01M2NuRUJjNnlmSzRHRE11VEg2UXc0R3h6bzVVRW1kMEkxU1BuSU9NM0Rzdnc1R1dtaE9rVlB1dVROQjVWX2otSWhKcmxCc0NwMDRSY3dvb19hSG1YZDFQTUdYQnJQWFd5REoyTW8zZmg5dnc3SnpqaDV5dXlOMi1fNGV0Z0pFZWp6TDVReHpabkpLQ2E?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-16T18:36:21+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Nächtlicher Raketenalarm: Ukraine trifft Pulverfabrik – Russland attackiert Gas-Anlage    Frankfurter Rundschau",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "Nächtlicher Raketenalarm: Ukraine trifft Pulverfabrik – Russland attackiert Gas-Anlage"
       }
     },
     {
@@ -304,6 +829,31 @@
       }
     },
     {
+      "title_original": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+      "title_zh": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-16T16:31:39+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo.",
+        "The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support Forces during the fall of the city of El Fasher in October 2025, including the use of rape as a tactic of war.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war"
+      }
+    },
+    {
       "title_original": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
       "title_zh": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
       "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
@@ -351,6 +901,31 @@
       ],
       "all_titles": {
         "ja": "ロ・ウクライナ、新たに計約1000人の捕虜交換 米特使ら立ち合い"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Warum Südkorea Europas Armeen mit Waffen beliefert",
+      "title_zh": "Ukraine-Krieg: Warum Südkorea Europas Armeen mit Waffen beliefert",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeW14U1BOc3NOMTJaejUxdUZYTk9jM3YzWDBlN0pCUVNoaVNuSVFlWXMtS2RSRzFxTUpMbTdpNk5fRm1MOVZoSXNyLTNsUnJJNzNLM1Y1X2hnQTI5NlVzYnFxZ2RwN013LTZRVmVDd3ZmNjJqZVhMZTZ0MzJldjQyNk9saWVGWWVHQnlfV0ZvSXgyYmlmd1dyS3ZOWWJjQU91U2k3Z1RxNEZzUQ?oc=5",
+      "source": "DW.com",
+      "source_score": 95,
+      "published_at": "2026-12-16T15:48:46+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Ukraine-Krieg: Warum Südkorea Europas Armeen mit Waffen beliefert    DW.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "DW.com"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Warum Südkorea Europas Armeen mit Waffen beliefert"
       }
     },
     {
