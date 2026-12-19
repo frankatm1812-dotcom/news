@@ -1,8 +1,608 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-18T16:46:35.725993+00:00",
-  "count": 35,
+  "generated_at": "2026-12-19T02:04:20.819657+00:00",
+  "count": 63,
   "articles": [
+    {
+      "title_original": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "title_zh": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-19T01:17:07+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.",
+        "During a meeting at his Mar-a-Lago estate with president Lee Jae Myung, Trump repeated a threat he has made since his first term , but was more explicit – offering public comments that appeared to use removing US troops as a negotiating tactic with South Korea in hopes of reducing a trade deficit.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced"
+      }
+    },
+    {
+      "title_original": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "title_zh": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-19T00:33:50+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony"
+      }
+    },
+    {
+      "title_original": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "title_zh": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-19T00:16:22+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing\nLuigi Mangione has been sentenced to more than 35 years in prison after admitting to stalking and shooting healthcare chief executive Brian Thompson outside a Manhattan hotel in 2024.",
+        "The court heard statements from Thompson's closest family, including his widow, children and mother, who described how she hoped \"the thought of a mother's broken heart\" will haunt Mangione.",
+        "The BBC's North America correspondent Nada Tawfik breaks down what it was like inside the sentencing hearing."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing"
+      }
+    },
+    {
+      "title_original": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "title_zh": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-19T00:12:39+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster"
+      }
+    },
+    {
+      "title_original": "ترمب يتوقع «أحداثاً مفاجئة للغاية» في كوبا خلال العامين المقبلين",
+      "title_zh": "ترمب يتوقع «أحداثاً مفاجئة للغاية» في كوبا خلال العامين المقبلين",
+      "url": "https://news.google.com/rss/articles/CBMirAVBVV95cUxQdDFuRjJER1VOU1ZpX2l1ZlVMcFBWd3JvUTNZN3BTcVFxb3o5WmxObGJsMkZSQ1M2dEdESS1IUXhNd0ROR09LTE5kdEtGQW5QbFJaVWNza1FxNy1OSmg4SExBUm1BVTA4amNwSnhYa0NKaWVNejBYUFFZbzhSMmZBQW1HRVloelFaNHhaekxoX2J6QXdHazNMcnJGOElKckxYa3daSzFObkUxczJjTXBOY0xKWS1qZU1vbVEyR1owQzMySUJVXzZ5cWVBdjIwSHhteXlza0tKdTF1WGNoNDVocGN5c3JHX3U0VVF2T1Q3Wi1jLWpueVlhUTAyNFhvRkdPRjdRVFk3Y1lEMmN3N0lvMXA2TlZfVHJraG5zN2JVMGVRU1FkbktOdm45dVFPY214SXBBLUVvNEM3bnExUERucTZvdF9ENzlUUFBNTE5ZWDVvU3lORWN2SDhIb2ktLVZlWWlva1RzNHR0YmEzM3JjMWRzeTh4RzZhWjYtMHpWLUsxbHBtdW5tTm12alpCUFBkZEdKMzF6c1A5RGJkaGRSWnVYaFZmSjNBelp5cmU1a3VuZG9HclZiMlMtZ1ZuTmtRZjIxU2pCV04xTUpnN0p0ZjhDaG1nWFpLaWtnb1dSd2xWSUczdDJ6YklwcVFaZDFMZmd1MHdfZ0p0LUc0b19SazlYekZGMkRIQV9VanNqb3Fqb1E2MkxzRHBranRva0MtN0VnUGJUS1F3ektUYWtZUUt4LXhDeWdPOTZaWXBWblE2UlJ5YlFEYnJPYVFtaHgtYVk3SnJZNmJKYW8xUklNYUxYOXB2Q0pYazNQWEZOVnhVUG53MUFSaEZraklmRHBDZnVtOGJUM3dFZ2RiVC1KS1NyeVlyNEY2eWhwbjQ0dUZ0SzJsVG1qbWdOdUY?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "ترمب يتوقع «أحداثاً مفاجئة للغاية» في كوبا خلال العامين المقبلين    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "ترمب يتوقع «أحداثاً مفاجئة للغاية» في كوبا خلال العامين المقبلين"
+      }
+    },
+    {
+      "title_original": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "title_zh": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-18T23:54:54+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO\n- Published\nLuigi Mangione has been sentenced to more than 35 years in federal prison in the stalking and killing of UnitedHealthcare executive Brian Thompson.",
+        "The sentence in New York ended an emotional day in court, where a judge heard moving testimony from Thompson's family on their heartbreak since his death and a detailed apology from Mangione himself.",
+        "The 28-year-old had pleaded guilty in August to stalking charges in the 2024 killing, which became a flashpoint in the debate about rising healthcare costs in the US."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO"
+      }
+    },
+    {
+      "title_original": "焦点：ウクライナ農業「最悪事態」、穀物輸出停滞で価格暴落 来春作付け急減も",
+      "title_zh": "焦点：ウクライナ農業「最悪事態」、穀物輸出停滞で価格暴落 来春作付け急減も",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbWFmRkE5bU05YzhzRWxhZzhBWHFZRXZyMnZ4a0FIa1F6bmxoUF9MVTNrTmphcHhfamI4WDhSOEE1RWVIYVpIaFExcnczZldWajVOVjh0S3NGa1lobHV1U0E5c1JLZU9XMGhKVF9yUXZGZEExZTZyallpU1NzWkpLc3lTbHdYdw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-18T23:11:28+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "焦点：ウクライナ農業「最悪事態」、穀物輸出停滞で価格暴落 来春作付け急減も    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "焦点：ウクライナ農業「最悪事態」、穀物輸出停滞で価格暴落 来春作付け急減も"
+      }
+    },
+    {
+      "title_original": "The next Asian great games: geopolitics, climate, humanity’s fate",
+      "title_zh": "The next Asian great games: geopolitics, climate, humanity’s fate",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUkRlUVRXTjRnUmNDTVZkWkdqYm93dUJsd1lVOGFiZzgwWG5Wc0pUWkZkX0k3ZmhJX3hhY2RVaUFlNkFIbzh3cnQzQXN4eXFGakFtSEcwano4V1FnSEJfYURwWUtwSnc0Zl9RbUl4NVd3LThncmVNMjNrOGZsQkZpaG5GY1FJNGNlc3dpTzdabjVIMWo1RVRN?oc=5",
+      "source": "Asia Times",
+      "source_score": 40,
+      "published_at": "2026-12-18T22:42:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "The next Asian great games: geopolitics, climate, humanity’s fate    Asia Times",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "Asia Times"
+      ],
+      "all_titles": {
+        "en": "The next Asian great games: geopolitics, climate, humanity’s fate"
+      }
+    },
+    {
+      "title_original": "Trump dit que des puces faites à Taïwan sont \"fabriquées en Chine\"",
+      "title_zh": "Trump dit que des puces faites à Taïwan sont \"fabriquées en Chine\"",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYUnNOYVpoUmZ5SjFLQWRlemktYUtXV2ZQUVFGRTJWeW5PT2lDbUdCNGU2a1Jsb2p4WmNhS3R6aXRNcWRiQ2xWR0hUVEt1ODFtaFhKWHljRFozY09NUGlKcjNR?oc=5",
+      "source": "TradingView",
+      "source_score": 40,
+      "published_at": "2026-12-18T22:37:56+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Trump dit que des puces faites à Taïwan sont \"fabriquées en Chine\"    TradingView",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "TradingView"
+      ],
+      "all_titles": {
+        "fr": "Trump dit que des puces faites à Taïwan sont \"fabriquées en Chine\""
+      }
+    },
+    {
+      "title_original": "حكيم جيفريز يعلن برنامج عمل الـ100 ساعة الأولى للكونغرس الأميركي الجديد",
+      "title_zh": "حكيم جيفريز يعلن برنامج عمل الـ100 ساعة الأولى للكونغرس الأميركي الجديد",
+      "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxOZXlZUVh3bVR6ekF0X2RCSnktNHNiM2J3MnlkWkNsOGhHWmJHbEtlOVRzbkg1Yi0tZVN6VnRkbEl4V0JJSE1DMG9YckEzNDFOSm9INDZrcF96ZXBrWXdYb1I2VXVPS2wxQlVGR3hFMktaMGNBbGVDTEpmWlJxVS1lcXZNdlY0Z045eGtUQjhvN2dNVUZQb3NoTUxUTmtvaFpSdGhuMWJRUFZtaDVuaHBDVzVHMUh2akZnX0ZCM0U0X05rSFl0UEllaTV3SmRFNmdudE0tNWtiYm1tTHB2Q0NIVzZGekJ4b0hmSFJzalNXTzkzREM1QzM0X2tDcTAwaGVpM01Ea1hLNXJoblBJd3VvZmszOWdGU1hmRjBvRk5vX0Z5N1JwOC15aXd0ZTZMXzQ4Z3p3aE41UjBIa1l6MWFpRzdzYTYxWEF3NkJSbmtWRDBUYWYzUGVhdnowbldCWVlGbEhYajZ6Tkp6SURnei0xZ2E1VW10S2g2WGRoeUliOFhBNUNidXFva3dTYlVXRGhvUlZLaFlqOGlDTlN5UWJIbUxWMXpIWWNwSUEzUWJRTzVFZzNPSnlUVm5hU2oxRVFUWGh3U2ktUWotazUtTVBfd2pwUUNDeUtmSTZEQVdLUm5ielM1a2RLYzVrNno2YjhGNk9ncF9LSUxJN2FIcmN3M0VvNE9RTTlQTGl4VzhmU05DX3FfUkZDbHFzanpXWExETGo0aTFfa0xjcnNVZ1ZQZ0JxbEpZRlk1N0J1NUZwTkhkeWhQb3hCRXBlQ1JUZnc4d2x3TlVhRDBwYS05NUczUXhqM0NZRklWZ3JQd0luaUN6ZlVJSjlJUFh3c2RFckxSS3NLUVNhcDQzaEZqcXlzZDNSZk1aUC1MRXFrZnoybnRGeEhSWFRpZw?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-18T22:28:56+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "حكيم جيفريز يعلن برنامج عمل الـ100 ساعة الأولى للكونغرس الأميركي الجديد    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "حكيم جيفريز يعلن برنامج عمل الـ100 ساعة الأولى للكونغرس الأميركي الجديد"
+      }
+    },
+    {
+      "title_original": "2027年地政学リスク展望",
+      "title_zh": "2027年地政学リスク展望",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2pIWkJIcjJNdTZ2WHdFTEVNM290OFo1ckRPQUxIUkIzSlpETjdyZ0V6X1RjeHFUYWhpVkNzLTJjRTVrTVUtS1BaT1Jwc3FSeDRDR1M4VnpuUUVfUnFPYko5cVFOMWV6bzkyeTFCdEJMcDkxaXBNYUZuSkdlREpUQU15N3ZvZU0?oc=5",
+      "source": "PwC",
+      "source_score": 40,
+      "published_at": "2026-12-18T21:58:59+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "2027年地政学リスク展望    PwC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "PwC"
+      ],
+      "all_titles": {
+        "ja": "2027年地政学リスク展望"
+      }
+    },
+    {
+      "title_original": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "title_zh": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-18T21:18:24+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Chile firefighters and forestry workers get long jail terms for starting deadly blazes\n- Published\nA court in Chile has sentenced seven former firefighters and forestry officials to jail terms ranging from 20 and 38 years for starting massive fires that killed 138 people in February 2024.",
+        "The country's deadliest fires devastated the central coastal cities of Viña del Mar and Valparaíso, as well as the nearby Quilpué, and leaving more than 20,000 people homeless.",
+        "After a 45-day trial, the court in Valparaíso on Friday found the defendants guilty of arson that resulted in deaths and also of being members of a criminal organisation."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes"
+      }
+    },
+    {
+      "title_original": "Russian Troop Buildup on NATO Frontier Continues Amid ‘Hybrid Warfare’ Attacks",
+      "title_zh": "Russian Troop Buildup on NATO Frontier Continues Amid ‘Hybrid Warfare’ Attacks",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLUJ3R0dfOXdpT0w2blNKRnBIelo0V1ZvQlRhYXEwYlNKRmFmOERCa0V3S0JYSHloZnNBREhnLWJrbUx3OXpxR3cwaEZoaXJwaV8zbEZTMm5NNkVoTll4RVl3SFAzZXdQM0RRRFRGUEx4bHZkc1ltSldMeUJUU19VMm5ONUpzQm5CMWFwSjI5SkxfZTQ1WFM1cVltMHBmek4xSl8yRVBGLTVrcmpPbEtxM2tKQ3VpWS1D?oc=5",
+      "source": "The National Interest",
+      "source_score": 40,
+      "published_at": "2026-12-18T21:02:36+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Russian Troop Buildup on NATO Frontier Continues Amid ‘Hybrid Warfare’ Attacks    The National Interest",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "The National Interest"
+      ],
+      "all_titles": {
+        "en": "Russian Troop Buildup on NATO Frontier Continues Amid ‘Hybrid Warfare’ Attacks"
+      }
+    },
+    {
+      "title_original": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "title_zh": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-18T20:48:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday in Los Angeles at the age of 84.",
+        "“With heavy hearts, we say goodbye to our beloved mother, Geneviève Bujold, who passed away early this morning,” her family said in a statement given to the Hollywood Reporter .",
+        "“She loved two things above all, her family and cinema."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84"
+      }
+    },
+    {
+      "title_original": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "title_zh": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-18T20:06:26+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts said on Friday.",
+        "The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution.",
+        "A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN refugee agency – that a flight had been booked for his deportation back to Eritrea on Sunday."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns"
+      }
+    },
+    {
+      "title_original": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "title_zh": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-18T19:57:35+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "UN peacekeepers to phase out Lebanon withdrawal over next year"
+      }
+    },
+    {
+      "title_original": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "title_zh": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-18T19:55:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial"
+      }
+    },
+    {
+      "title_original": "The World in Brief: Putin calls for more troops on NATO borders; BoJ raises rates",
+      "title_zh": "The World in Brief: Putin calls for more troops on NATO borders; BoJ raises rates",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnVNUHFkeUg0bTBDcEQxY2lCTjFvdlRkbGM1Zm1LUU51R1ZyQjBBNVpESEpNekR2TU9fSXJaVzFjOHl3VVEzTGd1Sm5SNDFCeXZkc1VaSEhOZ3B4WnBhRmx2RFVzV0oydXVQMHRadkFzaXZVUWVpTURyZVZ1T1BuMEU5bEdDY2gwbDFLLVZRdUo2dXB1SWV3?oc=5",
+      "source": "The Economist",
+      "source_score": 75,
+      "published_at": "2026-12-18T19:54:49+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "The World in Brief: Putin calls for more troops on NATO borders; BoJ raises rates    The Economist",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "The Economist"
+      ],
+      "all_titles": {
+        "en": "The World in Brief: Putin calls for more troops on NATO borders; BoJ raises rates"
+      }
+    },
+    {
+      "title_original": "Tras la ampliación de la OTAN, Putin ordena preparar infraestructura militar para desplegar más tropas cerca de las fronteras de sus nuevos miembros",
+      "title_zh": "Tras la ampliación de la OTAN, Putin ordena preparar infraestructura militar para desplegar más tropas cerca de las fronteras de sus nuevos miembros",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOcE1YRWFhaExYX0JCeDRkUHZ1SlJINVM2dlFWRk5aMy1YQkVuaXNhUUtHYmZITTdwaFhIcWVsVzRqYlpjUS1QUF8temhEQzBxM1QzLWE0M3U5RWtULVBYeElkVmJqZFhCYXgxR0NfTTJzUkVpUWJjUmJPdVluclJ3SFVyVDkwWXRoNUFOS19mM2ItRnViVnVSZG5FLW9qN1RPNEFNeGdOc1BtdDRXdzBaclpPOTRuNEFxS2ZBRTlYRVRzNVM3ODN4ZVpIV3JOY3plaWkxZkRHaERIZC03cWtQMGo4RUdWME1zSTUxV0sxbHFyV1lEeURjMlRVZDgtUnpzcGwwTTFDcGNERUN4YTFiY0hMc0dLN2ZSMDZkT9IBpAJBVV95cUxPYUIyQTE4TUxZanoxOXktWk93SExLdVVPWURQZW5waW9ZVXY2bVpkblY3dWNGUnRzNjJjRU9PeXFENnBFQnNiUjR5Q3l3UjR5bFlhblRJWnJ2VXA4YUZMVVctb0lidmhNT1NYMnA5aFJ0aEx5R3F1SFBLdG80bUNsejlqblBwZjVISTdHbV9hMXdQNzJIOUNzUTNMcXRCUU04M0hVNWVidmpfdk5USDFFLWRwNlhGTlB3WWRFYXVqdnJrSlFWZmgwYi15X2xQVkR6Z3MxbEJRbXFCTUpmeFcxMWRURm5iU2d5amYxX1dFV3Zwc2plQ0ExMGVGMFJqdEFrOGlPdDgxd1hHNVlrYk9Fc2sxSG9nUVlael84OG1lZlhoQUNC?oc=5",
+      "source": "Escenario Mundial",
+      "source_score": 40,
+      "published_at": "2026-12-18T18:53:08+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Tras la ampliación de la OTAN, Putin ordena preparar infraestructura militar para desplegar más tropas cerca de las fronteras de sus nuevos miembros    Escenario Mundial",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "Escenario Mundial"
+      ],
+      "all_titles": {
+        "es": "Tras la ampliación de la OTAN, Putin ordena preparar infraestructura militar para desplegar más tropas cerca de las fronteras de sus nuevos miembros"
+      }
+    },
+    {
+      "title_original": "Oriente Medio y la autocrítica estadounidense",
+      "title_zh": "Oriente Medio y la autocrítica estadounidense",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXk0R1hnVlNCVFZwZjMyam5hOEtseFNkNnA3cjhVLXFUV3ZUcUdoR3kwblhwb3FJWHk3elBFbzVPZ3E4WGxIQy1UR05zRFhoYWlLOG1NbE9Ud0RrUm5GY1FiQ2QwU0ZQNVBLT2lXTDJJaVlkeFQzWVRXbXNkSGlyVmN1aFhVcktFZGp3LU5ZNFpmUQ?oc=5",
+      "source": "Política Exterior",
+      "source_score": 40,
+      "published_at": "2026-12-18T18:34:06+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Oriente Medio y la autocrítica estadounidense    Política Exterior",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "Política Exterior"
+      ],
+      "all_titles": {
+        "es": "Oriente Medio y la autocrítica estadounidense"
+      }
+    },
+    {
+      "title_original": "ウクライナがクリミア橋を再び攻撃 ロシア発表、列車一時停止",
+      "title_zh": "ウクライナがクリミア橋を再び攻撃 ロシア発表、列車一時停止",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BVjhQRVJ6bE40V1h6ZklqMUVzcEJ6ajJHYkxQR3oxZ19iRllfb0tJMm5NUVFjY0NhV0IwWUh6NFozaE9OVXNUMU8wMmhWRjJsaHlHaVE4UHJoQTZrRnpIeFl4QTZPUlhyb1IxWA?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-18T18:31:28+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "ウクライナがクリミア橋を再び攻撃 ロシア発表、列車一時停止    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "ウクライナがクリミア橋を再び攻撃 ロシア発表、列車一時停止"
+      }
+    },
+    {
+      "title_original": "Mueren 2 niños en ataque saudí en Yemen, dicen rebeldes hutíes, y otras noticias de Oriente Medio",
+      "title_zh": "Mueren 2 niños en ataque saudí en Yemen, dicen rebeldes hutíes, y otras noticias de Oriente Medio",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUUJFbzI4dzl6VEVUYk9yQ2F5SC1sV18tZTFud2pCRzJxTWVjUGVreG9xLWdCVG9yY0lNMVV0eERjWk9ZNTFqMlJ6ZmN0cU9yeEZfWDU5aWRiZ2R4eGktd3laREV2dXpJNjVPM1l0aWZCSXNJakQ1bVZ1akFxa2ZIZWRBQUwwRmFJNEdoeml4V2dCSDR5cW5HXzRJSFlINjdnRzlQTFhjZHRGWjI4SDY0aUpnUk50bGEyVG1YTXhUaHpCOWR2aURQVXNHVS1ibnM1RXVNd2NMZkc2TFpkdWdSRWNHWlBfUzNIZEtUejByWTdjejdCVFlvLVZR?oc=5",
+      "source": "Independent en Español",
+      "source_score": 40,
+      "published_at": "2026-12-18T17:47:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Mueren 2 niños en ataque saudí en Yemen, dicen rebeldes hutíes, y otras noticias de Oriente Medio    Independent en Español",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "Independent en Español"
+      ],
+      "all_titles": {
+        "es": "Mueren 2 niños en ataque saudí en Yemen, dicen rebeldes hutíes, y otras noticias de Oriente Medio"
+      }
+    },
+    {
+      "title_original": "Armée russe à la frontière de l'OTAN : que prépare Poutine ? en replay - C dans l'air",
+      "title_zh": "Armée russe à la frontière de l'OTAN : que prépare Poutine ? en replay - C dans l'air",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY3J1R1VDenBtSnYybzFBNkJEMnYwUUJ0dmE2c2VCSkt4b04yMXZWalZDSDNiU0ZHSmhiUE0tZ3dkRkhoNzJrbThCYW1LcTdlQ3Q5bk5Qc1BpcW9GaHlMWnA5NzJ3OEFfWjQydk54ejdFZTdVWnA5SE1XOGVRZEpKWG53S0dwc3BHWi1UTTJIVzBBd1M4MkFSblBB?oc=5",
+      "source": "France TV",
+      "source_score": 40,
+      "published_at": "2026-12-18T17:41:19+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Armée russe à la frontière de l'OTAN : que prépare Poutine ?",
+        "en replay - C dans l'air    France TV",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "France TV"
+      ],
+      "all_titles": {
+        "fr": "Armée russe à la frontière de l'OTAN : que prépare Poutine ? en replay - C dans l'air"
+      }
+    },
+    {
+      "title_original": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "title_zh": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-18T17:18:16+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial profiling.",
+        "The landmark ruling related to Quebec’s highway safety code, which gave police wide latitude to pull over motorists: officers could stop vehicles without having to establish grounds for doing so, and the law provided no criteria to guide their decisions about whom to stop.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Canada’s top court cites racial profiling in forbidding arbitrary police stops"
+      }
+    },
     {
       "title_original": "El choque entre Washington y Pekín por las supuestas palabras de Trump contra el presidente de Taiwán",
       "title_zh": "El choque entre Washington y Pekín por las supuestas palabras de Trump contra el presidente de Taiwán",
@@ -51,6 +651,81 @@
       ],
       "all_titles": {
         "en": "At least 15 migrants dead as dinghy hits rocks off Italian island"
+      }
+    },
+    {
+      "title_original": "مسؤول أميركي: الصين نقلت تصريحًا لترامب بشأن تايوان بشكل \"غير دقيق\"",
+      "title_zh": "مسؤول أميركي: الصين نقلت تصريحًا لترامب بشأن تايوان بشكل \"غير دقيق\"",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3WlBhd1diQVRITzZpMnV5enRNeVZiSU9ZZnIwYTZSUTZKQmNXS2ROejRoaGJ4eFo2R3RNZEtqVHByRTFqX3VING1jYnZwYmN1ck8wMzhZTzUtQThGNWpGdUMxWGZrd1V2YTRqZVgtYzlkMTdhTjdqN3VQRQ?oc=5",
+      "source": "Euronews",
+      "source_score": 75,
+      "published_at": "2026-12-18T16:19:07+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "مسؤول أميركي: الصين نقلت تصريحًا لترامب بشأن تايوان بشكل \"غير دقيق\"    Euronews",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "Euronews"
+      ],
+      "all_titles": {
+        "ar": "مسؤول أميركي: الصين نقلت تصريحًا لترامب بشأن تايوان بشكل \"غير دقيق\""
+      }
+    },
+    {
+      "title_original": "European Parliament urges EU, Australia to support Taiwan Strait stability",
+      "title_zh": "European Parliament urges EU, Australia to support Taiwan Strait stability",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlNkwyQzRYWWJiMHNpZU5rVEktS25aVVo3NnFMM01QX001bV9vRmdNcmNkcTgwNXJBMzdmYUFqTGZoSFFOWUlIVHlsS2hxS3YzMHF0VVpTeDY4cXF1cEhRb2lCSF9RVGI4SVJvT2JVWEYyTlhBU1JyMGRR?oc=5",
+      "source": "Taipei Times",
+      "source_score": 40,
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "European Parliament urges EU, Australia to support Taiwan Strait stability    Taipei Times",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "Taipei Times"
+      ],
+      "all_titles": {
+        "en": "European Parliament urges EU, Australia to support Taiwan Strait stability"
+      }
+    },
+    {
+      "title_original": "German states back commission to assess possible ban on far-right AfD",
+      "title_zh": "German states back commission to assess possible ban on far-right AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-18T15:51:58+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "German states back commission to assess possible ban on far-right AfD\n- Published\nGermany's upper house of parliament has voted to set up a commission examining whether a ban on the far-right Alternative for Germany (AfD) would be possible.",
+        "The decision came after the anti-immigrant, Russia-friendly party took control of the government in the eastern state of Saxony-Anhalt under premier Ulrich Siegmund.",
+        "Twelve of Germany's 16 states backed the move to set up the working group in the Bundesrat - a move described an \"attack on our democracy\" by Siegmund in his first speech in the chamber."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "German states back commission to assess possible ban on far-right AfD"
       }
     },
     {
@@ -126,6 +801,31 @@
       ],
       "all_titles": {
         "fr": "L’OTAN et la Colombie font le point sur leur partenariat"
+      }
+    },
+    {
+      "title_original": "El jefe del Estado Mayor ruso acusa a la OTAN de planes de despliegue de armas nucleares",
+      "title_zh": "El jefe del Estado Mayor ruso acusa a la OTAN de planes de despliegue de armas nucleares",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLWVZNm9xNUdCcHdjRWV6R201aXJHSUdYUS1kZ3FnYUZuQ1FwY1lvejFYVVF4aHpFem1qRUxCUmtMUXRQWDF5SnU1YmlsT2F5SWw3ZUdwVm1jS3FvNFNkTFU4X3k1dDg5LWg3TExTZFh0MENSV292c29VODBGUTljOWF4YW5idE1WczlkbUNB?oc=5",
+      "source": "EFE - Agencia de noticias",
+      "source_score": 40,
+      "published_at": "2026-12-18T14:56:30+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "El jefe del Estado Mayor ruso acusa a la OTAN de planes de despliegue de armas nucleares    EFE - Agencia de noticias",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "EFE - Agencia de noticias"
+      ],
+      "all_titles": {
+        "es": "El jefe del Estado Mayor ruso acusa a la OTAN de planes de despliegue de armas nucleares"
       }
     },
     {
