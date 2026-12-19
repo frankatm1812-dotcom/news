@@ -1,8 +1,833 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T02:04:20.819657+00:00",
-  "count": 63,
+  "generated_at": "2026-12-19T15:54:19.414024+00:00",
+  "count": 96,
   "articles": [
+    {
+      "title_original": "Tras pacto con Taiwán, China exige a Japón que \"deje de cruzar la línea\" y cese sus desafíos",
+      "title_zh": "Tras pacto con Taiwán, China exige a Japón que \"deje de cruzar la línea\" y cese sus desafíos",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUmJZbEs1eE9MVDVqQ3pCLWRzNmwtUEZfQ0llQ0Z3b25DdXRZZm54cHJRZU41U2dTdW5DWFJQMDFRRUZjM3RfZTNqRjhVLW9HdTlaWWd5QnUyS2Nqc0lVV2ZUSXV1X1FRYkZTcUpQd1dKV2RNUFl1YzU4SF93LUd5T2o2YnBFRFhNaWFxOXhtSEdmM3NuYm80eTJlMHh3am1FckExUzN30gGmAUFVX3lxTE02NkJ6NjRlZmxyWTFpdjdlOHYtM2tKZERSSkpzME9fbFZVbXhHWUExcHppR2xKdUVLV3pyZ3pNVkVYVktaZTNvUW5jNmU2d2VPWmN0QW1HeFhWYnM3NXJ6UFJJdUVSUzhqRzU5dGxvZVREUlF5QXNTaDhPUm45djVkVTE5RHd2WVZiMG9xUllMVG9TNmtpNFE5RGFsUXptWnQ0eTlwN3c?oc=5",
+      "source": "DW.com",
+      "source_score": 95,
+      "published_at": "2026-12-19T15:21:59+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Tras pacto con Taiwán, China exige a Japón que \"deje de cruzar la línea\" y cese sus desafíos    DW.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "DW.com"
+      ],
+      "all_titles": {
+        "es": "Tras pacto con Taiwán, China exige a Japón que \"deje de cruzar la línea\" y cese sus desafíos"
+      }
+    },
+    {
+      "title_original": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "title_zh": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zczZneGhNSTU2V2NIeGFVdFFCOEtQaUlhUmlLVEpvUXdIenV1STZqYzNUdFNEd3dpNVo1WnVRLVdGWWt6LU1EU3RsajhRamF6UXNnTEpLSWRoRUk?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-19T15:05:05+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Romania accuses Russia of attacking three cargo ships in Nato country's waters    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "en": "Romania accuses Russia of attacking three cargo ships in Nato country's waters"
+      }
+    },
+    {
+      "title_original": "AOC exit sets up trifecta of democratic socialist endorsements in ‘28",
+      "title_zh": "AOC exit sets up trifecta of democratic socialist endorsements in ‘28",
+      "url": "https://www.politico.com/news/2026/12/19/aoc-mamdani-sanders-endorsement-jockeying-2028-01221504",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-19T10:00:00-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Alexandria Ocasio-Cortez could become the most coveted endorsement in 2028, along with her two most prominent democratic socialist allies, Zohran Mamdani and Bernie Sanders.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "Politico"
+      ],
+      "all_titles": {
+        "en": "AOC exit sets up trifecta of democratic socialist endorsements in ‘28"
+      }
+    },
+    {
+      "title_original": "ترامب يسعى للتوصل مع آيزنكوت لتفاهمات بشأن جبهات الشرق الأوسط (تقرير إخباري)",
+      "title_zh": "ترامب يسعى للتوصل مع آيزنكوت لتفاهمات بشأن جبهات الشرق الأوسط (تقرير إخباري)",
+      "url": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxNcWQ2cEl2NjdPOGpzVERXaUYzTWN4SFBZSjVtUlRLRXR2V1VyeV9WM0NJbUI0U052R0ZVZmdCcG55bjhGQ09PU2JNSjJ1NWtFblZIYnl2TVBuYTA2ZTdTeUN1a0ViWGZUYVAydE1lenRubUhsbFJZWjNveF9tRWtUanV5b21KU1hLZ0JtYXYyOXNTS3pTUjhRN2pmcFNVQndKLTVUM2x3dlN3LUhRNHo0RjZtal9LRDR4LUFGVHBkZWxqZVFkZTFzRTBUTnd6RXRmZ3JnT2c2S0JxTnpaaWVBaE8tVm1RQzhkbmpoZExPS3NIeTVOUnpIQ1BQSDRXUVIxZVVuMVVGOTNfMDNHLTBkU2ViYmg3RE5kSzYtZ0RORjlHRGtJbndmMW1BOVg0U0ZlaFg2cl9nM24xaXl4VHYxNnJwT2hFNWJmUFpDdF9iV0l4OEFyZnE2NkNvWTJjOWpSNHlqWUtLM2RpUDdXazQ2ZC1hZGFlQkZrQ1FodHZzU0h6M0plTkwzVTF4bTMtSEN6YXRUWnhYYUFrSHd4eGdxc25GU2RWeEpkMDU5djNBeGhKV1dzV3NscDlGYU13enBZbnZndVRrOUNJVXdsVEZ5YnB1Z25lN2tvWmsxVTBZa2xVMlJOblRoc0tYQy1mNm9MaDZ0WWduVjdGdnhhcUlxUVdmUzZRcjY5MmRSenBpNEFJOThKNl9jUGtGSHFaRVEzMzhNdHZNMC1XOWJPM0NSVFM0amw1RWFYSGdCa0RfWEt0ejVTR0RsUy0zd1VjWG1MX25yYmZubTIxejYwRm9ZZ2hJTW1Gc1QybFRJ?oc=5",
+      "source": "Anadolu Ajansı",
+      "source_score": 40,
+      "published_at": "2026-12-19T14:50:04+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ترامب يسعى للتوصل مع آيزنكوت لتفاهمات بشأن جبهات الشرق الأوسط (تقرير إخباري)    Anadolu Ajansı",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "Anadolu Ajansı"
+      ],
+      "all_titles": {
+        "ar": "ترامب يسعى للتوصل مع آيزنكوت لتفاهمات بشأن جبهات الشرق الأوسط (تقرير إخباري)"
+      }
+    },
+    {
+      "title_original": "Ataque israelí a campamento de refugiados deja 2 muertos en Gaza, y otras noticias de Oriente Medio",
+      "title_zh": "Ataque israelí a campamento de refugiados deja 2 muertos en Gaza, y otras noticias de Oriente Medio",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmd6YXR1MzllQTFxRE1HTE9XdmJXUzZxNzhKd1Rmbzd3b014RmNRb1Z1ZDl3dGc2Ymo3NWd5MzFqSWk4clo0SEFPTnpwdDhzcUJLd2ZyTXJ2b2hTV2pFeEVGbFFuMTZoTUdmUmJNQnBpaThzQVlzR00xcUhlbXRfRzhRTUE5SWtlQ3JTZG1FdXZ2REZvNVVn?oc=5",
+      "source": "AP News",
+      "source_score": 95,
+      "published_at": "2026-12-19T14:41:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Ataque israelí a campamento de refugiados deja 2 muertos en Gaza, y otras noticias de Oriente Medio    AP News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "AP News"
+      ],
+      "all_titles": {
+        "es": "Ataque israelí a campamento de refugiados deja 2 muertos en Gaza, y otras noticias de Oriente Medio"
+      }
+    },
+    {
+      "title_original": "Türkiye reunió a Oriente Medio y Europa en diálogos de Berlín, para abordar Ucrania, Gaza e Irán",
+      "title_zh": "Türkiye reunió a Oriente Medio y Europa en diálogos de Berlín, para abordar Ucrania, Gaza e Irán",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzelpqeFV3NTEwek0wam5wVzJVSURWMy1kYUpwLWZiNlR2YURjN1pucGlIdHc4Nk9qd0N3VkZQckJNS09zWXFHTmMxSktFektVLUF2YjZsSDJWcjg?oc=5",
+      "source": "TRT Español",
+      "source_score": 55,
+      "published_at": "2026-12-19T14:06:29+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Türkiye reunió a Oriente Medio y Europa en diálogos de Berlín, para abordar Ucrania, Gaza e Irán    TRT Español",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "TRT Español"
+      ],
+      "all_titles": {
+        "es": "Türkiye reunió a Oriente Medio y Europa en diálogos de Berlín, para abordar Ucrania, Gaza e Irán"
+      }
+    },
+    {
+      "title_original": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+      "title_zh": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWlIaVAxX2x4TElQbnhHTnd6V0tVampsUVNVQWhzZlh0RkdEUzA5cDFaTW1TWHRHREoxUlZEXy04SzYxSjI4YzhUa1NZcGt5RWJBc1U0d2FrYlU5OVM3c0MwRHRMYXFqRUh3WWQxdDJtZjBRaXRuSFFYMFJjVmJ0TUQtUHgyaUhBTHZ4M0JCVkxZb0ZWNlliOVA3Yy0ydjRUREZxaFRFVHd3UnFH0gGyAUFVX3lxTE8xbmFsR1BrQzV6NDhpWjZDQWY3blJyVzhQUU9Ba2t4am9VV3k3MXVFSHBKWDk4UWh4b1BtYU5OX3RUTlRmWnJtYWVKUVFtWVh6MzhWdTFJV2tDVWJYUkZwU0hVREgtSFZaRXp6Uk00bk12V194OUVmamVHWjZQakswRmVFZ3J4WDVPUXY3RXVPN2tzMFFXRUVrVHNDXzVDTkFrTUFyV0VORHZkTzZMTkFMeWc?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-19T13:27:04+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia    Al Jazeera",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Russia kills one, injures three in attacks on Ukraine’s Zaporizhzhia"
+      }
+    },
+    {
+      "title_original": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "title_zh": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-19T13:01:23+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Sydney to host William's environmental Earthshot Prize in 2027\n- Published\nThe Australian city of Sydney has been picked to host next year's Earthshot Prize, the Prince of Wales's award for environmental innovations.",
+        "It will be the first time the prize, which was founded by Prince William in 2020 and gives a million pounds to five projects each year, will be hosted in the Pacific region.",
+        "The prince said he was \"delighted\" by the choice of host, adding: \"The region is on the frontline of so many of the challenges our planet faces, yet from Indigenous rangers protecting ancient deserts to communities reviving entire ocean ecosystems, people are rising to meet them.\"\nThis year's prize-giving ceremony was hosted by Mumbai, India in November."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Sydney to host William's environmental Earthshot Prize in 2027"
+      }
+    },
+    {
+      "title_original": "Berlin: la Türkiye réunit l'Europe et le Moyen-Orient pour discuter de Gaza, l'Iran et l'Ukraine",
+      "title_zh": "Berlin: la Türkiye réunit l'Europe et le Moyen-Orient pour discuter de Gaza, l'Iran et l'Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRQ0FTWDVjWXMtbUZRajEzQkVOaTk4T0t0bllvaEN6WEFZNGZxT3ZXOFVrSFZVWjRpemlYSEl1Qlk5M3p1WkR1WFdUOHBqb2dkOUI0U2NYSFFqTklQ?oc=5",
+      "source": "TRT Français",
+      "source_score": 55,
+      "published_at": "2026-12-19T13:00:45+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Berlin: la Türkiye réunit l'Europe et le Moyen-Orient pour discuter de Gaza, l'Iran et l'Ukraine    TRT Français",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "TRT Français"
+      ],
+      "all_titles": {
+        "fr": "Berlin: la Türkiye réunit l'Europe et le Moyen-Orient pour discuter de Gaza, l'Iran et l'Ukraine"
+      }
+    },
+    {
+      "title_original": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "title_zh": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-19T12:37:58+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Dune distributor apologises for costume designer's comments after China premiere cancelled\n- Published\nThe Chinese distributor of Dune: Part Three has apologised for comments made by the film's costume designer, after the premiere in Beijing was cancelled.",
+        "In an interview published last week, Jacqueline West said an outfit worn by Timothée Chalamet had been inspired by the Dalai Lama, the exiled Tibetan leader condemned by Beijing as a separatist.",
+        "Legendary East, which distributes the film, said it regretted the \"misunderstanding\" caused by an interview, adding that this was the designer's \"personal artistic interpretation\" and did not reflect the film's stance or content."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Dune distributor apologises for costume designer's comments after China premiere cancelled"
+      }
+    },
+    {
+      "title_original": "[军事报道]法国丹麦防务合作 俄称北约加强北极存在",
+      "title_zh": "[军事报道]法国丹麦防务合作 俄称北约加强北极存在",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83NEtoTXVseGREQmotRmxMbGQydTVSTFpBV0laUjZnYmpMMDdTam5GcHJSczNJYVJFSEhoanpsUEtkZnhqWFdzc3ZWczl6TTJhMjAwdkhyZDljYzVFWDNaSjhXYVpvdGU0a1pBdFVUdVMwZTJjMnc?oc=5",
+      "source": "CCTV节目官网",
+      "source_score": 40,
+      "published_at": "2026-12-19T12:18:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "[军事报道]法国丹麦防务合作 俄称北约加强北极存在    CCTV节目官网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "CCTV节目官网"
+      ],
+      "all_titles": {
+        "zh": "[军事报道]法国丹麦防务合作 俄称北约加强北极存在"
+      }
+    },
+    {
+      "title_original": "Vance faces his biggest stage yet as he weighs 2028 White House run",
+      "title_zh": "Vance faces his biggest stage yet as he weighs 2028 White House run",
+      "url": "https://www.politico.com/news/2026/12/19/vance-2028-turning-point-maga-01221716",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-19T07:00:00-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "He’ll speak to roughly 20,000 of the MAGA grassroots on Saturday as he fine tunes his message.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "Politico"
+      ],
+      "all_titles": {
+        "en": "Vance faces his biggest stage yet as he weighs 2028 White House run"
+      }
+    },
+    {
+      "title_original": "بعد قائمة أمريكا السوداء.. تايوان تحقق في تهريب الرقائق إلى الصين",
+      "title_zh": "بعد قائمة أمريكا السوداء.. تايوان تحقق في تهريب الرقائق إلى الصين",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1tTVNBMXhuc2xjeThSWXNSekVXQ3lJOGVJZ0tRb1Y3OTVCYW9Vc29DTWNmemFITXpZT3ZUSg?oc=5",
+      "source": "موقع 24",
+      "source_score": 40,
+      "published_at": "2026-12-19T11:35:32+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "بعد قائمة أمريكا السوداء..",
+        "تايوان تحقق في تهريب الرقائق إلى الصين    موقع 24",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "موقع 24"
+      ],
+      "all_titles": {
+        "ar": "بعد قائمة أمريكا السوداء.. تايوان تحقق في تهريب الرقائق إلى الصين"
+      }
+    },
+    {
+      "title_original": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+      "title_zh": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+      "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-19T11:00:36+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous Copacabana beach in Rio de Janeiro.",
+        "“They’re filthy people, people whose faces you look at and want to run away,” she said.",
+        "“And I’m horrified to look at these people and realise they’re from the same country as me, that they’re Brazilian."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Rio beaches zero-tolerance operation ’targeting Black and poor people’"
+      }
+    },
+    {
+      "title_original": "Taiwán investigará empresas incluidas en lista negra de EE.UU. por presunto contrabando de chips de IA",
+      "title_zh": "Taiwán investigará empresas incluidas en lista negra de EE.UU. por presunto contrabando de chips de IA",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRWoyaUJxclRIWXN5RGRXZE9KNkhSUzV1TnlZR2t4UEp5S1ZDR2ZBbF9wanNBLWdOa1JvWC1xSFVncmZFbXpGcFZEakt3MU5VNi1kdEVFcUN5ZTQzUFF4Nmx0enJWU01ESF9VSDVBelBqdTZUd09nT3ZjU19VRlFnS21Zb2pxX1dUTm9RX1J4amJuYy1kV3lyU2RKdHlrY1ZZcjFUNF9iaHl6TFpUdGpSQkU5bmQ0NjlKNjlxU2ZwRzZ5ZG9xRlFaYktHVWxycGtwVjR6dWt3MmVHcUZnRzJtVFFoRW0wRGVF?oc=5",
+      "source": "Investing.com España",
+      "source_score": 40,
+      "published_at": "2026-12-19T10:59:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Taiwán investigará empresas incluidas en lista negra de EE.UU.",
+        "por presunto contrabando de chips de IA    Investing.com España",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "Investing.com España"
+      ],
+      "all_titles": {
+        "es": "Taiwán investigará empresas incluidas en lista negra de EE.UU. por presunto contrabando de chips de IA"
+      }
+    },
+    {
+      "title_original": "特朗普：中美关系是有史以来最好，归功于我和习主席关系好",
+      "title_zh": "特朗普：中美关系是有史以来最好，归功于我和习主席关系好",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PY2cxVVlGNmszUDNRVzRNWldnSTBXUEE1dkx1d2FIYjJFTWdJck5zXzBEeE1IWHZLTXdGWXJaT1hsaUYyZ1NfZ19VZm00S0tqVkNQaHh5clNMdXd6NWlmdQ?oc=5",
+      "source": "ThePaper.cn",
+      "source_score": 40,
+      "published_at": "2026-12-19T10:32:38+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "特朗普：中美关系是有史以来最好，归功于我和习主席关系好    ThePaper.cn",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "ThePaper.cn"
+      ],
+      "all_titles": {
+        "zh": "特朗普：中美关系是有史以来最好，归功于我和习主席关系好"
+      }
+    },
+    {
+      "title_original": "ゼレンシキー宇大統領、日本政府と高市首相に対ウクライナ財政支援につき謝意表明",
+      "title_zh": "ゼレンシキー宇大統領、日本政府と高市首相に対ウクライナ財政支援につき謝意表明",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVVA5T0hOaUhmRjdLYTVvSHlUbk16dTl5aVBhd2ZkeDhIWDVyYkFGMEp5N1U5dlpSSUVwTlNHbzMzbkN4NTAxYXljQXlEblllQkRrcm5oVmMtN2lDNnNfWWJsRlozWVE5V0FLTm5XdUpDRExwMHV2clhXTkVsWWROUVZKc293aEZucGdhVU9oek1rYTN3U0piTTQwLUJaNmFYbHJzTG9qS0hDckVzc2xuUWRBR25fY0lXaE5DdFVmVTZ6Q2lwbjA1cmt6VDIzWWpibVk1WjZXTDh5VWJ4TGtSRkUtRkpRY3VsTldoWWQzbElwWVY3XzdEQ2lydDVVQzcxWXRV0gGIAkFVX3lxTE41Q0RSbWZ0S1Q3NWVBa2ZWVkhfLVVjT01BanZfYmM1QldiN2xPVS10ck43QndqOHdRVXFZUjk5UEdsY2Q2SzZBRWlBWk9wUko1cFhXQl9LQUdfUEVLVHV2eVBDNm5lNTl6UjdVYXY5S0xqR0xpdmk2R0YwVFpQdkhhb05xbVdGcUpJTk1qc01BbUpuS1RmNTlLN3FiN01sS0RabnVhQ2dxNFU1dGpweUIydFVRN090Ty1LY21Ma3NtNkNjVGtfWElNRGltTGFYTWREZFBNUGlzV2RkdTVKZDJvWnpRNkU0ZkZ2d3dfQlpKRnItTW12Sk9uR0hrejJVVjE2SktaWmdtVA?oc=5",
+      "source": "ウクルインフォルム通信",
+      "source_score": 40,
+      "published_at": "2026-12-19T10:22:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ゼレンシキー宇大統領、日本政府と高市首相に対ウクライナ財政支援につき謝意表明    ウクルインフォルム通信",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "ウクルインフォルム通信"
+      ],
+      "all_titles": {
+        "ja": "ゼレンシキー宇大統領、日本政府と高市首相に対ウクライナ財政支援につき謝意表明"
+      }
+    },
+    {
+      "title_original": "ウクライナ国籍の人たちと県民が交流 「ウクライナ県人会」クリスマスパーティー開催 鹿児島（MBC南日本放送）",
+      "title_zh": "ウクライナ国籍の人たちと県民が交流 「ウクライナ県人会」クリスマスパーティー開催 鹿児島（MBC南日本放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5jc3FuRmVRT2dZY2ZCYTBlTXBkZzlXR2FzNzVZM0VWV05KWDhmektYVG5PQWZubjNxN2JtMUl5Y0ZfM2YyTTlWYl8tVzVwaTFEMUhZZ3VqdGVzSk9zUm8wLUhLWkFqUHZDUXhCdzFxYU03Ry1sOUw3RmQ5bUxLTHM?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-19T10:10:26+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "ウクライナ国籍の人たちと県民が交流 「ウクライナ県人会」クリスマスパーティー開催 鹿児島（MBC南日本放送）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ国籍の人たちと県民が交流 「ウクライナ県人会」クリスマスパーティー開催 鹿児島（MBC南日本放送）"
+      }
+    },
+    {
+      "title_original": "„Sie trainieren für einen Krieg“: Putin befestigt Kaliningrad – Litauen warnt vor Überraschungsangriff",
+      "title_zh": "„Sie trainieren für einen Krieg“: Putin befestigt Kaliningrad – Litauen warnt vor Überraschungsangriff",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON0VZaTVIclk1WWQ1YzJDYnV0M3JVcllxd21vcF84RTFqWWpGU1hmdUF4dUJDQ0hfYndxRmJrQjd4alFKblJDN2xBSk43LTNSeFNpNXRTaDExcG5qZ1ByeXZvS2p6dEdLVDBManFva211VngwX2JkQjlndmNjbEQ1eklmT2NJWTVia1FDeHBoeFRQdms?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-19T09:51:29+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "„Sie trainieren für einen Krieg“: Putin befestigt Kaliningrad – Litauen warnt vor Überraschungsangriff    Frankfurter Rundschau",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "„Sie trainieren für einen Krieg“: Putin befestigt Kaliningrad – Litauen warnt vor Überraschungsangriff"
+      }
+    },
+    {
+      "title_original": "How Black Sea NATO Members Are Being Pulled Deeper into the Ukraine War",
+      "title_zh": "How Black Sea NATO Members Are Being Pulled Deeper into the Ukraine War",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWm1PQlBrWjZYeF9IMGhFZEJZd0t5bHJ1YV9jQVFKeFU5U3NobGRHNU9kdlBlT2ZqNVBJRXc2cGVNcl90NTQxTi1qNU1zNHFqZkllRXNUdjJzLVk2WmYza2xkS2ZaV3hrNmZUSGxpMkpfSENmbmQwaHRUN2dhNHNxRy1PRnBwN2ZTZUJHQU1kQTRfNDJSOE16ZnJlQkg1YmczM1VzVGFiQmN5OVV1c2lB?oc=5",
+      "source": "Modern Diplomacy",
+      "source_score": 40,
+      "published_at": "2026-12-19T09:49:34+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "How Black Sea NATO Members Are Being Pulled Deeper into the Ukraine War    Modern Diplomacy",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "Modern Diplomacy"
+      ],
+      "all_titles": {
+        "en": "How Black Sea NATO Members Are Being Pulled Deeper into the Ukraine War"
+      }
+    },
+    {
+      "title_original": "鹿児島 ウクライナからの避難者が県民と交流するクリスマス会",
+      "title_zh": "鹿児島 ウクライナからの避難者が県民と交流するクリスマス会",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DdzBwZXhScGtZMVpOeE9DZFlnVUpaRGh6MEpNbE9zb25GRk9VeVBMNmQ4alJtLUVaWVJfaldzaUxnZ2RvVHhSazdMdmx4OE5VUjhkdmpKbHdQSTVDVjBKdjkyb2RGb0JqT1lEbFZwejZpbnhsUzVIU2lkUm5CZFk?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-19T09:13:02+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "鹿児島 ウクライナからの避難者が県民と交流するクリスマス会    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "鹿児島 ウクライナからの避難者が県民と交流するクリスマス会"
+      }
+    },
+    {
+      "title_original": "\"Unverantwortliche Eskalation\": Nato-Land zeigt mit dem Finger auf Moskau",
+      "title_zh": "\"Unverantwortliche Eskalation\": Nato-Land zeigt mit dem Finger auf Moskau",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUGZPZVpVTmtuaHpEQV9SZ2ZjUy04M1hPMUc2UF85bVJSUUZUb0MwM3h3T01FVnQtaThneGFhaFNDNzNlNDJfTnA4Sm1TdEx5VDZPQW1zc1pKM0xXSnpfOHVJQk1qS19GalpaQ3QtY20yOHN5cC1EZkdNOFEwZ0xWQ2MxdGpSWHNid2FlUk1EVXdWMWVLZzB4Qg?oc=5",
+      "source": "WEB.DE",
+      "source_score": 40,
+      "published_at": "2026-12-19T08:52:18+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "\"Unverantwortliche Eskalation\": Nato-Land zeigt mit dem Finger auf Moskau    WEB.DE",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "WEB.DE"
+      ],
+      "all_titles": {
+        "de": "\"Unverantwortliche Eskalation\": Nato-Land zeigt mit dem Finger auf Moskau"
+      }
+    },
+    {
+      "title_original": "طفرة تمويل الذكاء الاصطناعي في تايوان تواجه مخاطر متزايدة في 2027",
+      "title_zh": "طفرة تمويل الذكاء الاصطناعي في تايوان تواجه مخاطر متزايدة في 2027",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQOUhGRFFHbHhtU0VmdWh6Y3RzZDNxMjZkbjBlQnExeUhoY3BlYUN0QW03d3lKUEx1dDZqbVR0RldnMkk4WXdWNlZacTFSdkRJeEZ1eFJLSWhnWVFxTlZicW8zdTFyRjNhTWh3bWJseFNuUUI4dF9TYWEwSFBKSmxhRlBPVjFWNDlhRlhpZ0RfQ3Y5ZWs5VGI3SmhRbUE4YXRab3pvVFVEeWk2NUhjUzBIanBRSVJVQUMtOFVSM0p6S2x6MjM0eXAyM25Ha2M5aVJJbURMam1FOGpHNDZGcl91dktMOV9qUHZ0enVoYUhoNHlYYVRQM1hZUURCQS1UbkxGSnFlMnp2NVltbzZYQ2ZzakVOS2RoODc0UkEwc3pLa1RRTGhVTkpYVVNLWEdBRWpQaUYwZUZ6c1ZFWjhTLVE0WkticjAzU3lHMDM0N3ROdnJHLVBFeE9aZk5GU21FRktXM2c?oc=5",
+      "source": "الجزيرة نت",
+      "source_score": 95,
+      "published_at": "2026-12-19T08:41:26+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "طفرة تمويل الذكاء الاصطناعي في تايوان تواجه مخاطر متزايدة في 2027    الجزيرة نت",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "الجزيرة نت"
+      ],
+      "all_titles": {
+        "ar": "طفرة تمويل الذكاء الاصطناعي في تايوان تواجه مخاطر متزايدة في 2027"
+      }
+    },
+    {
+      "title_original": "Trump vuelve a pivotar hacia Pekín y desautoriza a Taiwán: \"China es el principal fabricante de chips\"",
+      "title_zh": "Trump vuelve a pivotar hacia Pekín y desautoriza a Taiwán: \"China es el principal fabricante de chips\"",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNN1BVZWtIVVVwQnlyYjZJVDU2dVh6aUY0amZvLUhhN2FzR2t6LWxfRFkwQXZWd0hyaGp1b2JpZXByWVZfemNqQXRCS2VHUTFFNWJVd1d1eHJaeWdRZDRoYjd1S0x0WTlYaUdvOFBUb29OSEtQa3ZVR0ROcEVtdlpGWmRpVXBSbWpDemZJN21LYzVBR1p2QlNLVXY1cHpON2dpMHptd0FtYUZtZ1pkRWw3cW0xV3l4elBiaF8xdVNGXy1xM0lRUjYzb1pEOHlFcXBIZXdxZksyQk5TQdIB3wFBVV95cUxQNGVodWdHdjlTWUVzZ2t0YWFhQ1c2TFVpNTBnSjA5YnBENmU1aVBJWGVSaVVKbW5oLTRsVUxFNzl2aTV5czNkUjQ4ZUQ1cS10THh1Z0ZfRXJsR1lIVldDeTI2ckFNNXB0SDZIT05OLS0yLWFhRm1nRGJPa1RHN0dCNVA1U3k5Q0JSS1R6b3dYWk5kZ3UwWTFKOG1hLV9xaTBSOGxlWVcyazJDREdESlQyZ0VYc3kya3p1ajJSR2dGYjYzcnhWNFVYeklYYTFyYnBDWWZYN3VPLWt0Y2JQaUcw?oc=5",
+      "source": "Elplural.com",
+      "source_score": 40,
+      "published_at": "2026-12-19T08:29:28+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Trump vuelve a pivotar hacia Pekín y desautoriza a Taiwán: \"China es el principal fabricante de chips\"    Elplural.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "Elplural.com"
+      ],
+      "all_titles": {
+        "es": "Trump vuelve a pivotar hacia Pekín y desautoriza a Taiwán: \"China es el principal fabricante de chips\""
+      }
+    },
+    {
+      "title_original": "Könnte Putin es tatsächlich wagen, binnen Tagen die Nato anzugreifen?",
+      "title_zh": "Könnte Putin es tatsächlich wagen, binnen Tagen die Nato anzugreifen?",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaEUtdWgwR19XWmM3X2Z5SzJYYUhDSXhFRzdCTExWcldscTF0MjFaRUU1NTlmdUk5RG1iYVRvckY4Z1kxRHMteXNaRE9kWERidjlNX3RMNlFDY0RtTERwdWtTSUNXQkMzTDR3X0dZbU5SZ3ZGX05FSS1BRUVtckhRampvWEZ0d01YVmJGeE9LMzJtelNCTXJYQnNKRVdkeFZvbWtQaXFJWER5a2V4UGxWelN3?oc=5",
+      "source": "STERN.de",
+      "source_score": 40,
+      "published_at": "2026-12-19T07:37:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Könnte Putin es tatsächlich wagen, binnen Tagen die Nato anzugreifen?",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "STERN.de"
+      ],
+      "all_titles": {
+        "de": "Könnte Putin es tatsächlich wagen, binnen Tagen die Nato anzugreifen?"
+      }
+    },
+    {
+      "title_original": "Congreso de EE.UU. impulsa ventas de armas a Taiwán y controles sobre tierras agrícolas",
+      "title_zh": "Congreso de EE.UU. impulsa ventas de armas a Taiwán y controles sobre tierras agrícolas",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnhhaWNQRU1hY3hjX2NwLWdfekxvZWw4TlRZWkVucWZlZ2FNa19rSzMwTXBvRjJBUXpSYmVEMFpXRm5EejdhcHpIOG1WYmRiWkpRNi0yTExyM2kycDEtNlhVX0ZZcUZQcURCY1pJNDQySWVnaUxhaFducGJraTZNZnlNSU9zZkhEWXE0WHlQdzBnZlM5aGxMaHd2VzBaajdXYjFNYTJjMGxJdTNhbFFZSGZsSnNUS0JWb2cxRzhEZlp6c2gwcGhj?oc=5",
+      "source": "DiarioBitcoin",
+      "source_score": 40,
+      "published_at": "2026-12-19T07:34:46+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Congreso de EE.UU.",
+        "impulsa ventas de armas a Taiwán y controles sobre tierras agrícolas    DiarioBitcoin",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "DiarioBitcoin"
+      ],
+      "all_titles": {
+        "es": "Congreso de EE.UU. impulsa ventas de armas a Taiwán y controles sobre tierras agrícolas"
+      }
+    },
+    {
+      "title_original": "US says thousands of Somali refugees could be deported",
+      "title_zh": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-19T07:27:23+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "US says thousands of Somali refugees could be deported\n- Published\nThousands of Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequences\", the US State Department has said.",
+        "Secretary of State Marco Rubio issued the order on Friday, clearing the way for Somali refugees who have been admitted under special humanitarian status but have not acquired green-card status to be removed.",
+        "Dylan Johnson, assistant secretary of state for public affairs, said Somalia posed a \"persistent terrorist threat\" to the US - a sentiment repeatedly expressed by the Trump administration."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "US says thousands of Somali refugees could be deported"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Chance auf dauerhafte Waffenruhe? „Ich bin da sehr skeptisch“ - Video",
+      "title_zh": "Ukraine-Krieg: Chance auf dauerhafte Waffenruhe? „Ich bin da sehr skeptisch“ - Video",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQanJiWDUwbGNQTE0wQWJQM1dhRFBwMzBGQlhwWW11NFlKWVNGUkxpRVhOcDk2ZWVSY0t4Z0dNOGdlVVZteFRTU20wNjhRRnQwTVNMekVsakxhTXgySHBKc2xCOV9fQlZjSjZ3YUg2MVhlQjZwQlZFZmVObS1CMnJSWVZzaWI5Zk5pMnlfUGVTZDRhSk90bnVjdV9kbUN5c0R2eExnb2VOQXV1M1lmNkRCTjdnaTVZbjlQLXcxTEJQdEM4UEpWUDZGWHVFZUNhY2sxSW0wb3BhVWtpaG8?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-12-19T06:52:24+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg: Chance auf dauerhafte Waffenruhe?",
+        "„Ich bin da sehr skeptisch“ - Video    WELT",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Chance auf dauerhafte Waffenruhe? „Ich bin da sehr skeptisch“ - Video"
+      }
+    },
+    {
+      "title_original": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "title_zh": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-19T06:49:56+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño.",
+        "The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries , causing devastating floods in some areas and severe droughts, record heat and wildfires in others.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America"
+      }
+    },
+    {
+      "title_original": "俄军编制总人数增至244.3万人 普京称扩军系回应北约扩张",
+      "title_zh": "俄军编制总人数增至244.3万人 普京称扩军系回应北约扩张",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQWWd2ZzJIWGI5ck1SMHo0U0lJc3hUd1hlVXVUZVMxVjZ4OGt2VEhNVmpabUo1aDJzckNYemY3TUg3NzJ4TF9sX1NmY0xwZVhQZ0E?oc=5",
+      "source": "凤凰网",
+      "source_score": 40,
+      "published_at": "2026-12-19T05:26:31+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "俄军编制总人数增至244.3万人 普京称扩军系回应北约扩张    凤凰网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "凤凰网"
+      ],
+      "all_titles": {
+        "zh": "俄军编制总人数增至244.3万人 普京称扩军系回应北约扩张"
+      }
+    },
+    {
+      "title_original": "Will Russia attack Europe? Spy agencies on what could happen next",
+      "title_zh": "Will Russia attack Europe? Spy agencies on what could happen next",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2tYeWphSVRQdUJmTDVfOFNGcU9DVkRGdzg3REN0emVlQksxOHJxTHh6TFp6YmZzWUNNNHJDRUc3WkhWSFhGQUl2REJndHJDRWJnNHhFWlVwNVhXWW1BSHRYdHJDeUh4RWNCUlByWkFHMWF3VUhXa3BTREVFLUQxMW5ieEdyb1U3RXhwa2hOQU5XOU1EV2xrSVNrWDY4Y004R1oxaDRhajJpc3N4?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-19T05:00:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Will Russia attack Europe?",
+        "Spy agencies on what could happen next    The Guardian",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Will Russia attack Europe? Spy agencies on what could happen next"
+      }
+    },
+    {
+      "title_original": "Trump afirma que Taiwán pertenece a China por la fabricación de chips",
+      "title_zh": "Trump afirma que Taiwán pertenece a China por la fabricación de chips",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZEdzX0o1YkZQeW13WDNJb2hMa2VQNEwwMHlUNWVUeDk5ZFhHQzRid1FlbXhoLVhvZHRURTZHb2MyeVROSjNoaGZ0ZnNUWW9oS0ducVdwV3ZxbGNGblJkMGt2TGZtdl9hRHRHMTZSUktBLXRPYjdZSE5xc0xTQkdtXy1CX0Y3YWFubVg5LWhUVEVlNnVQUGZad3RRQ3dWXzRHMkt0NExZMUZDQ2JlVHpYTlpIb9IBuAFBVV95cUxNdHlEWWNNamNMT2RPYzZnWDlZYk1LREhQQXZfNEtsVkdkTUZkOFp6MzJEQkVidUdfNjZkQVc5UUtUQjZOOXZWZlZDOVJQLW11SUdKNHNEYXlBUnE1MWRlakhEbldCVGI2VW9YWm9ETmZMWlh3S2hpUW11aklkcy1iZEZqWEw4T3BVZ2MwTldHY3pNMWRRVm9Rb3c0WjUyMVVuSG5yd1pBX1Izc1NQR212R2dnLVNKX1pZ?oc=5",
+      "source": "El Debate",
+      "source_score": 40,
+      "published_at": "2026-12-19T04:51:10+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Trump afirma que Taiwán pertenece a China por la fabricación de chips    El Debate",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "El Debate"
+      ],
+      "all_titles": {
+        "es": "Trump afirma que Taiwán pertenece a China por la fabricación de chips"
+      }
+    },
+    {
+      "title_original": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "title_zh": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-19T04:47:47+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Fiji extends state of disaster as El Niño fuels severe drought\n- Published\nFiji has extended a national state of disaster for a further 30 days as El Niño fuels a severe drought across the South Pacific island nation.",
+        "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+        "The extreme weather phenomenon is driven by warmer than average sea surface temperatures in parts of the Pacific Ocean, triggering changes in global wind, heat and rainfall patterns."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Fiji extends state of disaster as El Niño fuels severe drought"
+      }
+    },
     {
       "title_original": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
       "title_zh": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
