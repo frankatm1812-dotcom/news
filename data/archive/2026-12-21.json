@@ -1,8 +1,658 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-20T16:08:08.073530+00:00",
-  "count": 35,
+  "generated_at": "2026-12-21T02:00:32.860887+00:00",
+  "count": 65,
   "articles": [
+    {
+      "title_original": "ウクライナのザルジニー元軍総司令官、駐英大使を辞任",
+      "title_zh": "ウクライナのザルジニー元軍総司令官、駐英大使を辞任",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNGthNDZWSVdBVVZiMHgzenRWUDBGenZZRWtvNjVkZVJQQVZreXhTMDZYMTFrZTZSbTFwYjFtbUNrLVZfNDk0Q1NDWTM3TmJLVlNXbVZmRGZDSnFDN3gwNEdIT092TFJxZUFvNmJKUGo3VDd2b3VVZFFTVDNiWF9qTUtnQkNQdw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-21T01:23:43+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ウクライナのザルジニー元軍総司令官、駐英大使を辞任    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ウクライナのザルジニー元軍総司令官、駐英大使を辞任"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce",
+      "title_zh": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWRJZlhkcVphWG1NbXl5bFRjWXBWdzktV3M4dXVzRkdyc0d5TkprSV9KSmo1cDR5cmNNa2c4cEgwbmdYcUY5OW1odGdwUmlTd05WSlU1RzhUczFBNkN1RnNtUTFGdUdESE9GWEZ2MUgyNGpWaDlQLUw4d0VCNFpKU3hwMmtSem5CVTdmN2M4R0JoV2dTYnE4M0RBTGQ4UEhHMVdyQnpuZWtzWk04di1J?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-21T01:08:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce    The Guardian",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce"
+      }
+    },
+    {
+      "title_original": "الشرق الأوسط بين السلاح والسياسة",
+      "title_zh": "الشرق الأوسط بين السلاح والسياسة",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQa3hWTFNqQ2trWmk4UjZicDlQMzlCVm5tOHVkTGZyUXlDcjE4T1BaTHo2aVFOUWlpZkZxUGczTlNIQW1HTlNZRUQyTm5udGx2UE1ic0VWS1d2RUNEVUhWeTltV2lELWVhc2V2b2dVRllkV2ZVVlFlYlNiT1ZPLXF3STJXbEYyZXNsNWVaUFhNdU43VDlYbVAySWtMZ3U3cENTTEhuNF9DZmljdk9heGNhamNpVmx4TUtDV0w1Tm5paGl2empwV3pQcHpVQUNXMEplZkltUXRreEdlQy10VHpwcm5aTzNySnBzN3RidUxyT1l2TGNGaWVmNHhWUWxTS2pGWU1fM2hKT2Y2Tmx3Q3ZLekdycmZxd1AzX25Ydl9VZUpCWDc0cUZ2OHI3VnJPVVHSAbQCQVVfeXFMTU1rSGZzOF9nRjhfb0g0RHRtMC03SVByNUFjRVI2blNoYWROX2FaOEI4bDJEZnJJdDNIbFk1WVhUVzZxQXZVbDl2VldWUlE0U1JkbE52SzNXSUlQQWtOdlFsTE1BTk42ZUdZN2RYcHJDQlVQaUlWRERmYkVkZENfRmhoQkdMTVNCWkY2YlZ4TE1OYWVyenhlTEpQTU01Um9rMlVRYVY3a3RkbDAwQXlpSDZDRWs5aGtHcXgxZ1Z5dmUyZzlhNUV3SjMtbWVLR21FTFFmZTNDTVhoTnVTY3BzRVFmOTJVSHpYdUhOQTVudGFUV1NvaUlVV0p0VG9MY3lNdHk0ajBudkdKRV82R2s1aFhPMWdKLTB5ME5BaVNKQXhiUEJSbTFfM2lUU1lCNmRjbjdxVG8?oc=5",
+      "source": "العربي الجديد",
+      "source_score": 40,
+      "published_at": "2026-12-21T00:45:29+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "الشرق الأوسط بين السلاح والسياسة    العربي الجديد",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "العربي الجديد"
+      ],
+      "all_titles": {
+        "ar": "الشرق الأوسط بين السلاح والسياسة"
+      }
+    },
+    {
+      "title_original": "مسؤول السياسات الدفاعية الأميركية للشرق الأوسط يغادر منصبه",
+      "title_zh": "مسؤول السياسات الدفاعية الأميركية للشرق الأوسط يغادر منصبه",
+      "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQWm5Kb0xMSEdoNXhnRVhPYzlwYUh1U2NoZGQwUnc0S3VxQ3VrM2owUGw3Z2pYbFVsQzVNSmNNLVB6Sk1OaWhaUFFNVm5ncHNmdWU5UWRLVFFJSVkzSXlkX2d2dEpicFExejVwQlVMc19QUy1qSnFEeXROUTJPbEhLOTVaUkZreXVta0JXeUozVUJlOFdsdFZpTWlCSkpOd3A1eGZpVVZFdk5FRVVCS21TM2xrSmVpMzdqemNid3FhdkJ4QzktTGFLWEVPNjgtWmJ5MUpIQjhWSHR3WmF5alVvVHJ6REZfd2tSRm9tOTBhbHlRNE50blJBRG1wNHRkaVZUWXlHSTY1dkhHQTRTMGQ1bVdpZmZsR2h5eFNhZVpJY1pvREt2MmhZWXhlRzdhU0NfVkh6R3RwazdLQXUxdW12eTdsSWN1b0t0VUJ1eG5ESlBPeVRoMllzZFFzT3FTSVhuWTFlYmNqTWs3NTVSQU81WXkwLU85eFpMRkp2ZU1IWEU0N2hXM2NXVzdrVDV2cG5wR1V4RzJ2WmwwaFl5WENucXZwdDI5T1BwNkk4LS1mNy1Bdl9sSk84bElxQTd3T1IyRGpsZXRST25QcGJnaUR4dzJCdDZodTZMVGM0dWlkQlllTDlfaDV2RmNpRDdtZw?oc=5",
+      "source": "الشرق",
+      "source_score": 40,
+      "published_at": "2026-12-21T00:30:20+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "مسؤول السياسات الدفاعية الأميركية للشرق الأوسط يغادر منصبه    الشرق",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "الشرق"
+      ],
+      "all_titles": {
+        "ar": "مسؤول السياسات الدفاعية الأميركية للشرق الأوسط يغادر منصبه"
+      }
+    },
+    {
+      "title_original": "US Senate passes export-control bill amid Nvidia concerns",
+      "title_zh": "US Senate passes export-control bill amid Nvidia concerns",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-21T00:19:42+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO.",
+        "The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "US Senate passes export-control bill amid Nvidia concerns"
+      }
+    },
+    {
+      "title_original": "经济日报经世言：继续把稳中美关系这艘大船航向",
+      "title_zh": "经济日报经世言：继续把稳中美关系这艘大船航向",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mVWJWcHhjanpMVXNvelZoWUFWajB2LWRXV25WQjBacGwwMUQxdFJxS0pLRHB2RG1WbmVCanZTb0c4RW1qMnJCNzVEcGl5QjNvSTNqZlNueWFVMVFUZlFjQQ?oc=5",
+      "source": "ThePaper.cn",
+      "source_score": 40,
+      "published_at": "2026-12-20T23:44:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "经济日报经世言：继续把稳中美关系这艘大船航向    ThePaper.cn",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "ThePaper.cn"
+      ],
+      "all_titles": {
+        "zh": "经济日报经世言：继续把稳中美关系这艘大船航向"
+      }
+    },
+    {
+      "title_original": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "title_zh": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-20T23:07:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Upstate New York governments dispute what they call ‘petty, unlawful’ discarding of Indigenous-derived name Two local governments in upstate New York are challenging what they call the Trump administration ’s “petty and unlawful” renaming of Lake Ontario to Lake America.",
+        "Amid an escalating trade war with Canada that he started, Donald Trump signed an executive order in August directing the interior department to change the name of the smallest of the five Great Lakes on the US-Canadian border “within 30 days”.",
+        "In the Oval Office that day, the US president signed the order at his desk, beside a map propped up on an easel that bore the slogan: “Making the Great Lakes Even Greater”."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique"
+      }
+    },
+    {
+      "title_original": "クリミア橋に再攻撃、ウクライナ軍「黒海の海底に沈める」",
+      "title_zh": "クリミア橋に再攻撃、ウクライナ軍「黒海の海底に沈める」",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TZmtsNW5MUEVVVWZ2TFl6QUNGNHA1RkE4RXphUzlhTksxSVFHNE5LUWF3RGxHb1dYdXpsV2Y5WVBuV3R0Ql9xdGlrMzFfMlRFV0HSAVRBVV95cUxOcngwUFNCeC03MU5ScEhJa2cxSHFlcHc3aHR1cnNvVkpVaTFsMzd1RmlVREltMzBpRUIyTmFyXzVSSUUyS1pvZTFVRDN3eDY2VGltUnY?oc=5",
+      "source": "AFPBB News",
+      "source_score": 95,
+      "published_at": "2026-12-20T23:07:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "クリミア橋に再攻撃、ウクライナ軍「黒海の海底に沈める」    AFPBB News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "AFPBB News"
+      ],
+      "all_titles": {
+        "ja": "クリミア橋に再攻撃、ウクライナ軍「黒海の海底に沈める」"
+      }
+    },
+    {
+      "title_original": "ウクライナ、27年予算で31.5億ドルの支援確保 カナダの決定受け",
+      "title_zh": "ウクライナ、27年予算で31.5億ドルの支援確保 カナダの決定受け",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejB4aDR4VHBwek5SWktSOW9VUHBhQnlDOE4xbmpmNkUta2VmZ09uYWJwdlluUGM3WnZvNEdyQldXQndfZG1kTGgwdV9tQmt3cVZ6YlFjaDFqZlhRNW5TaG9HY3gxZWx4NWQ3YThoTWlHTlNYQkJaUzVzQlo5T0NGTDRnVERYZw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-20T22:42:19+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ウクライナ、27年予算で31.5億ドルの支援確保 カナダの決定受け    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ、27年予算で31.5億ドルの支援確保 カナダの決定受け"
+      }
+    },
+    {
+      "title_original": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say",
+      "title_zh": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-20T22:19:15+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "en": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say"
+      }
+    },
+    {
+      "title_original": "ウクライナ、クリミア橋に新たな攻撃 「輸送全面停止」",
+      "title_zh": "ウクライナ、クリミア橋に新たな攻撃 「輸送全面停止」",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVXB3RkJLbHVPR244SWtBMEFWNzF6bDMzNWJXMVRsRlRNUzJybG1TcFFlSS1ielpORG1zYjh6SThmUF94WEVMcVZsM0FtNGpuVTlUVUlhWmlJQURkQmVzbVZzbVNtODFBWlYtWkFYRmRIYWVnV3N2WkhGV2d2Y2ExYXYyaVBldw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-20T21:50:53+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ウクライナ、クリミア橋に新たな攻撃 「輸送全面停止」    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ、クリミア橋に新たな攻撃 「輸送全面停止」"
+      }
+    },
+    {
+      "title_original": "«سبيس إكس» تؤجل الرحلة التجريبية رقم 16 لمركبة «ستارشيب»",
+      "title_zh": "«سبيس إكس» تؤجل الرحلة التجريبية رقم 16 لمركبة «ستارشيب»",
+      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPVE9YNFZtR2tyc28xRnRPakN2TWY4MmU3V3dILWd4dHNNeDNrRHRNdERNUWVHRVc5cnZqYWNha2Rib0FPY2lhUHo4LTdwTV9UVV9kOGZFcnpDUHpvRF9TcUtjTEl6emE1bk9NNmdWM054ekpTenRGMWtqcFVwQkl1UG9RdGVmSHp6OXNZdExKc3pvMDV2SmE3SG1KMUpPSzVjN0NRNjVidjF6MHdzS0JkWmJnQTN5NGtvTXVjTUYzdmxpOGR4TG1sY0F4UmhSV1A2M1Q0WENObzB1YVNBSzM5dmUxN2FwRDFUSE5fc0oyaFdLUkRrRDJCRkdsaVZzUHF5cmxucy1zMFZQNUNrSWE0ano1SFJRWlB2cDlyVkRpeEdTb1lYZnMwY0VTcWNvNXM4cWxvSXM4aWdhTWxRUzg1MTYzSnlPUUpUaTVfSmNFR290RUlLSGxZUjg4Q0RXTDd4amhXTWRTaGtQZ0JKTm9TZ3VoOHI2WUZqVlhzN3A2WTdZWXpHQUpPYXFObUVfbUJJTGxaeGVRZnRmc1pycm9haGJpcXNSaGs5cGRCUmxQLXNvVHA2b2ZCd3FSQW1CeWs?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-20T21:39:46+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "«سبيس إكس» تؤجل الرحلة التجريبية رقم 16 لمركبة «ستارشيب»    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "«سبيس إكس» تؤجل الرحلة التجريبية رقم 16 لمركبة «ستارشيب»"
+      }
+    },
+    {
+      "title_original": "Tech, IA et géopolitique : le tournant de 2026",
+      "title_zh": "Tech, IA et géopolitique : le tournant de 2026",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURZVnd0T1lCU0theko0VWJqU1dlLWRpQnV0WS03WnhtenNuMS1WNFI5d0J1bmJ6cm5uWS1ETm9sclh3MFZsUlF1ZGtxVFJ2VDZMay1yMTVNclNMSnp2OFI4TTFZcXRGWTQ1QzlsYVZBbFN2Vl9yMmJiVHFKeUhBRi1YQlBJa29TUWYwTUVEenJEYl91VFN4SlNB?oc=5",
+      "source": "l'Institut français des relations internationales (IFRI)",
+      "source_score": 40,
+      "published_at": "2026-12-20T21:31:34+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Tech, IA et géopolitique : le tournant de 2026    l'Institut français des relations internationales (IFRI)",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "l'Institut français des relations internationales (IFRI)"
+      ],
+      "all_titles": {
+        "fr": "Tech, IA et géopolitique : le tournant de 2026"
+      }
+    },
+    {
+      "title_original": "«الصحة العالمية»: رصد 3 مصابين بـ«كورونا-ميرس» في الصين توفي أحدهم",
+      "title_zh": "«الصحة العالمية»: رصد 3 مصابين بـ«كورونا-ميرس» في الصين توفي أحدهم",
+      "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxNUENmSThMNThGX2o3SnU0ZW1FbDlTRkdOOUFLQk14ZDVtMDlRS0VCWXlBdHo3UDNrMTNVaGRZRllRRUhUdkdvbnFJZXRXOUF4OUFDcERBZlVDbTRXNjlzTW1Ra1h1Wi1qNWRRVlZOZWFvdFRZYVAzUUpVeGtSX1d5c19LbXhxYnBmYl9nY0hxMUVITkVXN2xzRVJXbXhONGFLVVBfV0l2Um9NNFIweXlmWjBZbkowZHZGRUUwbG9VNlBrN2owNXRiUlBsOE13RHc4Z20wTFptaGFhLWdqSFVnc0FoMmg5V3ZKWG5ueHA4Zy1UZEgyaEVxV1p1Z3NJVXN5RnRtYy1lU05vSmFiOE5JdWFBVmY5ZUJRTDJyZkVzeHNGQkNndW1taHh6WE11RmszWUVnc3FLOHZBcUtvcENZZGNac0phVXc1X255Ym9saWtkSTFRUDkzb0wwamNJeEF0eTAzbU9KYTFyN25IeUpINGxaWWd4VlkyUWxuSk9YOVUwZmhzTFFKRzR3RndBNFg4SWlwTzdwbmFsZl80dzdoS1dMQ21EZFNRc2J2X0pNS2JMOGVXODhOdzVEbnVob0NqczZhSHE0c1VXRGdnbThhV2s3bFBnck5KSnJDN1FpOFRwbW1DYWhFVXJoU1dUZW5fcnhFWlRRZU94S2VyNjZNdzYtR0psM3c2S0hwNjRyYzQxdEVmWWhuV0dZYU9lTTNOZFZXMzZuWUxrcEFQMW1JVUZn?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-20T20:21:12+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "«الصحة العالمية»: رصد 3 مصابين بـ«كورونا-ميرس» في الصين توفي أحدهم    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "«الصحة العالمية»: رصد 3 مصابين بـ«كورونا-ميرس» في الصين توفي أحدهم"
+      }
+    },
+    {
+      "title_original": "الذكاء الاصطناعي يكشف أسرار السرطان والأمراض الوراثية",
+      "title_zh": "الذكاء الاصطناعي يكشف أسرار السرطان والأمراض الوراثية",
+      "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxNdmp4V2FEYlJDcXdzLUcwSTJORHVYTi1sZEQtOVBReDM5R2RISjNOc1ZiT2QwMm9rTjRRMXJNXzhoQTNJN0oydmRvbUN0d1VBSTJEMUoyUFdoQ0hzWEYteHNpdUEyY2UzWThWOUFSellPSVExSFJfUE9FRmowVmNQdWVxS0E3dERBMXotVGR4MFE5SndCcTNLMVVKOE80Wk84SFloSC1JRWF5aGtMVW8yWXI0MTlwQ1dmQTBVZlBWMlF4djJURmZPd0xzcXJiVVpMcDhTeE5HaXFhd2xfUDkyclc4MEF1b2ZZdlpERmhjRnQ3S0dmTjZxR2I5RlpLcW55eWxjUy10VFhvM3Y4MEhUZkNDVnh3VEgwZnhieW56dTI4R3hTNkJiQlFMaEx0NkQya1JNcE5wMEZtVGtPV0xSNmFtZEJMRDZLTjVCS3BvUFVXbFk0ZHFUZ2FUTjY1RnN2Y3NIWnFndkVEQjBRbTlIUl8wRURiLXB6OF8xZmJ2TDVsazFhUUxFZjJJVFI4NGpEVXNPZUpmVy1Ca0ZVQWI2Y1k1dUVUU1ZyLVhBdlNBWGo3bk9hSU80WEt5ajd2dFlTN0o0RU8tNXVhZ2tIZy1iUFI1cnBNSFVrMXJra3Zpck1Wdw?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-20T20:05:48+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "الذكاء الاصطناعي يكشف أسرار السرطان والأمراض الوراثية    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "الذكاء الاصطناعي يكشف أسرار السرطان والأمراض الوراثية"
+      }
+    },
+    {
+      "title_original": "プーチン氏、欧州に核の威嚇 ウクライナ戦争への不満に募るいらだち",
+      "title_zh": "プーチン氏、欧州に核の威嚇 ウクライナ戦争への不満に募るいらだち",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PeWZXS3ZhZHVzdDRqeFV4aWNSbklHMEV1NTVKTUVkZURlTWg2MXJkMmRsRGN5d2JSS3pnbFR1TldSOURLY1k3Mi01bGJqX0dRXzc1UHlMdTJ5TE5rYmI4M284c25YRVlVLUtjeg?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-20T20:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "プーチン氏、欧州に核の威嚇 ウクライナ戦争への不満に募るいらだち    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "プーチン氏、欧州に核の威嚇 ウクライナ戦争への不満に募るいらだち"
+      }
+    },
+    {
+      "title_original": "Le chasseur de mines Le Sagittaire de retour d’un déploiement en mer Baltique",
+      "title_zh": "Le chasseur de mines Le Sagittaire de retour d’un déploiement en mer Baltique",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNcURLR3h2RTIxVGtUQW9sWTRHNW51a1pjdzNFcU5xMmZlaDVveDc2TXVUTnBQaVNGM0F3dktGcjg1dEYwMDNVMThZU0U4a0FRa2dFeVBWQnNIUkwtUVZlSW1fajBDejRMZzNRWEtRenJLYTd1OWJSSWdZM1R4bWpzRGZYZGV2U2duUENCYzFBRmM5NGxaNm50aS02MXl0WnZxc3JYdVN2czBFMGt2bHFCWXdaUzJ3V0ZvZVdEeUcxa3FQUXFFVVM1U1FoUzlMTlNXalpqdjNiaEhyNlVCcnVOWjRjSkRkcW01Ny12eW5UbGRkUUc4Tmx6RnZTbG5pWm5NQU5JSU9KVkF3dw?oc=5",
+      "source": "Ouest-France",
+      "source_score": 40,
+      "published_at": "2026-12-20T19:35:38+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Le chasseur de mines Le Sagittaire de retour d’un déploiement en mer Baltique    Ouest-France",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "Ouest-France"
+      ],
+      "all_titles": {
+        "fr": "Le chasseur de mines Le Sagittaire de retour d’un déploiement en mer Baltique"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg im Liveticker: +++ 20:23 Russland: Besetzte Halbinsel Krim von Stromversorgung abgeschnitten +++",
+      "title_zh": "Ukraine-Krieg im Liveticker: +++ 20:23 Russland: Besetzte Halbinsel Krim von Stromversorgung abgeschnitten +++",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcVFxaHZ1NWJGdUhtV1U3bVV1MVRMOUVpd25WOWJieW81eTR2WlhSZTF0cmFoTVNzamN2OU1mYTVrYWp1d1FoUEsyaTBIRElqWm9CbENrY3Q0ZFRTM1p0M1hROGxleTRKcGFWTGlHUFBqRTNSV2hfdHE2LWI5Nzc1OEwtUWxzX1FsLXhxNVBsQWpvelZYOTU4ZGJJUnlBbHpES0JvZVpUaGIzU0h1cU9KTGYzSnI0Zk0?oc=5",
+      "source": "n-tv.de",
+      "source_score": 40,
+      "published_at": "2026-12-20T19:24:31+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg im Liveticker: +++ 20:23 Russland: Besetzte Halbinsel Krim von Stromversorgung abgeschnitten +++    n-tv.de",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "n-tv.de"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg im Liveticker: +++ 20:23 Russland: Besetzte Halbinsel Krim von Stromversorgung abgeschnitten +++"
+      }
+    },
+    {
+      "title_original": "مهرجان الإبل: «هجن الرئاسة» تتصدر منافسات «اللقايا» في الصياهد",
+      "title_zh": "مهرجان الإبل: «هجن الرئاسة» تتصدر منافسات «اللقايا» في الصياهد",
+      "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPRVQ1ZDFILXlOSllTQklvX1o3b21KRU9MSXdSaHFrOXgtaVFfeGpLZXhxZ2Z6cllJSFlkbDMwdkJYQV9PdzdfemlPeWI0eXFQa082R2xpc3Z6dldHMmdWY3YzQjJBSFlxV2lLcTMtZ0lIX2hwWW5iX21hMy1nOUVBVEoxUllzVUVOLW1ubllucnc0UnNjdHpBVWJteGNobElEVTBuQ3haS1FaZVhKeXBQTHRMUUZqVk1WNWJKM3o2aHNGU0RxU0lSRW00bVRZWG1EcWlYVDhBNTRLYWliVVl4R3d3d1FpcGtFZkZOcHVnLVZ3Wmx3UGdVdk9DU2FLdWNxLXZzT0JrNzNkSS1MUWx3WUVmQURkM3NELWkwM3YwODNGY1JNRDlJY3A3bFdqTlg4YzdWNUhoeEdfeEhZd28zRHlld29Lb1lHVVl5ZGJRVVVUTFRVZHdKUEl6eFZQMWMtaE1lbmNqMFQxakJCRUs4TFN1T2NFWFdhN3pPUnJnb1NNVzJzS0pESU4tUzRJY1VSZlBLYkZ1dnMwaVM0SGVsaTY2cTFPRDRsZXNSRjFvRTFyOHp2UGFId1Q4OFNnOHNSYjk4X2VrRUZlZ0RIc1NEXzdTS0diMWZmUC1lNXhvWXNmcTN2RUNxeVlVME9yaXZrM3ZLUWZPb19tT0o5YVExc2M2amNUSTNIOThGMDhfeTk4cDRsemhVZVRoaXkxTVFwXzBvOE5ISGhFanhnYUpjLWU0ZlVjVDRPZWN1QlhKTkM3Q0dIUUlVT1RnU283OTZ0cnpXOE9DRXBPR0Z2b3dZT2tmTThmOTg?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-20T19:19:58+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "مهرجان الإبل: «هجن الرئاسة» تتصدر منافسات «اللقايا» في الصياهد    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "مهرجان الإبل: «هجن الرئاسة» تتصدر منافسات «اللقايا» في الصياهد"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg aktuell: Pistorius' Rüstungsdirektor geht Industrie hart an",
+      "title_zh": "Ukraine-Krieg aktuell: Pistorius' Rüstungsdirektor geht Industrie hart an",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZE9VR2FBdXhoRVBDMUhPRUxyck11RXZtU0dSNlRQRnpaUVhGWjllQ2pQVEpxc3B6SzIySGxGR2Fhei1QUS1EZk5hcGFmRGk0b3hBNEs3OU11eG1FekdMdTJaWnRJTkRHQ2JyYWxDYTBQaEh0S0NWenIycmw1VlJOQ0VST0U2RkFjMDFKeUNIdmowN2lxVTgwbXR1ek0yenFlanFXa0E5N1Z1UWxUNmZKY1g4VW43WTBDODJLckhESUJMYTFn?oc=5",
+      "source": "T-Online",
+      "source_score": 40,
+      "published_at": "2026-12-20T18:36:45+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Ukraine-Krieg aktuell: Pistorius' Rüstungsdirektor geht Industrie hart an    T-Online",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "T-Online"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg aktuell: Pistorius' Rüstungsdirektor geht Industrie hart an"
+      }
+    },
+    {
+      "title_original": "China notifica a la OMS tres casos y un deceso por Síndrome Respiratorio de Oriente Medio (MERS)",
+      "title_zh": "China notifica a la OMS tres casos y un deceso por Síndrome Respiratorio de Oriente Medio (MERS)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ3hZUWFNZU95NkVtaVNLZ2tvWGFIbDlva3ZTaU1IdUstUFFxbXJRSnNXbVhKOHNnQzlkLUFvWXA2bzl4WU1NWU1ZUnlESFhZSF9CVDF6MWxyMHZDQXJ3bFRPSWtkQnBDc2FMWUhDbzJLVm5SbHpNWTRPQnFpZHJ3aTMybWZFTm1vbFprU1NqVFlkU2tXb2hoMkJYM094ZGZQanVoS1ZMNUc2VndfR2tmMi1XN1lIMnFTM3p0blRtSQ?oc=5",
+      "source": "La Web de la Salud",
+      "source_score": 40,
+      "published_at": "2026-12-20T18:27:33+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "China notifica a la OMS tres casos y un deceso por Síndrome Respiratorio de Oriente Medio (MERS)    La Web de la Salud",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "La Web de la Salud"
+      ],
+      "all_titles": {
+        "es": "China notifica a la OMS tres casos y un deceso por Síndrome Respiratorio de Oriente Medio (MERS)"
+      }
+    },
+    {
+      "title_original": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
+      "title_zh": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONFc1Unl1R1Q3TTBfQzl0MUM2QXpvOGJqYWlOVVM2TWFPdFhhMVByM1BpT2FKbUI0QXJrTXNKUFF2Q21QbHkzV2VqUm9NcVpWeVE1MXJXeHM4aDlsVmJpdDVRTHNGbnVQcHo2WGQ4LWtMSEVIV1l5TFFBUzdCVkVqVm9ZMzVKbWNvUkZ6eS1CSWZ3RE9NRWJ5d1ljOTU1RkRzNjhCc2ZLSVNuQUg4cFQ2R0JCMjY3RHVYZlRwYmZGXzhOYTA5Vk5IRFIxeDhUc0xnWVNFNll3LVdVVjZHT1JMaHBtTzBmVHZZSkJmSlhtZEVEbkMz?oc=5",
+      "source": "France 24",
+      "source_score": 75,
+      "published_at": "2026-12-20T18:17:58+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul    France 24",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "France 24"
+      ],
+      "all_titles": {
+        "fr": "Emmanuel Macron est attendu lundi au Liban auprès des troupes françaises de la Finul"
+      }
+    },
+    {
+      "title_original": "Ukraine News | Kushner und Putin: Europa fürchtet ein neues Jalta",
+      "title_zh": "Ukraine News | Kushner und Putin: Europa fürchtet ein neues Jalta",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTkFFVzh2TTJ1VmNMaGJzRnhDWWVkU3NoNFZRQl9zTzRxVDZ0SXJwYmZGWW1RZVphbU5Oakk1cTc0M1hHYmFlVnl0dTVrb0xGOFNvVFdRWGdIdENvalFGRnFCcUMxTXM4VmRBV3VvRHZnZnRvR1lodjBLOU5GbzdvREI2WUExX09UdGJwNVZDNW4xaTBGTzBXOHY1Qjc5elRKLWpMSDdLRkJrS3VNSlZZOElIMzhCaXhEbklhNkgySG5YQkRvTWphRVlndmtZM01LNzRUQXo0V193dUJ4aWoyWUNpUFZIV1k?oc=5",
+      "source": "T-Online",
+      "source_score": 40,
+      "published_at": "2026-12-20T17:38:27+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine News | Kushner und Putin: Europa fürchtet ein neues Jalta    T-Online",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "T-Online"
+      ],
+      "all_titles": {
+        "de": "Ukraine News | Kushner und Putin: Europa fürchtet ein neues Jalta"
+      }
+    },
+    {
+      "title_original": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "title_zh": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-20T17:12:28+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "First Lady Melania Trump calls Republican's Epstein allegations 'lies'\n- Published\nFirst Lady Melania Trump has said a Republican congressman who speculated without evidence that the Epstein files contain embarrassing information about her is spreading \"baseless lies\".",
+        "In a rare social media post on Saturday, she told Thomas Massie to \"learn to tell the truth\".",
+        "Massie, a Kentucky Republican who has long-criticised the president, had said Donald Trump was resisting allowing files relating to the late sex offender to become public because they contained embarrassing information about the first lady."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'"
+      }
+    },
+    {
+      "title_original": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "title_zh": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDY2b2dsZGVBZVBtSTJOdk9MSVVDdTRJYW1zd00yV09NWkNhRnk3cm1OV044M09fMVJrOFRIR3YzbzdPV0ZQTGNmSXUzb0EwVXI1d0d3QThvSDIyYVRLZXZDUG9feXFNdnMzV0xQVGxScXVDQzA1d0V0NTVBZGs0MTNKMmtZbHRhY09BeW5RcnFCMy1CNjR2WGtfMXRFYWM3Nk5XLXlLMHQzNGtjOGZrWjlMMUlURmPSAbwBQVVfeXFMUEZGRlpqbzNHVVhtdUY0ZkFxRWtBcWRLQ1JfQ1BwVGlrdmFlYmlwTnlNVkphQ3RJMzA2WWp0dFVqdXJDRW1Hck1FT3QzYkY1azRTeGRMNllneW9RTzFrX3kxM2ktLUwyaXdGUzRVTWJlSkpLOTkxVlVYU04wNEZ0YXNaeGRScHVHQVliTGtMVUVoOWdLX0ZmdmNrUWJfZlZnaDJiRVViWkw5aHFhX1JOMngyWGVXNzRPRTI1SmY?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-20T16:56:51+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea    Al Jazeera",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea"
+      }
+    },
+    {
+      "title_original": "يوميات الشرق الأوسط 20/12/2026 GMT",
+      "title_zh": "يوميات الشرق الأوسط 20/12/2026 GMT",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjejVVZV9lT01NSzc5WjdvbU5JRmswODE4M2o1QnBBUnRfckpDX3BIUWlSMkFZOEJvOTRUSnVZVlZyckE2MGlqbW41aEhwZVpTVXVJOVhvNFRYZEdiWFo1dXI4OWVwejU5dXdj?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-20T16:17:54+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "يوميات الشرق الأوسط 20/12/2026 GMT    BBC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ar": "يوميات الشرق الأوسط 20/12/2026 GMT"
+      }
+    },
     {
       "title_original": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
       "title_zh": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -54,6 +704,81 @@
       }
     },
     {
+      "title_original": "China aumenta su presión militar sobre Taiwán y EE.UU. advierte que crece su confianza para invadir la isla",
+      "title_zh": "China aumenta su presión militar sobre Taiwán y EE.UU. advierte que crece su confianza para invadir la isla",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNM1pNdlk2cWJ2LU0yZDdIakk3U1dzUE84NXZtSzlsa0xyWnlvTlc1OXhVdzhBZEo0cmJnVldvZjlnT2l0ak96d0VmNnN2eWZ4WUNoSzF5TWhFSlFQV0lFQ2pRNUp1dmpoREZzdGkyX3hmWnpFLXJNNF9jT3BXclA4R0xzeE91SnlJdS01QTEyS3drSGdQTWtScHhmeW9SVjJlZTl5NkpDd05SdVlWSm43S3VTZDNwaGwwRnlGVHhaRG5GMm1zSmdrZVdoSi1uVU9vMFpiaEFxcV9UamxEOXJ2ZGs5LTFKZ9IB7gFBVV95cUxQMkZQdmE5bDA0d3FIUmZ0UkNnd215VG4zNnNqdXRNekdzWmNQanR4Z05RdWRpWHM2NDkzcms0Q0drUDdiYW1QNnNPb2JzSmJxMHBEa2lHYkdUbHVFQXFDOU5aWFdvLU9oVTF3bHZSY3NOd0dRbFJUT1hndzdHYzdHc2U4Q24yYV9lQXBxd2hNZVFwSXpweC15VDd6TmdieFR0cE5jaWx5S3RZNUNKU3Z5SGpKZU5GdUNqREd2bjdjRHpHVUdNOWlWSjNOQzBoRC13cUwzRUV0dUd1TkZCeW1ZTWJjRU51eWxVTlo0NTVR?oc=5",
+      "source": "Escenario Mundial",
+      "source_score": 40,
+      "published_at": "2026-12-20T15:34:42+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "China aumenta su presión militar sobre Taiwán y EE.UU.",
+        "advierte que crece su confianza para invadir la isla    Escenario Mundial",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "Escenario Mundial"
+      ],
+      "all_titles": {
+        "es": "China aumenta su presión militar sobre Taiwán y EE.UU. advierte que crece su confianza para invadir la isla"
+      }
+    },
+    {
+      "title_original": "Vance calls out hecklers as he's booed at conservative conference",
+      "title_zh": "Vance calls out hecklers as he's booed at conservative conference",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-20T15:29:13+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Vance calls out hecklers as he's booed at conservative conference\n- Published\nUS Vice-President JD Vance was booed and heckled repeatedly during remarks he made at a conservative conference in Arizona on Saturday.",
+        "\"Now I know there are a lot of people out there who are frustrated,\" Vance said, acknowledging the dissenters in the crowd.",
+        "His speech was focused on setting a future vision for Republicans, who are dealing with the aftermath of massive losses in last month's midterm elections."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Vance calls out hecklers as he's booed at conservative conference"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Selenskyj: Russen treffen 180 Energieanlagen",
+      "title_zh": "Ukraine-Krieg: Selenskyj: Russen treffen 180 Energieanlagen",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSlIwN1JtN2V1bFVVMGdHekVyQ05SeXpFblltR0Z1TGl4NDM1d29OeHEyNkl6UDV4clgwWlhrY1AyMDRDd3RrWnloZ1dadUZweGZPSkl6d3ZaeDdEelNEVHMzZnZRaE5SYnNiUzB4d05LakpZRW1oU3FUZklIbEJKSjlWb3oxQQ?oc=5",
+      "source": "DIE ZEIT",
+      "source_score": 40,
+      "published_at": "2026-12-20T15:20:12+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg: Selenskyj: Russen treffen 180 Energieanlagen    DIE ZEIT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "DIE ZEIT"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Selenskyj: Russen treffen 180 Energieanlagen"
+      }
+    },
+    {
       "title_original": "روبيو: لم نقترب من إنهاء الحرب مع إيران",
       "title_zh": "روبيو: لم نقترب من إنهاء الحرب مع إيران",
       "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxNUTZ2amE3RXVFb040Mmg5UWc5TFhxM09xWk9TbVZuV3RrNDJUS1B2UEhsVU9fY1lDVzZVT3Z0R3QydUhvU25IbloxRnJWcnBkVk5ENXZrOTZMTGNyUTkyTkhYXzFHX3NVRmNyMC12MEJoUnZFMjN2OENmbGhsdHE0Sy1oMklobVFZdU14Z04ydUZjeHRXNUhMUmV6Ulc0QnZxWXJZaWNIYzRrcWxJNFlSR1pLVFVVdWpwVjMyNjRFeUVSM3NyQUNBRHhaX1VpY0MxUEtRQmZtbnRYTVAxRVBmY3ZFUGo0WDQtcEZnTGJCRGpSckNpYXJFNFNXbzFJTlFHRG9BUTlfQXJCeERWYmVTQVIzZzJBcjlxbWg0ZThBRWMxUllPaUlQSFpZeUh2UUZUazM0MHlXSlNPRl9QNlZFc0FUNHk5b0kwVUV1MWZJelU4V2oya2hMYWV5VjlDUXI3UkxnTXNmT3hNb3hOdEhWUW53TXpSQm9lSnJBMUFnUWtaNWxOM19fdHNITDZpc3JtRGVnN21zcFF1b3d1?oc=5",
@@ -101,6 +826,31 @@
       ],
       "all_titles": {
         "en": "Ukraine war briefing: Romania has ‘no doubt’ Russia is responsible for drone attacks in Black Sea"
+      }
+    },
+    {
+      "title_original": "Tschechien bleibt laut Babiš unter dem NATO-Ausgabenziel",
+      "title_zh": "Tschechien bleibt laut Babiš unter dem NATO-Ausgabenziel",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdC1Say1OWmxOZDhCdkJOdk1CenhVdDNMLWpPZVNMVW9kY0VNVm1hNWh6NHZhbzlyVnhfWTMtTkxtdFNyTm9KMVRZcm5YWnZiMnBvS0lOSmFlUy1UT1R6LW1obkJPOFk5QUk5Q19VZXV4SDVhN29NS3pPWmgzSFg0bEhob0dPbXdWbUp5MjVvYU9NRklxRGtzTHQ4ZDdpVUhJaTNzNmRpdk1OQ3hTQzZJ?oc=5",
+      "source": "Die Sachsen News",
+      "source_score": 40,
+      "published_at": "2026-12-20T14:13:40+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Tschechien bleibt laut Babiš unter dem NATO-Ausgabenziel    Die Sachsen News",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "Die Sachsen News"
+      ],
+      "all_titles": {
+        "de": "Tschechien bleibt laut Babiš unter dem NATO-Ausgabenziel"
       }
     },
     {
