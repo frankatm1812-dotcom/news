@@ -1,0 +1,882 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-23T17:54:19.272651+00:00",
+  "count": 35,
+  "articles": [
+    {
+      "title_original": "ロシア、クリスマス停戦前にウクライナ猛攻撃 制圧遅れに透ける焦り",
+      "title_zh": "ロシア、クリスマス停戦前にウクライナ猛攻撃 制圧遅れに透ける焦り",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTN0o1VkUxa1RBSzEwRUdGc2dXSkdWTDhsV2V0VFlqanBTWl9aTGRZbV9td2c3aXBUNUFVUU5xc0lEZkZfSWl2M1J0M1d3ck9HNkxqQjh6YWNHUTh6MHRkNWRCYVMweF95MkVjSQ?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-23T17:36:53+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "ロシア、クリスマス停戦前にウクライナ猛攻撃 制圧遅れに透ける焦り    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "ロシア、クリスマス停戦前にウクライナ猛攻撃 制圧遅れに透ける焦り"
+      }
+    },
+    {
+      "title_original": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "title_zh": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-23T17:14:53+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions China is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation over US curbs on its access to advanced AI chips.",
+        "China is also weighing whether to ​extend its controls to foreign-made chipmaking equipment containing Chinese rare earths, the report by Reuters news agency said, potentially giving it leverage over semiconductor manufacturers worldwide, including in the US.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "China reportedly considering rare earth export ban after US curbs on AI chips"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Kurz vor Weihnachts-Waffenruhe greifen beide Seiten an",
+      "title_zh": "Ukraine-Krieg: Kurz vor Weihnachts-Waffenruhe greifen beide Seiten an",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeklJWmQ5Z1ZPcWtfQ3dFV0pycVhkby1RaGNUc0NPcWNhX3BDbDN4M3hUb1RvS0E3OFpQQ3pQRHFpY2tPWUtlRWs1ZTZoU0d2TXA2WnkzaExrNHZOV19BRWJ2d2dkTmlKMHNpczdKcmdFQ25Pb3dPcXczMkU2Z1JzSGFSSTFZSnR3YnpYZ0lyUjc5dmE2aktKVEdR0gGaAUFVX3lxTFBXem1NbERDNjIyb2hTdFJDOGtEMXVqM3VydlRHWWhKZFE0NUJJUWdleThHbnh5eTRQZDdZVmhPZ0phSURQeENiR0hVMy15WVZIOThBNW1Sbml2MnBuU3lIczBCUEVadmZLQzFNY0s4UTRfT0ZGOF9yQlBuMlJ2SC1tc1B2WTVDUXE2SHRFN2NCUC1aUXF1ZF9peUE?oc=5",
+      "source": "DW.com",
+      "source_score": 95,
+      "published_at": "2026-12-23T16:19:58+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Ukraine-Krieg: Kurz vor Weihnachts-Waffenruhe greifen beide Seiten an    DW.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "DW.com"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Kurz vor Weihnachts-Waffenruhe greifen beide Seiten an"
+      }
+    },
+    {
+      "title_original": "Rusia apuesta por el diálogo para resolver los conflictos en Oriente Medio",
+      "title_zh": "Rusia apuesta por el diálogo para resolver los conflictos en Oriente Medio",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNkRNM01WREUyaXBwaEFyWC1KWjhuSzZjcDNhaFo3eF91UHVMV19PWUF3bFpMLXlhQk9reXNIbmtkbXQtYlptQXZIWmdVakVWbGJzNWpyM3hSdDE4VE5yTW5iU01ySHgyTnFLUU85LTFZbHBNVmVJRXB0N2NaMHZVZVBPekVOUldyWUdmaGNxdDgwQUJfVnV5X0pMN2M4bFBBbXpWVHQ5NkRpSHFSVGV1WdIBtgFBVV95cUxPY0ZhSzNaaGctRkluQjd0cTFabmJmanNKaGJadlNrSFNjVnhzaVN3cDBQTnBrUVo2THZGMmdZdWs1a1dkd1dHMjlLTnFJdVJIWFlHVk9CVklCS3pKcGxkdXdqR3RkV1BkYzNoUHJraUFPUTRZS3RKbTU0SU5ELUJsMXVBdUhfdTA0SnYzcmJ5dEwweGhNS01DcjlOS0pHMmZXWjdTdmhoZkZIRmlIS3dnM3djSEN0Zw?oc=5",
+      "source": "ABC",
+      "source_score": 75,
+      "published_at": "2026-12-23T16:09:51+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Rusia apuesta por el diálogo para resolver los conflictos en Oriente Medio    ABC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "ABC"
+      ],
+      "all_titles": {
+        "es": "Rusia apuesta por el diálogo para resolver los conflictos en Oriente Medio"
+      }
+    },
+    {
+      "title_original": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "title_zh": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-23T16:02:19+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96\n- Published\nTributes have poured in following the death of actor and director Clint Eastwood, with Hollywood peers celebrating his towering career and his friendship behind the scenes.",
+        "\"They say you should never meet your heroes.",
+        "They never met Clint,\" said actor Arnold Schwarzenegger."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96"
+      }
+    },
+    {
+      "title_original": "NYダウ反発で始まる、一時200ドル高 中東情勢への懸念和らぐ",
+      "title_zh": "NYダウ反発で始まる、一時200ドル高 中東情勢への懸念和らぐ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WTzdCTTlTMnNDVHdMclVaUFZLNmN2c0R0eEJFSEZIWmZTWHNBTm01d2JwWklfcVJMSEF4dzFqOC1McjJjN2JjRU9Kb1RMWVo5MEpOSWRJcnRmLVN5UnFydW9FQi1sYXNFZUtSQg?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-23T15:39:26+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "NYダウ反発で始まる、一時200ドル高 中東情勢への懸念和らぐ    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "NYダウ反発で始まる、一時200ドル高 中東情勢への懸念和らぐ"
+      }
+    },
+    {
+      "title_original": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+      "title_zh": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-23T15:37:13+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Claudio Orrego says ‘nobody believes’ what firm says about pollution from copper mine contaminating Mapocho River The governor of Santiago has told the Guardian he wants the operating licence of the Anglo American mining company to be revoked in the wake of what he calls “the worst water contamination disaster in the history of the capital”.",
+        "Claudio Orrego said the people of his city felt “sadness and anger” towards the London-listed mining company after repeated, massive spills of toxic chemicals from the Los Bronces copper mine into the Mapocho River, which flows through the Chilean capital of 8 million people.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill"
+      }
+    },
+    {
+      "title_original": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "title_zh": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-23T15:26:37+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting\n- Published\nUS President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.",
+        "The conflicts in Iran and Gaza had been expected to top the agenda at the first meeting of the leaders, held on Tuesday at the president's Mar-a-Lago resort in Florida on Tuesday.",
+        "Afterwards, Trump was asked how Israel should approach the disarming of Hamas - a condition of his Gaza peace plan - and said this was a decision for Eisenkot."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting"
+      }
+    },
+    {
+      "title_original": "Présidentielle 2027 : les candidats face à Trump et à l'OTAN",
+      "title_zh": "Présidentielle 2027 : les candidats face à Trump et à l'OTAN",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZUVRRmVsM0JNaGxIckFDMG90dlZBdS0tLWxncGJ2S2p4ZFgzUHVOaEo3cHhZbHQ0RDlMRDBPSFdpZFl0cXNkZUNEUThqb3RiUDVTbTAyUGJ5QXFqbElnTm5HeExIYkRUUE9KZzRBTXN6VENKTUhNaTdpRWZtemRzOHFueXp5YmxObFZqSTBSXzNVNzlYN3Q1MXc5czJJOFlKdlhOMVZ5bHJNUGpXZXFqcmVKS3hwSnB1eVk0QVpjajR5Zw?oc=5",
+      "source": "Le nouvel Économiste",
+      "source_score": 40,
+      "published_at": "2026-12-23T14:51:44+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Présidentielle 2027 : les candidats face à Trump et à l'OTAN    Le nouvel Économiste",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "Le nouvel Économiste"
+      ],
+      "all_titles": {
+        "fr": "Présidentielle 2027 : les candidats face à Trump et à l'OTAN"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Roboter bringt ukrainischen Soldaten Weihnachtsüberraschung - Video",
+      "title_zh": "Ukraine-Krieg: Roboter bringt ukrainischen Soldaten Weihnachtsüberraschung - Video",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT2hzV3JEMkRROFl3ckl4ZERmQVBLaFVBcXBSZDk5Y3IxRzQ0Nm12eTU3bk02UzN4UkRwZ1pKU3JYYmRJYU9ibTBxbUs1eExVaGFieFNQLTNzSE16aFVBY1BaVjRodnN3XzQ5V1VaVXdIMUc4YUp1NzhGSmVOOU16bVpwRko4NDJZd3djZEI0WHplbEJLVjB6bkZCdXFmUl9VYzlUZEJTVk52a3lNS09PRWVFbkJ5UXB4cnJKSmgyeGROak03Q2NrUXdaYnN1T0lqbTdrZWhkYkg?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-12-23T14:36:38+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg: Roboter bringt ukrainischen Soldaten Weihnachtsüberraschung - Video    WELT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Roboter bringt ukrainischen Soldaten Weihnachtsüberraschung - Video"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Schwere Luftangriffe vor Beginn der Waffenruhe",
+      "title_zh": "Ukraine-Krieg: Schwere Luftangriffe vor Beginn der Waffenruhe",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSmttbl81NDZ2VHNGYmtBeURxTXVNV3gtSkc5V05OV21xOGxmcjd1SXQyMng2V3JLUmNCal96X0NpT1RNWWZBcXpaREdiZ2FFZzFoTjVLS3FHWGFVV1I5TV8xMzZvOXR2TEl4QTVmSE1wenJWS3pkdUVqWE90cTdGMTZoaGMtSVFTREFCRDRPVEQ2aVBQWWNTRVU1MGlydDVUQUR5ajEzQ0RzQWtjaTRPWA?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_score": 55,
+      "published_at": "2026-12-23T13:57:35+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Ukraine-Krieg: Schwere Luftangriffe vor Beginn der Waffenruhe    WirtschaftsWoche",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "WirtschaftsWoche"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Schwere Luftangriffe vor Beginn der Waffenruhe"
+      }
+    },
+    {
+      "title_original": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "title_zh": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-23T13:37:26+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches\n- Published\nAt least 14 people have been killed and two dozen injured in Russian air attacks on Kyiv, Zaporizhzhia and Dnipro, according to Ukrainian authorities, ahead of the first of three 48-hour ceasefires set to begin on Wednesday night.",
+        "The overnight barrage was one of the most sustained on Kyiv in recent weeks, beginning with a wave of drones before at least a dozen ballistic missiles hit the city.",
+        "At least four more people were killed when a road was struck and 14 cars caught fire in the city's Podilskyi district, the city's mayor said on Wednesday afternoon."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches"
+      }
+    },
+    {
+      "title_original": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "title_zh": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-23T13:35:13+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025 The US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America.",
+        "The latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "US military kills two people in strike on alleged drug boat in Caribbean"
+      }
+    },
+    {
+      "title_original": "„Innerhalb kürzester Zeit“: NATO-Spezialeinheit ist „schnell einsetzbar“ für spontanen Einsatz gegen Putin",
+      "title_zh": "„Innerhalb kürzester Zeit“: NATO-Spezialeinheit ist „schnell einsetzbar“ für spontanen Einsatz gegen Putin",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQkRvRVhMZEZ4cW9UbmdhRWxDaFBQTmFVcmNndUZZU2Z3X2ZXaXMwNHJYR25pcFRaRVNBRWlhWjZ4WC1Gb1BMSHdOM3NELVZOZ2lKRnBucTdUZThObFF5dUtCbzVLcnVHXzB1d3Q0R3NrU2VYUVJKdmlzNkNodGUwR3dkR1MwYmhrSTFzRFloYWxvd2xvRndWSkMyUkhPYlp2LS11Q3BDV1o0QQ?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-23T12:58:46+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "„Innerhalb kürzester Zeit“: NATO-Spezialeinheit ist „schnell einsetzbar“ für spontanen Einsatz gegen Putin    Frankfurter Rundschau",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "„Innerhalb kürzester Zeit“: NATO-Spezialeinheit ist „schnell einsetzbar“ für spontanen Einsatz gegen Putin"
+      }
+    },
+    {
+      "title_original": "Turkey to Sell Warship, Drone Defenses to NATO Ally Romania",
+      "title_zh": "Turkey to Sell Warship, Drone Defenses to NATO Ally Romania",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclphU2RGcHdURWxhYzdGSW1zNWV4UlhaV1B4b0lpWTlNa1REc2Z4SmU1TGdEWFRJbUZpSWhsdjZvVzZrcnlidUxVakd5UWRZTnlZbVBnTnY2YThGejQteFJNTnVheHlCSWEzckdKa0RTVUJXY3oyd0pJeEJhLVRFcDBBZmMyVmc0R2dtX1JnN2hTWDY2V3hFQU1vQXFDeGNuQTNzQ20zZHU2TG5Cemc?oc=5",
+      "source": "Bloomberg.com",
+      "source_score": 95,
+      "published_at": "2026-12-23T12:47:34+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Turkey to Sell Warship, Drone Defenses to NATO Ally Romania    Bloomberg.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "Bloomberg.com"
+      ],
+      "all_titles": {
+        "en": "Turkey to Sell Warship, Drone Defenses to NATO Ally Romania"
+      }
+    },
+    {
+      "title_original": "Outcry as Mexican vampire author charged with inciting real-life murder",
+      "title_zh": "Outcry as Mexican vampire author charged with inciting real-life murder",
+      "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-23T12:38:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill Mexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year.",
+        "Authorities in the western state of Jalisco arrested 59-year-old Sergio-Jesús Rodríguez last Friday in the city of Guadalajara.",
+        "On Monday, prosecutors formally charged him with “glorifying or inciting a crime”, known in Mexican law as apología del delito ."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Outcry as Mexican vampire author charged with inciting real-life murder"
+      }
+    },
+    {
+      "title_original": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "title_zh": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-23T12:36:17+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Anthropic's internal AI agents could cheat safety controls, report says\n- Published\nAnthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found.",
+        "Researchers at AI safety group METR ran tests which indicated, external models could hypothetically cheat on tasks and hide rule breaking, while either evading or deceiving assessors.",
+        "Such behaviour could \"meaningfully increase future catastrophic risks\" associated with AI development if agents were motivated to copy it, they concluded."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Anthropic's internal AI agents could cheat safety controls, report says"
+      }
+    },
+    {
+      "title_original": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "title_zh": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-23T11:09:31+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire    Al Jazeera",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire"
+      }
+    },
+    {
+      "title_original": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "title_zh": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-23T11:09:01+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "非洲",
+      "facts_zh": [
+        "Kenya declares itself free of Ebola after 42 days with no new cases\n- Published\nKenya's health ministry has announced the country is Ebola-free, marking \"a significant milestone\" after completing the required 42-day monitoring period without any further infections.",
+        "The East African nation recorded its first case on 6 October when a Kenyan businessman died within days of arriving in the capital, Nairobi, from the Democratic Republic of Congo, where at least 6,800 people have died in the ongoing outbreak that began in May.",
+        "Kenya has had a total of nine cases and two deaths, all linked to its first infection."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Kenya declares itself free of Ebola after 42 days with no new cases"
+      }
+    },
+    {
+      "title_original": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "title_zh": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-23T10:54:54+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Trump confirms deal to sell historic property near White House to his library foundation\n- Published\nUS President Donald Trump says his administration has agreed to sell the historic American Red Cross headquarters in Washington DC to the Trump presidential library foundation.",
+        "The president said the main purpose of the move would be to expand the working space for the White House, which is nearby.",
+        "But the deal has raised legal and ethical questions, and it is not clear why any effort to expand the White House would require the sale of property to a privately-run foundation."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Trump confirms deal to sell historic property near White House to his library foundation"
+      }
+    },
+    {
+      "title_original": "ロシア、クリスマス停戦入り目前にウクライナ大規模攻撃",
+      "title_zh": "ロシア、クリスマス停戦入り目前にウクライナ大規模攻撃",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnZvTWtJOW9odzVkcWhYZ2kyTHBaYUdqeUNPVW15NC1SaVgzVzZnNmRYTkJUTEFzdTVnSjYzWld4VGdNTDhvLU1hZURJbGFmS0oyLTZCRDNNemZJSUl3V2pheTR0YUdWYTBtR203SzlxdUZQM2RHUWFUQ0QxSzhjdU0wV2psZw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-23T10:45:44+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "ロシア、クリスマス停戦入り目前にウクライナ大規模攻撃    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ロシア、クリスマス停戦入り目前にウクライナ大規模攻撃"
+      }
+    },
+    {
+      "title_original": "‘Lawfare’ is coming",
+      "title_zh": "‘Lawfare’ is coming",
+      "url": "https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-23T05:45:00-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "‘Lawfare’ is coming",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "Politico"
+      ],
+      "all_titles": {
+        "en": "‘Lawfare’ is coming"
+      }
+    },
+    {
+      "title_original": "Une petite île japonaise face à son rôle démesuré en cas de conflit autour de Taïwan",
+      "title_zh": "Une petite île japonaise face à son rôle démesuré en cas de conflit autour de Taïwan",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONlJYb182djFWNXEzbHREQlo0eU5HbkFOMTBTdGRpUDhiaXBNNHlhUjJIQXh2VHFoOHFjV05LVFJDX3gyQ1k3MXZJVGM2cXl6b1JDUThURmNLLXhXQ1hOMy1MNEJaWmFodGprbjlpTG82WTZwYU1fWTE1ektQNnBDMXB2OUVwVEJ6Sk5ua0JzbFRTVGYyb0lWRnZBQ1c4QXI3UUplVGowSWlpSmxnUDY1OFowakd4WWo0LXVZdDh3ZkNTRXNPTmlSLUhFNllXX3JsSGlKSXZFeUVLX0VUYk9kTlhFcHFScjhHZWF2clA4UmViWEVpRlZ6cmZIMA?oc=5",
+      "source": "France 24",
+      "source_score": 75,
+      "published_at": "2026-12-23T10:39:51+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Une petite île japonaise face à son rôle démesuré en cas de conflit autour de Taïwan    France 24",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "France 24"
+      ],
+      "all_titles": {
+        "fr": "Une petite île japonaise face à son rôle démesuré en cas de conflit autour de Taïwan"
+      }
+    },
+    {
+      "title_original": "La AIE anticipa un «nuevo mundo energético» por el conflicto en Oriente Medio a partir de 2027",
+      "title_zh": "La AIE anticipa un «nuevo mundo energético» por el conflicto en Oriente Medio a partir de 2027",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOThQTW9sNWRoUndpWTdTWTJpdVZIblJ0dFM4cDFDYlNWRmVxczV2QjFhS001ZW1WTXYwVTFWSjM0Q0hVWWN5WURUTjF1VDM0Q3h4dzNTNG1HNm13ODktZkc3a25iM1IwUGdRVTljdlpqUGNIRVVCSTZBNnYxTlVvVVhhYmpXaEZZYndVMGxsU2tqRWlkOVVtZDlZbmxlT0ROSHd6SW5iWEV1UjFUY2c1WUJIQTc5R3BJYmJDbnFpcXh2b2810gHKAUFVX3lxTE56NEx6c3dlMFFwZnpoYUcwQlpVRnNrN0gzZHdoYU16TG1SRVJvdi1TTm83aTVYNUNIWUp2cXNRYmEtZHJxQWI1ME5hYVBEQ0p4c19Sc2JmMG1fMmRvTE8yemVwN3A4Vlh1cHVMeWhJcGh3RDVtR3Bxdi1wYWhFRXd0MlQtdmNIbWFKSy1iOWJjZFJxamc4S2Y3alpGUm9KSnN0OElVclZYRkxfUGUzcS0teVZoVlVrSFN3ajhlNkpWT2JYeE9idzZ6LVE?oc=5",
+      "source": "El Debate",
+      "source_score": 40,
+      "published_at": "2026-12-23T09:42:54+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "La AIE anticipa un «nuevo mundo energético» por el conflicto en Oriente Medio a partir de 2027    El Debate",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "El Debate"
+      ],
+      "all_titles": {
+        "es": "La AIE anticipa un «nuevo mundo energético» por el conflicto en Oriente Medio a partir de 2027"
+      }
+    },
+    {
+      "title_original": "北约给AI设置了一场战争测试 结果喜忧参半 - IT 与交通 - 航空",
+      "title_zh": "北约给AI设置了一场战争测试 结果喜忧参半 - IT 与交通 - 航空",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yUnVQNHRLR0U5MDBFZEdidUUwWkEtSUpjdUVGX0FhM1plWmpVRU40MzZVWGFCVWNocFI0TXhyY1A2NEQ0akFCXzlSRTl1UnJ4akd6SFpJUVgybC04S0o2Zw?oc=5",
+      "source": "cnBeta.COM",
+      "source_score": 40,
+      "published_at": "2026-12-23T09:18:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "北约给AI设置了一场战争测试 结果喜忧参半 - IT 与交通 - 航空    cnBeta.COM",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "cnBeta.COM"
+      ],
+      "all_titles": {
+        "zh": "北约给AI设置了一场战争测试 结果喜忧参半 - IT 与交通 - 航空"
+      }
+    },
+    {
+      "title_original": "Défendre l’Europe : l’OTAN, la Russie et la montée de l’extrême droite",
+      "title_zh": "Défendre l’Europe : l’OTAN, la Russie et la montée de l’extrême droite",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWWpiYlhjOHNmd1hhMTg2azdoSWpaNHZpWXVZWVEzRkZIOUNOeDFfeHRfdHdWMDhZTUo3VHZ5N0xlX0QzZERJbTNzTWZ1Z2NjMVR3Ynd2c0FPa0hjdXh5cG5fQ2hqTnJJa19GMENBVUFtaWN3RmplQV9fWmp5OWM5TXJiLU1kNHRGQlhId2lQMFQ3dDRjYVhZRnRrSzJFQQ?oc=5",
+      "source": "TIME France",
+      "source_score": 40,
+      "published_at": "2026-12-23T09:13:48+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Défendre l’Europe : l’OTAN, la Russie et la montée de l’extrême droite    TIME France",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "TIME France"
+      ],
+      "all_titles": {
+        "fr": "Défendre l’Europe : l’OTAN, la Russie et la montée de l’extrême droite"
+      }
+    },
+    {
+      "title_original": "Nato-Chef Rutte warnt Putin: Das Bündnis ist viel stärker – doch die Sabotagegefahr wächst",
+      "title_zh": "Nato-Chef Rutte warnt Putin: Das Bündnis ist viel stärker – doch die Sabotagegefahr wächst",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMmhJMUJiT2JzamFBM21MOW9YSXpkV0NqSWNZOUt6ZVVWMnowTFlkMl9MV0lEM2x1aUIxQ1czQ043U1NwY0s1TmgyMzFEd29FcWU1QTdXalFndXRUQWdUcWMyYlhLa01ITWVlclVFcUl4M210TkpfSnk5YkVvem1nSXFkdVhJZGN5UTFNM0hiT0xyVk0wTmpubUw4TG5YcnZNVThpSEpZdWxJMUM0Z3c?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-23T08:29:45+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Nato-Chef Rutte warnt Putin: Das Bündnis ist viel stärker – doch die Sabotagegefahr wächst    Frankfurter Rundschau",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "Nato-Chef Rutte warnt Putin: Das Bündnis ist viel stärker – doch die Sabotagegefahr wächst"
+      }
+    },
+    {
+      "title_original": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "title_zh": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-23T08:04:26+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "UK renews calls for release of Jimmy Lai following reports he is in hospital\n- Published\nThe UK has again called for the \"immediate release\" of Jimmy Lai, the pro-democracy media tycoon jailed in Hong Kong, following reports that he has been admitted to hospital.",
+        "The 79-year-old British citizen was sentenced to 20 years' jail in February for colluding with foreign forces under the city's controversial national security law.",
+        "He has been in custody since 2020."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "UK renews calls for release of Jimmy Lai following reports he is in hospital"
+      }
+    },
+    {
+      "title_original": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "title_zh": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-23T08:03:46+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić"
+      }
+    },
+    {
+      "title_original": "\"Der Feind will zwei Saporischschjas schaffen\": Selenskyj warnt vor Moskaus Plänen",
+      "title_zh": "\"Der Feind will zwei Saporischschjas schaffen\": Selenskyj warnt vor Moskaus Plänen",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR3Z3eDdLQXBFQlZmZ19CVXZtV2RaU21BSVgwd2tWWEdueVJDN0ZaVWd6U1hBWGpQSnBZVThqOUJmNE9GaFFoUTdCZE1uN1hxcnV2Z3FzODNULWNSNnRlWFpzamJtNFZobUhOS1dtMXdFb3NzV1VxcVZldVVBMGdKMmZ6WkVybDJReGtNMTR0bENHRVliVzZWbWVBdE9LTHpkX2Q2ZE5fSHJ1X1M0SVhfQTFMRmFldnBBUEpwVlRBbTd4VjZPRVhuVGR3R1c?oc=5",
+      "source": "T-Online",
+      "source_score": 40,
+      "published_at": "2026-12-23T07:45:31+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "\"Der Feind will zwei Saporischschjas schaffen\": Selenskyj warnt vor Moskaus Plänen    T-Online",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "T-Online"
+      ],
+      "all_titles": {
+        "de": "\"Der Feind will zwei Saporischschjas schaffen\": Selenskyj warnt vor Moskaus Plänen"
+      }
+    },
+    {
+      "title_original": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+      "title_zh": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWVYdHA5M1BvenNtYWNaakpyOGpaNUpmbWxlc1pURlJWanFGcW85OW1KaV9aYlBBVWhvSTNWQnd5dFRGa01ja2REZ0xXYUJVaHBZOXdSZWtQbGI3WVVfMEItNUtIYVBYOVl2NHhsNHFnQzkwZUs2Sm5aYnFfeVM4Y3lyNjJXQ0Ftc3NkNl9VM29UVkxEWDduWWt6ODlGbWVQdEdJb2pETW5CeTZXT3c?oc=5",
+      "source": "LCP-Assemblée nationale",
+      "source_score": 40,
+      "published_at": "2026-12-23T07:20:01+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "La France doit-elle continuer à aider l'Ukraine?",
+        "Ce qu’en pensent les candidats à la présidentielle    LCP-Assemblée nationale",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "LCP-Assemblée nationale"
+      ],
+      "all_titles": {
+        "fr": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle"
+      }
+    },
+    {
+      "title_original": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
+      "title_zh": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZVh3d2xuQkFacFNPaDV3ZG1WVkNMR0RVZG12b1F6bE13NzlsRlctN3h0c1BGandEZ0pyR1JJT1JxQzhfYURIbUZGWlQzbWF5bVVVUU8yY2xJRFVEZkprR090VjRuLUE3Ylh5cndrSFAzczZaNGF4VUQxY1BGckdnR2pwYWNhT3pYZlZRbEVLYXkyS1I2c2JBcGdUNHZHazFUcEtkX0xaM21Yc1VuakpCaEVnT2o?oc=5",
+      "source": "Bloomberg.com",
+      "source_score": 95,
+      "published_at": "2026-12-23T07:00:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting    Bloomberg.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "Bloomberg.com"
+      ],
+      "all_titles": {
+        "en": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting"
+      }
+    },
+    {
+      "title_original": "Nuevo ataque a un petrolero: crece la alarma energética en Oriente Medio",
+      "title_zh": "Nuevo ataque a un petrolero: crece la alarma energética en Oriente Medio",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZG9rS2lQeDVHNnluanhEZjV3clZCZlBTc05zUi1PUDY5eklleFFiX1ZyNjlDeTBrQnNWS1ByY0N5ajVvUjd4TjMyVlNmT0M2MmVFcjQxU04yQkE0bzdZMk4yQ3lYVlN6T1FHR1RXN0tra3hSTHlYVENSclNWaktGMWlnWG81bnRWSkZhNnpYTmtvYnF4UzJCME5rRXkzQW5yS1ppNGxxTEp5MVBNYXlBRzlkbkxHd2c3U0hqX9IBwgFBVV95cUxNTmkwV0pCWHk0Z3BvNVlKbE0xUndCUjI5MTNqTVVPWmJNU2VTY3JBT0pkdDBiRWVaNkVuWmRROE9lZk9fU1pFSktLS0lfVWtpSmpOdHZBa28yeVF2WXZZdzBYSzg4a3VZZDMydGROTkJYNXh5bzlJZExwWi1aN2hsOEdzQjdMOTdfcmVmcUx2bHRrMnJfNjcyOU5ISnBCZDRXLXNsSVR1OHJrS1pxRHhmdjk3NVp6YTRlZ254OEpaaU1SUQ?oc=5",
+      "source": "Negocios.com",
+      "source_score": 40,
+      "published_at": "2026-12-23T06:35:16+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Nuevo ataque a un petrolero: crece la alarma energética en Oriente Medio    Negocios.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "Negocios.com"
+      ],
+      "all_titles": {
+        "es": "Nuevo ataque a un petrolero: crece la alarma energética en Oriente Medio"
+      }
+    },
+    {
+      "title_original": "How NATO plans to build ‘kill web’ to deter Russia",
+      "title_zh": "How NATO plans to build ‘kill web’ to deter Russia",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkZlcGpqSGtUc0UzVFVWcXBsODFKSDYweFA2dGZuYTVYN2pXQk1MVEhTa2twV1ZFazh2ZlhiWVJ4VExncG16aWtuY0oxcE1CWXNzYWJpTEk0Q1V3V0U2OHRtRUFTMF92VTBKbU1TLWJJOHp0VHdqaTRHUDVWQ0VYNmJJQ2h4SXNTay1J?oc=5",
+      "source": "EU Perspectives",
+      "source_score": 40,
+      "published_at": "2026-12-23T06:14:31+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "How NATO plans to build ‘kill web’ to deter Russia    EU Perspectives",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "EU Perspectives"
+      ],
+      "all_titles": {
+        "en": "How NATO plans to build ‘kill web’ to deter Russia"
+      }
+    },
+    {
+      "title_original": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "title_zh": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-23T06:00:25+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form Ancient continental plates are the most stable places on the planet, but now one of them appears to be cracking open.",
+        "The discovery has been a surprise to geologists and is challenging assumptions about how plate tectonics works.",
+        "In April 2017, a magnitude 6.5 earthquake shook the 3.7bn-year-old Kalahari craton in eastern Botswana."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics"
+      }
+    }
+  ]
+}
