@@ -1,0 +1,882 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-24T17:46:16.014559+00:00",
+  "count": 35,
+  "articles": [
+    {
+      "title_original": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "title_zh": "泽连斯基和普京称停火大体维持，乌克兰及盟友呼吁延长",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-24T17:14:35+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰总统泽连斯基表示，目前大多数战线局势平静。",
+        "俄罗斯总统普京称，发生的轻微违规行为没有重大后果。",
+        "乌克兰及其盟友呼吁延长当前的停火协议。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension"
+      }
+    },
+    {
+      "title_original": "النفط يتراجع مع تهدئة ترامب للمخاوف بشأن إيران لكنه يتجه نحو مكاسب سنوية | رويترز",
+      "title_zh": "特朗普缓解伊朗担忧致油价下跌，但年度仍有望获利 | 路透社",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DbXpJb09fZDQ5bGE3NGRZQ1F4ejBJZENneHdhYU5pemJyVS14cFVkc1hxcVJRZTdlaVZDNUJRVTFDOWNmMUhJTFo5LUcyRlM3YlFhWU1sc2JOeU5TaU9vOTI5VDZtYlk4UWl2NXMtdzlHbDVWUU5VMWEwNXo3R00?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-24T16:47:11+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "受特朗普缓解伊朗相关担忧的影响，油价出现下跌。",
+        "尽管近期价格回落，原油市场仍有望实现年度收益。",
+        "该新闻由路透社报道，涉及地缘政治因素对能源市场的影响。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "النفط يتراجع مع تهدئة ترامب للمخاوف بشأن إيران لكنه يتجه نحو مكاسب سنوية | رويترز"
+      }
+    },
+    {
+      "title_original": "Sale of Meta smart glasses banned in Netherlands",
+      "title_zh": "荷兰禁止销售Meta智能眼镜",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-24T16:40:54+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "阿姆斯特丹地区法院裁定Meta必须立即停止在荷兰销售其智能眼镜。",
+        "法院认为Meta提供的隐私保护措施不足以保护他人隐私，并禁止其使用荷兰居民视频训练AI。",
+        "Meta表示将对该临时裁决提出上诉，称其基于对产品隐私保护机制的错误评估。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Sale of Meta smart glasses banned in Netherlands"
+      }
+    },
+    {
+      "title_original": "هل تستجيب الحكومة الإسرائيلية لطلب أميركا بالانسحاب من جنوب سوريا؟",
+      "title_zh": "以色列政府是否会响应美国要求从南叙利亚撤军？",
+      "url": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxQRjNRTGZybWNTQTktLWNUU2taTkRpSFBJRmtHWkR4bF9CLXFhMGhyanBrMzAyWFZ3amVlU09pRlp1VnctdktGSE45c29UV0o4Tmg4bmlNNWEtNmtXYVNHaFVLQXh5dENwLVNtZXI3MTNTQ3lHQnRzc0NMQnBCQzV2N184NVBOWEJXeExXVUlrQVhpdjd4SHVCNnVfRlpUVy1SSGJGNW1KY2FNbWVJeEFBdVNzaDFCZ1VzbmVYd1hrTEZLRDdkWUNWNFFwaXZRcURlckJTSHpIY2RRaDRQcVpOWjBOV0pjUlVvenkzX1o0UndteDJXRjV4MGRKRURJRVpKaE5ack1QekZpdnJZS3VyTVZlZWl4dXJvVWVjLXJmYWJKTHl5R0xrZU1LbTZ3SjN3cEhzS2c5Wm5vczlvSjZOZUZQSGpzQ3R4MjQ5OEhuMHBhUHh2b0xzbml5NE02T2NpUmJFaFNtN01rdmZrOUlhUDhRc01paUcwQllEYS1ZVm1CZEI5OHJwMVlybjNwTnY4cmtxUXZ1VnpZS21mNnJLN2FINkFUNkVYcmFveGJQMHVSVThDcEJ6MlRtQUlpT0ExNS1FY0FybUhRSUN6ZGJYMElITHN3eU9RZjlEeEpHYjVFVU05MVREVlFvam5HdGJMMlZEbVgzMzhjeHlHSDBValNFaXVNS2hmWWZJcV9LbEpoMEZsSVdyaTc1WHplRDJ6WTNraGpXQWFFVC1rNC10c3h0WlQtUWp5RmdnMkx6aVB6RW9Pa1JCN0RIS3JWR0FwSm1lajJqX0RIVDZNbGZJb1hfcnlaVDQ4X3A0ZWdxQ0FLQTcxV3B1Y0p1dTdET29nN1ZwS1AzcE5YdUhrdnFNMEZHUDhVVm9yWGRFT25RMHltV2NhT3FzSg?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-24T16:36:40+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "美国要求以色列政府从南叙利亚撤军。",
+        "中东地区媒体关注以色列政府是否会对该撤军要求做出回应。",
+        "该议题涉及美国、以色列与叙利亚之间的地缘政治关系。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "هل تستجيب الحكومة الإسرائيلية لطلب أميركا بالانسحاب من جنوب سوريا؟"
+      }
+    },
+    {
+      "title_original": "ロシア・ウクライナのＸマス停戦おおむね維持、双方が一部違反主張",
+      "title_zh": "俄乌圣诞停火大体维持，双方均指对方部分违规",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORTdSRGY5Z0hvNGVmMGxXUWI0Y1YtZno4NFVXZWJTUzdhZk1EVjRXMkJ0NUg4Z2k0SG1OazFvZXExLUhHZzRpb0pXX2ctVmhlX3AzdFl5SU5XZFdWRGI0TGM3UmlyUEs0VFNEYnIzRko5Y3hyeTNnaGxiSUNTZktFSnBWb0hqdw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-24T16:30:35+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰之间的圣诞停火协议大体得到维持。",
+        "双方均声称对方存在部分违规行为。",
+        "该消息由路透社报道，反映了当前俄乌冲突中的停火状态。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ロシア・ウクライナのＸマス停戦おおむね維持、双方が一部違反主張"
+      }
+    },
+    {
+      "title_original": "ロシアとウクライナ、Xマス停戦「違反」と相互非難 米国が監視体制",
+      "title_zh": "俄罗斯与乌克兰相互指责违反圣诞停火 美国实施监控机制",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyOHZncTJZMGpBT193a3BlREVTLVpoOGtobFdPQ19qeUNaeDFLVTJKQU10TUV5elF5ZEt5RHA2MDNLR250UmExTXNlSTVUbmJSMHhOTUt2eUpVSnlKUWlUcUpteDBlZmRTX2hDeA?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-24T15:40:12+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯和乌克兰相互指责对方违反了圣诞节期间的停火协议。",
+        "美国正在对该地区的停火情况实施监控机制。",
+        "该新闻由日本经济新闻于2026年12月24日发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "ロシアとウクライナ、Xマス停戦「違反」と相互非難 米国が監視体制"
+      }
+    },
+    {
+      "title_original": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "title_zh": "巴基斯坦葬礼发生自杀式爆炸 至少19人死亡",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-24T15:31:12+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "巴基斯坦西北部开伯尔-普什图省巴拉地区的一场葬礼发生自杀式爆炸，造成至少19人死亡、50多人受伤。",
+        "当地警方将袭击归咎于巴基斯坦塔利班，但该组织否认参与，且目前无其他团体认领责任。",
+        "巴基斯坦总统扎尔达里谴责了袭击，总理夏巴兹·谢里夫下令对事件进行详细调查并为伤者提供最佳医疗救治。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "At least 19 people killed in suicide bombing at Pakistan funeral"
+      }
+    },
+    {
+      "title_original": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "title_zh": "26名玻利维亚矿工在厄尔尼诺洪水被困两天后获救",
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-24T15:23:55+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "玻利维亚索拉塔地区圣洛伦索德卢里亚卡尼金矿因与厄尔尼诺现象相关的山洪暴发，导致出口通道被堵。",
+        "26名矿工在地下被困近两天后获救，其中一名矿工不幸死亡。",
+        "救援行动由军事潜水员协助完成，他们帮助被困人员从被洪水淹没的矿井中撤离。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "26 Bolivian miners trapped by El Niño floods rescued after two days underground"
+      }
+    },
+    {
+      "title_original": "US and China agree to extend trade truce by six months",
+      "title_zh": "美中同意将贸易休战延长六个月",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-24T14:25:11+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "美国财政部长斯科特·贝森特和贸易代表杰米森·格里尔宣布，美中双方同意将贸易休战延长六个月。",
+        "该协议旨在避免对经济造成不必要的干扰，并将此前于2025年10月在韩国达成的关税减免协议有效期延至次年7月10日。",
+        "中国商务部确认了该协议，并表示双方将共同努力促进经贸关系的稳定发展。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "US and China agree to extend trade truce by six months"
+      }
+    },
+    {
+      "title_original": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "title_zh": "NASA在节日前夕分享“圣诞树”星团图像",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-24T14:22:48+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "NASA分享了一张位于距地球约2500光年处的NGC 2264星团图像，该星团因形状像圣诞树而得名。",
+        "该星团由星际气体和尘埃组成，其中的年轻恒星年龄在一百万到五百万年之间，并释放出被钱德拉X射线天文台探测到的X射线。",
+        "NASA使用假色技术将不可见光谱转换为可见光，以揭示围绕恒星的树状星际气体和尘埃结构。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve"
+      }
+    },
+    {
+      "title_original": "Ukraine war: Kyiv and European allies call for extending two-day truce",
+      "title_zh": "乌克兰战争：基辅及欧洲盟友呼吁延长为期两天的停火",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORVV1bE8yTFFseFhnbHVUVzNkZ0xHY1d3Q1hWSTd2LTV3dmQ4MzJIZzZ5N0xGd2llV2FOTDdlVWJhaE9uR2RsYmNMMk4tVjBvT1NjdWhsRFZiXzZTeUxicG9aeE14MVdLWldkWUlPdDR3TXpFTXpfUEZYaG8zSHhHcUtuZkpSR2R2RzVEUDhkaHdYRmVfLVNzdER1NjZ0WDJ2dExvYWpxTEI?oc=5",
+      "source": "DW.com",
+      "source_score": 95,
+      "published_at": "2026-12-24T14:02:08+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "基辅政府与欧洲盟友呼吁延长为期两天的停火协议。",
+        "该呼吁发生在乌克兰战争背景下。",
+        "新闻来源为德国之声（DW.com）。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "DW.com"
+      ],
+      "all_titles": {
+        "en": "Ukraine war: Kyiv and European allies call for extending two-day truce"
+      }
+    },
+    {
+      "title_original": "Peru landslide death toll jumps as rescue efforts continue",
+      "title_zh": "秘鲁山体滑坡死亡人数上升，救援工作仍在继续",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-24T13:07:54+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "秘鲁南部普诺地区发生山体滑坡，已造成至少54人死亡，另有60人失踪。",
+        "此次灾害由与厄尔尼诺现象相关的强降雨引发，摧毁了19栋房屋及2公里高速公路，并掩埋了包括两辆巴士在内的多辆车辆。",
+        "秘鲁总统藤森庆子取消赴美行程，留在国内直接领导救援与救济工作。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Peru landslide death toll jumps as rescue efforts continue"
+      }
+    },
+    {
+      "title_original": "السلام في الشرق الأوسط يتطلب أكثر بكثير من مجرد مصافحة بين ترامب وآيزنكوت - الإندبندنت",
+      "title_zh": "中东和平需要远多于特朗普与艾森科特之间的一次握手 - 独立报",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TQnMyaHBKdVJWR1YtcVItNjdQcHAwT3lZYTVwRUwwajB6bkhuMVlDTFVzQ2JpNndXQkNjaVlkZUlQRXk4RFlkUl9Nd3JIQnlfZDQydWliYVBza0psUEHSAWNBVV95cUxNcXVQZ2N2LWxQcjNfWWF0bnlzenBFZngzaC0tczFCYkhKNnlreW4tWG5iak40QmhTRzc0U2dobEtfUTJFUlZQMW1YRGtlWW9JTTJ4cnpEaHFWYXdPUEtoVTRmalE?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-24T13:04:18+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "文章指出中东和平进程需要超越特朗普与艾森科特之间的简单握手。",
+        "该观点出自《独立报》（The Independent）的报道。",
+        "新闻来源为BBC。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ar": "السلام في الشرق الأوسط يتطلب أكثر بكثير من مجرد مصافحة بين ترامب وآيزنكوت - الإندبندنت"
+      }
+    },
+    {
+      "title_original": "Guerre au Moyen-Orient : Bethléem fête Noël dans l'espoir de jours meilleurs",
+      "title_zh": "中东战争：伯利恒在期盼更好日子的希望中庆祝圣诞节",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeHE0ZWF5SUZyd1p3dDAyeERfRWNCZW5GaVZhTFB4TjAtRnk4WDQ4UmZlUjFSeWp6YkFqbmNVR1BuckJUc2VWXzMxaUFqckpRTFQ4NG1zaUdWYl9GakR4UVBKbHp5dzR2WEdnUDBDTmdiZUNsUHdTby1UaUF6bC1tdU1GTzNUbHN5UDd5dk12a1FvT0FNTUdCZlVyaDVaZjJzYUw0LU80RnFXVWpQR3NRSEZPNTZoS3o0YjhlZElCYjhia2ZNc3VtX1c1VnZaQjdaTWRSNHpfbmo?oc=5",
+      "source": "France 24",
+      "source_score": 75,
+      "published_at": "2026-12-24T12:57:53+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "在中东战争背景下，伯利恒正在庆祝圣诞节。",
+        "当地居民在节日期间表达了对更美好未来的希望。",
+        "新闻来源为法国24电视台（France 24）。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "France 24"
+      ],
+      "all_titles": {
+        "fr": "Guerre au Moyen-Orient : Bethléem fête Noël dans l'espoir de jours meilleurs"
+      }
+    },
+    {
+      "title_original": "【速報】ロシアが停戦違反とウクライナ大統領",
+      "title_zh": "【快讯】乌克兰总统称俄罗斯违反停火协议",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hV2dFZklaR2NBMDV1Y1VKdlVJTVVlVHBmYXJSUFVwQUVNOGxBaS0zU0ktLU5QSmdEYXhuRzEyb1VQeDhUaUJ3WUJqTQ?oc=5",
+      "source": "47NEWS",
+      "source_score": 40,
+      "published_at": "2026-12-24T12:37:50+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰总统指控俄罗斯违反了停火协议。",
+        "该消息由日本媒体47NEWS发布。",
+        "这是一条关于俄乌冲突局势的突发新闻报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "47NEWS"
+      ],
+      "all_titles": {
+        "ja": "【速報】ロシアが停戦違反とウクライナ大統領"
+      }
+    },
+    {
+      "title_original": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "title_zh": "著名津巴布韦反制裁活动家在南非遭枪杀",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-24T12:35:23+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "非洲",
+      "facts_zh": [
+        "南非警方在比勒陀利亚附近发现一辆撞树的保时捷，车内两名男子中枪身亡，其中一人为津巴布韦知名活动家鲁滕多·马廷亚拉雷。",
+        "马廷亚拉雷曾长期支持津巴布韦执政党并致力于推动解除美国和欧盟对该国的制裁，近期对政府态度转为批评。",
+        "南非警方已启动双重谋杀调查，部署谋杀抢劫小组和追踪队以查明作案动机，第二名遇难者身份尚未确认。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa"
+      }
+    },
+    {
+      "title_original": "Forderungen nach Ausweitung der Waffenruhe im Ukraine-Krieg",
+      "title_zh": "呼吁扩大乌克兰战争中的停火范围",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ29pZGdJYjVqOU5NbndWYkZxRFNqZE1TOGZCd0otcTdXTXNKRTFqa25obnhJbERhNkp5eHNtVWJILWdjNm5xZENsUUdrQXBxWVhJbW56ekl1XzFoakNNTEg1YkRJcWs2cmdSSkZYa0FPMUxJU3BzSkdZNWpWZEhpTUt3aGx5X3ZscE5FM1pEVWRHQnZDVFBn0gGXAUFVX3lxTE5tZVVvbHdOZWV5aUlPUmpYUW5iWjE5dGdaODE4NFNCRGV2bjh6cjZUOHZuYXJvNVdwQllXbFEwUnVXZHl5UnBkY05mNDlSc3ZLNm1FUy0tckpPanRlRWUxdDEwS081SlpuTTZmMjF5aTNyMjhlSDMwOFVKQXhlcWgyVTFTemV5ZXBUeUM0ZzdlQnBtRG9xWjg?oc=5",
+      "source": "DW.com",
+      "source_score": 95,
+      "published_at": "2026-12-24T12:03:53+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "德国之声报道了关于乌克兰战争局势的最新动态。",
+        "新闻标题指出存在扩大停火范围的要求。",
+        "该条目缺乏具体正文细节，仅基于标题反映当前冲突中的外交或军事诉求。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "DW.com"
+      ],
+      "all_titles": {
+        "de": "Forderungen nach Ausweitung der Waffenruhe im Ukraine-Krieg"
+      }
+    },
+    {
+      "title_original": "Australian mainland set for first white Christmas in 20 years",
+      "title_zh": "澳大利亚大陆有望迎来20年来首个白色圣诞节",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-24T11:29:05+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "澳大利亚新南威尔士州雪山地区在12月下旬罕见降雪，若周五持续降雪，将是大陆地区自2006年以来首次出现白色圣诞节。",
+        "气象部门警告悉尼可能经历多年来最寒冷的圣诞节之一，邦迪海滩游泳条件危险。",
+        "尽管澳大利亚处于夏季且气温通常较高，但高海拔山区偶尔会在这一时期出现降雪。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Australian mainland set for first white Christmas in 20 years"
+      }
+    },
+    {
+      "title_original": "Poll: Americans are all over the place on who should run in 2028",
+      "title_zh": "民调：美国人对2028年候选人看法分歧巨大",
+      "url": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-24T06:00:00-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Politico最新民调显示，JD·万斯和卡玛拉·哈里斯分别在各自阵营中领先。",
+        "选民在支持候选人时存在显著分歧，主要取决于其更看重获胜可能性还是意识形态纯洁性。",
+        "该民调反映了美国选民在2028年大选潜在候选人偏好上的复杂心态。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "Politico"
+      ],
+      "all_titles": {
+        "en": "Poll: Americans are all over the place on who should run in 2028"
+      }
+    },
+    {
+      "title_original": "رقائق الذكاء الاصطناعي تتحول إلى سلاح يرتد على واشنطن في الشرق الأوسط",
+      "title_zh": "人工智能芯片成为反噬华盛顿的中东武器",
+      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQaDljX0t2RVdTSU1WcWgzcDIxcUotN0NTa0YyNGlyZld4WFBvZm5oUWMxSkNmOVI1WGZjS2l4QmlaUUxaUHNFNWtkU0VyNU1uUnpEMTdWWUZ5LWkzME55aXZWSzJsa3VBVHJDUHZqSGVZRUFiYUpQdXlfVWVKMG1UUzNsdzYyTlAyVV9CYVAxajFPUWVWNWRieGN0eEY4UjVyUHlMN2trQ2FUbUNKYjNZT2pTTS1vektkRFkzNG93aVdGUUxOU2Q0MlQzcHRVLUtfajVSMTVGMFU4WWtmLTlkZ3pJcVpSTDF6VFUxWGV5LVhYM1FqRXp3TG1NeEFPano0RThTczhRUFhPMVBNUlpyNVFIbm1aamttb19sRHdRazVtVkVOdnRTZ0pwTE9oN2Uzd0ZEY2V4YTYxRjFDTjZickNaZzU2eHZfV1loRTNOaHdQOHF5T0pxNnVoSWI?oc=5",
+      "source": "الجزيرة نت",
+      "source_score": 95,
+      "published_at": "2026-12-24T10:53:24+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "半岛电视台报道指出人工智能芯片在中东地缘政治中扮演了关键角色。",
+        "文章标题暗示这些技术资源正在转化为一种对华盛顿产生负面影响的工具或武器。",
+        "该报道聚焦于中东地区科技竞争与地缘政治博弈之间的互动关系。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "الجزيرة نت"
+      ],
+      "all_titles": {
+        "ar": "رقائق الذكاء الاصطناعي تتحول إلى سلاح يرتد على واشنطن في الشرق الأوسط"
+      }
+    },
+    {
+      "title_original": "„Krieg hat sich radikal verändert“: Elite-Soldaten der Ukraine entwickeln „intelligentes Visier“ für Kampf gegen Russland",
+      "title_zh": "“战争已发生根本性变化”：乌克兰精英士兵为对抗俄罗斯开发“智能瞄准镜”",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcl9FMUV6WklfcDhRNjZ5X3RiMDgweTFBXzlYRTBZcWc5VmFwMGVsM3NRT1hYWmkxeTZZa3ZCcklvcUVqdW93OVpqaVhMTVpYUXBjTnUtOWdMS3M0aGFiUHdHcnhJVGUyMEhLRGZ5R3JCejk3YzlXbi1WZlBua1k0dlZSRnh2c21haUJNVWYyVnFpeGx6X3gyNXlEZmJNUGQtZGVPNjNlcUpNOWEy?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-24T10:26:48+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰精英士兵正在开发一种名为“智能瞄准镜”的新装备。",
+        "该装备旨在用于乌克兰与俄罗斯之间的战斗。",
+        "相关报道指出战争形态已经发生了根本性的变化。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "„Krieg hat sich radikal verändert“: Elite-Soldaten der Ukraine entwickeln „intelligentes Visier“ für Kampf gegen Russland"
+      }
+    },
+    {
+      "title_original": "In „bemerkenswerter Geschwindigkeit“ setzt Putin seine Pläne an der 1300 Kilometer langen NATO-Grenze um",
+      "title_zh": "普京以“令人瞩目的速度”在1300公里长的北约边境实施其计划",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUkJ6NktlemtwWGFlTmUyblNsQzBDOVRyeGRKeHNRVDJJWnA4UFN5eUtUWTB0MWlYYTJjNGhJZmstaktQUmhPRzd1Mm9XZzdudzRqNGZzU0RzY1FzSC1MeEd5ZGc0dUNlQXRtckl0TUpsd0pIRE9za2NDdGswd1JNVkVNRjQ2aEV0QmZDcGZxWUptbzg?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-24T10:26:45+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "普京正在实施其在北约边境地区的计划。",
+        "涉及的北约边境线长度约为1300公里。",
+        "报道称这些计划的执行速度令人瞩目。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "In „bemerkenswerter Geschwindigkeit“ setzt Putin seine Pläne an der 1300 Kilometer langen NATO-Grenze um"
+      }
+    },
+    {
+      "title_original": "Putin will Tausende Soldaten entsenden: NATO-Spezialeinheit wappnet sich für spontanen Einsatz",
+      "title_zh": "普京拟派遣数千名士兵：北约特种部队为突发行动做准备",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS0Z0M2NJekRNYVhjVmx0ek1SenVUaW5ZTGFIellhakx1N2M5ZkgzWHR3VWpKRUE5WDdORkZ2WWczRUNUNmNDam1MbDZkaUU5OW15RUFBak9makVQTEVwSUpZVk55a0owTDQtWXlHbDdmUGU1SXZfNHdhZkk5MUhpWGlQYUhiVHN4VTlKTWJhUDVYRnI0OU9QQnVXdkI4Y3hrNm5UTEJwMkt3cklWX0R3?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-24T10:26:37+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "普京计划派遣数千名士兵。",
+        "北约特种部队正在为可能的突发行动做准备。",
+        "北约部队的备战行动是对俄罗斯军事部署的回应。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "Putin will Tausende Soldaten entsenden: NATO-Spezialeinheit wappnet sich für spontanen Einsatz"
+      }
+    },
+    {
+      "title_original": "OTAN y Rusia: la pugna por la seguridad en el este de Europa",
+      "title_zh": "北约与俄罗斯：争夺欧洲东部安全",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvbEtVTTR6SlAySWx3RmV0LUJTakY4c0hCbUl0SXljY2VlRk5QQW1xclg1dWJLSDMwUXliSi1OM2o4TjVTRjh3M2E2dXJJdlNoTHJVaGg3OVEySl9tZFE?oc=5",
+      "source": "Geopol21",
+      "source_score": 40,
+      "published_at": "2026-12-24T09:41:59+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "北约与俄罗斯在欧洲东部地区存在安全竞争。",
+        "双方在该地区的安全利益存在冲突。",
+        "欧洲东部的安全局势成为双方博弈的焦点。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "Geopol21"
+      ],
+      "all_titles": {
+        "es": "OTAN y Rusia: la pugna por la seguridad en el este de Europa"
+      }
+    },
+    {
+      "title_original": "El presidente de Taiwán presencia unas maniobras militares con tanques, cazas y drones",
+      "title_zh": "台湾总统出席坦克、战机和无人机参与的军事演习",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcFMzRi16bGstaHNrSENpSHRKLWViYlhTeUFZeW9nVlJCSzlzUXdLV293ZGNmWWhpTDZucElJeGcwWXRXQlpXYlNEX1pYNXVoZUl6ZnlOalp6UURuSFV1SU5KR1FwVHlUSXMzRUVMV2RDZFg1TWRTYWplemlxTlJFSXRnUm1Ubm8zTFFfakZRcFYxV01yQVpXSFdoNElHOElIaU5TcG1oY0ozS0d6b3NZ0gG0AUFVX3lxTE9jdkFteG9YWHV2X0FCay1uU3VENGYyLWFhSjFpb0daaW4zQkpjcHRKMHFGbWZpNmFBc1Mwc2xlYmlRQS02eS1Ma1d4d0tfd0NNdmxEakRuV0J5U0dsSno5Mm56SmJtamxCVzd3S041ZGVMcUZDM05Wd05MVGF1WHRmSFQxbWktLVV5S09JbGVYOEFQRV9oeEtGQXNnQ0R0MFZiZjN6cFhkTDN1OWhkdmhxMkZBWQ?oc=5",
+      "source": "ABC",
+      "source_score": 75,
+      "published_at": "2026-12-24T09:12:26+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "台湾领导人出席了一场军事演习。",
+        "演习中展示了坦克、战机和无人机等装备。",
+        "该活动涉及多种军事力量的联合展示。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "ABC"
+      ],
+      "all_titles": {
+        "es": "El presidente de Taiwán presencia unas maniobras militares con tanques, cazas y drones"
+      }
+    },
+    {
+      "title_original": "النفط يواصل الهبوط مع انحسار مخاوف اضطراب إمدادات الشرق الأوسط",
+      "title_zh": "中东供应中断担忧消退，油价持续下跌",
+      "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPdUJ6dGNaNm1ycXptQTdXM2k5R0xTUVdyNHZZU1o0VkhQRlJBeGVzNk55dUF3dFphb0ktUFVwcmU2T054UkNvdjVfWFplWVNod3ZhMklqUFdKLXZLMUc4OGZ1TUtmXzd5d3ROb3hERlNmUjRGdGd1RFkwd2twdkR2bEhGMjJkZWpmbHIxX09ZaEEyYzA2R2VvS2dDa2JtSkpVaDZSNHFfWlJzNmlIbVBvYlZKdXdDcXNiaE1UdG05STRQNk9OalFOYkk5Q3l4UDN6U2xPZlZhVkNIOU5mX1RXdzl5eDJyUWdWb2pSUE93cTNfc0FCVzRmZDhHUFBTbTZodUFfMEtjeEttZ1g0emFXWThGOGJtdmZ5endnUVk0akxaOGIwTzlwTDU3MFN1NHAwZmhVNm16RHdnQXYybUgxQkpiS1J1R01aS1E?oc=5",
+      "source": "الجزيرة نت",
+      "source_score": 95,
+      "published_at": "2026-12-24T08:56:44+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "国际油价在近期持续下跌。",
+        "下跌的主要原因是中东地区供应中断的担忧有所缓解。",
+        "市场情绪因地缘政治风险降低而趋于平稳。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "الجزيرة نت"
+      ],
+      "all_titles": {
+        "ar": "النفط يواصل الهبوط مع انحسار مخاوف اضطراب إمدادات الشرق الأوسط"
+      }
+    },
+    {
+      "title_original": "BOLSAS DE ORIENTE MEDIO-La mayoría de las plazas del Golfo caen por la aversión al riesgo regional; Emirates NBD impulsa a Dubái",
+      "title_zh": "中东股市：多数海湾市场因区域风险厌恶情绪下跌；阿联酋国家银行推动迪拜股市上涨",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMFJfSlp1eHlQT3NQampfd3JBRlNLcGlPSFUxTUhzSENIaDNNUjRmX2tBVXMtVXlqMUNZMXBwa1J0b3VNMXFIZWo1dE5JOFFKUUxHUVh0NTlPdmFWVzNCTGI5N2RpQllTX2JLWkZSM2V0TEpja3FGNFlQdjFZQzhBeWNZM0p3eFhPekV3SkxvNm1SSjcyVEEweW1PWUthQjJOSU5iUlV2ZVVIb3ZCY25iREJMSjUzWm1FNTFHZGR3TUROWWkwTjVFbFJ6c1hoMVJDQTRobVJUR3hWVGU4Zk1oSVhmaGNOclVYMFE?oc=5",
+      "source": "MarketScreener España",
+      "source_score": 40,
+      "published_at": "2026-12-24T08:41:18+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "受区域风险厌恶情绪影响，大多数海湾地区股市出现下跌。",
+        "阿联酋国家银行（Emirates NBD）的表现推动了迪拜股市的上涨。",
+        "区域地缘政治风险导致投资者情绪谨慎，影响了市场整体走势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "MarketScreener España"
+      ],
+      "all_titles": {
+        "es": "BOLSAS DE ORIENTE MEDIO-La mayoría de las plazas del Golfo caen por la aversión al riesgo regional; Emirates NBD impulsa a Dubái"
+      }
+    },
+    {
+      "title_original": "«فوربس»: «الإمارات دبي الوطني» يتصدر بنوك المنطقة بـ375.5 مليار دولار أصولاً",
+      "title_zh": "《福布斯》：阿联酋国家银行以3755亿美元资产位居地区银行之首",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ablpBcDlsdUlQN2I2ekk2R3psT3NkeFJEdGM2QmJvQ21kY3dydzdwOWppREhtMnN2Q3BKTWtqd0c0R1FIbml0NjdYQVc5NmhGZFRJV3J3NUFmcTN2YlJZYlM2T3FhblJqYVZr?oc=5",
+      "source": "البيان",
+      "source_score": 40,
+      "published_at": "2026-12-24T08:25:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "《福布斯》杂志发布报告指出阿联酋国家银行在地区银行业中排名首位。",
+        "该银行的总资产规模达到3755亿美元。",
+        "这一数据确立了阿联酋国家银行在中东地区银行业的领先地位。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "البيان"
+      ],
+      "all_titles": {
+        "ar": "«فوربس»: «الإمارات دبي الوطني» يتصدر بنوك المنطقة بـ375.5 مليار دولار أصولاً"
+      }
+    },
+    {
+      "title_original": "Taiwán lleva a cabo maniobras militares frente a su presidente",
+      "title_zh": "台湾在总统面前举行军事演习",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT3gza1QydF8teXNWZmpzenNWcmM4TlNIMkt0dzVuTnFyazFfZTBGRVIzc043MnpiTEp2Ylo2a05qdE13aU1RS0NCNHhNbDgxRHd5dU9FTHR5dXMtYUpudGRBenZydEtOdkxYQlVJb0l0aWprR0RCcmhRdi1zcnpsSWtGWGNKcXNjdlUzcTlDQldoejFZRC00b3laMWxoVFFFclB6WkZhVdIBrAFBVV95cUxNcjYwU1hmNjJscHVGSm9yRHdPTFVBRnQ0VjlRS1RmTnlCcXhDNlFGRXpQNjVFU1dPeDNrQ0c0NDVCTjVUM1lZSThGbUlNbDJFcUR6YUwtM0N1WFB5c1dtOU5Qa3JPWGJ4RmNmdDV6RzctV0FGTmIxclRMMm5sM0VDNW9INGJIcUlka1lmRG9IX21ibGNnOGlLcjQtUnlqUVRyR0I0OWNrc2JWUS1i?oc=5",
+      "source": "ABC",
+      "source_score": 75,
+      "published_at": "2026-12-24T08:09:23+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "台湾当局举行了军事演习。",
+        "台湾总统出席了此次军事演习活动。",
+        "此次演习旨在展示军事力量或进行常规军事训练。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "ABC"
+      ],
+      "all_titles": {
+        "es": "Taiwán lleva a cabo maniobras militares frente a su presidente"
+      }
+    },
+    {
+      "title_original": "Starlink mit neuen Vorwürfen gegen Kiew | Ukraine-News",
+      "title_zh": "星链对基辅提出新指控 | 乌克兰新闻",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRkdQMDF3bld2N1VFWFFKV0lvOVdtb0sxdDBYWmRGYllkQldwTTRIUDhpbjlLNFJ4QUFIQmd2aGdxOWJ3R00waWE4VTBCeDJmS3BsR2NQS2NCcUloSGMxVGFFbTNlXzJxQnQwbzltWnhGU1BYcGxqdnpMQTRtcWpPQkFOTU5hS1hCYkdCMUEySk5ocVZWM2FPU0k1UHNZR0ZRQ3ZiWkJZRTlVVmJGWVZvVXRqaDNfOHo1TnVjRTJwUlFKLWZXeW9LbA?oc=5",
+      "source": "T-Online",
+      "source_score": 40,
+      "published_at": "2026-12-24T07:38:23+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "星链（Starlink）方面对基辅当局提出了新的指控。",
+        "该新闻涉及乌克兰局势及相关通信服务争议。",
+        "指控的具体内容未在提供的摘要中详细列出，但表明双方存在分歧。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "T-Online"
+      ],
+      "all_titles": {
+        "de": "Starlink mit neuen Vorwürfen gegen Kiew | Ukraine-News"
+      }
+    },
+    {
+      "title_original": "أقوى 30 بنكًا عامًا في المنطقة ضمن قائمة فوربس الشرق الأوسط لعام 2026",
+      "title_zh": "2026年福布斯中东地区30家最强公共银行榜单",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2EzTE1hQnhWUXJKOE80a0RucXRldDBNaHZVYW1uSW80UnFwMzZuVE1uMjkxc28xbVdGcDl2QWR0MzJPR0ktbThIN2o0bkoyMnhxTERhaDJQS21zSk9zakNXZXBIZXhuTWgtUWJaV2V2RXZQNGdQUXc1V1I5X2NQcVpCUk52RGN5VmVDV0JOb2FyZFItcVNqMElUZGk4Q29XOUJiYlRuSUJmQjhEdGc?oc=5",
+      "source": "Forbes Middle East",
+      "source_score": 55,
+      "published_at": "2026-12-24T07:22:10+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "福布斯中东发布了2026年地区最强30家公共银行榜单。",
+        "该榜单涵盖了中东地区的公共银行机构。",
+        "这是福布斯中东针对该地区银行业发布的年度排名。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "Forbes Middle East"
+      ],
+      "all_titles": {
+        "ar": "أقوى 30 بنكًا عامًا في المنطقة ضمن قائمة فوربس الشرق الأوسط لعام 2026"
+      }
+    },
+    {
+      "title_original": "Watch The Impact of the Ukraine War on European Defense",
+      "title_zh": "观看乌克兰战争对欧洲防务的影响",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWk5iUk96WWJWTHAzV1dIQjUxcEZZX21LTERQaVVLRmNTODMyQnlHWUR5Rks4MGN5V2Y3Y0ZGR1dBT05UVHFOT21ZdGtIVENYdVl4Qk5lQjhkOHZSU3VtVEs1Z0tCeHZlbmdzQXZCdi01RU9sUjZrcWZOVDYydVVIUnhuYlFSY3FDRGx3dEhuUlVGQU1MZzNrRnJVa011VWFJaFdoZU1zMA?oc=5",
+      "source": "Bloomberg.com",
+      "source_score": 95,
+      "published_at": "2026-12-24T07:06:49+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "彭博社发布了一则关于乌克兰战争对欧洲防务影响的内容。",
+        "该内容旨在展示或分析战争对欧洲国防领域造成的具体影响。",
+        "报道聚焦于乌克兰冲突与欧洲防务体系之间的关联。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "Bloomberg.com"
+      ],
+      "all_titles": {
+        "en": "Watch The Impact of the Ukraine War on European Defense"
+      }
+    },
+    {
+      "title_original": "«دي بي آي هولدينغ» تفوز بجائزة « أفضل إصدار للأسهم في الشرق الأوسط» من مجلة التمويل الدولي «آي إف آر» عن طرحها العام الأولي",
+      "title_zh": "DBI控股凭借首次公开发行获《国际金融评论》“中东最佳股票发行”奖",
+      "url": "https://news.google.com/rss/articles/CBMi8whBVV95cUxPOGF0SlNSMDdHNUkzWHRsaWdtNWdyUVdQRVZ5SS0xMDJtSVkxVWgtd2hYcFc3SEVTaC02VUdNVmxtcUdqb0hraEZMWVVsbEdrRzRIY0k3OGdBWVZRX09IUFNJVEx3U2NianlNWHFvUWVPdVE0VlpLeDVRbkJ5STkxb3pXckVWUEx1VVdlMzZQRy1yRGxEMVVwYi1oLU95RF9IYzg5Wk1ZN0JaelNSOUhJYnQyZW5oVXdsVV8wWmVIbEcxRWRJZWZCRkQ5bENMMlI0QVY0S3VFV3A3eHlQNHBsQnE4MkNzY3RCR0U4eFo1Y09KOGVwOHZ4QkpfQXVlOVItMjQ1S1pHUjdLUHFTZ1RMcXVUbTFfd0YwTGM3cXJWVHNHdnB3Qmk4bU41MFViZF9lejdPQzlSMWZ1SXlOcHZIU1hfb2s0WFE4ZXhPemJDZU0xTUFFZ3FaR2RZbW44Rm5XSUpIR1k2cS1qV0lQd0E5aXN4YTQ2Ymxzb1RxaEt5SXJvV2JqYU1fRmJtSHFLWlVMLS05MFJyaGJSNnFoQmJTaTZ6amNybVhhYUZpX3Z5bllBeEhZLUZCMUxTdXpJVlhVQ09sSmI2Qnk2OV9XZGxMYXpxai1xbDBDU3k3RExMUVlwcGM0UnY4NUY3dV8xemRHUkFja2JmNzV6empuWGZCWm1ydWNjTm1ER0JqTmRZMXRsSFZKV0dMTkNZcVdYUVMyYzJVTjJfcklTUXA0blJGcDBsSFpiNTN6MWZlaVV3Vnl5aEtoVnA2MDY5MTkwSXI3QTJ2MjVDLXktWm9vN2ozd294TjcySVR1aWRjeDVJUlNBM0Z4ZFZ5RDJIZmR1OU5pX3VxSlVlb2tQTkE2Q2JjdHZTcHRDYTFQcElKMkRickd6VUtzMDF2eFVneXB0RGNzdWRXR2lhYmg5T1FKY3RmeWhhZ1BhWU5ENTExMGthMG01cXI4bkxGdWl5eGFha2dTeTZOMG5CdXZfX1E2ZWlHVmVJWkFhZWh1VEFockFEN01pemYwREFybjNpRVo2aDV4MWlrVEtZUFFodUhvSmF6eTRCUExqX2pIc3ZWczBWSmJuczRKMmg1WU5veExGUU9XNHhJcGpoQlFwbVpIbUUtcC1jTk4yeWZtNVBwYTdDeTU0a3JKNHgycEZHdXdpWjBXckNpSHhrRHotQk1scmlXMWxJazhnZ1lZWEo0SFVjUXhZSEp3OEJXUnFKUXRaWTF1ckgtZlA3SXh0M3NrVXlyUDBqM0RPT3JWOUZHRnROdk53S1J4TFVIb1dWNDNERUhyZmZLVHl5ckF0NVlVYTRHeEk0bUpraHNPRDN2NC1SN2RIRnhhUENRWGZZc1VjUk1HU3NpVGMwazVzY0ROc2FMSFh1Nmw4ZFhkdG9FdFBBRWZRNnhIUlpwbEZ2RGt2czJWS1o2UU5aNnNDNHZnU2xiMTY2aHBTQVBtZnVRV2g5d0tpZFBCT0Z2bEpjMTUxeE1iTVo0VWo5cmU1QVhBRFZhem1UMA?oc=5",
+      "source": "Zawya",
+      "source_score": 40,
+      "published_at": "2026-12-24T06:33:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "DBI控股公司获得了《国际金融评论》（IFR）颁发的奖项。",
+        "该奖项名称为“中东最佳股票发行”。",
+        "获奖原因是该公司完成的首次公开发行（IPO）。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "Zawya"
+      ],
+      "all_titles": {
+        "ar": "«دي بي آي هولدينغ» تفوز بجائزة « أفضل إصدار للأسهم في الشرق الأوسط» من مجلة التمويل الدولي «آي إف آر» عن طرحها العام الأولي"
+      }
+    },
+    {
+      "title_original": "Nato-Generalsekretär Mark Rutte: „Wir sind so viel stärker, und Putin weiß das“",
+      "title_zh": "北约秘书长马克·吕特：“我们强大得多，普京知道这一点”",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbnlOcGQ5MFlabGhLU2dRYWFuODU5Q2oxbTFYdkwxMXcyTkQ0RzlnSlBqdUlFck1TUzZoUzFVQ3dwcHNOdm1WdU9OTkdoMFpzS1NBSjV3V0pZUFp1NjBqbTdCMGJqdXBiM1pOU21zTlhtckdsaXZhM2lrNGRCeHFkM29CVEtBeGw4R0ttOXNDU0thZk1vN2c0UmkwS0xndEwwS3dmM3dtbmk3TFF2SXRsZ05Kc0swalkxVFZGaGgxbDF0dVpveUZGT18wSmJEejg?oc=5",
+      "source": "Tagesspiegel",
+      "source_score": 75,
+      "published_at": "2026-12-24T06:00:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "北约秘书长马克·吕特发表公开言论。",
+        "吕特声称北约目前比过去强大得多。",
+        "吕特表示俄罗斯总统普京知晓北约的这种力量增强。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "Tagesspiegel"
+      ],
+      "all_titles": {
+        "de": "Nato-Generalsekretär Mark Rutte: „Wir sind so viel stärker, und Putin weiß das“"
+      }
+    },
+    {
+      "title_original": "»Nur etwa 10 bis 15 Prozent sagen: Wir sollten aufgeben«",
+      "title_zh": "“只有大约10%到15%的人说：我们应该放弃”",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzVld3hicENWRG9naFBtZkEtS2k2VWpFd1dPektjLWV1Qk5rVXRPeDNGRzBaSjBYcmoxcEY5c1RJZ090MWhaeWZxOS1McWdJWnlOTjAtcXdmbjdVNlkxVEk5Y29OcHZXSFExTHQ4NEJJenhGYVZOeXJpVDQ2Vk9WODFFbVR4UjlORkthOFItVkdxTjNpYVByb1FMSjlDLXJwTDNOMzhxSVgyT1FNSWJQU0pkRk5taXpEWWw4MWZlNTJiSTJRa1VSMU5QOHVYUkxkbVlYZFZR?oc=5",
+      "source": "Spiegel",
+      "source_score": 75,
+      "published_at": "2026-12-24T05:51:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "《明镜》周刊报道了一项关于公众态度的调查或言论。",
+        "数据显示只有约10%至15%的受访者表示应该放弃。",
+        "该数据反映了绝大多数人并未选择放弃的立场。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "Spiegel"
+      ],
+      "all_titles": {
+        "de": "»Nur etwa 10 bis 15 Prozent sagen: Wir sollten aufgeben«"
+      }
+    }
+  ]
+}
