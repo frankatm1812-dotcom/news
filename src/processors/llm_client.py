@@ -9,7 +9,10 @@ from src.config_loader import get_env
 
 logger = logging.getLogger(__name__)
 
-MODEL = "llama-3.3-70b-versatile"
+# llama-3.3-70b-versatile was removed from this account (404).
+# qwen3.8 returns Chinese JSON directly and does not spend the daily
+# token budget on hidden reasoning the way gpt-oss does.
+MODEL = "qwen/qwen3.8-27b"
 _tpd_exhausted = False
 
 

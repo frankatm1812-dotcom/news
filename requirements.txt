@@ -5,5 +5,4 @@ trafilatura>=2.0.0
 lxml_html_clean>=0.4.0
 pyyaml>=6.0.0
 python-dotenv>=1.0.0
-deep-translator>=1.11.0
 rapidfuzz>=3.0.0

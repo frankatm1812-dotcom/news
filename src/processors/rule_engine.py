@@ -6,10 +6,10 @@ import logging
 import re
 from html import unescape
 
-from deep_translator import GoogleTranslator
+import httpx
 from rapidfuzz import fuzz
 
-from src.config_loader import load_yaml
+from src.config_loader import get_env, load_yaml
 from src.models import ProcessedArticle, RawArticle
 from src.processors.source_authority import get_source_score
 
@@ -51,15 +51,37 @@ def strip_html(text: str) -> str:
     return unescape(re.sub(r"\s+", " ", cleaned)).strip()
 
 
+_MYMEMORY_URL = "https://api.mymemory.translated.net/get"
+_MYMEMORY_CHUNK = 450
+
+
+def _translate_chunk(text: str, source_lang: str) -> str:
+    src = LANG_CODES.get(source_lang, source_lang)
+    params = {"q": text, "langpair": f"{src}|zh-CN"}
+    email = get_env("SMTP_EMAIL")
+    if email:
+        params["de"] = email
+
+    resp = httpx.get(_MYMEMORY_URL, params=params, timeout=20)
+    resp.raise_for_status()
+    data = resp.json()
+    translated = ((data.get("responseData") or {}).get("translatedText") or "").strip()
+    if data.get("quotaFinished") or translated.upper().startswith("MYMEMORY WARNING") or not translated:
+        raise RuntimeError(translated or "empty translation")
+    return translated
+
+
 def translate_to_zh(text: str, source_lang: str) -> str:
-    if not text.strip() or source_lang == "zh":
-        return text.strip()
+    text = text.strip()
+    if not text or source_lang == "zh":
+        return text
     try:
-        src = LANG_CODES.get(source_lang, "auto")
-        return GoogleTranslator(source=src, target="zh-CN").translate(text[:5000])
+        clipped = text[:5000]
+        parts = [clipped[i : i + _MYMEMORY_CHUNK] for i in range(0, len(clipped), _MYMEMORY_CHUNK)]
+        return "".join(_translate_chunk(part, source_lang) for part in parts)
     except Exception as exc:
-        logger.debug("Translation failed [%s]: %s", source_lang, exc)
-        return text.strip()
+        logger.warning("Translation failed [%s]: %s", source_lang, exc)
+        return text
 
 
 def classify_topic(title: str, body: str, hint: str) -> str:
