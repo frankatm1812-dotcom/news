@@ -1,8 +1,633 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-23T17:54:19.272651+00:00",
-  "count": 35,
+  "generated_at": "2026-12-24T03:13:17.856520+00:00",
+  "count": 63,
   "articles": [
+    {
+      "title_original": "泥沼化のイラン、ウクライナ、中国… トランプ外交は「災難の年」か",
+      "title_zh": "泥沼化のイラン、ウクライナ、中国… トランプ外交は「災難の年」か",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nRGVMSS1IOGUyREFRZ1F3d2NBTDIzaUZabGdCeFJ2QklUVGtVT0tYOFdZanhTVURISDNSNW04MHNvMnBqRWE3V2VubUJsM0VmcmRCM3RSZzFWRXRReWhVaGFzcENhNzQ?oc=5",
+      "source": "朝日新聞",
+      "source_score": 40,
+      "published_at": "2026-12-24T03:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "泥沼化のイラン、ウクライナ、中国… トランプ外交は「災難の年」か    朝日新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "朝日新聞"
+      ],
+      "all_titles": {
+        "ja": "泥沼化のイラン、ウクライナ、中国… トランプ外交は「災難の年」か"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect",
+      "title_zh": "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTE9NdmgxZTN1ODNmMWJYX29hNHRDaGE2b0Zmb1JwQk5FcGhLNFMweHdNeWVNRWNvaUY5RHB4SnM5TlpZdDBzb3NVRVc3anhOQnhmeEJadE5oeWc3LXFqTFRrNTliUmhLU1JRVFpsRy11aTNPdFVzVlFwM3JEV1JBcmFPX1A4RF9UTmF2TENEN2poN2RuSmxkbUFMekR1SGlobzBodzA4SG5LWE9xRXFWR28wc0ZnMjZqRHNZVzhiOGtkZw?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-24T02:27:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect    The Guardian",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: ‘Reprehensible’ Russian strikes condemned as Christmas truce takes effect"
+      }
+    },
+    {
+      "title_original": "حكم بإعدام مسؤول سابق عن سجن صيدنايا",
+      "title_zh": "حكم بإعدام مسؤول سابق عن سجن صيدنايا",
+      "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxQY3M3NkhZd1I1NFpSb2MtcmM0R3ZBRnFkMHg4d1ZaOEVwaVRDcHEtVll3OXZVTThHa3B5WW4tUkgyLXhYZEVaT000bGt1N3YwT2VjY3dSSE5KNm5CY1pyblFGaE50eTZsRE44dXc2VVA5U1hQQW5ZMkJ2c2FodHRGTVdXR0s3OEEyTnVyWjZBZWlNNHFzUWIzT2ROSktxMzdrRzhEQUFLYzBFbkE4U0NiRURtU09CVXhxT2RhNFAwdWNZUjNnaWllNEtwMGxHYlAwREkxVEkwRG1nczUxY2VrQTdBZ2xoOUFELWd3Y01IV1BjN3RYM2RJMERJUzZ6VXE1bkVKaXRSckZtdnItbEZLMENqaDIwdXlwTkhoTG5VTnVSMUxGN2E2cHlXNkpaZFRkeEZtVjIwNFEzN21pblYyWDVGQTI2Ukt5N1UwZGJ1alozVnNPOWhKdExFYjJVZ0hmT1pwOHFRanZWaENJRzFqYVBsYWg3Um1BNWtsYkZCVUxqRlpXWUhXcDFOTU9TTUFHaHRWbWtDWnJpeHNyckVQMjVqY0Vqa0w3TUZOUHZPWTFjYl9ES1Z3bGJuWXBmOE5ZOHZjTUFMSFFPN3Jab1hHamdKc2xfVmlwYjRaT3hiaDExeGFxWHVuQ2FFTmoxRkRTR3FqUWpDNU1MOXJDVVE?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-24T02:08:50+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "حكم بإعدام مسؤول سابق عن سجن صيدنايا    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "حكم بإعدام مسؤول سابق عن سجن صيدنايا"
+      }
+    },
+    {
+      "title_original": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "title_zh": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-24T01:46:12+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Severe weather sweeps across US on busiest travel day before Christmas\n- Published\nSevere storms are sweeping across parts of the US, disrupting Christmas travel plans for millions of Americans, with Wednesday expected to be among the busiest travel days of the year.",
+        "Blizzard warnings are in effect across large parts of the central US, while the south faces the threat of flash flooding and tornadoes.",
+        "Heavy snow is hitting Minnesota and Iowa, where hazardous conditions have forced the closure of some highways."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Severe weather sweeps across US on busiest travel day before Christmas"
+      }
+    },
+    {
+      "title_original": "スペースＸ、ウクライナでスターリンク速度制限 無許可ドローン利用で",
+      "title_zh": "スペースＸ、ウクライナでスターリンク速度制限 無許可ドローン利用で",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ub3lWdmpaaEh5bEdZemUxdjVpcURPRE8zZ01yOVIzZXlnRlp3am9EV29yeWxLVUpkbDc1UU9WOUo1WmxHMHJSOEtIa2x3MGJoejViU0JYZDJpbVJGcm5FNTRoYzdOS3VoTU4zVm1tdnI2dWw4YmlTYlYyaUJQa3c?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-24T01:39:55+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "スペースＸ、ウクライナでスターリンク速度制限 無許可ドローン利用で    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "スペースＸ、ウクライナでスターリンク速度制限 無許可ドローン利用で"
+      }
+    },
+    {
+      "title_original": "Kim’s Arms Pipeline to Putin Dries Up as Ukraine War Shifts",
+      "title_zh": "Kim’s Arms Pipeline to Putin Dries Up as Ukraine War Shifts",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVDZldBOGFfTlN0ZHRTOEY3amxDUEx2ak82b1Y4UnZNU0xVaDNsY1NSN3Z2SEtzV0JkbW1fbFotbXRfbmxoMUVEYmJvYkR1WVVZVGJpMEx1cFYxOHVhYmVramN0M2pPQW1QOWJvX2JmdGdwM0xDRzVOZkVJQnBseUZFdjVGeGJ2OC1DNWE5RFBDbXY2Zlg0ejUwS1A1NHRid2lyakRWU0s0ajFnR3ZJ?oc=5",
+      "source": "Bloomberg.com",
+      "source_score": 95,
+      "published_at": "2026-12-24T01:00:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Kim’s Arms Pipeline to Putin Dries Up as Ukraine War Shifts    Bloomberg.com",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "Bloomberg.com"
+      ],
+      "all_titles": {
+        "en": "Kim’s Arms Pipeline to Putin Dries Up as Ukraine War Shifts"
+      }
+    },
+    {
+      "title_original": "ウクライナのスターリンク利用制限、スペースXが認める 攻撃ドローンでの使用を理由に",
+      "title_zh": "ウクライナのスターリンク利用制限、スペースXが認める 攻撃ドローンでの使用を理由に",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNTGJoSTNkRUtrS1cwQndyUTA0dHh6by04NFpjTndhcXNFRUM2ZmdYalF6QUt3ZHhJX2NtMl9RTHBmOEJBTnJMVkpHSTNtdFBq?oc=5",
+      "source": "CNN.co.jp",
+      "source_score": 95,
+      "published_at": "2026-12-24T00:42:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "ウクライナのスターリンク利用制限、スペースXが認める 攻撃ドローンでの使用を理由に    CNN.co.jp",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "CNN.co.jp"
+      ],
+      "all_titles": {
+        "ja": "ウクライナのスターリンク利用制限、スペースXが認める 攻撃ドローンでの使用を理由に"
+      }
+    },
+    {
+      "title_original": "企業向けサービス価格、11月は前年比3.7％上昇 中東影響・価格転嫁続く＝日銀 | ロイター",
+      "title_zh": "企業向けサービス価格、11月は前年比3.7％上昇 中東影響・価格転嫁続く＝日銀 | ロイター",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNFQyeGlTX3ZZS2VOWDlUaG1ZelZib0ptT0U1eGQzN2Nfd0oyeHd3Q0ZhX1hMa2pwYy1FY1hJZUJLZS1ZSTJDRmdmbEVITlFSc0FmSFMwRmVMQmhrbzVCTm1idVpZMFlhSENIZl9WZEEtYXhqU0hxVlNFeFVERjVacGJuRXFtS0JSNjd0VTJDT20?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-24T00:31:13+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "企業向けサービス価格、11月は前年比3.7％上昇 中東影響・価格転嫁続く＝日銀 | ロイター    Reuters",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "企業向けサービス価格、11月は前年比3.7％上昇 中東影響・価格転嫁続く＝日銀 | ロイター"
+      }
+    },
+    {
+      "title_original": "【随時更新】ロシア ウクライナに軍事侵攻（12月24日の動き）",
+      "title_zh": "【随時更新】ロシア ウクライナに軍事侵攻（12月24日の動き）",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzdXVraGFHR05JejNJWXlyb0ZTVXV0UnQxNG42Zk9Mb2tBXzgtWExnOFBPajJaRDQ5bWs5eFpZaWtxb2h2Z0g2bExwMzUySzdvQkswY242Y01YYnZDNEJN?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-24T00:07:48+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "【随時更新】ロシア ウクライナに軍事侵攻（12月24日の動き）    NHKニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "【随時更新】ロシア ウクライナに軍事侵攻（12月24日の動き）"
+      }
+    },
+    {
+      "title_original": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "title_zh": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-23T23:54:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Musk's SpaceX says it restricted Starlink in Ukraine over drone use\n- Published\nElon Musk's SpaceX has confirmed it imposed speed limits on ‌its internet satellite service Starlink in Ukraine in October, saying the country had violated the terms of its contract with the US government.",
+        "The restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine.",
+        "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity during its war with Russia."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use"
+      }
+    },
+    {
+      "title_original": "ロシアとウクライナ、2日間のクリスマス休戦入り-和平交渉なお停滞（TBS CROSS DIG with Bloomberg）",
+      "title_zh": "ロシアとウクライナ、2日間のクリスマス休戦入り-和平交渉なお停滞（TBS CROSS DIG with Bloomberg）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mQ3NWRk9Wd2k2SjVqWmhZUllYcG1FbWFfZnZUNlc0TkFDSFRyN01nR3REWmRqM3hjelpnODRwemRCYUtySHVlWXUwZ1NrWDZlTGdtem9ac0JjNVBtdm45R0NfVzVFdjN1YmpjeWh2ZmpvTzQ4dUxlTzh1LUlsekU?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-23T23:06:03+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "ロシアとウクライナ、2日間のクリスマス休戦入り-和平交渉なお停滞（TBS CROSS DIG with Bloomberg）    Yahoo!ニュース",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ロシアとウクライナ、2日間のクリスマス休戦入り-和平交渉なお停滞（TBS CROSS DIG with Bloomberg）"
+      }
+    },
+    {
+      "title_original": "SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality",
+      "title_zh": "SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5veDhKRElfV19xQTFyQmdYUUh3Tk9Sc3Y0ZzFnV3ZDdHZoLTI4dkViUnJic0tBblVwekVWeElZX2ZTcTFEQVBBVkVxV21Qd9IBUEFVX3lxTFBrZWJvd2U4aE5CRTdwY2dqR0xsN2kyY1o4c1R4QWtQTFdwQk1jLTRJOE1HV2taOGM2bVVYSkprTkd2bDN3OVc5NG9KeUJ4c1Ey?oc=5",
+      "source": "Radio Free Europe/Radio Liberty",
+      "source_score": 55,
+      "published_at": "2026-12-23T22:50:29+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality    Radio Free Europe/Radio Liberty",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "Radio Free Europe/Radio Liberty"
+      ],
+      "all_titles": {
+        "en": "SpaceX Admits Starlink Curbs That Hamper Ukraine's War Effort As Kyiv Challenges Their Legality"
+      }
+    },
+    {
+      "title_original": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "title_zh": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-23T22:46:32+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Dozens of workers trapped in mine north of La Paz while tens of thousands of Paraguayan families displaced Dozens of miners are trapped at a Bolivian goldmine after deadly flash floods, and Paraguay has declared a climate disaster as Latin American countries come under the grip of an unusually powerful El Niño.",
+        "In Bolivia, 36 workers are believed to have been trapped and two of them are reported to have died, according to Eustaquio Huayta, the mayor of Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: SpaceX: Starlink-Tempolimit in Ukraine teilweise aufgehoben",
+      "title_zh": "Ukraine-Krieg: SpaceX: Starlink-Tempolimit in Ukraine teilweise aufgehoben",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0g0SS1zelhTVTEtRVJjTHdDSmtiTzdXenVOSnR6V1pMdGJrcXUwSUhqMGZDQ05CNnRiZ3JvaGx1MVhYQ29pSF9NdzVhNFRtTkNUQTNIWTZuT0paZ0dNSjF0M1I3UlZUUmFKQ1Yxazk2TWZaaDZJLVh1aFB0RGhtTE1udjYwbXl2RUVNZnhwZ1pRbkQ3OWlUNGF3?oc=5",
+      "source": "DIE ZEIT",
+      "source_score": 40,
+      "published_at": "2026-12-23T21:56:12+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Ukraine-Krieg: SpaceX: Starlink-Tempolimit in Ukraine teilweise aufgehoben    DIE ZEIT",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "DIE ZEIT"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: SpaceX: Starlink-Tempolimit in Ukraine teilweise aufgehoben"
+      }
+    },
+    {
+      "title_original": "تعيين كاثرين بولارد قائماً بأعمال الأمين العام للأمم المتحدة لشهرين",
+      "title_zh": "تعيين كاثرين بولارد قائماً بأعمال الأمين العام للأمم المتحدة لشهرين",
+      "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxNTW1rSUtHUFdzZ0tZOWpkUVZHMW9leW5mRUE5REtyQm9sNWIwQUc3RmQwc3lPbmF3YVRCUlhvSzBfeHprQUF5ZGhCXzB5Z1ZjM3MwWkl5cTFranp0ZHoyMWlSTXpneDhDWk9PV0M3eXpNUEx2ZVFkb3l6SFkwaHZSU0ZjelZtdzd4NVVxbzFDcVVmY19EMHVfSTU1WkI1WUhWQmg2TzF3TUEwdlJSVEZCWjgzMFN0R1hSRHQ1bTN3Qm5Pamk2eHF5N0dpWHhzVzc5M0R2d3Z4dTVieG9fTVZSUjk1ZlgwbTFOMHpESFRqUW9wTWpLNnJfR2lOeDJUTzh6ZU4xM3g0MDZiT2ZZSEVJZFJab0RQYVRWVWd5aUlpM0R5cDRVQjRnNHpjQXZlRWYtRnBlZGRLblZXLWV0T05mRTRjRnZLUXRKaHN0UE5RX2luY2kzOHRKcEREanpkRTNtdU5VT19TUXhMWTlnUEVpaEF1VUg0UDlEWldlekJSdEZhcHRCaS1RQ2h4R284N1Bxa1dteDlLb1NKTl9GZmhOSE5PZzZPQjVYblU0NjFFRDcyTXRZeWZzcGg2UU1RUm9odGtpcHdxWGRER0IxZjdXaXQ4MTY0Z1R5VE9jRlBZcV85MC0zVWp2aFBIbG1kZC13MGxPUk5GV0M0N2tNNjN5QjMwN3U4MkN4akpQQUFTTXdjaTZDb3ZOSUVfTVQwOERWZ0w5V2Jhdmtzc011cU01OFl6TTF2OGlaLUtSbzhGVU1TVUNkcWo3cmpGclpydw?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-23T21:40:46+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "تعيين كاثرين بولارد قائماً بأعمال الأمين العام للأمم المتحدة لشهرين    الشرق الأوسط",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "تعيين كاثرين بولارد قائماً بأعمال الأمين العام للأمم المتحدة لشهرين"
+      }
+    },
+    {
+      "title_original": "Feuerpausen über Jahreswechsel: Erste von drei Waffenruhen im Ukraine-Krieg beginnt",
+      "title_zh": "Feuerpausen über Jahreswechsel: Erste von drei Waffenruhen im Ukraine-Krieg beginnt",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONDZxZ3ZNLWdtUHBpcUlyUE9qbndoUFNGY0hSbGM1UW10UEdHWmpNaXlEa0VGbVdSMUp4OVlMbWRmMFZBZ3ZKYjhJUUNmQUR1bUdETnFLVm9tS2VhRm12VG5YbGp2R0pyTUJra2pSaXhuUEhBWGMtSjJFbk56djRCRklyVlRVeGx3SXJHZ3hTVjJyUldjaWhFaUUyc1hGRV84RGFneExCenhaT01MVy1NczNYcHZfTGd5XzdaME5leWZCeThFY21OM0QxdmpmNFYwUEJmREFSWjEzUG1J?oc=5",
+      "source": "Tagesspiegel",
+      "source_score": 75,
+      "published_at": "2026-12-23T21:23:03+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Feuerpausen über Jahreswechsel: Erste von drei Waffenruhen im Ukraine-Krieg beginnt    Tagesspiegel",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "Tagesspiegel"
+      ],
+      "all_titles": {
+        "de": "Feuerpausen über Jahreswechsel: Erste von drei Waffenruhen im Ukraine-Krieg beginnt"
+      }
+    },
+    {
+      "title_original": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
+      "title_zh": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNGhFdkQzTm1KMzJSWEswc091LWR1YS0yQmdKdTBES29PblNlVzRPM0VLZTNJRlJURy0xN21iMjNkbE1adEFCeEhuV0t6NF9yZEJlX21iMkdycHNrMXBWQlFBRENwNFdnYXNXMFlLUWlQWFBUZjMtXzdlbDIzR1ptYzZzRG9ZZldCaUhNQXRBdEppQnh1b01DczAxWEt2M2k2S2JuYmRQejR6R0lZV19SUk9zVGkxZTlSMXloY253Mmcza2NxN2k2RVg1N1drVy12WlF2YVJRRkdRa2VS?oc=5",
+      "source": "Spiegel",
+      "source_score": 75,
+      "published_at": "2026-12-23T21:11:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe    Spiegel",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "Spiegel"
+      ],
+      "all_titles": {
+        "de": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe"
+      }
+    },
+    {
+      "title_original": "ロシアとウクライナ、年末年始の停戦入り 黒海も条件付きで対象",
+      "title_zh": "ロシアとウクライナ、年末年始の停戦入り 黒海も条件付きで対象",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YS2VsVC1UaV9QTEVWVlg4WGtYOGIxeWY4OUxTdk1YNExWQVRLVmdSRVZrRlg0cERZdTZYb2ZKUEw5anBBTU9rQkRtQ0JuSlFJTExBQ0xrcDlwb2pxVUFXaU13cnA2Mi1WMGcyTg?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-23T21:05:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "ロシアとウクライナ、年末年始の停戦入り 黒海も条件付きで対象    日本経済新聞",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "ロシアとウクライナ、年末年始の停戦入り 黒海も条件付きで対象"
+      }
+    },
+    {
+      "title_original": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+      "title_zh": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-23T20:55:41+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from ⁠making more than 4,400 ⁠Somali immigrants who were ​admitted as refugees subject to deportation.",
+        "In an order issued on Wednesday, US district Judge Myong Joun in Boston halted the move until 8 January while he considers a legal challenge.",
+        "Continue reading..."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Trump administration blocked from deporting Somali immigrants admitted as refugees"
+      }
+    },
+    {
+      "title_original": "（Ｑｕｅｓｔｉｏｎ）ウクライナ侵攻、なぜやめない？ ボロディミル・エルモレンコさん",
+      "title_zh": "（Ｑｕｅｓｔｉｏｎ）ウクライナ侵攻、なぜやめない？ ボロディミル・エルモレンコさん",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVWGJwd1hHblNKRko2ekhNckM5S3Q2Z05nNUpWV3p2THZpS2ZOWVNTb3BvcFR2Z2VSZTZKRXRwWmIzeHByUVRqRnFYU0VyUl81dVN0UVhiSjhoakpv?oc=5",
+      "source": "朝日新聞",
+      "source_score": 40,
+      "published_at": "2026-12-23T20:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "（Ｑｕｅｓｔｉｏｎ）ウクライナ侵攻、なぜやめない？",
+        "ボロディミル・エルモレンコさん    朝日新聞",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "朝日新聞"
+      ],
+      "all_titles": {
+        "ja": "（Ｑｕｅｓｔｉｏｎ）ウクライナ侵攻、なぜやめない？ ボロディミル・エルモレンコさん"
+      }
+    },
+    {
+      "title_original": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+      "title_zh": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-23T19:55:03+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties\n- Published\nWhen Cathal Lynch first arrived in Sydney four years ago as an Irish backpacker, there were many unknowns.",
+        "But one thing he knew for certain was where he would celebrate his first Christmas in Australia: Bronte Beach.",
+        "\"It's the event to go to,\" the 29-year-old told the BBC as he headed for a dip at the same beach earlier this week."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties"
+      }
+    },
+    {
+      "title_original": "Southeast Asians lured into Russia's Ukraine war by fake job offers",
+      "title_zh": "Southeast Asians lured into Russia's Ukraine war by fake job offers",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOamJRQzMza2N4RU5iUk14UWxQZlVIalBMRGNZd19MZ2FERmd6N2NOU2NIMG1pSGQ2YVQ2QXl6bndxWXFoY2ZQMnVWc0VpT3o0WXRmSHpwUTBhb00tWDVTTUM1dzNPS3pVLXpRTGJiVEt4dFpYRHAyNVhmTWUxVGdUbHhLblNlc1FsQTJweXMydzNKWEQta2tNR0dMNFlnamRybkpWbmdZQ29abUZoNS1FZFdB?oc=5",
+      "source": "Nikkei Asia",
+      "source_score": 95,
+      "published_at": "2026-12-23T19:34:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Southeast Asians lured into Russia's Ukraine war by fake job offers    Nikkei Asia",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "Nikkei Asia"
+      ],
+      "all_titles": {
+        "en": "Southeast Asians lured into Russia's Ukraine war by fake job offers"
+      }
+    },
+    {
+      "title_original": "La guerre au Moyen-Orient a aussi influencé le marché de l'occasion: une voiture sur cinq achetée sur Leboncoin est électrique (elles ne représentent pourtant que 5% du stock disponible)",
+      "title_zh": "La guerre au Moyen-Orient a aussi influencé le marché de l'occasion: une voiture sur cinq achetée sur Leboncoin est électrique (elles ne représentent pourtant que 5% du stock disponible)",
+      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPd0xlcjh2dG1sTmlaaFluX2ROMXR2U0ZLdVdWTEtfQm83TmlLWlJ2QWxnY0pwMlZDU2tzMlNuY2RkUHFlNzl3b0pFWFM5aUZWb0ZqQm9zTFVBSE93RTExQ2pydzBPTkhXak00Nlp4cWxfLTdVVnBRUzh1OGhycE9YeE56dUlkb0p3ejdNRldVdl94MHBCeGJNZ3ZzVXpsNF9aUUdERjNmeHN6aVBhdnVXTTlaVlFlOXBuLVUtWldRd0FTOE9nV2N1eVhhX3VSU2h2WXpZU1Fsa1hpTDBYS2NzVDRRN01mcDFqdDVwdzBDYUJObmo4eDJIbllMbS1lZzdTeG51d1MzU1pEcjM5cExWR1hFZ1BBQTlMSkRjN3p3eERwWDMxWjVCZ21qZjFMWUNUNTBjSVFuUFd4S0lSTURpMkhxczNkVHVncnpqcGxYOEQzcUxuSVRWY3N6RnZPejdva3JmaHpwRzlBQQ?oc=5",
+      "source": "BFM",
+      "source_score": 40,
+      "published_at": "2026-12-23T19:10:11+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "La guerre au Moyen-Orient a aussi influencé le marché de l'occasion: une voiture sur cinq achetée sur Leboncoin est électrique (elles ne représentent pourtant que 5% du stock disponible)    BFM",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "BFM"
+      ],
+      "all_titles": {
+        "fr": "La guerre au Moyen-Orient a aussi influencé le marché de l'occasion: une voiture sur cinq achetée sur Leboncoin est électrique (elles ne représentent pourtant que 5% du stock disponible)"
+      }
+    },
+    {
+      "title_original": "Six people arrested in Panama over deaths of two American women",
+      "title_zh": "Six people arrested in Panama over deaths of two American women",
+      "url": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-23T18:40:47+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "Lyn Bishop and Desiree Wells were found shot dead on 14 November in suspected ‘femicide’ on Bishop’s cacao farm Six people were arrested in Panama in connection to the deaths of two American women who were found fatally shot in one of the women’s residence.",
+        "Lyn Bishop and her friend, Desiree Wells, were found dead on 14 November at Bishop’s cacao farm.",
+        "Both women had been shot in the head, authorities said."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Six people arrested in Panama over deaths of two American women"
+      }
+    },
+    {
+      "title_original": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
+      "title_zh": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSTdrNlNfX0NNQVpRSkFWQ1FKZjAyc2hmVVNqcHM0bmYwRlFEWW5aYUhYMUIwS0JvQXJaVHE0RnZPRm5rajVyNnYxRzFxYjd0MU9DTjBndFlMc09vQkZFc2dMSjQ1ckQzSzdJU21PODQtZFZRMjl0cG9TaFJZOUwtcWlfQlBHVkF4b2hTS3BlQTY3dklNaGM3Y0N5aUdMZkQzWGpUU1hPbVFHUzdkYWw40gG0AUFVX3lxTE1sMVI3YXhwUFY4NlVDNTVBSjl6WExRWkh0ZWVWc2FSRmc5TnFOdmEwMlJ5UzN0dVN1UkVXcWpGMktjVlhNZFpZS2tqamhQOGw1Q1hlXzNSSXpnaVJoblRwenJaRFZWcTZRTjBQa1BOYm9KTlN2MTFjSnZTQXFiM1R3U2pZRm1XdUU3eUlId2dzM1FvVkw0S05Ob3B2bFNhYzFETXBpeXI5bndoenVVZmF6NnB0WQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "source_score": 75,
+      "published_at": "2026-12-23T17:56:27+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war    ABC News - Breaking News, Latest News and Videos",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "ABC News - Breaking News, Latest News and Videos"
+      ],
+      "all_titles": {
+        "en": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war"
+      }
+    },
     {
       "title_original": "ロシア、クリスマス停戦前にウクライナ猛攻撃 制圧遅れに透ける焦り",
       "title_zh": "ロシア、クリスマス停戦前にウクライナ猛攻撃 制圧遅れに透ける焦り",
@@ -51,6 +676,81 @@
       ],
       "all_titles": {
         "en": "China reportedly considering rare earth export ban after US curbs on AI chips"
+      }
+    },
+    {
+      "title_original": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "title_zh": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-23T16:56:28+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Hezbollah supporters disrupt Beirut airport access as protests intensify\n- Published\nLebanese Prime Minister Nawaf Salam has ordered firmer measures after supporters of the Shia Muslim militia and political party Hezbollah stepped up their anti-government protests and closed down much of the capital, Beirut.",
+        "Roads were blocked with rubble and burning tyres on Wednesday morning, traffic came to a standstill, and with access to the city's airport interrupted, travellers were forced to walk for half an hour, carrying their bags.",
+        "Hezbollah has been holding protests for three weeks to urge the government to reverse decisions targeting its military activities."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Hezbollah supporters disrupt Beirut airport access as protests intensify"
+      }
+    },
+    {
+      "title_original": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "title_zh": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-23T16:54:36+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "Finland says unmanned object shot down after crossing eastern border with Russia\n- Published\nFinland's Air Force has said it has shot down an aerial object which crossed the country's eastern border with Russia.",
+        "The object was likely an unmanned aircraft or missile and was destroyed in a sparsely populated areas in central Finland after being tracked by fighter jets, officials said.",
+        "There were no injuries."
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Finland says unmanned object shot down after crossing eastern border with Russia"
+      }
+    },
+    {
+      "title_original": "北约一无所知！俄首次公开神秘武器“音叉”存在，“领先于美国，已启动量产”",
+      "title_zh": "北约一无所知！俄首次公开神秘武器“音叉”存在，“领先于美国，已启动量产”",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONGg2anV5dWFlR0JVYU04LTFwNzNhSENfVHcxRnJpM3BDQ3dWeU1sSE92TXVINTZYN1QteGpqWEdOSE82Tjc1c0oxR1c2VXhzN2FKd3hrVHBZUm95SVlkVDkxXzRDZUF6ZVBDaXFfZGttN2hMc0JuWmZjbFlwSlloUG9idTZ2SmhiQU1STQ?oc=5",
+      "source": "搜狐网",
+      "source_score": 40,
+      "published_at": "2026-12-23T16:36:06+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "北约一无所知！俄首次公开神秘武器“音叉”存在，“领先于美国，已启动量产”    搜狐网",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "搜狐网"
+      ],
+      "all_titles": {
+        "zh": "北约一无所知！俄首次公开神秘武器“音叉”存在，“领先于美国，已启动量产”"
       }
     },
     {
