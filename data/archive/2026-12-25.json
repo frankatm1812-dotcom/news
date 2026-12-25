@@ -1,8 +1,683 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-24T17:46:16.014559+00:00",
-  "count": 35,
+  "generated_at": "2026-12-25T03:06:28.789849+00:00",
+  "count": 65,
   "articles": [
+    {
+      "title_original": "اليابان توافق على دفع 10 مليارات دولار لاستضافة القوات الأميركية",
+      "title_zh": "日本同意支付100亿美元以驻留美军",
+      "url": "https://news.google.com/rss/articles/CBMiygRBVV95cUxNWGdqNG1IdFFqdlZRNVVOX3dhY1M4NXRsZTBGYlV2MnhXbC1BWEgtQWk1R1RCa3Z1eE9DMkxDNnBvdmJCYWNjdThrWGxnRUduN002c2U3REtIQXk5cVhBb0JTNlBOSEptamZ3SktQSTZQVTVHU0UyUlRrdUxyZ0RmY19zQUlxQzN3WS1MYlRGLURSZG54VTZEc0ZkZHplLXRIWjV2NVhnYzlra3hQYksyQkJUeUpTWFV2ZmNGVXlwWGdTcGhSSE4zN21zXzN2Sk1wY01mVWNaMGdKNjV5N0lhblRlZ3I0a1JQYzVPdENBd3lWZkhtVDJtUktwR29CRU5pNjEtaVlKWHVFRVFnVmViRThycDNMMzNYcXE1WDZqTmU3VVdKQkpjUnVuUEZuYkZoaGp3SHl0QkJEUmJJVE1EMUVob0dFbGlNV3kwMjRLbXBHZ2NBZTRnU01iUzdWcjhfRjdqOWVvNHRoQk10cUIySlM2STZrckdZTjJTbDhvaWVoaXFTQVktY19BWmVYSXpFUlZNVHRRR3J4aE1OczNtUXNTa1NzRkRjWUVrNzlfTDRrSHFTbTY3Zl9QUmw0TE5DcGJxdnJpa1hNRGFrbFJQMnJWcEJFdzEyYVVuc2NfUFRQc3NZclRua0psSTdqTTJBN08xLUZoM1R2MlRhRFRqcVNDWFZiMDdFRWdNMG9qUV9Kam50VG5kME9aazYySzVpdm96OTlMU2VPTUJnZUc2clNSMmpJeU1kWVJab29NVFl5WVZrNkdhR0lR?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-25T02:40:01+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "日本同意支付100亿美元用于驻留美军。",
+        "该决定涉及日本承担美军驻扎的相关费用。",
+        "此消息由中东报报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "اليابان توافق على دفع 10 مليارات دولار لاستضافة القوات الأميركية"
+      }
+    },
+    {
+      "title_original": "外交部：中方一贯反对北约翻炒所谓“中国威胁”",
+      "title_zh": "外交部：中方一贯反对北约翻炒所谓“中国威胁”",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORmtzSDYwb1REZ3dWZEl5cHpWZ0pDMGtROHhJbFlPTTJWTXlfTEFsRWlUTnRXa1Z0MXhuaU56T2VDamxYU1B2TnhuQ1BWa0RPYjZPUW54aXFWY054bVhFN1dxV010OHIzTWxINnpEZ1Nac1JRc041NWZ5Qi1TWkxjMGdhLS1rMEQ3?oc=5",
+      "source": "搜狐网",
+      "source_score": 40,
+      "published_at": "2026-12-25T02:34:13+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "中国外交部表示中方一贯反对北约炒作所谓“中国威胁”。",
+        "该声明由搜狐网发布。",
+        "中方对北约相关言论持反对立场。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "搜狐网"
+      ],
+      "all_titles": {
+        "zh": "外交部：中方一贯反对北约翻炒所谓“中国威胁”"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Russia has received ‘no other’ truce requests, Putin says, as first ceasefire appears to hold",
+      "title_zh": "乌克兰战况简报：普京称俄罗斯未收到其他停火请求，首个停火协议似乎正在维持",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV2RzTEVCY2x5NkZhcGJUQS1BUzlFV09fdFk1T0xhaTY3Qm5ZeUhuejVWVWlMYnUzTGdfdEdDMTItd0FTMmtkaFpxb09JR0FBM1lmLV9WMEpQdl8wVTk3MUFybHhnZ3NDRjBKMkprcU1PZXJpZGRiRU5EV1l0bDliWXgwOWdhbHloTjlXVmZ0Y1VQNmR6ZEllSnpMMTZnSWxzMnpIT1B2bklmTWxYamFUSW1aYW1VY2FIUlFMLXQ2OXFOanRzNWV5Z0NqanQ3VWJyeThtUF9LX09kLTlOVWhJcVRHQ3pYUkhkblNyXw?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-25T01:48:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "普京表示俄罗斯未收到其他停火请求。",
+        "首个停火协议目前似乎正在维持。",
+        "该简报由卫报发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Russia has received ‘no other’ truce requests, Putin says, as first ceasefire appears to hold"
+      }
+    },
+    {
+      "title_original": "ترمب: سأصادق على تشريع يشدد قيود حصول الصين على رقائق الذكاء الاصطناعي",
+      "title_zh": "特朗普：我将签署加强限制中国获取人工智能芯片的立法",
+      "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOS1BuUG0wNEYwZzJGT0c5MWxtUjhlR0h4WlRwXzg4cW54SHMtbVBfT1FBQW4yMkNod0doMlI3bGNGZlBya0dacFp6TjJuX1ROM2ZIX1dud1dtNzZWMVZ4a0JJcGQ1U2hUM05nc2NmV1pEXzQ5b2d0ak13RktIYnRja1VzXzRrS19yeXJIZkVDb0xfak0xRTZUM011VXU0QXFPSVd1cXJWTUZ5bnZkcXA3cVpoZnFtVFFUeFE3Ykd0NEZOeU5aWTNQUnROUHRaMDZfNlMtazcxZTBEZkl3WldURFU0ZHFSSWxXZ0lHLS1kbl9ablUyVTgzZ1hlXzdoWEtNTTJlZXhxbnhQbUlTeHdVbUZrMzdoc1hUVUN3TXVUN0liSU1JUGdueU14Q0RmQlN2bTN2OGoyZU9KMVNSalQtWkRjNDlLODllekVGWFUwc1V1RGZOSTVPZmJSRFhMQllIb1FpbHlRcHlhY2hfMy0xbFpGb29rTjZoVnRXTFRnTUFpc19MaHFvOUQ4TzhWV1NKVGVfQmVXd21iOG93UzgwVHdCbktkRDFsVWFVTTN2SmZ4TEVyUkRFM2czbUZDSFMwSWtUUnRYZ2RrRmc4eXZpMDk1OGxmWDZZZEwxejR3QTNOTGdsMFllQWxHeXZ6LVZ0Ulc1RnpUOUdzRmgxREx2NU9ybGdQQjVKRHQ5N18yRzI5WEhpTHp0eTFkYnRfOENQNGZUMklnRU9IeGlhV1FkV0hxM1lBQVVCM3FfM0tDcmJLdjlFOFhtUXk5Z2txcmRSX1Y1X19GY3BCRllTeDhscmdmZW1uV01mRXAzeVdXektmZHk0SGdhcFh6dXk4Rm9YaGRLd1hhTm9YNXpubEE?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-25T01:36:22+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "特朗普表示将签署一项立法。",
+        "该立法旨在加强限制中国获取人工智能芯片。",
+        "此消息由中东报报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "ترمب: سأصادق على تشريع يشدد قيود حصول الصين على رقائق الذكاء الاصطناعي"
+      }
+    },
+    {
+      "title_original": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "title_zh": "平安夜风暴导致美国航班混乱及洪水预警",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-25T01:21:15+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国冬季风暴导致数千名旅客面临延误、取消和地面停飞。",
+        "周四超过1200架航班取消，6800多架航班延误。",
+        "美国国家气象局对东部部分地区发布洪水预警，约18.5万用户断电。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Christmas Eve storm bring flight chaos and flood warnings to US"
+      }
+    },
+    {
+      "title_original": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg am ersten Tag der Waffenruhe weitgehend ruhig",
+      "title_zh": "商定停火 - 乌克兰战争停火首日局势总体平静",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVRhSndqTW8zbWhWd1pyYV90QnpmYzNXTzVISVo3bDUzQlVGcmc2M0Q5aUduUHNGNG9Za2tJRndiS2NjRjdNNW84ZEdaLXYtUk5vQ0JjNHVEN2ZvRXhDbWxfakpsVlIzeGZnbE5mWExZXzZwQTRPd2VjTDZlYjFQdUhkeWticjF3VmVUZ1JRdGVkc0l1QXh4RzMyWUhZVXAwVlpvMy0zaE41blU?oc=5",
+      "source": "Deutschlandfunk",
+      "source_score": 40,
+      "published_at": "2026-12-25T01:00:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "乌克兰战争在停火协议生效后的第一天局势总体保持平静。",
+        "该新闻条目发布于2026年12月25日。",
+        "消息来源为德国广播电台（Deutschlandfunk）。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "Deutschlandfunk"
+      ],
+      "all_titles": {
+        "de": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg am ersten Tag der Waffenruhe weitgehend ruhig"
+      }
+    },
+    {
+      "title_original": "トランプ米大統領、ウクライナに迎撃ミサイルを近く供給へ－NATO経由",
+      "title_zh": "特朗普总统拟通过北约向乌克兰供应拦截导弹",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGN0bHQydTVZZ3hESjg3VnJXUGx0U05NdEJBdnhLN3lTMlBWYzNVbE1yWlhqSG8xT3BiYVRGWEJ0M2tpZWI1T2hZZnZDOXh6Y1ctdHhKZFRLSUFmT3JLejVrSUNDZ2oyZnVJblg0bkdkWFhkMW9jeEVkM2RJcFU2dW05NnhSbzhXUm03cEhn?oc=5",
+      "source": "Bloomberg.com",
+      "source_score": 95,
+      "published_at": "2026-12-25T00:52:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国总统特朗普计划向乌克兰供应拦截导弹。",
+        "该供应计划预计将通过北约渠道进行。",
+        "消息由彭博社（Bloomberg.com）报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "Bloomberg.com"
+      ],
+      "all_titles": {
+        "ja": "トランプ米大統領、ウクライナに迎撃ミサイルを近く供給へ－NATO経由"
+      }
+    },
+    {
+      "title_original": "Christmas ceasefire brings brief pause to Ukraine War",
+      "title_zh": "圣诞停火令乌克兰战争短暂暂停",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPay1OdnRhU1pVeE0ybkpMQTJqMkZ4dXZrVGFTZGpnNGlVZWpzNGlaWDc2aE1tSXd5eFBlc1FDYi1IYXdjM2tDMHNMWVY2V3JvWjhvQXVMYXBqOUQ1akVfcFl6MDM3alh4YU9fUHBZaThZaFhpOWYwQ21qRTQ2Z2hUenduNDRhalNMOW15NGpKWHh1ckM5eWFLSEx1MExMUW5FU1lYRl9qMDd0cTRoTnc?oc=5",
+      "source": "NBC News",
+      "source_score": 75,
+      "published_at": "2026-12-25T00:17:29+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "圣诞节期间的停火协议使乌克兰战争出现短暂暂停。",
+        "该事件发生在2026年12月25日。",
+        "消息来源为NBC新闻。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "NBC News"
+      ],
+      "all_titles": {
+        "en": "Christmas ceasefire brings brief pause to Ukraine War"
+      }
+    },
+    {
+      "title_original": "حملة نتنياهو ضد العرب قد ترتد عليه",
+      "title_zh": "内塔尼亚胡针对阿拉伯人的行动可能反噬自身",
+      "url": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxPNjRNd2VNLVlVUVZBNUQtRlU1NTE1d1NhLWpyRXhhY1dpRGkwTTFvQk5sQUVUd3dqMDBicUp0STdPTWVLTU5mcG5TbkV4TmVCeTZWa0M3RUhXLWdzTjlCYTB4Qjh1NEFDMWxrdFFGc3Fla0JGdm52TjB5RnRmTWlSQmNEcjZmTlBWeUlRZ1J1Y0REUGNJQl9sN1Vrb1I1bl9jT0tQRWdFNVRockxHZW9KXzhVRWkxSTJvZ1dRcFZKd0lzV1dnb2kyU1VTV2NnU2w1bVBrNzh3cERDaUVYVTBFbjI3SC13ZjdBS28wNmNkcHl1M2VNWHVOdE1pNlBDWDY4X1pvUE9Nb21nNFd3MklBd3J5MlN3cFlwWlpTeVpHMVN5ejBtbHlDNU9DaXlVOGdSNHdibkdkd0Y2NFdNQWdUQXl5UzVCenlnQWRTOXRNTV9kSThZc2RXR1ZwOUxVU29MdE1Fa0pDZmd0ZGhldEJGT1JZeHVfbGxQbkJYeWhkTkVnbmU4Q1ZveEZ3Y21KOWo2d0pSdTdzQ1NveU4xckJuY0NCSl9PSy1fVEdqUldEcklYSmFLTzdUcTVnWmQ3bzk5eEN5TjU2b1B1T2dsRzhQbUZqbnBNYllDZzRCdktYUHlQYjJidkZTYzFrOVgwQQ?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-24T23:54:04+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "中东地区媒体《中东报》报道了关于内塔尼亚胡的相关新闻。",
+        "报道指出内塔尼亚胡针对阿拉伯人的行动可能对其自身产生负面影响。",
+        "该新闻发布于2026年12月24日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "حملة نتنياهو ضد العرب قد ترتد عليه"
+      }
+    },
+    {
+      "title_original": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+      "title_zh": "随着圣诞停火维持，回顾乌克兰战争现状",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmdPSXBpWjAwQ3lYeEhpMzRITzA0WnhmNS1JUGgtUTZOeHNOM25IeklVN3pVMGJWUmk3TGhYUFpDVnF2MEJObHlhbHVkSVRZWW90YmFGUVhmZUptVDFlYlJHZF9KNWVoeHA5RVcyYS1vN2dOVG1iLURXUmxXaFJFMEtsOUtRMDhSRW80YnRleGR5TDVZa01iVlUtWDdFbEJRWGcw?oc=5",
+      "source": "PBS",
+      "source_score": 40,
+      "published_at": "2026-12-24T23:50:41+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "圣诞节停火协议目前仍在维持中。",
+        "PBS新闻对乌克兰战争的当前局势进行了回顾和分析。",
+        "该报道发布于2026年12月24日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "PBS"
+      ],
+      "all_titles": {
+        "en": "As Christmas ceasefire holds, a look at where the Ukraine war stands"
+      }
+    },
+    {
+      "title_original": "اتهامات للحكومة التونسية بتجاهل مصير 13 شابا فُقدوا في حرب أوكرانيا",
+      "title_zh": "突尼斯政府被指责忽视13名在乌克兰战争中失踪年轻人的命运",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPV3VLRkwxZ25xWWJlekFfeFAwQ0gzX3JWdERLWVVDUWdJQUVtNERpZ0lEdUJNSUVYOHZhZ3R2bHoyU3VGaVE0eUlxX3ZJSzcwc1ZlRWM1OVdWX3llRFp2OWh6UjlHNWdSay1GY2VibEE1OVRnRFlKWjFNeXBDZFRBRFo1aldOVEZ5M0x4c0hlSGdRZEJMNEc2MUJiT2xlZEtnR1FGMFpuVXk5Yk4zZjRPdFV5TXlRWjljZ19yME0tQmJUUXNkdks3Q3Z4aXBjNTNzUVVhV3FBbk9RQ2NMb2U0X0hqQWFYSFR2d2Jja2ktMzZnWVFmZWVPaWJVal9KRkZIcXhyaldpTTgweHVmTlNjT3BINzY2TndTU1pzY2dnRUg4ZmlMcHlZejkyMXRiSlFmZnIzM1U0akxLNU02TENEWmNTdWttSzNWU2xXTXNNeU92bWJSd3VSamdIZlRaQQ?oc=5",
+      "source": "الجزيرة نت",
+      "source_score": 95,
+      "published_at": "2026-12-24T22:44:53+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "突尼斯政府被指责忽视13名在乌克兰战争中失踪年轻人的命运。",
+        "该新闻由半岛电视台网络发布，涉及突尼斯公民在乌克兰冲突中的状况。",
+        "报道指出这13名年轻人在乌克兰战争中失踪，其下落成为关注焦点。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "الجزيرة نت"
+      ],
+      "all_titles": {
+        "ar": "اتهامات للحكومة التونسية بتجاهل مصير 13 شابا فُقدوا في حرب أوكرانيا"
+      }
+    },
+    {
+      "title_original": "Christmas ceasefire in Russia-Ukraine war",
+      "title_zh": "俄乌战争中的圣诞节停火",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMDNnZW1XTW5RQmtOckJrV1l2dGVobmlFT0RidUc4bFJCUXpZYW80MXA4MFp6dFJ3cngxNWUxN1RaVEw5YlN5dVE0X2M3bUhhMkUyVkdObmZiLTJnWklHVWx0aEszTmVnR2FDVldlZWJkTThEYXBtd3dpSjA4c0thSVdQVzZJNWlMVWd1RkwwZXlSOHIxYXRGQmhFTGxteEItTkU0MTdFaHN0S3hpamNXUzVvN0I3Z3FvTVVTOXNZbUdUd2xmQUE?oc=5",
+      "source": "THV11",
+      "source_score": 40,
+      "published_at": "2026-12-24T22:41:22+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰在圣诞节期间达成停火协议。",
+        "该停火措施发生在俄乌战争背景下。",
+        "新闻来源为THV11，报道了这一节日期间的军事暂停事件。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "THV11"
+      ],
+      "all_titles": {
+        "en": "Christmas ceasefire in Russia-Ukraine war"
+      }
+    },
+    {
+      "title_original": "البابا ليو يدعو في ليلة عيد الميلاد إلى الوحدة في عالم «معقد»",
+      "title_zh": "教皇利奥在圣诞夜呼吁在“复杂”世界中实现团结",
+      "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxNSUNuOTZxNW5qckxZckpWbGhCaXJzXzZKalhrX2VDYUphcV8zMlQ1bml0LTlFN0l6d2JnOV9HcjJWTDFONW9FRFljZ0RPbGVOMXZmWG5DMEZnSDJEXy1uSGItd2pnTDd3bFRmNHZOUEQ3SUE4ZjQ4M3JsM2pGR3RTeUpES0M3VUNPaGJmUmR3SjVxcU80U3d1YlctOGhJRWlybVQzWktkZ3NZdHpUXzZoZ2d6Y3E1QU9ERDg5cmlTMFdraW5uX01Vc1NmcmxqNEFqNU9Pem5QMkh3WkRjbUFDaHp6Qzg2VVZFdnVYbllPTm5hc2ZVajBuSDJPSG9MOGE1dmY1cHFhUEtmNDZGNFducnFjanB0aTBuc2NXbXZSR2JyR2xUMFc4MDlEUjFfOWoyWW01SzRDb3hCX2lWQ1kzUTlmSkZ1bTZrQTREZUd3c3g0Tl9DUEF5OXdGVU9mY3NxVnM4WnY1UFIweVJ1eUJZVmVHazNsUkJsZlJNLW8ydEM3MXlmSU9Cdms1NU9wRWdmdGdtSUV0LVZKZDdHQWdoLVpxOF9iYnh3VkV3NWVRczJWcU1pMUptVWYwY0ljSWJFWWNkYUZ1NWZrbjVlemVTTmdqeUphN0ZSa19GQkhaWVRBSmhDd2JhVmJZcjhPWEpPTFg2bXFqc1hDck9Fcnh5dko0WnViaC1BQjZfeHEtUFB3RTFManNTVDJhNTJYN2FXOXhXTlhKTndGYVhYTzhqR0dB?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-24T22:41:10+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "教皇利奥在圣诞夜发表讲话，呼吁全球团结。",
+        "讲话背景被描述为一个“复杂”的世界局势。",
+        "该消息由中东报报道，强调了宗教领袖在地缘政治紧张局势下的和平呼吁。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "البابا ليو يدعو في ليلة عيد الميلاد إلى الوحدة في عالم «معقد»"
+      }
+    },
+    {
+      "title_original": "ロシアとウクライナが停戦、「双方とも順守」 互いに一部違反は主張（朝日新聞）",
+      "title_zh": "俄罗斯与乌克兰停火，“双方均遵守” 互相指责部分违规（朝日新闻）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xcGhpbGtqdER5ZWt0dkZUakpuSE01SDE3X3ZTaWxERl9ZQXhyTUo4b3dJVWctSXlIdGZDYUNob3g4N2xOd0lpeFlFV19iSkFRbWNSU01NS0NETEg2NVhscUUtS0ptSm83MFRKSGlOSTRTT1VHcEZjTnZEZU1zdzg?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-24T21:50:54+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰宣布停火，双方声称均遵守了停火协议。",
+        "尽管声称遵守，双方互相指责对方存在部分违规行为。",
+        "该消息由朝日新闻通过雅虎新闻发布，反映了俄乌冲突中的最新外交动态。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ロシアとウクライナが停戦、「双方とも順守」 互いに一部違反は主張（朝日新聞）"
+      }
+    },
+    {
+      "title_original": "露ウクライナのクリスマス停戦「おおむね順守」 一部で砲撃も",
+      "title_zh": "俄乌圣诞停火“大体遵守” 局部仍有炮击",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04WGx4MnZXVVdTZEFmdnVZVnRSNzFMOWllSE84ZVozRXpGcEhXa1JlTFFlQzlmVEoxMUUwcmdybVZHU0RrWkRaVzBBcW4ybnZ6VGhiUjlJTHU1endBYTZUd3IwUDN2S244?oc=5",
+      "source": "毎日新聞",
+      "source_score": 40,
+      "published_at": "2026-12-24T21:45:22+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰之间的圣诞停火协议大体得到遵守。",
+        "尽管停火生效，部分地区仍发生了炮击事件。",
+        "该新闻由日本每日新闻报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "毎日新聞"
+      ],
+      "all_titles": {
+        "ja": "露ウクライナのクリスマス停戦「おおむね順守」 一部で砲撃も"
+      }
+    },
+    {
+      "title_original": "السودان يتهم إثيوبيا بانتهاك سيادته عبر هجمات بالمسيّرات",
+      "title_zh": "苏丹指控埃塞俄比亚通过无人机袭击侵犯其主权",
+      "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxQUGJSZm9iMlgtblhpdTNKOTFET2o5bG1IWjFqT3ZJblB2Uk5SM3o1ejV3Y2g5UUxISnpNRnZOSG05SWhvZGQ2bXZ6a0tOSTNaLWk0MmZxVGkyWl9iaDg2NDM3NzFUNVRQb1hvNEZnZGtJT2tPeVVxMHRoQ1dWZDFMQVp6ZUhPQmltcEFoZlZGZ3ZoT2c4RkpHUjFyVENyaGMyWFFXWE5BZXVjdzg3eXFhdkhzaER5Ry1fRUJvUVhqMDQxRzNwaWVYMlBwbnVPWmZSNjUwZFR6UFltSEFKM1JmdHk3X1FKMGVUOTk5Mk5hdDIzZGdjUHA1Z1V2dmIwYWh0VldKMGZ4TDVRc09ZWlZwTFBldHNlRlZpQ19RZHFzV3RoZWR4T1FPcUw3eWFjZHlyMEZCRVdTWGFvelFscDlMUHpFbGVvMXJ1V0k4YnlzU1VSSDMxMFRQb3RGemJsdTRoX290bGRiQk9HZUM5YzNVbTh1SnJLYVpjUGYwWE4tT01WX2IyZlJjNGtTb0JOQlhPUkFqUGNQQlhLMGQzclpZWlRsY0ZKTnY0dmpHSElpcjdvOWdpQlV4aUlJdVFlQkZ3eGZ6YzB1cHVYTHlPZ3lxYUYxMjR5TlRjRDI1c0R2Wm80UXVyZFpha3hSc3h0di1FV1RZWEdWclB4TzVFNTlldG13M3g4Yk1HR2Y3S1FrTERVYmRrcVZuVW9aR0VudlIycXlXQW8yWVd0WF95WnRUYTFSOUNWa2paZHlQcGlKMmlKU1FkSVN4R19OS2RxQkNwMFRDa3E1c2dRTXhyMGM1R25selR6MXdaMW5YNjU2OFZEOXUwcnE5M0w3SkNYZVRBQUUxaG81X1ZJeDRnb0s0?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-24T21:43:22+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "非洲",
+      "facts_zh": [
+        "苏丹政府指控埃塞俄比亚侵犯了其国家主权。",
+        "苏丹称埃塞俄比亚实施了无人机袭击行动。",
+        "该消息由中东报报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "السودان يتهم إثيوبيا بانتهاك سيادته عبر هجمات بالمسيّرات"
+      }
+    },
+    {
+      "title_original": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "title_zh": "“我们保持持续战斗警戒”：停火开始之际乌克兰前线圣诞气氛紧张",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-24T20:56:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰之间为期两天的停火于圣诞前夜生效，目前大体维持但双方均指责对方违规。",
+        "乌克兰苏梅市附近第68空中机动旅的士兵在地下掩体中保持持续战斗警戒，监控前线动态。",
+        "停火生效前，俄罗斯向乌克兰发射了80多枚导弹和200架无人机，造成人员死亡并烧毁红十字会基辅办公室。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins"
+      }
+    },
+    {
+      "title_original": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "title_zh": "国际空间站圣诞前夜太空行走因“挑剔”连接器受阻",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-24T20:54:43+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "国际空间站计划于圣诞前夜进行的太空行走旨在更换故障冷却泵，但因连接器故障而中断。",
+        "宇航员安尼尔·梅农和乔舒亚·库特里克在太空行走中成功拆除了故障泵的四条氨管中的两条，但未能拆除其余部分。",
+        "NASA决定推迟维修工作，计划在下一次预定太空行走中再次尝试更换该353公斤重的替换泵。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station"
+      }
+    },
+    {
+      "title_original": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+      "title_zh": "临时停火能否带来乌克兰持久和平？",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbDZpbUZWS19OVHlIUnBYYURYTzJEVENaU1hvSXlLTXowZHRRLVcxNGhTdmREVzBKMlFVMjZEeEV5WVgtdGNoUHFJX1J1MXpldnNzdjR2VmVNQ0lObUFaR0V3dmNSdmt6Y3QwQzBxaWtmWFZFUWV4cXl2amJhZGF5OFNnMHh2dnktdmNXelRwX2QweEpNb3Q4NlhjN1ppcW9XN0RvZlBFeUZucWZ0WjZiMkhhTnVqQdIBuwFBVV95cUxOeFpiMFBieVZnZHRmWmVpWHBKWTVHUFE2enBkd3A2RzgyT25QelptOUU4NU1YM1NBWXdMYVhvLTl3THoxRmNTV0RrXzIzTHRaTjg2UVR2SEplQ3lGRHJYQm1WN1d1U0tYUzVITGZtOEVLWTU4SHNyc0Vocnl3dDNCRy1jeGdBNWxrS1dkX2FNRnA2T1BwRTJUcUtFQXhOQTJDNW55d3VLdnUtQ2hrVkhTN3RXRmNFcW50VUNZ?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-24T20:19:59+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "半岛电视台发布了一篇关于乌克兰局势的分析文章。",
+        "文章探讨了临时停火措施是否有可能转化为持久的和平协议。",
+        "该报道聚焦于当前冲突背景下和平前景的不确定性。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Could temporary ceasefires lead to lasting peace in Ukraine?"
+      }
+    },
+    {
+      "title_original": "なぜ、ロシアはウクライナとの戦争をやめないのか？プーチンの「歴史認識」から見える思考回路（Wedge（ウェッジ））",
+      "title_zh": "为什么俄罗斯不停止与乌克兰的战争？从普京的“历史认识”中窥见的思维方式（Wedge（楔））",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Yc2F5WWVaNlV0TExId21GeFUtN1ZSNUszRWFSa05xbmVyT1E2dEpkLW5udU9sWkNoYTNfaUhLX2dIUFE2bHBoTGE5TzBUMGctaHRGSDJtSlkzUGUtS0NuaU9tZ0JSZmhBd1UzYjQzZlNOMi1xb2k5eEJsU2U2RDQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-24T20:00:36+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "为什么俄罗斯不停止与乌克兰的战争？从普京的“历史认识”中窥见的思维方式（Wedge（楔））    Yahoo!新闻",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "なぜ、ロシアはウクライナとの戦争をやめないのか？プーチンの「歴史認識」から見える思考回路（Wedge（ウェッジ））"
+      }
+    },
+    {
+      "title_original": "休戦、クリスマスだけは ウクライナ",
+      "title_zh": "停战，仅限圣诞节，乌克兰",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56VHZ0UkpOMWkycjhwQkhzTGRwaUo4UUh0b0pmVmV6Xy1KR01PaUk2LXdLLTF0WURES3VQc3NyaEVIOFp5ZG1GVHVab3F0bjRYVEN1TjdWM1JsWEFj?oc=5",
+      "source": "朝日新聞",
+      "source_score": 40,
+      "published_at": "2026-12-24T20:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "仅在圣诞节期间停火 乌克兰  《朝日新闻》",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "朝日新聞"
+      ],
+      "all_titles": {
+        "ja": "休戦、クリスマスだけは ウクライナ"
+      }
+    },
+    {
+      "title_original": "Demand for cash jumps in Canada after cyber-attack warning",
+      "title_zh": "网络攻击警告后，加拿大的现金需求激增",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-24T19:16:27+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "渥太华曾建议居民备好一些现金，以防网络攻击或数字服务中断导致网上银行无法使用。此后，一些加拿大人报告称，他们在取现时遇到了问题。",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Demand for cash jumps in Canada after cyber-attack warning"
+      }
+    },
+    {
+      "title_original": "Emmanuel Macron demande au président iranien de cesser les «actions hostiles» contre la France",
+      "title_zh": "埃马纽埃尔·马克龙呼吁伊朗总统停止针对法国的“敌对行动”",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU2YtTGFBVDhtSWJLcUFTMEotRFlKeWsxY3N0X0RWendyTVNZZFVuOHFPMDdiVG8wUlRJcHNZaEZGdFVHTl9rNnZyaG9FbGEwRmt4VnFQeVFEclZvc2VGZDNLRE45VTFfVGhRZ2tlNVRrYXhYX2hJTWpreVFzbEpqSjVka1I5am9MeVVPcHc1WHFSbGZjLUI5cGdKemlScHJDR3F3QW1MVGdBRlZmOWRUXzFab1lBU0YxcGFhTUZCd2N1YTRsazNLek52QUc4dVY5b3Z0dE53Mk4?oc=5",
+      "source": "RFI",
+      "source_score": 40,
+      "published_at": "2026-12-24T18:56:40+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "埃马纽埃尔·马克龙呼吁伊朗总统停止针对法国的“敌对行动”   法国国际广播电台",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "RFI"
+      ],
+      "all_titles": {
+        "fr": "Emmanuel Macron demande au président iranien de cesser les «actions hostiles» contre la France"
+      }
+    },
+    {
+      "title_original": "ロシア、日本人経営者ら16人を入国禁止 ウクライナ支援が理由か",
+      "title_zh": "俄罗斯禁止 16 名日本企业家入境，原因可能是其对乌克兰的支持",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SR0xSZ3MzQVdSM01xaHRvTGFLV0RDR1puMGN5cWtpTUw5dzZRc0lVMnpkN0JyVzNySVBxdEkwTDhKa1dyWjhYNTE3XzhiWHJ5UU1NQThndF82MmZmdU02dVJNS29lTHM?oc=5",
+      "source": "朝日新聞",
+      "source_score": 40,
+      "published_at": "2026-12-24T18:50:13+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯禁止16名日本企业家入境，原因可能是支持乌克兰    朝日新闻",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "朝日新聞"
+      ],
+      "all_titles": {
+        "ja": "ロシア、日本人経営者ら16人を入国禁止 ウクライナ支援が理由か"
+      }
+    },
+    {
+      "title_original": "حماس: تصريحات الرئيس الأرجنتيني تمثّل انحدارًا أخلاقيًا وسياسيًا مدويًا",
+      "title_zh": "哈马斯：阿根廷总统的言论代表道德和政治上的巨大倒退",
+      "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQZjVfbDVUTW1rMVB2bEdHbFhQMm14ejJVYS1PU3RxTHlUMkNQNXhOOUNpcGFObk92eFBQajd1MjVWTlpPWXFqeUwwX3I1SGFQbmR4MW1HYk1kcEk3cF9IWnJvWkFGWnVtSmhlajl3MEluZERSUDY4cEVGbE1NZmV6VnRESEpXaFM2Q0VGMjV4cnk4ek1FNnhZZlQzRmVSNDhiSkRwZmtfLVJxS3ktMmxaLWpHTi14ZkUzVUp1U3hfNFpIVEpSUjZKN0t0NU9TUHRpNU8ta0JfSEJFbUZ4Z1NJbm4yY2VodVBOYXNqWHRxN1BTT3BaZkNZQmdpWFhYUVFlNGtHUEF1VmlxTlB2NHdMWkx1TmtnekhLWXZoeVpCLTdJT01Sc3NiN1I1RTZBd2twTW93Y1Nnd2p6T2N4ZTVvWV9lOG9HX2ItS3BVb0JFZ253NGY3VzBmVzVFRV9Da1VubEZYWkMtRHFxR2lyU0VrY1lLWWdLRUV4Zmc3R3dVUlVYalRNbi1vVnp1QmJ4Z011WVl1OUxabmN5dVhLU1JyOHVxNXBmYjVjMUVNZGV4aURXX3RHbWs3MUdVUGFVZXBhaVVpaE53b2lMNi1HdmViems5SEhlUFFtakR2NWZKTUhKb0FJZ0J1VmxCNDViVVBZZmF2VXBvOGcxLWFRRXdFZzVLM01EY0F1dzluNXVwbmdYbGZ3NGhjcS01ODR0bWg0QzdwWDU0T1hsY3dMYXJhWG1raEk1R0pHeUR5bU80dG5NcUNTVjF2bUhKaVRFVW13SlF0WUhpemZfWU1JRmfSAeMEQVVfeXFMTjRsV0FPMnl5RlM4anlfT2FHWm9rRWZGc2t2TzYweVFPNEE3QmQtRUJmaFpiTnV5OUFYTjRYUUduamdhUDhOQmtYYlIxdlRQVUFlMF9Dd0txM21QZVpsMmUxMEltMVNWaWtiVmtpN2wxUXdQRnZhakRQNjNoUUxxNGJpcWtvYXExWnB3VzkyczQ0anoyTWt6UWNCcTRwOXdMXzhyWElrYjl2akN6YnV3MzRqZmdISHZjS0xWemhTUmJ6MktPbngwaDZWVXg5enU1UENlOC1NY2lXYmNld3NLZWp4V1V2czlleDZUY2JNd1RNOWdybXJDNm5kWUt5TnFHdGI1Rk0zNkdWWktBR2NFLWRzWW5uamtUeGhiTmlrMm1BOHpoaTZPWkdCejI2Q28tVGpfX1hQUXNwWGg4RFBlWElaQTl0Y2tsSDV3ZDMtYXdQczF1cWYtZ1lKNzduU2xyZXc2QW9Oc3Nza3FfYlNPVVFDa01fdXItVGlXYnc3Tm14eE5kVGV4X2NFQzBJMVkzOFNoOUVRODJ6WlVGc3pkUU5vUGRKMmtCREkzX3FQaC1GNV9MRFRXZXBvUS0weGpVQmdJYS15bjRhOVJmT2QtRDJuVTV2NVYzLWMzTmZRSXFSQlF5WDhVS3pwaGVMNXdXdkRlNFRyNW1VNFpvWW0zOE9JbU1OaXQycGx0TEowMFFSQlM5aTJUOVBkQl80Q2Q3c2VpamlmVnBjS2ZnZDdKWVEydHNmOUJfWUt2UmF6VTVZbmU1bFFiaXp2a2IxZDFyTUc4b2pSOVNNTmJwRlFpcWtmbDA?oc=5",
+      "source": "Tasnim",
+      "source_score": 40,
+      "published_at": "2026-12-24T18:36:58+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "哈马斯对阿根廷总统发表的言论作出回应。",
+        "哈马斯称这些言论是道德和政治上的巨大倒退。",
+        "该新闻由Tasnim通讯社报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "Tasnim"
+      ],
+      "all_titles": {
+        "ar": "حماس: تصريحات الرئيس الأرجنتيني تمثّل انحدارًا أخلاقيًا وسياسيًا مدويًا"
+      }
+    },
+    {
+      "title_original": "Les conflits continuent au Moyen-Orient pour la veille de Noël",
+      "title_zh": "中东冲突在圣诞前夜持续",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV2R0TWt0blZpa0k4NENhelJSN1UwUUdHSFhsMmJvSEx0eWdKOVk0NG5WUTlhU2RYQUJDNTdfeDAtWEJ2RmJ0eXNtaVkwejE3RVM0UWpCNXJxOEVMUEpkR3N2cjlKRlB5Y2RvWUhYb1NlTkY2RFZ6Mm1kNXptYVBuZ280TldhMkpCVDBnS2RXdl9ZYlhUcXNfeVpTSlBzREJNUDByV3gyRzdwZkMzSUE?oc=5",
+      "source": "Noovo Info",
+      "source_score": 40,
+      "published_at": "2026-12-24T18:01:20+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "中东地区的冲突在圣诞前夜仍在继续。",
+        "该地区局势未因节日而平息。",
+        "该消息由Noovo Info报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "Noovo Info"
+      ],
+      "all_titles": {
+        "fr": "Les conflits continuent au Moyen-Orient pour la veille de Noël"
+      }
+    },
+    {
+      "title_original": "Conflit au Moyen-Orient | Le Koweït annonce avoir intercepté des drones ennemis",
+      "title_zh": "中东冲突 | 科威特宣布拦截敌方无人机",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNmI5d285akpfeTNmbGQ1eE1GWVNJM3RUcmlpVEd3LTRabDlRTW1KWmNkN19FNFhRMEtFN21uMnBYc1loV1NCZ0l3S1pyQzNQeVg3RlB1c0xNUjEweFRkUGpmd3Uzdl9NSTE2RklxSWw2eGxidnhtUGcyaThjckQyWjUwM3BOaGpqRmhNRkQ4RzlMT1Mta1JpWTF2UnIxRG1tMWxWcTNpbFNjQkZrZlBwTUhVZnlNRG5WUFFKaHhqczhvLUdMcVNOc3RMUVRMeEtFUDY0QUxIdUpacG8?oc=5",
+      "source": "La Presse",
+      "source_score": 40,
+      "published_at": "2026-12-24T17:57:01+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "科威特官方宣布拦截了敌方无人机。",
+        "这一事件发生在中东冲突的背景下。",
+        "该新闻由La Presse报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "La Presse"
+      ],
+      "all_titles": {
+        "fr": "Conflit au Moyen-Orient | Le Koweït annonce avoir intercepté des drones ennemis"
+      }
+    },
     {
       "title_original": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
       "title_zh": "泽连斯基和普京称停火大体维持，乌克兰及盟友呼吁延长",
@@ -26,6 +701,56 @@
       ],
       "all_titles": {
         "en": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension"
+      }
+    },
+    {
+      "title_original": "النفط يهبط مع تراجع مخاوف إمدادات الشرق الأوسط",
+      "title_zh": "随着中东供应担忧缓解，油价下跌",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80bUNBNGhLUFc4SU16dndpbnNYOFV1eTVLNzRZUzhQbWkwVE5hQk9pVFc2b2E4ZzVhbHlDUDVRVElQZ0hnaWJwd0s3OXpVelRyelQzOGFjbFBQbEJEbWFib3RDSm4tN21mekJTYjN3?oc=5",
+      "source": "البيان",
+      "source_score": 40,
+      "published_at": "2026-12-24T17:00:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "国际油价出现下跌。",
+        "油价下跌的原因是中东地区供应担忧的缓解。",
+        "该新闻由Al-Bayan报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "البيان"
+      ],
+      "all_titles": {
+        "ar": "النفط يهبط مع تراجع مخاوف إمدادات الشرق الأوسط"
+      }
+    },
+    {
+      "title_original": "Belgium's king uses Christmas message to call for end to political crisis",
+      "title_zh": "比利时国王在圣诞致辞中呼吁结束政治危机",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-24T16:58:08+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "比利时国王菲利普在圣诞前夕的致辞中呼吁迅速结束该国政治危机，并批评党派利益和个人敌意压倒了共同利益。",
+        "首相巴特·德韦弗因五党联合政府未能就紧缩预算达成一致，于12天前辞职，目前以看守身份继续处理日常事务。",
+        "国王指出鉴于国际局势冲突且不稳定，比利时无法承受长期危机，并提及民众对生活成本、人工智能影响及战争恐惧的担忧。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Belgium's king uses Christmas message to call for end to political crisis"
       }
     },
     {
@@ -201,6 +926,31 @@
       ],
       "all_titles": {
         "en": "26 Bolivian miners trapped by El Niño floods rescued after two days underground"
+      }
+    },
+    {
+      "title_original": "“クリスマス停戦”始まるも…ロシア・ウクライナ双方が“停戦違反”主張（2026年12月24日掲載）｜日テレNEWS NNN",
+      "title_zh": "“圣诞停火”开始但俄乌双方均声称对方违反停火协议",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWmF2Q3NXQTNtam9GQ1g4YzgzdlZJMEFkcHkyMVBjVE9mNEFySkJFMGg2dzFrdlE3Ti12UnQ5WHROQ2EzMWJpOTlQZ1NMU0QyYm5VaG55VWZRMWwyMXA4T29PYVpscjlFTTU1a2xzaVI0eXFnLVZaTi1nTDZGNVZRc1pEUjI?oc=5",
+      "source": "日テレNEWS NNN",
+      "source_score": 40,
+      "published_at": "2026-12-24T15:22:01+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰之间的“圣诞停火”协议已经开始实施。",
+        "俄罗斯和乌克兰双方均声称对方违反了停火协议。",
+        "该新闻于2026年12月24日由日テレNEWS NNN报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "日テレNEWS NNN"
+      ],
+      "all_titles": {
+        "ja": "“クリスマス停戦”始まるも…ロシア・ウクライナ双方が“停戦違反”主張（2026年12月24日掲載）｜日テレNEWS NNN"
       }
     },
     {
