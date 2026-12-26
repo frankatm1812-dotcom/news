@@ -1,8 +1,610 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-25T17:45:44.987375+00:00",
-  "count": 34,
+  "generated_at": "2026-12-26T02:59:41.061618+00:00",
+  "count": 64,
   "articles": [
+    {
+      "title_original": "Un monde et des crises | Des frappes en Iran qui continuent de résonner",
+      "title_zh": "世界与危机 | 对伊朗的打击仍在持续产生回响",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNczFIekVlYUhlV3lYUzg5TmRnX2dxN3RaMXlZTEVwdi16Wnp5RmxlUWRfR2lrWGI1WnBlV3dxbVNpNzVKLWQzQWtXWjZtTkZvTWdXX1BldWZjamNNWWpSdFpwM2MtQzlGLUkyb0ZuaTZQMWtPd1QzZGl2WEs1aW1HTGxGU1Nld2pSQlN5anVQTzNHNVg5ZFUyUjFOM3dOVmRzOWxrcHNPSnRLTnRSRGd5YWxGUHc4SHlfaVN3T0xBdGN6VXoyVWVhaFp4TTViQlll?oc=5",
+      "source": "La Presse",
+      "source_score": 40,
+      "published_at": "2026-12-26T02:45:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "该新闻条目来自La Presse，标题提及对伊朗的打击仍在持续产生回响。",
+        "文章属于“世界与危机”栏目，聚焦于地缘政治危机。",
+        "由于提供的正文仅包含标题和来源信息，缺乏具体事件细节。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "La Presse"
+      ],
+      "all_titles": {
+        "fr": "Un monde et des crises | Des frappes en Iran qui continuent de résonner"
+      }
+    },
+    {
+      "title_original": "Inside the Baltic Defense Line, NATO’s Fortified Eastern Border",
+      "title_zh": "深入波罗的海防线：北约加固的东部边境",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUHlaQ2VyeVRLNFRVanN1OXg0M1ZUSGc2aTRjeFdyMXZBSzdPUWsyMnZ0NVNrbGRkMW1LdUNOc01mRlIwUlFCMXZPOEVLMnJkbDZEdHRoSmptN0M5SG9PWDRKX040eHNmdGJmWEVCOGlFQVRZZ09rczZMVnZGRk50TFZKb3hCUW1ZSEtkcVB4ckEwLVEzNDFVRFBTUkVyNWlkWnc?oc=5",
+      "source": "The Defense Post",
+      "source_score": 40,
+      "published_at": "2026-12-26T02:42:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "该新闻条目来自The Defense Post，标题涉及北约在波罗的海地区的防御线。",
+        "文章关注北约东部边境的加固情况。",
+        "由于提供的正文仅包含标题和来源信息，缺乏具体军事部署细节。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "The Defense Post"
+      ],
+      "all_titles": {
+        "en": "Inside the Baltic Defense Line, NATO’s Fortified Eastern Border"
+      }
+    },
+    {
+      "title_original": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "title_zh": "圣诞停火协议到期后，俄罗斯对基辅发动导弹袭击",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-26T02:03:46+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "在为期两天的圣诞停火协议于周五晚上到期后不久，俄罗斯对乌克兰发动了弹道导弹袭击。",
+        "基辅市长维塔利·克利奇科确认基辅发生爆炸，初步报告显示德尼普罗河左岸德斯尼扬斯基区的一栋五层住宅楼受损，但未报告人员伤亡。",
+        "芬兰指控俄罗斯飞机在过去一周内两次侵犯其领空，欧盟委员会副主席卡娅·卡拉斯称这是莫斯科日益增长的鲁莽挑衅行为之一。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Russia launches missile attack on Kyiv after Christmas ceasefire expires"
+      }
+    },
+    {
+      "title_original": "الزيدي: فكرة اغتيالي لن تعطل عملي",
+      "title_zh": "扎伊迪：暗杀我的想法不会阻碍我的工作",
+      "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPQWdWcjVpTmtkRWt6T3FjOWJvWk5MRzAwYXd5b3dJcWZsR2o5R3hYdGNJVzg4VC04Z3FvbHBudFdwUERXSkIyV0g0S0NKaU83bWF6Znk4QWt5S09iNWVwWlZlOUJ4ZER1V040c0xHTVdZVDM3Y3U5LUxkeW1YSk1HY2Jfak5hZkhmazFuUWNhYzhKbFNpam5MYmRscDYwVXU2bUtqQm01QkFRNzJrcWFoamRxQ2NTWlNnZURGN3Q2eXh3aTY2d2R5MV8zTXJYWmx0WHNlaXRVeFpHZU51Nm41VVcySV9fZlV5WDJ6WFlOOHltRHJ2aDNkdjByaGJpaGE0Vi1YaXdySkhtS2VZZ0JqSlh4ektSRjdWZW1LVXNxUWgyVWRzQ2dreFZnYWNjU252eEV1UHhoNDVWVjJZM0VtWUNpU0tSZXd3a3Vpc3o1R0otX21xdC03T2ozUHJ0TXhCYWRqeFcxNmpWZHhrekVNYTFqQUdYc1VZZFZXU19EbEc0Q2hmTmZtRzkyb2hpUUtlcFNERGZ1N3EyR3QyRU04V1N3SWhQRWllek52VHBhN2E5cjRmczlveF82bllZbjJDdWZRRW5NQUJncm4wSl8zWUhvY0o0czQtV3pXaFZyUnBiREVC?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-26T01:50:38+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "该新闻条目来自《中东报》，标题涉及人物扎伊迪（Al-Zaidi）的声明。",
+        "扎伊迪表示，针对他的暗杀企图不会阻碍其工作。",
+        "由于提供的正文仅包含标题和来源信息，缺乏关于其身份及具体工作背景的细节。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "الزيدي: فكرة اغتيالي لن تعطل عملي"
+      }
+    },
+    {
+      "title_original": "ليلة قاسية في غزة تذكر بالحرب",
+      "title_zh": "加沙的严酷之夜让人想起战争",
+      "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxONFc5WWRkbU1yRWlzMGVSQklRMmF1blRralM3YXZGOXU2UmNVSWo4NTZWbDFVdXE2bkdfTGx5dGZGaVZyeUFjYUFlUFhmWExtdWpNZHRERFJzc2h2Ulc5dnpub3dqV3F4MTZ0QWJwc2J2Y2FZTXVqN01jZ21CYmR0X0tTcnF4VHZLMThlRWphSmc4N2NhZGZleHRtRXB3UHRsazRDOHUzX2VVU2QtQ04yLUhnUDg3cDF6T3UwY19fRm81Q0VhejhiNm1wSGM5MlNOZVg1S1FCczFtcTJkWWJXNEhPU2hlUjVuY1Q0NV9CUnNYc2ZnejA4eTQzY0hyQTlKcjhqRjVMUVVFR3hGQzN3SFNMQzBhUEJ4dVBHbTFtbnRmRHZMZ2tUenZ0OTFZTm03SFA5eTFORmRWRTlFc21rUzNEc2tDc2hGemM4ak8yM3pJT3VEdmVTRUdfVHI5eG5LRm5Wd3hkS3piTU5jSzU3anpjeEN4ZV81aXRyeHRqY292LWU0R3MxMnc1ZDhqemJJaUwteE9FbnliY1pzWlgyV0NPWDJ5WGFEN1UyZUE2YzJJTjNVTjBSTE5CbW1jUGt0QWR0dVZQSFhiM0RY?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-26T01:49:04+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "该新闻条目来自《中东报》，标题描述了加沙经历的一个严酷夜晚。",
+        "标题暗示该夜晚的景象或事件让人联想到战争状态。",
+        "由于提供的正文仅包含标题和来源信息，缺乏关于具体事件或伤亡情况的细节。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "ليلة قاسية في غزة تذكر بالحرب"
+      }
+    },
+    {
+      "title_original": "ترمب يُبقي الخيار العسكري ضد كوبا",
+      "title_zh": "特朗普保留对古巴的军事选项",
+      "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPOGNZcHFNX0JoQlRiblFfRE84VFNwR196UnZ6MmtJbjlkQ0k1NHRubnk5eUt1LVl2WXBnRUpZZlpHYmhBdjRDcXdkOXFpSVYtWm5NcjQ5d0lPeW9veFNjMy1mZ1pwbTBkUEZzWjJRQzlxU2MwWHdlZENabWhKNFFWOHhUNDUyTTNkRU5Cek1WT3pRb1hvczJBM0V4U3ZFblVGR2k2bXBNek1tMjRHUklxT1pMZE5nUEdyU3BLVGdYSS00QkhOQlc2Wl9JaXh3ZFJaa0tGU2FncEk3cEt2aHd0ZUdXcFhJUVNiZGttc2VzaGxaSDRQaWxfdFIxS3BOcUtNTUNqTVY3WWxfRHN2WWFQbmFWWGVSdnJMaFpzckpmM2Mtbm9ScDlXRU9fM0pIXzVRNkNZTUVFUjJTeWJ2REwwWkREd2hSUFRiN1RJVXFBVzdqUW1JSWszN2twZjhfTHNXbDZrQXRlRloxZHdFWmgtMTl4R241MXhWc2N2OVcwWWdJVHJGc3hESDlMNmVjM2VURS1UUXF1Z2hzR0lFRWlOTFdUVjVNamFkTjVhSTUxOFZ0RENDNnZWWWU2Z1pJSXVXdy1vOFlqczA3Z2NSQU51U2xwcw?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-26T01:49:04+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "特朗普表示保留对古巴采取军事行动的可能性。",
+        "该表态由中东报报道。",
+        "新闻发布于2026年12月26日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "ترمب يُبقي الخيار العسكري ضد كوبا"
+      }
+    },
+    {
+      "title_original": "ウクライナとロシア「クリスマス停戦」期間終了 キーウ市長 直後に「弾道ミサイル攻撃」（TBS NEWS DIG Powered by JNN）",
+      "title_zh": "乌克兰与俄罗斯“圣诞停火”期结束 基辅市长称随后遭“弹道导弹袭击”",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RVkktZEhFNjRvVUZXa0hCZkNnaDBsNzJReElNbkVkMnM1Q3FPeEgtRjhOZXJBV2ZkaHMzT1QteGEyUGo0YWRnS2Jla0ZkQzlqWjJ0c01XVEIwaDhoR2FTZllhb1BhQ2hDRHRlWkVqbkxrMU5Ea0JJYTRuRVA1Mms?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-26T00:54:06+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰与俄罗斯之间的“圣诞停火”期间已经结束。",
+        "基辅市长表示停火结束后立即发生了弹道导弹袭击。",
+        "该消息由TBS NEWS DIG报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ウクライナとロシア「クリスマス停戦」期間終了 キーウ市長 直後に「弾道ミサイル攻撃」（TBS NEWS DIG Powered by JNN）"
+      }
+    },
+    {
+      "title_original": "新浪网·",
+      "title_zh": "新浪网·",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2dTVqZFBxODFCT2liMXVfQkJPWTNKT0pUbnZPbm9PRThEb0JmajJrdVhUU2RUeE1wdTdqRGZZdGV5ejVVNU43YkRKTmJlMG5mZ285aVRicnM3NzJGd3hwckR4WQ?oc=5",
+      "source": "新浪网",
+      "source_score": 40,
+      "published_at": "2026-12-26T00:45:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "该新闻条目来源为新浪网。",
+        "标题和正文内容仅包含来源标识，无具体新闻事实。",
+        "新闻发布于2026年12月26日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "新浪网"
+      ],
+      "all_titles": {
+        "zh": "新浪网·"
+      }
+    },
+    {
+      "title_original": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+      "title_zh": "芬兰称击落物体“极有可能”是俄罗斯巡航导弹，并报告新的领空侵犯事件",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-26T00:10:31+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "芬兰表示其击落的物体极有可能是俄罗斯巡航导弹。",
+        "芬兰报告了一起新的领空侵犯事件。",
+        "该消息由路透社报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "en": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation"
+      }
+    },
+    {
+      "title_original": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland",
+      "title_zh": "北约承诺在“俄罗斯导弹”在芬兰上空被击落后加强东部防御",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmRPSFl6dlJPVHRuclNiYzRhYWEtbGgwZVYxdDYwTjRrWHQ0cWJ4bFBzOFRyamNSUnZvb1dscVd2eTExOFNRelRKdXNkQVFSbU8zc3VMUE5tS0RCY1pvQ2JBU0xYSUJPTEphRzhMS25iU2NUYWVkMlZ4bl9hYmNvSHpHRG0wRThSOHZibVE3ZVpjTV9jdkktYldXaTNWN3N5YlpVWHc1WlhMTHAweVo3c01pZHc?oc=5",
+      "source": "The Independent",
+      "source_score": 55,
+      "published_at": "2026-12-25T23:48:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "北约承诺加强其东部地区的防御能力。",
+        "这一决定是在一枚据称是俄罗斯的导弹在芬兰上空被击落之后作出的。",
+        "该消息由《独立报》报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "The Independent"
+      ],
+      "all_titles": {
+        "en": "Nato vows to bolster eastern defences after ‘Russian missile’ shot down over Finland"
+      }
+    },
+    {
+      "title_original": "ロシア・ウクライナのクリスマス停戦終了 大規模攻撃止む 年越しに2回目停戦も",
+      "title_zh": "俄乌圣诞停火结束 大规模攻击停止 跨年夜或实施第二次停火",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Wb3YxQ3RDY0hlZ0pzQXV5azNQRzd5X1dqcjEtVUZPS2t2TkFmaG16Umx3TVlSSFIxM3R2MklmenpqcHBEZjRlYjNVeWJBaXRmNlBwY215RWdkZ2pydVA5cGNBR1ZwaEJIN0pJMWkyd2lNLUVMLXhFV1N3?oc=5",
+      "source": "テレ朝NEWS",
+      "source_score": 40,
+      "published_at": "2026-12-25T23:39:33+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰之间的圣诞停火协议已经结束。",
+        "停火期间大规模军事攻击行动已经停止。",
+        "双方可能在跨年夜实施第二次停火。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "テレ朝NEWS"
+      ],
+      "all_titles": {
+        "ja": "ロシア・ウクライナのクリスマス停戦終了 大規模攻撃止む 年越しに2回目停戦も"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Explosionen in Kyjiw – kurz nach Ende der Weihnachts-Waffenruhe",
+      "title_zh": "乌克兰战争：圣诞停火结束后不久基辅发生爆炸",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWFo1Z2k1X0hlSER0azJZWlBIc3pwVzJYcl91MU9lQVJVdGFjS2tHVEFiZEl6ejhkNHdQQm1iT2puWWR0N0tvRUpOOUJBaDZzVW8wMHZJYzdoNmxHeXI1bFZiR2RVMmpIbVlrR3ZVaUZraFJCUDhFR2JLQ2wzMG5VTUNESFJ0VEhGZ3lOaDR5bWRQdVBwUXFsZUxCWmlKUFU5RThmdTBaeW5qX3g0UEozMGd6d0FPMlRGNVRGelB6VlE?oc=5",
+      "source": "Spiegel",
+      "source_score": 75,
+      "published_at": "2026-12-25T23:05:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "圣诞停火协议刚刚结束。",
+        "基辅市随后发生了爆炸事件。",
+        "该事件发生在乌克兰战争背景下。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "Spiegel"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Explosionen in Kyjiw – kurz nach Ende der Weihnachts-Waffenruhe"
+      }
+    },
+    {
+      "title_original": "„Bleiben Sie in den Schutzräumen“ – Explosionen in Kiew nach Ende der Waffenruhe gemeldet",
+      "title_zh": "“请留在掩体内”——停火结束后基辅报告发生爆炸",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUEFDajBBczBpYjlHaGk4TF9DWi1NLWMxang5SXdPZzRVS3FIUW84NnJKNDZhd1pnaHByaDVsSWtNbmN3Y0dHTDhuSktYaFE4cmJXVzd4dE5OdjZJRVVHUmVQa0s5NGRTTVllQ2MwVVdKcHYwb01pMVpUb1hzT0pKMVhTZ0FESEkxVE1kbDRmZUthYmJ5YmM4Q25ISS1KZ0szbHNxZnJ4SjJBNWZKbzdJTkJtWHZMZ2dwVWV3cnRmOVFkZHI1WEUwSjhTUVktSDZXWlh3R3kySQ?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-12-25T22:55:12+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "停火协议结束后，基辅报告发生爆炸。",
+        "当局呼吁民众留在掩体内以保安全。",
+        "爆炸事件发生在停火结束后的短时间内。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "„Bleiben Sie in den Schutzräumen“ – Explosionen in Kiew nach Ende der Waffenruhe gemeldet"
+      }
+    },
+    {
+      "title_original": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+      "title_zh": "疑似俄罗斯导弹在芬兰上空被击落后北约将加强防御",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNTUzRzNXYjJ3ajVRRkVwZ0o3SEo4Yi0xOWxKVEFUbUllUGt4dDY2VkV0c21RcFpZclAxOHFxNElKTGVsRUdGRlhDVDEyRmtOVl9adlFJRVZXa3R6QlNhcF9rZDBjLUpyTVlXTkNDd2M1MU1lR1F2ZVg5Si1GRF9DVkxveTNCZmZXUEJDWGNFT3FoUkxyaW5VTVRyU1RtWDBaV0I4d3RSZ01qdHpCMlpFeVZMTWFiY28?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-25T22:54:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "一枚疑似俄罗斯导弹在芬兰上空被击落。",
+        "北约计划加强其防御能力。",
+        "防御加强措施是对该导弹事件作出的回应。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Nato to bolster defences after suspected Russian missile shot down over Finland"
+      }
+    },
+    {
+      "title_original": "Trotz Waffenruhe mit Russland: Ukrainisches Militär meldet viele Gefechte über Weihnachten",
+      "title_zh": "尽管与俄罗斯达成停火：乌克兰军方报告圣诞期间发生多起战斗",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb1NmNHlqV1VndWQ5djZDb0RDTEFwOUxnaXBDMmZuQjA2dHBYUm5oWWU1NWdBMWRhZkFtTHc4R2I3TGZwd3daLWhmNjlDeUkzTHM2Nm1oMU1iV2p4dGhPTU5OTzdYR3BORWNzeC1RYUZGV0c0dktTODA3b21QVVREYzZWQ0dYZkluenNIMjY5SEMzVHlTYldVUDFXeDhvUQ?oc=5",
+      "source": "ZDFheute",
+      "source_score": 40,
+      "published_at": "2026-12-25T22:42:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰与俄罗斯之间达成了停火协议。",
+        "乌克兰军方报告在圣诞期间发生了多起战斗。",
+        "战斗活动发生在停火协议生效期间。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "ZDFheute"
+      ],
+      "all_titles": {
+        "de": "Trotz Waffenruhe mit Russland: Ukrainisches Militär meldet viele Gefechte über Weihnachten"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg aktuell: Waffenruhe offiziell beendet - Verstöße an der Front",
+      "title_zh": "乌克兰战争最新进展：停火正式结束 - 前线出现违规行为",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdXNNS0g2d2NMZk9xbk92ZGNtNVNhajFId2dwOWNoZHlvMWpPYmxpY2YwUVl1NE9mNnJVVThaZ2dYbzN3ckxBZVhSYncxcS1XU1R0LXFJcklRUlVOXzlDbFlGQ2oyTmotb2Rwd2oxdjFHakhjVzhERlpiQW1kWTBDc2p5dG0xVEs5dDZJTUhGeEQ2LU5MekVjeTZONlFPaWtLZ3Q3blhBV0ZUU1VPWEt0Uk9IMmFGcG9pMVNzQ08wLU5yRm1iT1U3SnIwbjRyQTZoX0E?oc=5",
+      "source": "T-Online",
+      "source_score": 40,
+      "published_at": "2026-12-25T21:53:56+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰战争中的停火协议已正式结束。",
+        "前线地区出现了违反停火协议的行为。",
+        "该新闻由T-Online于2026年12月25日发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "T-Online"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg aktuell: Waffenruhe offiziell beendet - Verstöße an der Front"
+      }
+    },
+    {
+      "title_original": "Le Japon, la Corée du Sud et Taïwan sont aussi exposés à une panne de satellite que l'Ukraine.",
+      "title_zh": "日本、韩国和台湾也面临与乌克兰相同的卫星故障风险",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSjRvU3E3TVRKRVI0OVRmdl9jaUZUTU4wR3FsQ0xROWxTcnhaQkMyRkItOHdERG1XS1pFZG1Hd0hPc05TTmR5LW9VR25ya0RJODlBbC1iV2g4b1F4MjV2UGxNWDVTUldWOUdQbURxbzNGX2RQR2YydnZjaWJFZHVfS3N0X2I?oc=5",
+      "source": "Quartz en Français",
+      "source_score": 55,
+      "published_at": "2026-12-25T21:45:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "日本、韩国和台湾面临卫星故障的风险。",
+        "这些地区面临的卫星故障风险与乌克兰相当。",
+        "该消息由Quartz en Français于2026年12月25日发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "Quartz en Français"
+      ],
+      "all_titles": {
+        "fr": "Le Japon, la Corée du Sud et Taïwan sont aussi exposés à une panne de satellite que l'Ukraine."
+      }
+    },
+    {
+      "title_original": "Russia Slashes Anti-Poverty Funding by Two-Thirds, Prioritizes Ukraine War Veterans",
+      "title_zh": "俄罗斯削减三分之二反贫困资金，优先保障乌克兰战争退伍军人",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdndhYXYxQlBmU25BdGFxeVF2NnJRZTJRMVptcHJOV3lTTWlZVnJBT0lMUzdTZzNyb3FtQ01PRzlfeHl1N25TQTBiVC1YUHg4eDZKclpxQWVwQ1F4aUZOMjFoTHBjYjZzT2F1VGJkTzZRcXlrUTlQR2tTWUdXRzBCdFRZblR0WmlpMlZ4QklJbFhZVzVWLTAyUG8wMjNEWUlZb3Y2Ql8tZXE0ZXhJMmYyVnJXckV3UlNXMm1wag?oc=5",
+      "source": "UNITED24 Media",
+      "source_score": 40,
+      "published_at": "2026-12-25T20:39:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯将反贫困资金削减了三分之二。",
+        "政府将资源优先分配给乌克兰战争的退伍军人。",
+        "该新闻由UNITED24 Media于2026年12月25日发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "UNITED24 Media"
+      ],
+      "all_titles": {
+        "en": "Russia Slashes Anti-Poverty Funding by Two-Thirds, Prioritizes Ukraine War Veterans"
+      }
+    },
+    {
+      "title_original": "中东局势为何一再动荡，幕后谁在推动变化",
+      "title_zh": "中东局势为何一再动荡，幕后谁在推动变化",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05WTlONmxzNWo2bHI4SkNnSmNLZ3o1SDU0M2NhajF6YlpNMHJNVkFfZ2tiWXhETk5tQ1ZfRDdoYUVicHJZQ0FDMEFNWnNDWWExY3NGRzc2cFR6RUJKRllQeDBOUVVSS2dGTWFEaHdIVjFfa3c?oc=5",
+      "source": "新浪网",
+      "source_score": 40,
+      "published_at": "2026-12-25T19:56:19+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "中东地区局势持续动荡不安。",
+        "有观点探讨幕后推动局势变化的力量。",
+        "该新闻由新浪网于2026年12月25日发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "新浪网"
+      ],
+      "all_titles": {
+        "zh": "中东局势为何一再动荡，幕后谁在推动变化"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg im Liveticker: +++ 20:44 Kallas: \"Unverantwortliche Provokation Moskaus\" +++",
+      "title_zh": "乌克兰战争直播：+++ 20:44 卡拉斯：“莫斯科不负责任的挑衅” +++",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHNXUkIzMWxaY2kzREQ2Z2ZzNmR4YS1VUV9XVkNvZ2NsWHA2RFJoU3lzTVV3WHZQSHJ5RHZGVlJtT04zVFpEMjBVQjlfNDgyaHpHNTBYVTNsbDJId25OcFJHaGkydDQ2dnI4LXYwbHJHU0RRdVh5V3VkNXQ0Z0Uwb3ZWb0hqV1p6c1NBS3cxWWRHSjhzekpudld3?oc=5",
+      "source": "n-tv.de",
+      "source_score": 40,
+      "published_at": "2026-12-25T19:46:24+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "新闻来源为德国n-tv.de发布的乌克兰战争实时直播报道。",
+        "报道中引用了卡拉斯在20:44发表的言论。",
+        "卡拉斯将莫斯科的行为描述为“不负责任的挑衅”。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "n-tv.de"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg im Liveticker: +++ 20:44 Kallas: \"Unverantwortliche Provokation Moskaus\" +++"
+      }
+    },
+    {
+      "title_original": "\"الباتريوت\" و\"التفاوض\"...ترامب يتحرك على مسارين في حرب أوكرانيا",
+      "title_zh": "“爱国者”与“谈判”……特朗普在乌克兰战争中采取双轨行动",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UbEpYWnJEenl2SmZENVFmMlctRzZyR2pacF9uUDZZSEhpanRfUlFLaE8xZ3dXUGtURnlNNG1tTEpodnl4V25ndDNiekVkRnJUSlNFcUNMTUlQMVJKWXc?oc=5",
+      "source": "البيان",
+      "source_score": 40,
+      "published_at": "2026-12-25T19:12:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "阿拉伯语媒体《 البيان 》报道了特朗普在乌克兰战争中的策略。",
+        "报道指出特朗普正在同时推进“爱国者”导弹系统和谈判两个方向。",
+        "该新闻发布于2026年12月25日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "البيان"
+      ],
+      "all_titles": {
+        "ar": "\"الباتريوت\" و\"التفاوض\"...ترامب يتحرك على مسارين في حرب أوكرانيا"
+      }
+    },
+    {
+      "title_original": "عاصفة شديدة تعرقل حركة السفر في الولايات المتحدة خلال موسم الأعياد",
+      "title_zh": "强烈风暴阻碍美国假日期间的旅行",
+      "url": "https://news.google.com/rss/articles/CBMixgVBVV95cUxNb0IwZnlHN2h2TjRpdzVmb0N2LTliVGg5RTFLM1J0RUxvakFyMWlNVGtYam1VU1lEVVprV1FlczlFbEFqZmtybGdnSEpDdkxkeVE3cnQzU1BWV1EyeHZTMDEzQm51aWhSUHRLTmFpR3J4UG1NU1pfd1dQcEM2NnZ4OE53ZFRKaTVxZ2s4TUV1LW1rN1hYUDRKMlpfNFBmbWNHdWI0QTlKajE3QzB6ZkRLNjNabEZhSUNzemhyM05aRW9JQzRrWld0bk8zdE5OMXdRMURYTWdGSmE0RXpSN2h4dExvakxvSlA4akxQQXNaNXEzUmtQandpOXBZMzJTd1RkaGdVWFh6SEE1OUtCZlBxN2RZb1UxMldKeGMzam9SUEZ1UXlDYlh5a2d6MnVrV2hDQ3dBTUQ0OGVISnJVZnFoSlZLRUtUY3ZNME9xT0hNUi1wRzU4Z1JuUUlpNFZ5NEpldmRkalFKYl9lWXd2bTBEcElrb1pfN1VfVnBxV2VHMlU1T1RBT000cTNPM28xcEpNUlNfU1J3enliVnRnT1hGemFGdkJQbDJJeFFfSmNOTjRxeGJIcjl1SUEtaVJVT2NhRGxka19GZDh5bUg2TnJKb1ZFQktTYjF6RGhmX1dGa2ZwZXN6NjBESGt3Qk1DSTBmLUN2M2d6NGt0REYyakpoc2JfalI1eFoyM0RLNF9KeG5LcU5sR2xNMDNZclZIVHhHVVVkYXNiVEZ6VEdsaDNKRmhWMlZjTWtIN0pwWkZkWEwxQXJyT3UwVU41elZlY0N0R3BYcEZaNVIzZWI5RWUzd0ZDOGk0bzVFVG56d3l5UXRaOWc2dkp2N2piX2JpdklaVTFFVkNCQS1YbFlLTk5yVF8xNWNyR0N3NGZ2aW8xY09yOWdYQkJyRHBjY3dvV09VcHRvUW5RR2xobEZ1SG5aRkMtYzBHdw?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-25T18:17:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "阿拉伯语媒体《中东报》报道了美国假日期间的天气状况。",
+        "一场强烈风暴影响了美国的交通出行。",
+        "该事件发生在圣诞节假期期间。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "عاصفة شديدة تعرقل حركة السفر في الولايات المتحدة خلال موسم الأعياد"
+      }
+    },
+    {
+      "title_original": "Russischer Marschflugkörper abgeschossen – Nato-Abschreckung auf dem Prüfstand - Politik - SZ.de",
+      "title_zh": "俄罗斯巡航导弹被击落——北约威慑力受到考验 - 政治 - SZ.de",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVm00ZmI1VWcwRS04WlJMNW9weWVBRHRMb1FZMGlTbi1tVWxUV1g5bHhGTnAyZ1VPY0gwNkFPclBIVV9vTFRQYlhDQ05kMUJ4M2QyVjFaTnc4Um1OWnFiZkZuZmZnVGp2eHNTZDVLR0FYMGZ0TVNFeHpNemVnT0RSVjFIODA0MmNob2YtdkU4SW1YS09ZbGFDSk5KU216bXNvd3k0?oc=5",
+      "source": "SZ.de",
+      "source_score": 40,
+      "published_at": "2026-12-25T18:03:55+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "德国《南德意志报》报道了一枚俄罗斯巡航导弹被击落的事件。",
+        "该事件引发了对北约威慑能力有效性的审视。",
+        "报道归类于政治版块，发布于2026年12月25日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "SZ.de"
+      ],
+      "all_titles": {
+        "de": "Russischer Marschflugkörper abgeschossen – Nato-Abschreckung auf dem Prüfstand - Politik - SZ.de"
+      }
+    },
+    {
+      "title_original": "كيف يمكن للكونغرس الأميركي الجديد إحياء حلف «الناتو» في 2027؟",
+      "title_zh": "美国新国会如何在2027年重振北约联盟？",
+      "url": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxQRURwOFl5OWRuQlVmOGY5ekdHQ1RTdWJXRHp0UXJtRFJJUzZtM0xqMUVsSG5seDd0OW45YXNmcy1fb1k4Z1dBRlA0TzZSUWxqMXE2UEhuY2hVNlg2MUxIeHZ6aWc3UnFJQ1FGQUlSSHYtRmlWVnluMUpXcWoxQjhiMDgtYS1VQnotMnV3WmJZZlh4YmtzSFRPYVlaUmNyV05Jay1ld0RHYVRrRmlZVmVWd21RMjI1bFJEcm5jaTNiU2pSZTVRYnFCZHBHVGRnZ2dvVWtaYTJ4LVRTbjIyN0NyQXZTY3laNmVOOTllUTBIN1pjYldRVnRBclJJUlJraVZPQ0ozWHNZV1dqVk9heWxDWGtrTUd0MVlWRGdfbmpKbEtMc0FrbjMtVnNVeFdUck1FaGpWbmpOZzdqNmRTaWp3WlRxRUJCUlJsZmZ3SURFSEhFczB5LUY1dlQxTWVDOE5yWTA0dmtQZW9nS2JnNU9YN3NlNEdRWng2b1QwM2d4Y1lwM1BwQmlUMzNBNXd4SHctUjZOc3E0eFNxY2hwc21kQW93MVp5Ni1LZkZFT2YyeWY0bVB6Zmx4cXgtUEV1djFyQ3A4UmgzMGdOeXlBOG9feXUzS0lhS21CSHNXcC14eFdGckRhS1NXN0dzNGQ5RnZFS2d1NGg0UVJPT3Q2eTAxT04wOTlqMEN3ZmEwS2ZHNmVPZ0c2VUUwSmVtS1laczQ0Sml4akNteWJLMDBrOVVhemtnZUNBOXhJQnUyTG9RVGZJbk9mQV9SeDE4eldoZVp3MUxGYjkzdmtvZG9kN1h3THVCT1pyVlpSSjl2Y3BVeEY0MUpyVEdnWU1B?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-25T17:48:23+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "该新闻由《中东报》于2026年12月25日发布。",
+        "文章探讨了美国新一届国会可能采取的行动。",
+        "核心议题涉及在2027年重新激活北约联盟的可能性。"
+      ],
+      "credibility": "yellow",
+      "credibility_label": "🟡 多方报道（2源）但未证实",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "الشرق الأوسط",
+        "美国之音"
+      ],
+      "all_titles": {
+        "ar": "كيف يمكن للكونغرس الأميركي الجديد إحياء حلف «الناتو» في 2027؟",
+        "zh": "新年临近，中东局势仍呈紧张"
+      }
+    },
     {
       "title_original": "新年临近，中东局势仍呈紧张",
       "title_zh": "新年临近，中东局势仍呈紧张",
@@ -54,6 +656,31 @@
       }
     },
     {
+      "title_original": "Missile russe intercepté en Finlande : l’Otan et l’Europe dénoncent, mais réagissent avec prudence",
+      "title_zh": "俄罗斯导弹在芬兰被拦截：北约和欧洲予以谴责，但反应谨慎",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNaXBmSXJNVmQ4TXBkUWFyZnRYQVp4dWNIdjgtMlhnUm9EeWg1Y0w3ZEpsa3VlY0NEZWNzSG55VHc5cE1yaF9aQUxnQUJLVk5zM19EamVaN0F3UDNJaFNGaGtyc2kyZHh1RHVFT0h5Y21fV09DRHUtOGFyb3UzZUtZX1dlOEFZYTdRZk5PVVBvTXlheTVHVmJBVXZSYk9yYnBySkl4WFV3Q0c3QVJobVZIYmFmWnhYZ1RZRFJycXJscjRTZzhtOHNSSGl3d1Z3bnBDOVR2MXQtYzBPZw?oc=5",
+      "source": "Le Figaro",
+      "source_score": 40,
+      "published_at": "2026-12-25T17:29:02+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "一枚俄罗斯导弹在芬兰境内被拦截。",
+        "北约和欧洲方面对此事件表示谴责。",
+        "相关各方在回应此事时采取了谨慎的态度。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "Le Figaro"
+      ],
+      "all_titles": {
+        "fr": "Missile russe intercepté en Finlande : l’Otan et l’Europe dénoncent, mais réagissent avec prudence"
+      }
+    },
+    {
       "title_original": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
       "title_zh": "南非网红Sbahle Mpisane在约翰内斯堡被发现身亡",
       "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
@@ -76,6 +703,31 @@
       ],
       "all_titles": {
         "en": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg"
+      }
+    },
+    {
+      "title_original": "La UE y la OTAN respaldan a Finlandia tras derribar un misil ruso que se dirigía a un arsenal militar",
+      "title_zh": "欧盟和北约支持芬兰击落一枚飞向军事库的俄罗斯导弹",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUjBGMzRHZ21iTkJTdlZjdGxFNGRydkZ6QTRfVElmOGhwUkUzZmota1AyT256VDkyQWx6SlhLejJ1MDg5U2dnQUZvQ2RKcktrRmV3Wjc5RFZLYktZYXVEZHRMU1NoNjVMZFROcGlQdHBpX2E2SmtpSXVvSU5fWVlGa2xTR01XRXFwTFExZVgtTDJzSFRsSmhNTXNkang4cUs5c3VpZVFRYnozQkp6Nmc1M1B3MU80WTFDTnVKNUw4UEM2WGNscGlVbFRvRWgtVDdjMjRHLVJ5VmpJem1LX0ZINHNn0gH8AUFVX3lxTFBfUUVIYkl2eURvbUVhVE5iNmJ6VkY2YXNvcmc2MjB2RXlVNk0yM0lmVDFsbjNOSUl1WUdvUWhDN1dDZm01WE1FcVd5cVJIekVnUHlGU3FzZ2hXY0J5alZZNGtWRnRGWGozZGtwZ0lvX1pMYkNQVDJMWlowRm5nV0tXS2kzc0dSdGhXYlU1TkNDUmdfWUpObEhfbll6X3liNkx4NmcwRjAtZ2ZEeDZESTdQYVdiVmVuOGtiTjhpQ05VUHlLY083dlNGMndZMmdXMVk5cU5CTHVfT0RXUk5aWFg2OUd0YjNiQmdqYmNKVkR0ZDJRZVcwOXZvZlN0bw?oc=5",
+      "source": "El Cronista",
+      "source_score": 40,
+      "published_at": "2026-12-25T16:56:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "芬兰击落了一枚俄罗斯导弹。",
+        "该导弹的目标是一处军事武器库。",
+        "欧盟和北约在事件发生后表示支持芬兰。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "El Cronista"
+      ],
+      "all_titles": {
+        "es": "La UE y la OTAN respaldan a Finlandia tras derribar un misil ruso que se dirigía a un arsenal militar"
       }
     },
     {
@@ -154,6 +806,83 @@
       }
     },
     {
+      "title_original": "Russische Rakete über Finnland: Wie gefährlich ist der Vorfall?",
+      "title_zh": "俄罗斯火箭飞越芬兰：该事件有多危险？",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU203Y0RrT0pqLTRvQTZsRUhleUMydTJuU0JiN05MUGUtUEx6M05WVVRZbFowY1pOQk12c3cxMWhEMGkxY192SmN3NUZuYl9Dd3RKM3VYVGJTNHUxcV9mamF4UXRSSS1hbnNnNnRxOHpPUVltd2ZIUzFDUnJLcHJWN1d3ZC1TX0xQR2ZOalJ5U1Bnd3pHWnBvN1JfY001ZmJpMEM0SnQyUG92QWZ1Z2EwYjcxdkZtUUdUU1BuTmsybw?oc=5",
+      "source": "SRF",
+      "source_score": 40,
+      "published_at": "2026-12-25T16:00:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "一枚俄罗斯火箭飞越了芬兰领空。",
+        "瑞士广播电视公司（SRF）报道了这一事件。",
+        "该报道探讨了此次飞越事件带来的潜在危险程度。"
+      ],
+      "credibility": "yellow",
+      "credibility_label": "🟡 多方报道（2源）但未证实",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "SRF",
+        "Demócrata"
+      ],
+      "all_titles": {
+        "de": "Russische Rakete über Finnland: Wie gefährlich ist der Vorfall?",
+        "es": "¿Puede Finlandia activar el artículo 5 de la OTAN tras la incursión del misil ruso?"
+      }
+    },
+    {
+      "title_original": "ウクライナを支援するフィンランドに「無人飛行物体」、ロシアの巡航ミサイルか…ＮＡＴＯ総長も非難",
+      "title_zh": "支持乌克兰的芬兰出现“无人飞行器”，疑似俄罗斯巡航导弹……北约秘书长亦予以谴责",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aSVQtMmtvTXBkVW4wa3pkcWVwWFpiZmtRSmJwc0VVSmJsbEVMMHVZd29kVjRYNHhoWUpGUGN5TmxGTmR5RHN1SkdVelgwdHllZmhKekZ3RWFOSjRfb0w0R0tB?oc=5",
+      "source": "読売新聞",
+      "source_score": 40,
+      "published_at": "2026-12-25T15:53:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "一个疑似俄罗斯巡航导弹的无人飞行器出现在支持乌克兰的芬兰上空。",
+        "北约秘书长对该事件发表了谴责声明。",
+        "日本读卖新闻报道了这一涉及芬兰和俄罗斯的地缘政治事件。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "読売新聞"
+      ],
+      "all_titles": {
+        "ja": "ウクライナを支援するフィンランドに「無人飛行物体」、ロシアの巡航ミサイルか…ＮＡＴＯ総長も非難"
+      }
+    },
+    {
+      "title_original": "Ukraine War, Day 1,765: Zelensky — Ceasefire Largely Holds But Some Russian Violations",
+      "title_zh": "乌克兰战争第1765天：泽连斯基——停火大体维持，但存在部分俄罗斯违规行为",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZdGFuMWhlZUZuSGtlQXFoS3JRNWo1TV9ad09zTHU1UFRFS1pITnZCclJXazhXSGJlNkVCamJFLTJFWjRRVXdUV1dhREh4YnlEdm1ZWncwOFNUTEFSQmhEbXUzellZWmpQZmR4NFVzN1NFSkFNLVcxXzBn?oc=5",
+      "source": "EA WorldView",
+      "source_score": 40,
+      "published_at": "2026-12-25T15:47:03+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰战争已进入第1765天。",
+        "泽连斯基表示停火协议大体上得到维持。",
+        "泽连斯基指出存在部分俄罗斯方面的违规行为。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "EA WorldView"
+      ],
+      "all_titles": {
+        "en": "Ukraine War, Day 1,765: Zelensky — Ceasefire Largely Holds But Some Russian Violations"
+      }
+    },
+    {
       "title_original": "Ukraine-Krieg im Liveticker: +++ 16:31 Munz zu Putin-Interview: \"Das war schon interessant\" +++",
       "title_zh": "乌克兰战争实时追踪：+++ 16:31 Munz谈普京采访：“这很有趣” +++",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR213Nm5kY1VRb3BWVTJGRFQ2TFJZbGdQMF8wTV9IXzlFa29idGc0VXpHZ2VJVUlvU2t3TWtmT3VSS1VPTXZLY1pscDFuSmNrazlYVEZIa1o3OGZIZF82LVhxZHBiem5Eam1BYUdnTk9yUWd2dDIzWk9ka2ZGY2dHbHhkVk5qRnZmajAtNnptcWsyaHJQRTJLOG1tdjhWMnNr?oc=5",
@@ -226,6 +955,31 @@
       ],
       "all_titles": {
         "es": "¿Puede Finlandia activar el artículo 5 de la OTAN tras la incursión del misil ruso?"
+      }
+    },
+    {
+      "title_original": "NATO says it will strengthen defenses after Finland airspace violation",
+      "title_zh": "北约表示将在芬兰领空被侵犯后加强防御",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbkZwWl92ME41QnVRbzY3X2tFWW1xVVdSX1pfT1dMNWlfZGVHeE5jOU9leUxHWjRIb0pEQURPb1JlOEVhUDl4cktacDRYOU9WbmtFdGM2SEtNOS1YeUFuWmJLRVhGYzBnTHRFLVUxUWVjSFhHWHdvb3lPVmFUeHpIZjVsX0dnRW5hZWxFTnZvRDJXUlE4QUJRTG9Hb2dYX3g0bTQ3WmE5TjlCV0FJNlE?oc=5",
+      "source": "Arab News",
+      "source_score": 40,
+      "published_at": "2026-12-25T15:26:52+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "发生了芬兰领空被侵犯的事件。",
+        "北约对此事件作出了回应。",
+        "北约表示将加强其防御措施。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "Arab News"
+      ],
+      "all_titles": {
+        "en": "NATO says it will strengthen defenses after Finland airspace violation"
       }
     },
     {
