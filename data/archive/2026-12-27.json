@@ -1,8 +1,639 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-26T16:55:12.903511+00:00",
-  "count": 35,
+  "generated_at": "2026-12-27T02:34:20.165829+00:00",
+  "count": 62,
   "articles": [
+    {
+      "title_original": "俄防长披露本国第5款高超导弹，威慑北约填补战力空白",
+      "title_zh": "俄防长披露本国第5款高超导弹，威慑北约填补战力空白",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5M2YtQ0VuOXZhLWdBLWdDb1ozNUdaRW5mX3dFWDZyM21yd3NnNGFTdVh5NW5zSU5XaTBXWHh4WU4tLXVhWVFNZmpvNA?oc=5",
+      "source": "凤凰网",
+      "source_score": 40,
+      "published_at": "2026-12-27T02:03:23+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯国防部长披露了该国第五款高超音速导弹。",
+        "该导弹旨在威慑北约并填补俄军战力空白。",
+        "消息来源为凤凰网。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "凤凰网"
+      ],
+      "all_titles": {
+        "zh": "俄防长披露本国第5款高超导弹，威慑北约填补战力空白"
+      }
+    },
+    {
+      "title_original": "幻の一冊に再び光 旧満州で発行、ウクライナ・日本語辞典 大学教授、国内で入手 著書で解説へ",
+      "title_zh": "重见天日：旧满洲发行的乌克兰语-日语词典，大学教授在国内购得并计划著书解说",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmR1pKZ1NSbVprbjloV3piOGVvWEZSa0F5bjBCQkstcDNaSGc4MEhxVEw3X1NCVWl3LUMzUEtvcmFiQlYxZ25rWkJIcFJLZ2JuQzFBUHdFVGthOFJjMzFqR3lFb0JjVXk0?oc=5",
+      "source": "毎日新聞",
+      "source_score": 40,
+      "published_at": "2026-12-27T02:02:48+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "一本在旧满洲地区发行的乌克兰语-日语词典重新被发现。",
+        "一位大学教授在日本国内成功购得这本稀有的词典。",
+        "该教授计划通过撰写书籍来对这本词典进行解说。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "毎日新聞"
+      ],
+      "all_titles": {
+        "ja": "幻の一冊に再び光 旧満州で発行、ウクライナ・日本語辞典 大学教授、国内で入手 著書で解説へ"
+      }
+    },
+    {
+      "title_original": "Pasajeros graban el descarrilamiento de un tren en Taiwán",
+      "title_zh": "乘客拍摄台湾火车脱轨画面",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRlhnWHlicUtCVS1UVDVpWHVaTGRkN0tITTQ3VGw4Ym5IM3dhc0FnS1hqSDJBZEVpZ0VyYVBrbVJJWGFZSXFMcXhZVXNBMXFwMjg5em5qRkZkdkhPRDZoMUlOMUlndWhHbVo3ZHN1ZGpwd1hzanJmQTBaazdxSkJPVXg1ejFCQWlqNm5lRG1xMFFkQQ?oc=5",
+      "source": "CNN en Español",
+      "source_score": 95,
+      "published_at": "2026-12-27T01:23:31+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "台湾发生了一起火车脱轨事故。",
+        "现场乘客拍摄了火车脱轨的过程。",
+        "相关视频由CNN西班牙语频道报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "CNN en Español"
+      ],
+      "all_titles": {
+        "es": "Pasajeros graban el descarrilamiento de un tren en Taiwán"
+      }
+    },
+    {
+      "title_original": "ワシントンこそ震源 イラン戦争が示した世界の地政学リスクの所在",
+      "title_zh": "华盛顿才是震源：伊朗战争揭示的世界地缘政治风险所在",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zNUlVbmxoVnNab2EybjkyTV8teEw1Z2pKVGNaZ0lSNW9WQ2w1Qy1iWnpmWGpqNnRZV3ZjSFlOSlNDNE9DQTFEVmZabUNUVU0xRDFQS0JuYkM0VDdsV0dHNmZfY1gtV1RFdjZPeg?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-27T01:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "日本经济新闻发表文章分析伊朗战争所揭示的全球地缘政治风险。",
+        "文章指出华盛顿是这些地缘政治风险的震源。",
+        "该报道探讨了伊朗战争对世界地缘政治格局的影响。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "ワシントンこそ震源 イラン戦争が示した世界の地政学リスクの所在"
+      }
+    },
+    {
+      "title_original": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title_zh": "亲内塔尼亚胡抗议者与以色列警察冲突，数十人受伤",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-27T00:40:13+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "在特拉维夫，数百名右翼示威者突破安全防线进入艾亚隆高速公路，与以色列警察发生冲突。",
+        "警方表示至少31名警察受伤，29名“暴徒”被捕，救护车服务部门共救治了123人。",
+        "前总理内塔尼亚胡表示集会将持续直到加迪·艾森科特政府被推翻，而艾森科特则呼吁保持冷静并区分合法集会与煽动行为。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Scores injured as Pro-Netanyahu protesters clash with Israeli police"
+      }
+    },
+    {
+      "title_original": "تحركات عربية ومصرية لاحتواء التصعيد بين السودان وإثيوبيا",
+      "title_zh": "阿拉伯国家和埃及采取行动遏制苏丹与埃塞俄比亚之间的局势升级",
+      "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxOZFJ5UldSWUNwNk1zSTdCdWtOMklUSlBad2hIcWl2a3BhNTNzVnp3WWt4a3ZSS3A0dURtY1gzdWxXR0VwMk9KbzNFX0ZMSTI0Nlc1Uy1tRl9KM2FZTFhEWXBFSk1Ma3hrclJFdUppWFZfeDlrUkZFYkViOEFJTngxbWllNHJNRGVzRkVvQTFaTzdsVjZVRE0zRHJMeS1PZW1QYXUzOFV0OEdPNnNpdE9JOUo0bEFvRjZiSWc3V2I4cGd2NkgwaWhaX2RMRDdWWHMycGtURDJ1M05tMWhfQUpDZVJ6ZUhQRWp0dE1aeEdxMFZSUjQxS1o0ZE1XZnlRMG1DclZtZ0FPZEtsYmpNSkFHSldxNDhody1hS0NoeGhSV01pTE9NVm5kakNqUFVMMnhuRGtJamtVVGtjOS1qcGZnYXdyZ0lJbE0xdzdiVGZhd0FWd1F3bUtkTWFmd3hzdDFWVFJRSXF3NmpJajIyTWRwaHctMXdHcFVKSlFVWk9uWG95Y2lLNUpzdVp0eU05YlFqV2E3WkVJNDg2aUhlQ214S2Y4T0lfclMyMUMyc2xZbWRzVmVPdDYwNHVoY2dsU05EV2prbzFVMDh2MkJ2Y3VNTUVXTVVXX1J0RzItMzhtMC13WktVc25sY3JDbW55cTZmaXhUT3BTcWRFcGlWYmxFUFgtSDdOWUl6UTdLR2xfeVdKdkpRZm5kM01fNTRCR21OeTZ6R3gzT2d6Mzk2cFl2YXZlcjdjTkpiX21QNjRmUDN6eDRiWDlqQXFVTnFoWXJMcXFZU2kteWtneTBIemEwektyQ282Yzk2U01kNFY4RlJQQ0FWVldndDIycmZDc3ZHUGJ3V0V5QVFnTHp6OS1v?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-27T00:26:37+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "非洲",
+      "facts_zh": [
+        "阿拉伯国家和埃及正在采取外交行动。",
+        "这些行动旨在遏制苏丹与埃塞俄比亚之间的紧张局势升级。",
+        "该新闻由《中东报》报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "تحركات عربية ومصرية لاحتواء التصعيد بين السودان وإثيوبيا"
+      }
+    },
+    {
+      "title_original": "[国防军事早报]关注俄乌冲突 俄称打击乌多地设施 乌称发生74次战斗",
+      "title_zh": "[国防军事早报]关注俄乌冲突 俄称打击乌多地设施 乌称发生74次战斗",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96UGdrN2h5Z1lGbDNtcjU4NV9vLWxyNnJTdWZVclc2T1kzcjRhN2kwY0pabjBGUExBTUdpdzQxSTVWbWd1dEdwUko0RDlQSElQYkZWdzVXeE9TVS03cDU4ZkxSckpsTk1aeTRtaXZtNUNLNVM1NVE?oc=5",
+      "source": "CCTV节目官网",
+      "source_score": 40,
+      "published_at": "2026-12-27T00:03:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯方面声称打击了乌克兰多个地区的设施。",
+        "乌克兰方面称发生了74次战斗。",
+        "该消息来源于CCTV节目官网的国防军事早报。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "CCTV节目官网"
+      ],
+      "all_titles": {
+        "zh": "[国防军事早报]关注俄乌冲突 俄称打击乌多地设施 乌称发生74次战斗"
+      }
+    },
+    {
+      "title_original": "NATO新概念で自立迫られる欧州 米国のアジア重視正当化のこじつけの側面も 世界を知るキーワード",
+      "title_zh": "北约新概念迫使欧洲走向自立 美国重视亚洲的正当化也存在牵强附会的一面",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lS2JTcERLMXByQUNmUVZCOGJVMERZeXYyWk5yZzRLZXdNRFdRcFpHa0Z2SGZfakk2TncwVVppcWdxS1pFR18ydXN2Qy1IN0hXbGo3WlB3ZUJYMFR5ZUl2b0hrWm1lc2Y5YXdXYTBTVldBM1pZSWc?oc=5",
+      "source": "産経ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "北约的新概念迫使欧洲寻求战略自立。",
+        "美国重视亚洲战略被指存在牵强附会地正当化的方面。",
+        "该报道出自《产经新闻》的世界关键词栏目。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "産経ニュース"
+      ],
+      "all_titles": {
+        "ja": "NATO新概念で自立迫られる欧州 米国のアジア重視正当化のこじつけの側面も 世界を知るキーワード"
+      }
+    },
+    {
+      "title_original": "Another Russian drone enters NATO airspace, Poland says",
+      "title_zh": "波兰称另一架俄罗斯无人机进入北约领空",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN1pGUFZDa2w2cW9WTk9kek1ScWxiNGo1SHlsTE4zcFlkSVRoaFJCNzZqREZsdVlrX0ttWXJ5NFhiWUtJV3lneTZIUTVndXhHeDNhb2NOdVFhbUREM0haRDQzT1h1WWt1NUFsQ3R4bHBNcHh6Tmdac1VvQTZvU3llY0ZBWmZCdWY2cG0tU1Z6U3Jrcmw2cl9CZF84aVozNXdiYkNvbFNmY1NWQV9qOGc?oc=5",
+      "source": "Washington Examiner",
+      "source_score": 40,
+      "published_at": "2026-12-26T23:06:33+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "波兰方面表示有一架俄罗斯无人机进入了北约领空。",
+        "这是继此前事件后再次发生的类似情况。",
+        "该消息由《华盛顿观察家报》报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "Washington Examiner"
+      ],
+      "all_titles": {
+        "en": "Another Russian drone enters NATO airspace, Poland says"
+      }
+    },
+    {
+      "title_original": "Liban: frappe de l'armée israélienne à Dohat al-Hoss, un haut responsable du Hezbollah visé",
+      "title_zh": "黎巴嫩：以色列军队袭击多哈特·阿尔·霍斯，真主党高级官员成为目标",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUkEzYXVPRHAxM1U3Y2U5VmR6U0NSbHpBMm5fSTFqSnBOSms3ZkVHWDZObmlCbExNZnRocG50QVdUSTZOYjl2aHdIMFVvQlRoVWZ5V1ZkTG5IQlM3OXVxRDlkZ0tpRFdpaGs0anlfbTBLU1RPUDIzX1ZPMlVPOHJ0T0d6TDlpQUt6Q3hQcF9fUElLMlphMmptcmpha0FNd001RklJY3luemw5MHBuTDMtTk1JMVI3OVdEcTdpYUpBWmhEaG9aZHk2RURVYXZWM1JkTXJLOEpGdFh0enVlYmxtNW9jYzVFMUJ3?oc=5",
+      "source": "RFI",
+      "source_score": 40,
+      "published_at": "2026-12-26T23:06:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "以色列军队对黎巴嫩多哈特·阿尔·霍斯地区发动了袭击。",
+        "此次袭击的目标是真主党的一名高级官员。",
+        "该新闻由法国国际广播电台（RFI）报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "RFI"
+      ],
+      "all_titles": {
+        "fr": "Liban: frappe de l'armée israélienne à Dohat al-Hoss, un haut responsable du Hezbollah visé"
+      }
+    },
+    {
+      "title_original": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title_zh": "贝鲁特在圣诞暂停后抗议再次封锁道路，暂停所有航班",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-26T23:03:13+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "贝鲁特当局因真主党支持者恢复反政府抗议并封锁通往机场的道路，于周日暂停所有航班。",
+        "此次对峙源于政府决定将查获半吨真主党炸药一事移交国家安全法院，真主党拒绝解除武装并视其为生存威胁。",
+        "以色列军方称周六空袭了贝鲁特南部一栋住宅楼，目标为真主党参谋长比拉尔·阿布·伊萨，若证实将是2023年10月以来以色列暗杀的第三名真主党军事领导人。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Beirut suspends all flights as protests block roads again after Christmas pause"
+      }
+    },
+    {
+      "title_original": "Poland and Finland report new Russian military airspace violations",
+      "title_zh": "波兰和芬兰报告新的俄罗斯军事领空侵犯事件",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQUVuNzI5SmhXbnItay1ERUs2UlV2R3Q1di13MjRKb1VPYWNXNDFza3lkYmNWWVJ1X2x4Y3ZuU0tyLVNfM3JvMHV2Z0ktWkRHUVN6dVRUYU9pX3Z6SnZfeUR4MGczdTloVDFYLWQxMTNkcXNHTkk4QUgwZDNldm5CYi05dV9EZWtfQ2F0QTFKdVBZcFNIdFkwSzA0ZzdSek1BSWRNYkNXemxvTVU20gGyAUFVX3lxTE5MTmhoMmlnb3NFaERyMHloTy0xZ04xclg4VVpyeVlrZEtlWV9wZHZxVmppS2Y4U2laNGtkeUlURDB5bWx3MU9PWExXYWtWVlFNQnlJSno1SkJvSzhUQ0F1Q1d1b3ZyWmhlVVRQNElMckFXS0pTSnBZVmJKTkZIa0k1Vm4zTlptbGtaZk9WRzBjVmhyYkJDTDZhVWxmcUVXbXNCVHpaYk1uTzVfTzVjSjRkV1E?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-26T21:32:58+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "该新闻条目仅提供了标题，未包含具体正文内容。",
+        "标题指出波兰和芬兰报告了新的俄罗斯军事领空侵犯事件。",
+        "标题表明这些事件涉及俄罗斯军用飞机或无人机进入北约成员国领空。"
+      ],
+      "credibility": "green",
+      "credibility_label": "🟢 已确认（4个来源）",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "トウシル",
+        "WELT",
+        "Al Jazeera",
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ja": "2027年の世界はどうなる？米中AI競争、中東情勢、米国政治に潜む「楽観と悲観」",
+        "de": "Ukraine-Krieg: Alarm an der Ostgrenze – russische Drohne gerät in polnischen Luftraum",
+        "en": "Poland and Finland report new Russian military airspace violations",
+        "ar": "إسرائيل تلوح بالحرب... وتمهل «حماس» حتى 15 أبريل"
+      }
+    },
+    {
+      "title_original": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "title_zh": "尼日利亚人群踩踏致21名等待食物和圣诞礼物的民众死亡",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-26T20:45:16+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "非洲",
+      "facts_zh": [
+        "尼日利亚北部包奇州州长府发生人群踩踏事故，至少21人死亡，数人受伤。",
+        "数千名主要来自基督教社区的民众聚集在州长府领取食物和圣诞礼物，因入口未开导致人群拥挤。",
+        "包奇州警察局长下令调查事故原因并确认伤亡人数，国际特赦组织呼吁当局进行调查。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
+      }
+    },
+    {
+      "title_original": "Polen: Russische Drohne verletzt Luftraum des Nato-Lands",
+      "title_zh": "波兰：俄罗斯无人机侵犯北约国家领空",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU0hYWlV6OFRHUktoSkozencwemppcE56MV9hZ3FKak1Danl1dkdoMzI4MFNMUGpVelAyM0NUZDlxMmVEX0d6bHFJWEZlUDEzSXBnaHdVZjVRalcxUU00cFpQRVRpNEZyaGQzU1pqdXRnV19oUmozS3VucEJ0aDdJTWFwd1c0ekgxQzM5aUZ0R1dxRURoMmJick1uMjZyelVKcHI4ajh2aGQwRXdQY0ZSQU90bFZDR2lrUFpTNTFxSUdZeVE?oc=5",
+      "source": "Spiegel",
+      "source_score": 75,
+      "published_at": "2026-12-26T20:31:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "波兰方面表示，一架俄罗斯无人机侵犯了该国的领空。",
+        "波兰是北约成员国，此次事件发生在北约与莫斯科关系紧张之际。",
+        "该消息由德国《明镜》周刊报道，指出这是一起针对北约国家领空的侵犯行为。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "Spiegel"
+      ],
+      "all_titles": {
+        "de": "Polen: Russische Drohne verletzt Luftraum des Nato-Lands"
+      }
+    },
+    {
+      "title_original": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas",
+      "title_zh": "加沙：以色列空袭致9人死亡，其中包括一名哈马斯领导人",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOEFObGVFVWU0RmpZXy1mZklrUDc5dzdWRjMtNE1rX3VxTUl1WnlwZDY3Z1BvWGx6STNZVGFqaGVON2I3UGducGF1b2ZSbldNS2NsclV2cURHbWpCVDY4QXdUTFJPQWZhOXgxNFh4c1ZvX3YtOVRldlB0TVBXS2JGQnBXMkFnM25hQk1scHFGa0lvWVp6ZmJPZGVydnNmN2ozQV9xdlc0a2pPRVYxd1hNY2VwS3dES2R6amlTQWFmNTUtbkdXbHZ6a3dQb0JsTTlMeVNCRQ?oc=5",
+      "source": "France 24",
+      "source_score": 75,
+      "published_at": "2026-12-26T20:04:02+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "以色列对加沙地带发动的空袭导致至少9人死亡。",
+        "遇难者中包括一名哈马斯的高级领导人。",
+        "该事件由法国24电视台报道，涉及加沙冲突中的军事打击行动。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "France 24"
+      ],
+      "all_titles": {
+        "fr": "Gaza : neuf morts dans des frappes israéliennes, dont un dirigeant du Hamas"
+      }
+    },
+    {
+      "title_original": "Guerre au Moyen-Orient : l’armée israélienne dit avoir frappé un haut responsable militaire du Hezbollah dans le centre du Liban",
+      "title_zh": "中东战争：以色列军方称打击了黎巴嫩中部一名真主党高级军事官员",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPTjhlUHVsM0N4NWh6bHB0R2tCNWdYZ2ZBQkJOMXcybUFBSS14U29JVDFWaU1NWWQwaGdUN2xzTUhIM2hpTUhwaWQ3MTQzRjJhbmlROU15RHRtT1Fyb0FNN2dSWXVTckFXenByT1FpaXNkcy11OW9saW1nelVNTzE0cGxkTHpUanpmZmNld0Q1bnhfcUVpZXd6dUFIelFicTdjd2FXQ243YVRMME55V2REdWdqcGxldXpIYm5vTExrUHlDRVJCRnFKWl9UOTBEckV4Ukotb1R5eGh6TU1Iclh6MVViOFNOMVNHQTQ2UzFYQU81Tk95c21kZW1RYXNNTnBBVG9pVHJrUmxSeklZRHYtR0FrRm5kU0NIcGdZNzRjeU1jQUU?oc=5",
+      "source": "Sud Ouest",
+      "source_score": 40,
+      "published_at": "2026-12-26T20:02:13+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "以色列军方表示，其在黎巴嫩中部对一名真主党高级军事官员实施了打击。",
+        "此次行动发生在中东地区持续冲突的背景下。",
+        "该消息由法国《西南报》报道，涉及以色列与真主党之间的军事对抗。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "Sud Ouest"
+      ],
+      "all_titles": {
+        "fr": "Guerre au Moyen-Orient : l’armée israélienne dit avoir frappé un haut responsable militaire du Hezbollah dans le centre du Liban"
+      }
+    },
+    {
+      "title_original": "Polonia afirma que un dron ruso violó su espacio aéreo en medio de las tensiones entre la OTAN y Moscú",
+      "title_zh": "波兰称俄罗斯无人机侵犯其领空，正值北约与莫斯科关系紧张之际",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcXBFWFNrSmxwX2RoUy1TbkVmY3VtU0RfRTJ5Wjlsam9MZ3hvRHpYby1YZWRCeHltS0wzOHdudi1fNGhyRW9pRVpxYzhfZVNJN2U4aGk2WDRyMmVwaGlRdXJFbDlWVDBLQUhzRVRyNkYzXy1fdkdtQl9KQ1hxZWd3djQ5RHFwUlZMSExGWVZzNGN0MVJaMTJaOVZtRkxsV2pKWVVMdmFNQUUyb2FO?oc=5",
+      "source": "France 24",
+      "source_score": 75,
+      "published_at": "2026-12-26T19:56:06+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "波兰声称一架俄罗斯无人机侵犯了其领空。",
+        "这一事件发生在北约与莫斯科之间紧张局势加剧的背景下。",
+        "法国24电视台报道了这一涉及北约成员国与俄罗斯之间空中冲突的消息。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "France 24"
+      ],
+      "all_titles": {
+        "es": "Polonia afirma que un dron ruso violó su espacio aéreo en medio de las tensiones entre la OTAN y Moscú"
+      }
+    },
+    {
+      "title_original": "'Nuevas provocaciones de Moscú en Finlandia, UE y OTAN en alerta'",
+      "title_zh": "莫斯科在芬兰的新挑衅，欧盟和北约保持警惕",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPbTlaM1JuN29mVWUyMkVWS0I2MEdXVzlQU1g0dmRqMmRiekoyTWdmV3dFVWtsZzFYNGxXRHRxSU91cGRTajYyY2haZ3RuaXJwb3FTTnZkelg3Y3JEcnpjOGQ2VUFWNTBlV0NRVWpWbkFqTVpQY01BWFV6cS1pT2J0SUpuWE5hMG1yaUdzXzRMd05kY3ZtZHlISFBCRWo3dk4zcy1lZ2hoY0I4eHkyd2x3a0lJZng5cHhEM3BsMW9RNVA3Ql9pQzR1UnpJd2RyR25MNVRYbXFyTnBXOWUzZjRtR0xvRlE1azV6cFMtX1ZDaTRfRnF5TVZoWnQxTjdOdVQzckFNZ3VKZG1jUdIBjwJBVV95cUxPZmdjT2hVZEI0UXJvcWVwUEtaVERyU1JxazJjYVlXbktsMmFPaU4wTThjdDliUHdmdjVMZnhYbnJxU01rSW5fQjZGT1N0QzhWUFJhNHl5WVA5NlBfZkZkYXdZTmJiRXhpMDluaUp6Q2x1WUlIb2ptbXZQd3R0emxVRlc0Z1k2TDdveDZhNEFLdjhidmQ1Y3NLNlVPalVvdGxEZUtVXzFsMnRzLXBLcUZER0J5TDJrYVdGZS1DZGRVVm80QmVGaXl6ZFlmWTN5QXBobE5aYXFxNngzN3c2cHJhUHNKc2wwUHJac1RObXdSakwzNVRiUDk0VG9CUmdhZzEtci1hcmtPRENENVNfd29z?oc=5",
+      "source": "ANSA Latina",
+      "source_score": 40,
+      "published_at": "2026-12-26T19:12:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "新闻标题指出莫斯科在芬兰实施了新的挑衅行为。",
+        "欧盟和北约对此类行为表示警惕。",
+        "该消息由ANSA Latina报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "ANSA Latina"
+      ],
+      "all_titles": {
+        "es": "'Nuevas provocaciones de Moscú en Finlandia, UE y OTAN en alerta'"
+      }
+    },
+    {
+      "title_original": "加强军事防御 北约东翼盟国为战时准备",
+      "title_zh": "加强军事防御 北约东翼盟国为战时准备",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lUjhlMS02YmdGM0xFWDlSbG1zd3ZTTVZUQ3ZORHNHYWVKamRfQWRCTWk3SGlib2dkYldvVFJxclBvY0VGN3dZQWR3bmJhQQ?oc=5",
+      "source": "kanzhongguo.eu",
+      "source_score": 40,
+      "published_at": "2026-12-26T19:11:03+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "北约东翼盟国正在加强军事防御措施。",
+        "这些盟国正在进行战时准备工作。",
+        "该消息来源于kanzhongguo.eu。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "kanzhongguo.eu"
+      ],
+      "all_titles": {
+        "zh": "加强军事防御 北约东翼盟国为战时准备"
+      }
+    },
+    {
+      "title_original": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "title_zh": "巴勒斯坦官员告诉BBC：土耳其因担心以色列暗杀而保护哈马斯领导人",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-26T19:03:59+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "土耳其当局将哈马斯领导人哈利勒·哈亚转移至伊斯坦布尔一处加固设施，并限制其电子通信。",
+        "土耳其方面称追踪到秘密信息，显示以色列有在土境内暗杀哈马斯领导人的计划。",
+        "哈马斯指控以色列在约旦、阿联酋、马来西亚、黎巴嫩、伊朗和卡塔尔等地对其官员实施暗杀。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC"
+      }
+    },
+    {
+      "title_original": "ARTE Journal - 26/12/2026 - Ende der Waffenruhe im Ukraine-Krieg - Komplette Sendung",
+      "title_zh": "ARTE新闻 - 2026年12月26日 - 乌克兰战争停火结束 - 完整节目",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JS054Rk1Gbm1zNG1pUkNkbVNFdkhCT3IyMEhFY3Q0VWllWXBQWUJkbDBQZXRTM3A0OF9BUVo5TlpXdFVWd3VCU0VPdmFaSWItVmg5MHVvck42QVhXdWxES18ya0d3a200MGs1Tl8wYnRnS3JOVFE?oc=5",
+      "source": "ARTE.tv",
+      "source_score": 55,
+      "published_at": "2026-12-26T18:20:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "ARTE电视台于2026年12月26日播出新闻节目。",
+        "节目主题涉及乌克兰战争中停火状态的结束。",
+        "该条目提供了完整节目的链接。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "ARTE.tv"
+      ],
+      "all_titles": {
+        "de": "ARTE Journal - 26/12/2026 - Ende der Waffenruhe im Ukraine-Krieg - Komplette Sendung"
+      }
+    },
+    {
+      "title_original": "¿Cambia la geopolítica nuestra forma de viajar?",
+      "title_zh": "地缘政治是否改变了我们的旅行方式？",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yNHRyMV81SjNDSVhZRE5ydl9DeXpWOGYtcXVtRDZuUW9HS05SVHdnRmxlYU01T1ctQ0dSUnpqSlNkaUxyMW1pSDNTWHI0ejRFcFFKdmtWN05yQlpENGdSTw?oc=5",
+      "source": "GNDiario",
+      "source_score": 40,
+      "published_at": "2026-12-26T18:00:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "GNDiario发布了一篇关于地缘政治影响的文章。",
+        "文章探讨地缘政治因素是否改变了人们的旅行方式。",
+        "该报道发布于2026年12月26日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "GNDiario"
+      ],
+      "all_titles": {
+        "es": "¿Cambia la geopolítica nuestra forma de viajar?"
+      }
+    },
+    {
+      "title_original": "回顾北约未就拦截飞向北约的俄无人机达成共识，波兰曾提议",
+      "title_zh": "回顾北约未就拦截飞向北约的俄无人机达成共识，波兰曾提议",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LUEQza2Q0OUdoRmg0X3RJdzk4Z2d0eXJHb0NhSUFxT0tJZHMzam1IemlyVzJweXAwajN2UXczaWFUN3RVSGE4U0ZweC1XUHBoS2FrSHNB?oc=5",
+      "source": "腾讯新闻",
+      "source_score": 40,
+      "published_at": "2026-12-26T17:41:14+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "北约成员国之间未就拦截飞向北约领空的俄罗斯无人机达成统一共识。",
+        "波兰曾提出关于拦截此类无人机的具体提议。",
+        "该事件涉及北约内部在应对俄罗斯无人机威胁时的协调分歧。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "腾讯新闻"
+      ],
+      "all_titles": {
+        "zh": "回顾北约未就拦截飞向北约的俄无人机达成共识，波兰曾提议"
+      }
+    },
+    {
+      "title_original": "中東エネ供給の目詰まり緩和 LNG輸送5割まで回復、原油在庫上向く",
+      "title_zh": "中东能源供应瓶颈缓解，LNG运输恢复至50%，原油库存上升",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QcFJneXBURV9IVE95NkR1TkprSDhSYTJpMllvZ2t3cWZwM3loeFcyY0FKUlJ2YWlwbWx3azNubDVnbS1ITHU2TXlEMVJ0TERJdkZfMi00c2VpaThRZVpFdi1nRDFLTEJwbkN5QQ?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-26T17:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "中东地区的能源供应瓶颈状况得到缓解。",
+        "液化天然气（LNG）的运输量已恢复至正常水平的50%。",
+        "原油库存水平呈现上升趋势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "中東エネ供給の目詰まり緩和 LNG輸送5割まで回復、原油在庫上向く"
+      }
+    },
+    {
+      "title_original": "Russland-Ukraine Krieg: Ende der Weihnachtswaffenruhe",
+      "title_zh": "俄乌战争：圣诞停火结束",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQckhBTEVPSW9GR2NiUm8xRzB5cG53ajU2c3hoUHZmYkFuVEE2MmVyZjQxZEx4WVJHQ00xUnR3MmNkQnhaWG4xS1Z2ZlRSN1ZRWjVhTTQ4dXkxWG9DV3FDRkNLRkhiM3F4eW05ZHBwQkVqcDR3MmdFZkkxNV9mb0RoYm1MT2Fybm5WYkdZ?oc=5",
+      "source": "Euronews",
+      "source_score": 75,
+      "published_at": "2026-12-26T16:50:36+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰之间的圣诞停火协议已经结束。",
+        "双方冲突在停火期结束后可能重新进入军事对抗状态。",
+        "该事件标志着俄乌战争中一个短暂和平期的终止。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "Euronews"
+      ],
+      "all_titles": {
+        "de": "Russland-Ukraine Krieg: Ende der Weihnachtswaffenruhe"
+      }
+    },
     {
       "title_original": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "title_zh": "芬兰指控俄罗斯再次侵犯领空，此前数日刚击落疑似导弹",
@@ -51,6 +682,56 @@
       ],
       "all_titles": {
         "fr": "Arabie saoudite: Riyad cible d'une nouvelle attaque houthie, deux morts et 24 blessés"
+      }
+    },
+    {
+      "title_original": "NATO Country Accuses Russia of Provocation After Spy Plane Interception",
+      "title_zh": "北约国家在拦截侦察机后指责俄罗斯挑衅",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeXpLTTV6QmIzcEY1eVFGU0s1X2hCVUFZZXBXeXBLMjJ5bXByd2F2VURuNE5Pd3JLSy1qR2xBemJ4STJPS1c4LVE2REhkWW44SVNfRVBKWURhckJadEh3ZWtudldnS1U4ZFpzRWRJSzJiOUFUbmlkU2t3QnRnQ0JKR0NNeVBLN2ZYb0RnQ1gwTnlwRWNEOWZMdlR1clZWQ2x0V3BtX1pELTg?oc=5",
+      "source": "Newsweek",
+      "source_score": 40,
+      "published_at": "2026-12-26T16:29:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "一个北约成员国拦截了一架俄罗斯侦察机。",
+        "该北约国家指责俄罗斯的行为构成挑衅。",
+        "此次拦截事件加剧了北约与俄罗斯之间的外交紧张关系。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "Newsweek"
+      ],
+      "all_titles": {
+        "en": "NATO Country Accuses Russia of Provocation After Spy Plane Interception"
+      }
+    },
+    {
+      "title_original": "Géopolitique des mers. La France, reine de la production d’huîtres ?",
+      "title_zh": "海洋地缘政治。法国是牡蛎生产之王吗？",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNclY5UUdseW1GQ0dfSFEyZUt5bjNtMEJxbThkUFNEM29DTGhXV2pWdHE2c1k5MEstOW5lWS12cVF5RzFKTUlyZ29Va0pfTDZZenJ4YUJiR3hJWkIwV3ZTZHVMZUdnaDJYZUpmWnFZc2c5OGlROGt1ZElyMDVlQlBzY0dheDRvUFRPaXYtR1pXaFZyOTdLS0FkeENqclQ5aW5vbXJwdjhLQVN6ZWRBcTE4UnRKd1BnVnFiT2VidUgxYm5ITEdOUDZwaFVEQldtcHN4N28wZQ?oc=5",
+      "source": "Le marin",
+      "source_score": 40,
+      "published_at": "2026-12-26T16:28:03+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "该新闻条目来自法国媒体《Le marin》。",
+        "文章标题探讨了海洋地缘政治背景下的法国牡蛎生产地位。",
+        "提供的正文内容仅包含标题和来源信息，未包含具体事实细节。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "Le marin"
+      ],
+      "all_titles": {
+        "fr": "Géopolitique des mers. La France, reine de la production d’huîtres ?"
       }
     },
     {
