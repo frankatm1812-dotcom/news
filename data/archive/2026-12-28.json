@@ -1,0 +1,882 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-27T17:24:30.987207+00:00",
+  "count": 35,
+  "articles": [
+    {
+      "title_original": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
+      "title_zh": "法国说唱歌手喀麦隆演出前体育场踩踏致至少21人死亡",
+      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-27T16:48:23+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "喀麦隆首都雅温得一家军事体育场在法国-刚果说唱歌手Tiakola演唱会前发生踩踏事故，造成至少21人死亡、31人受伤。",
+        "目击者称，事故发生在周六晚间，数千人试图通过演唱会场馆狭窄的入口时发生了拥挤。",
+        "该事件发生在数千名粉丝排队等待进入场馆观看演出的过程中。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "At least 21 killed in stadium crush before French rapper’s Cameroon show"
+      }
+    },
+    {
+      "title_original": "Russian attacks kill at least 12 across Ukraine",
+      "title_zh": "俄罗斯袭击致乌克兰多地至少12人死亡",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPekF1NlFTeGNuaGJnWi1wU0VoOWRMMWRUZEhQakJXVThZa2VMU1lHTEpTRFBQczczNDdxUHNYMjR5cVdIWHRTWWc3bmNRRUpjLThzbGtsWUM4TnRGZDBabVVvblhZYWloZkN5RXA1dVVIbWxTZldwZ2ZJcmdPLTBUSHotYkhEZ2JoTXhlOVpqRUtKMTTSAZgBQVVfeXFMUFlRdGFhd2xlbGgzemZVMzZqVkM3TWNGMDBvenFDd1d0Zk9XbVJpZm5nb1drbHN5ZFg2UmFVeGoxNjdfVV9nS3FqMjJ6NDVBakxEeXRUemZjX1BWQjNjWXdwUjFGUlhEbFB5Y1ZNMnc1OW1DU1BXaW02YzdkYWNTTDBWYWhfeDlZeWVJVmpxeExUTFBmVUhzZmw?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-27T16:38:08+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯对乌克兰多地发动了袭击。",
+        "此次袭击导致至少12人死亡。",
+        "袭击发生在乌克兰境内多个地区。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Russian attacks kill at least 12 across Ukraine"
+      }
+    },
+    {
+      "title_original": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+      "title_zh": "哈尔科夫户外溜冰场安装防无人机网",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbWs5V1pKN3BtX0p0VkR6b0I1dU9yQkh5QTdzel85UjhlSEwwM3oyc0hnRFpnbXJmNWw4eFI2Skxsa3dJYWtmQmN4dnAtYmM4a284eXkyckctM1dWRVdzalUtQUZ6a3BxbGszRnEwMG1JRkNTLUEyWndaZEhmaFh3ajJJbU5ZaXUzZ2hfUkk4eGs0SHloLUNDS01oYmgydVRuZ2xfZWdmZ1p1Y0RwbkHSAbMBQVVfeXFMTV8xXzR5QVFrejFrTFVid2xqdE1yUk1qbFFpMlFhSnRwemV3ZkNrOWg1ZmR6cXF4ejBOZmFsVzZXQ3RsVVdRMF9xcFRMdGFVNjc4cFBCcmV1TjVFNkdYbmtIdjZCTERvY3hoaTdscnltU2xJbmszdzhOYUZzbVJtM3N2SEczVHh6ZW5ldjlqMndQNFk0WmNnNkdOaVpVeDBzOXlPRjNBeWJjcHdvdFdhLXVvam8?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-27T16:36:26+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰哈尔科夫的一处户外溜冰场安装了防无人机网。",
+        "该设施位于哈尔科夫市。",
+        "这一措施旨在防范无人机威胁。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Anti-drone netting installed on Kharkiv’s outdoor ice rink"
+      }
+    },
+    {
+      "title_original": "Historic Paris BHV department store closes after 170 years",
+      "title_zh": "巴黎历史悠久的BHV百货商店经营170年后关闭",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-27T16:09:39+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "巴黎著名的BHV Marais百货商店在经营170年后于周日永久关闭，其郊区分店Le Chesnay-Rocquencourt同时关闭。",
+        "该公司于11月进入重组程序，因无法支付债务且没有收购要约满足必要条件，最终未能通过转型计划挽救业务。",
+        "BHV百货商店于1856年开业，曾隶属于Galeries Lafayette集团，后于2023年出售给SGM，并在2025年因与Shein的合作引发争议。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Historic Paris BHV department store closes after 170 years"
+      }
+    },
+    {
+      "title_original": "كابوس النزوح يطارد أهل البقاع بعد تجدد الغارات الإسرائيلية",
+      "title_zh": "以色列空袭重燃后，贝卡地区居民面临流离失所的噩梦",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LWDI1RlZpRk14R1Izd2lhT2NRdkpCekprSU5YbTlCMnNleFBka1p2c0VHbmtrekY5ZzhYQlFKZFBNME12Q2xZMS0yZjE3TC1waktQRGNQQVlZZWd6VkpCSE5PbjFWaklzNVNz?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2026-12-27T16:06:56+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "以色列对贝卡地区发动了新一轮空袭。",
+        "空袭导致当地居民面临被迫流离失所的风险。",
+        "贝卡地区的居民正在经历因冲突升级而引发的流离失所危机。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ar": "كابوس النزوح يطارد أهل البقاع بعد تجدد الغارات الإسرائيلية"
+      }
+    },
+    {
+      "title_original": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "title_zh": "喜马拉雅创纪录的降雪和降雨引发雪崩和山体滑坡威胁",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-27T16:00:48+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "印度气象官员表示，西喜马拉雅地区创纪录的降雪和降雨已导致至少12人死亡，并因雪崩和山体滑坡造成交通中断。",
+        "印度控制的克什米尔部分地区近日降雪量达6至9英尺，三个气象站在过去24小时内录得创纪录降雨量，其中最高达126.6毫米。",
+        "专家称，此次极端天气是由地中海低压系统受今年创纪录厄尔尼诺现象增强所致，巴基斯坦控制区也报告了建筑物和基础设施受损及人员受伤。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Record Himalayan snow and rain raises threat of avalanches and landslides"
+      }
+    },
+    {
+      "title_original": "Guerre au Moyen-Orient : le Hezbollah confirme la mort de son chef militaire, tué par Israël au sud de Beyrouth",
+      "title_zh": "中东战争：真主党确认其军事首领在贝鲁特以南被以色列击毙",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUW5vM0JzWmNiSVlGRWpHdHJTUEVxa1k4ZERxZ2k0YjRtelpCd1dpT2VSOFphbzZQSS1FcGFMVXhsRndlTWs3a3lJV1VHcHRPLW9pX2xqY19BaFpuSkszNW9oMnlPS1FvLWZzT2RwQnhmWFNiQkxmX1haQnhDZjdaNmlZcWhUWmZoTmN2UU1sTy1pMjBsTHktYnJ2S01seFlvbzRqaWhxcjdQOHhCcHNVdnRDUGFGandwNFZ6VHVNQXRNNVlzZ19UNVBBZk1GeHNySjFoSDROaUhnY0NCeExaZy1BbFFVWHdxT1hkOGI3M2htQQ?oc=5",
+      "source": "L'Indépendant",
+      "source_score": 40,
+      "published_at": "2026-12-27T15:12:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "真主党确认其军事首领已死亡。",
+        "该军事首领是在贝鲁特以南地区被以色列击毙的。",
+        "此事件发生在中东战争背景下。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "L'Indépendant"
+      ],
+      "all_titles": {
+        "fr": "Guerre au Moyen-Orient : le Hezbollah confirme la mort de son chef militaire, tué par Israël au sud de Beyrouth"
+      }
+    },
+    {
+      "title_original": "Kremlin’s war against Ukraine spills across Nato borders",
+      "title_zh": "克里姆林宫对乌克兰的战争蔓延至北约边境",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUlo4OHZqQzRBZEpiUmg3WHA5MU5fenRQaHZ6WGJUamVOTzBsbEdlNW1ITG5nU1FUeG5nRTBFbG5MZC14RDlYdEFCZW50RXk4eEM0WDRucl9nU1h5djhxR09ZSGlXWTkzamVzQlJ4dHNzOW9Cd2diLTRYWTVNUk4tTlIyWWM?oc=5",
+      "source": "Financial Times",
+      "source_score": 75,
+      "published_at": "2026-12-27T15:08:39+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯对乌克兰的战争影响已扩展至北约成员国边境地区。",
+        "该冲突的溢出效应涉及北约领土边界。",
+        "此局势反映了地缘政治紧张局势的升级。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "Financial Times"
+      ],
+      "all_titles": {
+        "en": "Kremlin’s war against Ukraine spills across Nato borders"
+      }
+    },
+    {
+      "title_original": "Moyen-Orient : l'Iran condamne la frappe israélienne menée près de Beyrouth",
+      "title_zh": "中东：伊朗谴责以色列在贝鲁特附近发动的打击",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMTdGZ0I1bmg2bS10MGlUbmRlUlJMbU9pbFpEei1FbThlZ0JEMUJ2SUNMN0UwUjFtMjUySF9FNFdvekFSM1NHWnlaYWdBVVB4YjZtUkJ6Z1NRYmpSTFV5MWdMVlk1Q2Z4ZnVmR19RNGNySE0tenVQb3BzTng0eGRsWGRRd1BtMTJEWFl2RGloRDRFQXhtYllMTmEyUXVnamVjNDNScjZyRy1pR3V5WnhDbHdaRGp2SXZ5UG8zSkhKX2llSlZHem0zUGlJRloxVUdRdHc?oc=5",
+      "source": "France 24",
+      "source_score": 75,
+      "published_at": "2026-12-27T15:01:05+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "伊朗对以色列在贝鲁特附近发动的军事打击表示谴责。",
+        "此次打击发生在贝鲁特附近地区。",
+        "该事件属于中东地区的地缘政治冲突范畴。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "France 24"
+      ],
+      "all_titles": {
+        "fr": "Moyen-Orient : l'Iran condamne la frappe israélienne menée près de Beyrouth"
+      }
+    },
+    {
+      "title_original": "Eisenkot promete \"mano firme\" tras protestas violentas y otras noticias de Oriente Medio",
+      "title_zh": "艾森科特在暴力抗议后承诺“铁腕”及其他中东新闻",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZF9lNlBUUWZpSXhZYVpiMVBKcnR1T3dRS2JodGd5WnBtbjQtQWdubHdwbXFQZ2otcEstemVpVHZHejJYazJXQzJIVHJFUGM3ZWhIMmo2S2twbWtEZTdsZ092NmdhMmdKUlJaLWpRaGNEVnhvWnNWMDVhalRPb2lfUnk0b3U3LXIxelhtdlNKUmdzLWExWHhnVVhTRGdJU2c?oc=5",
+      "source": "AP News",
+      "source_score": 95,
+      "published_at": "2026-12-27T14:20:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "艾森科特在暴力抗议发生后承诺采取“铁腕”措施。",
+        "该承诺是针对近期发生的暴力抗议活动作出的回应。",
+        "此消息属于中东地区的其他相关新闻报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "AP News"
+      ],
+      "all_titles": {
+        "es": "Eisenkot promete \"mano firme\" tras protestas violentas y otras noticias de Oriente Medio"
+      }
+    },
+    {
+      "title_original": "Por qué Taiwán es importante para la seguridad nacional de Estados Unidos, mientras los expertos analizan las amenazas procedentes de China",
+      "title_zh": "专家分析来自中国威胁之际，台湾为何对美国国家安全至关重要",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeXlhbFJNZ0FUdXF6LU5HU3VZLW16RFV0Rzh2cHZyajhGT3lPZ0hfbVFZUnVScGZiRHc0OXlNYWtaZ1JzNjhkSHpJc3JQUFNxZHFoZ0x5UnIzUmhmeTVJbnRiTE5JRHowWjdSQW9sNHJfMzJEWGc4R0RPbjlJeWVjYVptUVI4c2tteFVNak9MOU1MdHRTR1NFaUZ4R3ZnQQ?oc=5",
+      "source": "Yahoo",
+      "source_score": 55,
+      "published_at": "2026-12-27T14:08:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "专家正在分析来自中国的安全威胁。",
+        "台湾被认定对美国国家安全具有重要战略意义。",
+        "该报道探讨了台湾在美国国家安全架构中的关键地位。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "Yahoo"
+      ],
+      "all_titles": {
+        "es": "Por qué Taiwán es importante para la seguridad nacional de Estados Unidos, mientras los expertos analizan las amenazas procedentes de China"
+      }
+    },
+    {
+      "title_original": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "title_zh": "玻利维亚总统称与厄尔尼诺现象相关的热浪已致13人死亡",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-27T13:34:38+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "玻利维亚总统罗德里戈·帕斯表示，与厄尔尼诺现象相关的南部热浪已导致13人死亡。",
+        "塔里贾地区过去一周气温达到40摄氏度，其中8名死者位于贝尔梅霍，5名位于维拉蒙特斯。",
+        "与此同时，拉巴斯地区的强降雨引发洪水，导致9人死亡并迫使当局宣布进入灾难状态。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "El Niño-linked heatwave in Bolivia kills 13, president says"
+      }
+    },
+    {
+      "title_original": "„Das macht die Russen ganz verrückt“ – Hier liegen Europas größte Stärken – und Defizite",
+      "title_zh": "“这让俄罗斯人发疯”——欧洲最大的优势与缺陷所在",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUGpVRWdNMUVxQUVybTVTb1kwUFY2OU1aOThGRUFlOHNNUm5vYzktUEx2UXR4dHVEUW9ROEFnN1E3RXh1Y0szNGdvS20xSndtYU9VVEd4X3RWVDcxSmdubXdQY0ZDWExBU01VQndjZlNwdkI1ajhDd1JHTy1JNWMySVk1OVB6ZTlGUWtRaGhwQTBmVTNoX1NWOS10cFRCSE56RFNHUndnRmZDVmJuWFV0MjZHZlVMV3lZYW1HTUhtMW1qYW5jM2d2WWFjdUYtNVlINmNnTS1KeGRWS3JpSEZTd1BiemRkQQ?oc=5",
+      "source": "WELT",
+      "source_score": 40,
+      "published_at": "2026-12-27T13:19:43+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "报道分析了欧洲在地缘政治竞争中的主要优势。",
+        "文章同时指出了欧洲目前存在的关键缺陷。",
+        "标题暗示欧洲的这些特征对俄罗斯构成了显著的战略影响。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "WELT"
+      ],
+      "all_titles": {
+        "de": "„Das macht die Russen ganz verrückt“ – Hier liegen Europas größte Stärken – und Defizite"
+      }
+    },
+    {
+      "title_original": "Finnischer Forscher: hoffentlich stärkt NATO Luftabwehr in Russlands Nachbarländern",
+      "title_zh": "芬兰研究员：希望北约加强俄罗斯邻国的防空能力",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcGtVVzM4OW9XV3l0TmRJZlZLemRCbE5XZ2tEXzRQWmEzN0xWc1lCYnJDbFNBYXZwZElDYnpXZnF2bXo5U0I4VjR4VVY4YzJ1T1VjdXlnbnNyNElnUV92NGRtR0E5N2k4WDdvSzNWM3hFeDl1TUV3MlNOU2ttT3dsMW0xUGJTVUQzb2JzSWFYMTFCMGk1a0ZxQV9fRzhTZEc4V1NucWl3UG8xUzdhOEE?oc=5",
+      "source": "Nordisch.info",
+      "source_score": 40,
+      "published_at": "2026-12-27T13:06:19+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "一位芬兰研究员发表了对北约防空部署的看法。",
+        "该研究员希望北约能够加强俄罗斯邻国的防空系统。",
+        "这一观点涉及北约在俄罗斯周边地区的军事防御策略。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "Nordisch.info"
+      ],
+      "all_titles": {
+        "de": "Finnischer Forscher: hoffentlich stärkt NATO Luftabwehr in Russlands Nachbarländern"
+      }
+    },
+    {
+      "title_original": "السيد الحوثي: حزب الله مدرسة جهادية ولن يوهن عزمه الاعتداءات",
+      "title_zh": "胡塞领导人：真主党是圣战学校，袭击不会削弱其意志",
+      "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNWjBPdW9vQ2s3Q0p0ZGwzMUpTN1ljMHEtN0VQTkZWUzVBeWtETFJLYUFoWjNiRkVWcV80d2hiOWJWeThsSU9RTGIwdHBnRllXVGdRMExuaVIzdXhtekdfMEFmWDNzMFc1Wi1tNWg2cjRMN2JzNXlUdDhTbkd1MzYtSXJkNHlkbkluODYwalpnOEdXaGUwdm1kTlEyU3N2SG5fMG1vYlhLaE81MW1Va09abWcxZmRqVjFXb1k3VmNEWEg3eV9sUWdkZklTVkJ3UTM5LUpoalJVUVExNFlvWjFrbFZ2X3M0dHhCQXE3dTl1enFSOEI2R0Y0ZElHMUlGeTRvVUVZM0FzUWFLOFdydl96NGh2c0VjbmFWTmxwNDM5YzYyVkJaa1JBMFk3MnFJMU9mVjE4UEZkLTlHRmV1UmhrUTlRV0w3SU5ac0pqdnRtZU5LaVJ5eUd2LUpNV3dsdHZhRTZmTFhCWWtmUURKQWczanpmX1p0ZVh3cVhtQnc1RDRFRjJpNEE4Yi1XQ3RIZlFsWFVYMWZxZzhkcXVwazA2RjNZWlpVQVJfQmJBekFleDVjYlNjbXNjSkg3MjN1Y0Rqekc3bFlQVWZwY1I4d2NwUHhGNGVMS3hwRkVnd2RROWFaN0JjT2xzOVpDUkh4cU9GZjlJM2Y5cTlhZWxITG5J0gGEBEFVX3lxTE1TSlFLcWFNSXVZSFR2N0Zpams5UVQ0S1dfamFHRDF4Y2NUUEZSYWNzcW9IdDk3SllXUV9HR0xLSVJnM2NKYjMxT3dIUEdscHVuZXhBelBJdUtJZVFVLXpTZjZjRWcxdTNFc0RETXFIV1BjWjBwdktLazBQNHZ4ckpRSGdSNG5Teld2cDZpalM2NlNldzRVVEZPQnNzUl9CMzhsMjFSdk5nNEF4Sl9tRGtlUVNxcXdOX1pSRTdvXzgzdEZSTmhET2RraEVmNFM2YlBWdk9oelhmY19RMWpZMlROd2JXUFlJUFppMnV0SGk4cmZYT1U2WGZiX0ZvcUJ2M0NTSTJxNHY5SVhTLXFOdGVnNDNnQ253bkdmSnR5MEI0T3BzVTVlVFVlSU4tUE5KYlJSU3RMbDkxRFJPVGZOdkp0VTdUMVZBTHRvem03UzhwQS01d2Z2QThzdGg2LTVxdXZFSXhXRl9leElnWW0wekoxWmtlNDg0Zm90Ny1JdE9odDEtWkxnRG85LTBHLW5lenNrRUJqUVU5dmZVVVB2aHl3RnctWTZIQk9KT3d4V1JJX3kzZkV6RGhfbl92NmJMSzdBQmNTWjhQQzBEZXRTRlZGY0g1aGMwaWU5VHloSlNzOVpUUGpUVGs2ZGJkREVVelJRWFMzRHVSTjRhQVQ4OGFyRzlsZw?oc=5",
+      "source": "Tasnim",
+      "source_score": 40,
+      "published_at": "2026-12-27T13:00:02+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "胡塞武装领导人发表关于真主党的声明。",
+        "该领导人称真主党是“圣战学校”。",
+        "他声称针对真主党的袭击不会削弱其意志。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "Tasnim"
+      ],
+      "all_titles": {
+        "ar": "السيد الحوثي: حزب الله مدرسة جهادية ولن يوهن عزمه الاعتداءات"
+      }
+    },
+    {
+      "title_original": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "title_zh": "官员称两名女子在利雅得被拦截的胡塞武装导弹碎片击中身亡",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-27T12:01:12+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "沙特阿拉伯民事防御机构表示，利雅得两名女性因被拦截的胡塞武装导弹碎片击中而死亡，另有24人受伤。",
+        "遇难者分别为埃及和叙利亚国籍，伤者包括沙特、也门、印度等多国公民，民用基础设施遭受有限损坏。",
+        "胡塞武装发言人声称成功击中利雅得两座电站及哈米斯穆沙伊特的一处目标，并指责沙特对其领土实施封锁。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say"
+      }
+    },
+    {
+      "title_original": "حرب أوكرانيا تتواصل وسط تعثر وساطة واشنطن لإنهائها",
+      "title_zh": "乌克兰战争持续，华盛顿的调解努力陷入僵局",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNUWZKZlpJSHVVbkkxOXgtYUYyQjBfbDkyQy1xTVJSSUNyX0NvVmpIeGc4c09qQ2ZNMjU4SGxWdGZVZGpIbVlSUldRV2R3UDlKaGdUaFFoREN0MEhnM0lUTGtsZUxQSW01LXl2c2dQVWhyck5PM1czTFhiMVhpX3ZxUEJYd1U2Y2s0RmNnOTIxSmp6T0RZWkM3ajZOSnRYZUpxMlZaN3U0Y3BacE5WT3lpVVpfVnVuT0F2Y2FXYXRrajJOSWk5NVNGYWdfN3FqVlJma2N5cDdHQ1RBWFBwSERfMGcwRVRzaldISVozNkMycVBkc0NRTkZjUDZQcURoc0ROUWdBb21TNDBNXzBnZG5Hc2tlcjZrR29PTmVaZnhRSERUcGdoQnpCbEQyVjNTeWRQVjZ1cm1GdjFSY3FGNUZ1b0VLajk?oc=5",
+      "source": "الجزيرة نت",
+      "source_score": 95,
+      "published_at": "2026-12-27T11:54:41+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "乌克兰战争目前仍在持续进行。",
+        "美国试图结束该冲突的调解努力遭遇挫折。",
+        "华盛顿的斡旋未能取得实质性进展以促成停火。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "الجزيرة نت"
+      ],
+      "all_titles": {
+        "ar": "حرب أوكرانيا تتواصل وسط تعثر وساطة واشنطن لإنهائها"
+      }
+    },
+    {
+      "title_original": "Nato-Generalsekretär Mark Rutte: „Wir sind so viel stärker, und Putin weiß das“",
+      "title_zh": "北约秘书长马克·吕特：“我们强大得多，普京知道这一点”",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbnlOcGQ5MFlabGhLU2dRYWFuODU5Q2oxbTFYdkwxMXcyTkQ0RzlnSlBqdUlFck1TUzZoUzFVQ3dwcHNOdm1WdU9OTkdoMFpzS1NBSjV3V0pZUFp1NjBqbTdCMGJqdXBiM1pOU21zTlhtckdsaXZhM2lrNGRCeHFkM29CVEtBeGw4R0ttOXNDU0thZk1vN2c0UmkwS0xndEwwS3dmM3dtbmk3TFF2SXRsZ05Kc0swalkxVFZGaGgxbDF0dVpveUZGT18wSmJEejg?oc=5",
+      "source": "Der Tagesspiegel",
+      "source_score": 75,
+      "published_at": "2026-12-27T11:30:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "北约秘书长马克·吕特发表公开言论。",
+        "吕特声称北约目前拥有比对手强大得多的实力。",
+        "吕特表示俄罗斯总统普京清楚了解北约的这种实力优势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "Der Tagesspiegel"
+      ],
+      "all_titles": {
+        "de": "Nato-Generalsekretär Mark Rutte: „Wir sind so viel stärker, und Putin weiß das“"
+      }
+    },
+    {
+      "title_original": "El dólar recupera su fortaleza al calor del conflicto en Oriente Medio",
+      "title_zh": "受中东冲突影响，美元恢复强势",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX2k4bXV0M2IzTEFQT0ZlSktxdG4zYlZ2VHdwdFdIUjU3MUVodF91QTJGVFB2cVJTd2FyOVJHVjFxcjJwWFEtcXZlT3BjSjV3aHZiSFlTVjFJaERkNXpybnZaM1BNR1QyUFFjcTJIODZFQ0hjX2hKZTJaclNGY0xSU1p5X253bk40UVhjOHNiTF9rN1lyWWhSTDhuR0NhVDZL0gGgAUFVX3lxTE9rVlVVQWN3X0F1NWk3VUhJdkR4d21VSEpadnBXdlZGbmJtUXdBMkNMRWNUa1dtREc3WE9aNGRIeVhHY1JLa2FrZU5KZU9tcFBIaTdpdkd3cHZ2bVhGWE15OVg2TGp3OGxEd2drSS1ZZkYzYkdoTzFSdUZWUE16blpzV19aMVhMcGc4ellLdEExb3JudHV6ZVBGWEk0bVZFQ1k?oc=5",
+      "source": "El Periódico",
+      "source_score": 40,
+      "published_at": "2026-12-27T11:15:49+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "美元汇率近期恢复了强势地位。",
+        "中东地区正在发生的冲突是推动美元走强的因素之一。",
+        "地缘政治紧张局势对全球金融市场产生了影响。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "El Periódico"
+      ],
+      "all_titles": {
+        "es": "El dólar recupera su fortaleza al calor del conflicto en Oriente Medio"
+      }
+    },
+    {
+      "title_original": "Latitud cero: Geopolítica de los medicamentos",
+      "title_zh": "零纬度：药物的地缘政治",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTGxpS2dOZTRlY05iUzROSkUwMjlOYjVxcGRNd1lmWUdvUmJXdVNvZ0tDVFVyc3hnNk9kTXdBZWxyYXFjUmYyQ2lIdzVQRVZoeWxKcl9sZTR5Z0lqemxCeURsSFQxdTlWTFFMQmQ1b0U2NzZWRUxjY1B6bVBFZXJzcWlDRmY0ZXBJNFJCdXR3X291dS01YkcxT0UtT1gwTktSTTZvQ1llU2RWVWthWEdvLUltUDRsemFkZGpmU3FDZTByOFFaV09XQmsxbw?oc=5",
+      "source": "Onda Cero",
+      "source_score": 40,
+      "published_at": "2026-12-27T11:13:08+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Onda Cero媒体发布了一期名为“零纬度”的节目或报道。",
+        "该内容的主题聚焦于药物领域中的地缘政治因素。",
+        "报道探讨了药品供应链或政策与国际政治之间的关系。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "Onda Cero"
+      ],
+      "all_titles": {
+        "es": "Latitud cero: Geopolítica de los medicamentos"
+      }
+    },
+    {
+      "title_original": "ロシア無人機がウクライナ中部クレメンチュークの５階建て住宅に着弾 １名が負傷",
+      "title_zh": "俄罗斯无人机击中乌克兰中部克莱缅丘克一栋五层住宅 一人受伤",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaU14UndBY0pJaVVYbmhtSVkwazRPUGRObTJJV3pmYnV0WTB6OS1kNUZGdHlhZDV4RnZMTWxwOG1Kck9pWTQwTThDNngydWFwcmxoLUtUdjQ2azVOcEY4YXVvaDNlaVF4MlltLXZlV0h3ckVQbEJzSkxMNHdMalNpUi1ud2xKLUNVRkpqckxDV3M2SFpmQVdsbVRwSk0zTEVld3M3UHlSam1XYU9HT0hWazhtRmxDa0VzRmh6alpMM0JlWVVwaEIyMk05WG42THNJbG1mTEJsU1AyU2PSAeABQVVfeXFMTnNKSVpPQ0wwZTRoaHRxTG5KSi1OSkh4WHBTTUJsYkUtbjhlSGxERU5LNXhfTGxOSGpqVHBnLTdkUlU4c3BDaGtVUllydW5tX1VOSHJ1WnF0SDM3SW4wcm84VENpeEJEZE13VVpGbml3TE1qTVlSZEt2YkN1RjhQOEMzNUdxei14c056NTdfeGNmbkdsd0dEc05mOC14a3ltMVJHb3lSQ3R2djRhMWZ4SFhiS1lIdWhnMzBpYnY4Tkg5cUc1LUpmVmpjYnNta1Y4dlNZVVFlTHNXcTJ3YnJ6WDg?oc=5",
+      "source": "ウクルインフォルム通信",
+      "source_score": 40,
+      "published_at": "2026-12-27T11:01:56+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯无人机击中了位于乌克兰中部克莱缅丘克的一栋五层住宅楼。",
+        "此次袭击导致一名人员受伤。",
+        "该消息由乌克兰国际文传电讯社报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "ウクルインフォルム通信"
+      ],
+      "all_titles": {
+        "ja": "ロシア無人機がウクライナ中部クレメンチュークの５階建て住宅に着弾 １名が負傷"
+      }
+    },
+    {
+      "title_original": "„Innerhalb kürzester Zeit“: NATO-Spezialeinheit ist „schnell einsetzbar“ für spontanen Einsatz gegen Putin",
+      "title_zh": "“在极短时间内”：北约特种部队可“快速部署”以应对针对普京的突发行动",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMkZ6OVdEUHE4WVVFMDNhOUFTd08zdDNxc3Q4M3VVVEFzU1hyS0V6UG9vdF9TeHhDNFNNSnAtRkxXWVVpQ0pZTFpWQ1RPbDdiVUNmVkxLUUViU3UyVm92aU1YaXBGVzlOY2JROE5mR3ZYTVUtWWVNTnktb2lzZl9xdHJCRklTZ0QxQjh4Y2Z2ZHJmV0dpSmtNa0NNbEREUzZsYkd1dVBadW9BZw?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-27T10:03:26+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "北约特种部队具备在极短时间内快速部署的能力。",
+        "该部队被描述为能够针对普京进行突发性军事行动。",
+        "法兰克福汇报报道了这一关于北约军事准备情况的新闻。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "„Innerhalb kürzester Zeit“: NATO-Spezialeinheit ist „schnell einsetzbar“ für spontanen Einsatz gegen Putin"
+      }
+    },
+    {
+      "title_original": "In „bemerkenswerter Geschwindigkeit“ setzt Putin seine Pläne an der 1300 Kilometer langen NATO-Grenze um",
+      "title_zh": "普京以“显著的速度”在1300公里长的北约边境实施其计划",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHh3YWhWVmF0UURyQmRZZmN6SG83LWJPYkVSSDJkakJGVWE3Wlg2TzFISklvUnRqajN0Uk5hb0FoSlUzakxoMmpPVk5IRjZzZGUtLVhuT2NNQmdUcDVCa1Y2XzNlSEt3Y1E4ZGoxNWF6TXZXMnF4MmtTMUZJSGt2QUYweTlCNU1BY3VrQ2d4cE1KbEE?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-27T10:02:45+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "普京正在北约边境地区实施其既定计划。",
+        "该北约边境线全长约1300公里。",
+        "报道称普京实施这些计划的速度显著。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "In „bemerkenswerter Geschwindigkeit“ setzt Putin seine Pläne an der 1300 Kilometer langen NATO-Grenze um"
+      }
+    },
+    {
+      "title_original": "Überraschende Zahlen: Russland erleidet schwere „Gesamtverluste“ im Ukraine-Krieg",
+      "title_zh": "令人惊讶的数据：俄罗斯在乌克兰战争中遭受严重“总损失”",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZXRZNW0zbE54NThPbzNxSnFXc3lEWXZjMjVwNGtLX2NNY1FvaF9nbGRuMEtPQUJPRnZYSUNSUFpsSUlicWhQU2FTajhNN3g2Q0xLUkRvcGpZeDdGWGtEcUtwTHgydWEtbTh5b01jODVUSklXSk9YREpaT25CTWdramw3ZUVTc2hRdHIzTVl6R2U?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-27T09:59:19+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯在乌克兰战争中遭受了严重的总体损失。",
+        "相关数据显示了俄罗斯军队或资源的损失情况。",
+        "法兰克福汇报报道了这一关于战争损失的数据。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "Überraschende Zahlen: Russland erleidet schwere „Gesamtverluste“ im Ukraine-Krieg"
+      }
+    },
+    {
+      "title_original": "Beirut flights to resume after street protests stopped air travel",
+      "title_zh": "街头抗议导致航空旅行中断后，贝鲁特航班将恢复",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-27T09:18:03+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "贝鲁特当局曾短暂暂停所有航班，原因是真主党支持者反政府抗议阻断了通往机场的道路。",
+        "抗议活动源于政府试图解除真主党武装的决定，该组织拒绝接受并视其为生存威胁。",
+        "机场当局宣布航班将于周日恢复，此前工作人员路线已清理完毕。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Beirut flights to resume after street protests stopped air travel"
+      }
+    },
+    {
+      "title_original": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "title_zh": "亲内塔尼亚胡抗议者与以色列警方冲突致数十人受伤",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-27T09:13:58+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "特拉维夫街头爆发亲内塔尼亚胡的抗议活动，抗议者与警方发生暴力冲突，导致包括37名警察在内的123人受伤。",
+        "以色列警方使用震爆弹应对突破安全防线的右翼示威者，并逮捕了29名被指为暴徒的人员。",
+        "被罢免的前总理内塔尼亚胡指责新政府领导人加迪·艾森科特依靠“以色列敌人”的支持上台，并誓言将继续举行集会直至其下台。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Scores injured as pro-Netanyahu protesters clash with Israeli police"
+      }
+    },
+    {
+      "title_original": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "title_zh": "美国大使称古巴政权“摇摇欲坠”，军事活动引发关注",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-27T08:33:11+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国驻联合国大使迈克·沃尔兹表示古巴政权正处于“动摇”状态，且该国目前处于历史上外交孤立程度最高的时期。",
+        "美军在加勒比海地区包括关塔那摩湾附近进行海上和两栖训练，一艘美国海军军舰被发现在古巴海岸附近活动。",
+        "古巴总统迪亚斯-卡内尔表示，面对“潜在的侵略危险”，古巴不会屈服，而特朗普政府则称古巴对美国构成国家安全威胁。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention"
+      }
+    },
+    {
+      "title_original": "Ist die Nato in Gefahr?: Umfrage: Deutsche bei Sorge vor Russland-Angriff gespalten",
+      "title_zh": "北约是否面临危险？调查显示德国人对俄罗斯攻击的担忧存在分歧",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRWhCbVhoZEpZV2ljMUp4cVlPVFF3ajUyc1JIQlVZdnoxVFF4eEhVSkRTYjY1Wl9DSlRzeHktZzNHdXB0MWE4SzVRLWVxQ3JsaFY3LWgtNEI1Tl9JbTF5MFFFVXZhTkdWVzdEcmIxc0VMLVQ0Q0g4RUpTU0x6eWpCUHNRTTFtX1ZyeV9mY01xcl9ZeWdMaFdzOEJmVGhTUGtzSmxr?oc=5",
+      "source": "n-tv.de",
+      "source_score": 40,
+      "published_at": "2026-12-27T08:19:22+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "一项针对德国公众的调查显示，民众对于俄罗斯可能发动攻击的担忧存在明显分歧。",
+        "该调查探讨了德国社会对北约安全局势及潜在军事威胁的看法。",
+        "报道标题暗示北约的安全地位可能面临挑战，并反映了德国国内在地缘政治安全问题上的不同观点。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "n-tv.de"
+      ],
+      "all_titles": {
+        "de": "Ist die Nato in Gefahr?: Umfrage: Deutsche bei Sorge vor Russland-Angriff gespalten"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire",
+      "title_zh": "乌克兰战况简报：泽连斯基警告俄罗斯计划在下次停火前发动“大规模”袭击",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVkNLM2pjNW82cXc0Y3BvUHo4TlpWbEpHUi1ZVFNwV1FleVB5VU9mSnppUGU1UnNwbWxPNE5XNS00QXFnY2JpUTVjZHBMWUdfWUhKVWN2dzBxYm12eDZrZmh6akFtM3FGaHh4b051S3h6Q251OU9yMmtaLXZXaGR5bGowU3R3c3ZjbVdWUTRiVTRSUmFMWk5Wbk5zeE0zSFNJbGVKVmtNaVl5VjZzRnprOVZ5eG4?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-27T07:59:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰总统泽连斯基发出警告，称俄罗斯正在策划在下次停火协议生效前发动大规模袭击。",
+        "该警告出现在关于乌克兰战争的最新简报中，旨在提醒各方注意当前的军事动态。",
+        "泽连斯基的表态暗示俄罗斯可能利用停火前的窗口期加强军事行动，以改变战场局势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Zelenskyy warns Russia planning ‘massive’ attacks before next ceasefire"
+      }
+    },
+    {
+      "title_original": "プーチン大統領、G20で「映像を切られた」 ウクライナ侵攻批判に反発 | スマートニュース",
+      "title_zh": "普京总统称在G20峰会上“被切断画面”，对乌克兰入侵批评表示反弹",
+      "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQb2pFdkxyZUdQTUVpRFllQTZHN1dSWDlKZEhDYkx4RmN0WlMwVGFmYmlBN1N0dWpuV01USVEycExYREJGRkltQkJvT19TZnJnaW10bmJ1VzZOOGpPTTVVbGp0RGV5RDN6empfTUdfRFpXVm5qWi1QdmpaYmJzUTdBYUVJLWZGaERPQ2hqTmxwZkFpTFYxOEpIekswYXpYUGZUbUdreHR5LU9CRDVPVHltVnljbDhwdmgzUXM5bHd4VXh6cDM0b3RueEZibnRWbkNFckdFaHpRM3pBUFlEVXAybVlQcWVDSFBlRlp2UmQteUF0MVRFSXU1NVlWQnJrSGRiUlhiXzlURFNOVkVjU3BMWHl4V3REV1M3eUU4WkxIR0ZNZDVOTDhlSTZwSlhyZnNsRmN2MGxCWjdLRlNTWFRza2FYZmhVbFN2eXAyd203andLa2NFX3Job2Y3cm5HSlJLSjZqcGJzSnJJamJsM2ZranZ6RWxZelZod1dOVGl2NEVQZ1VocklRYlJaM3JpbFFwaXU4TmVyNlJLYjRMTmd6Ym1wbkRSNkY1bGZFZTh5RmRPdGRRM2N3WkFWUGgwS0pkNkliUUJHRUtVU3E4eGMtbjdmbE5YaGhQZ2xnVExlLWFnZFE?oc=5",
+      "source": "SmartNews",
+      "source_score": 55,
+      "published_at": "2026-12-27T07:53:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯总统普京声称在G20峰会期间其视频画面被切断。",
+        "普京对关于乌克兰入侵的批评言论表示强烈反弹。",
+        "该事件发生在G20峰会背景下，涉及俄罗斯领导人与国际社会在乌克兰问题上的外交互动。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "SmartNews"
+      ],
+      "all_titles": {
+        "ja": "プーチン大統領、G20で「映像を切られた」 ウクライナ侵攻批判に反発 | スマートニュース"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg aktuell: Russische Drohne stürzt in Polen ab – Blackout in Dnipro",
+      "title_zh": "乌克兰战争最新进展：俄罗斯无人机在波兰坠毁 – 第聂伯罗发生停电",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmUwVnNRb29BOFdUMVQzNGcyXzl2aXRicjM4LS1fWTNjRlR5cVBobkZpX1FncFFsMUtIRms5SHh0dW0yaEJhWGtuVUhidThtcklGbWNNR3ZJYTd2aEx3anhUdjdCQUlteTRVU3FPd0xEUXpIVy02WXFQcjlYb2tJYWM1UWt4dHFTYlZnV2RjS3I0MElDalhBODZNS0tLaThadmgw?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-27T07:11:34+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "一架俄罗斯无人机在波兰境内坠毁。",
+        "乌克兰城市第聂伯罗发生了停电事故。",
+        "该新闻条目报道了乌克兰战争当前的最新局势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg aktuell: Russische Drohne stürzt in Polen ab – Blackout in Dnipro"
+      }
+    },
+    {
+      "title_original": "教皇とウクライナ大統領、電話で会談、恒久的停戦への期待表明 - バチカン・ニュース",
+      "title_zh": "教皇与乌克兰总统通电话会谈，表达对永久停火的期望 - 梵蒂冈新闻",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTFdDSjZJbWJITFZ3SFhyY21zZjdjU2o5enpEYW53bjc2UFEtazV0TGJfUUxSUzlFMWxQNTh4bk9GQWlVNy1pQ05Dd041Vm5rZng5VWh2X1BqOG9va1UxdldQdGpOUkRaS2VwanNkdTFZQ05YTlJrM3lMZnZORkpJZ05fYU9kaHVpNnY0akxDXzljZDUxTUNWTVNyNjlaU2V3VGpTYXU1aw?oc=5",
+      "source": "Vatican News",
+      "source_score": 40,
+      "published_at": "2026-12-27T06:53:47+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "教皇与乌克兰总统进行了电话会谈。",
+        "双方在会谈中表达了对实现永久停火的期望。",
+        "该消息由梵蒂冈新闻发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "Vatican News"
+      ],
+      "all_titles": {
+        "ja": "教皇とウクライナ大統領、電話で会談、恒久的停戦への期待表明 - バチカン・ニュース"
+      }
+    },
+    {
+      "title_original": "Máxima tensión en Europa: cazas, drones y un misil ruso ponen en alerta a la OTAN en plena Navidad",
+      "title_zh": "欧洲局势高度紧张：战机、无人机和一枚俄罗斯导弹在圣诞节期间令北约进入警戒状态",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MMHZ6c2hvNDNKUzJMdktZTjdZZHpRWFc4WDFyT3Byby1FRnlfMmJLeHd6OTdkdUlqOEVUcHNOVjI2YnZBM2Fwd0owVktrdGFQdVJoVGQtYWVNZkJ4MzRHTzk5cDFscWNxaFJPbVhQbUpKUHdCRnFHTGJISFrSAYIBQVVfeXFMTVhDczFBZ25UQ0UtNzN3STFsOW5SSWNKSVBZZWF5bkJDYkpEMnRlT3hMS2dsbjdfUzNfa2N1Q0xQRlJ1N2Q2ZEhaTDRMYTFETmtpV0hSX1AyNWlYLUdkTmVQLVdKbWtHVTc3cGhpWnFnV0UxNHp2UHN4dUdkM1FiZkczQQ?oc=5",
+      "source": "Demócrata",
+      "source_score": 40,
+      "published_at": "2026-12-27T06:36:12+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "欧洲地区局势处于高度紧张状态。",
+        "战机、无人机以及一枚俄罗斯导弹引发了北约的警戒。",
+        "这些事件发生在圣诞节期间。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "Demócrata"
+      ],
+      "all_titles": {
+        "es": "Máxima tensión en Europa: cazas, drones y un misil ruso ponen en alerta a la OTAN en plena Navidad"
+      }
+    },
+    {
+      "title_original": "Escala la tensión entre Rusia y la OTAN en el Ártico",
+      "title_zh": "俄罗斯与北约在北极地区的紧张局势升级",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY3gxc21TUGdrTGUwVmZsMlN0dXVBSTBVOGx6TVFlendDejNwRDlZUU1IWjRZcXU5SENmbHVRSm01QS1YVlBKTFUxYjlhWldDQy1PUTBZZXdneHRHdDNlSzVGUThoSC1JME9GcjlENWFWcmlZNHlsNnR6dWpFWl9PNlR6OG45dzZCN1l0SUxEcUR3VGYxWnBlMkk4X1jSAbcBQVVfeXFMTkIxM0NZSDFnb2pKNHBIN3QxVE5ncElud2x4bkpHVU5hLW0xZHRORWRSa0EzREhpRktCR1pOcnE2RXRDU2tORWlhMFpPQ2JWX0t2NWs5eU83bVVsSVJZdXEzd2VITGVuWEZDY19NWWN2cUYtU19yUGpzbzUxRHBLZHp4RkloTWhyOEVObzYzamZhekUzQXpVLVNFTEctcWZrTnpiTUtxUGtJSDZNa1k0YWZPSERYZ2k0?oc=5",
+      "source": "Infobae",
+      "source_score": 40,
+      "published_at": "2026-12-27T06:20:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "俄罗斯与北约之间的紧张局势正在升级。",
+        "这种紧张局势主要发生在北极地区。",
+        "新闻标题指出双方在该区域的对抗态势加剧。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "Infobae"
+      ],
+      "all_titles": {
+        "es": "Escala la tensión entre Rusia y la OTAN en el Ártico"
+      }
+    },
+    {
+      "title_original": "China concluye una operación marítima al este de Taiwán en respuesta a las negociaciones entre Japón y Filipinas",
+      "title_zh": "中国结束在台湾东部海域的行动，以回应日本与菲律宾之间的谈判",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTFNXUDRJNjZib3EzRVBfSkdoZHNfVWl4aTlGQi1yZ21laEs2V3VPWGxZWkY1eXRxaWRJOXNuT2xWSHdXN0dGdlFyTWltSXhuU1ZfSktFS2JNMGZKOEVFWTY4dEhIZTBzWHIxRGRaNkpZN3hXTWlYTHB3RERFWkVseDNOa3dndVFJazRwUEp2T3laRWh2aF9BdE5Rb1k1RGFEYjJXOGVNazZDLUlLNFMyZXZjdGVVcE9WbUl6ZE14ZVhOb1JxRURJSjB5ZEE3OEN1SV9zSWpzTTFSaGc2M0ZpT0ZSUQ?oc=5",
+      "source": "Europa Press",
+      "source_score": 40,
+      "published_at": "2026-12-27T05:47:32+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "中国结束了在台湾东部海域的海上行动。",
+        "此次行动是对日本与菲律宾之间谈判的回应。",
+        "新闻来源为欧洲新闻社（Europa Press）。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "Europa Press"
+      ],
+      "all_titles": {
+        "es": "China concluye una operación marítima al este de Taiwán en respuesta a las negociaciones entre Japón y Filipinas"
+      }
+    }
+  ]
+}
