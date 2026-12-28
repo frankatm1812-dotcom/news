@@ -1,8 +1,635 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-27T17:24:30.987207+00:00",
-  "count": 35,
+  "generated_at": "2026-12-28T02:51:31.763627+00:00",
+  "count": 63,
   "articles": [
+    {
+      "title_original": "الجيش الإسرائيلي ينفي شن غارات تسببت في حريق كبير قرب بيروت",
+      "title_zh": "以色列军方否认发动导致贝鲁特附近大火的空袭",
+      "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxNYjZpSENvWjI4Y3o4MGd3WUdqbWhTMnJWaWNYYXNjcGtoTFA0Y3QwcVprME15MjJmcGYtR1R1WmN2eDQyYzF0ZzRjb1RqdHdVRENrd3JYTFhwNExORXU2UTVldWFOcDkwSXpCek5OaDRUcjRlVGU1dVVGcUJZNHZnX25KQ3AtVFpyWkRiSFZsSkZlb1R0UFM2TG9Md21JUnc4ZnVTN1VpRjFvSEFoVjZQeXFUcy01ZlJkRVp6dS1CcVhnaEVfS2VmVGszZVdZeTdpRmUtYnNGa0NyZTAtcHRqZ3Rkekw3d3ltM1kySnhQUm9zdVdRUURlTFJMdkxnWkVvMHh6Z2hnY0Qtc3Y0aUJGVG01WF9sU0Jsd3VKV3J3MmV2MXlDd1BsSXhINUVaei1kX0V2MUVsem5FUkN2SHJFZk8tdE9qcEpXLUZ0MXl5aVU2d2VpUWpjbVdWZHRBMEYyeW9ud1hFMEYxd28wY1pjSzZQc2t0TGN4RHBseGxwZ1FKQmJkdzJ5cmQ2OUJrZnI1QmxQOVRPT0tRNHRoM0p0MmhiZHpVbWRFWl94VGxOdWRWbEdBRm12Q2EwYkxRX1hxdzFQX0k1bW9sSTNjZFB3ZTllOGRuaHUyVktJT3R3NDZpOWZRRkZmSkVkTnBYUzA4NTY5QWdseHJYb0ZiWGs5NWRPOWVQTlRZd1NRODFkQ3ZwX3hRZmlGZUdva2lJT3RtcHBqZmItdzVyRGJKNG9tRQ?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-28T02:30:50+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "以色列军方否认了有关其发动空袭的指控。",
+        "被否认的空袭据称导致了贝鲁特附近的大火。",
+        "该消息由中东报报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "الجيش الإسرائيلي ينفي شن غارات تسببت في حريق كبير قرب بيروت"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+      "title_zh": "乌克兰战况简报：泽连斯基赞扬仅使用乌克兰制造导弹对俄罗斯发动的打击",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMHNSVDhyRXBwN2pGYnZmdmJ1eDN4SlpKVGtBb3lZQ1c0SGM3YXo0bUNTcVFEWjZ5b2FvZ0prVEZNbi1MM0MyaGtqM0FyWUVENHpSLVNWakFwLVdTcEM2MlZZLUJ6VFVWa0lWdWd0VEVfX0taTm1OdTMyRnJMZmRiNUZNRndTNk40ZTBRM1pxdWY1aUVoYVRIYWlRY0JLeXZSakFucHhENA?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-28T02:15:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰总统泽连斯基对针对俄罗斯的打击行动表示赞扬。",
+        "该次打击行动仅使用了乌克兰制造的导弹。",
+        "该新闻由卫报报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles"
+      }
+    },
+    {
+      "title_original": "ウクライナ、国産ミサイルのみで初めてロシア攻撃に成功＝大統領",
+      "title_zh": "乌克兰总统：首次仅使用国产导弹成功攻击俄罗斯",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcEJ5ZFdHNEdkd3JJVjJZQTV0SDNvX29MYnVtMEZhc202eHhYSkdQZnI1U2d6R3YzaTFOTXJwSGJoRlBhYURPVnJlZHJtaUFtOGh6Z0xJWHhwcDlKWVJoT1VzOUw0TmJiNjJEVWJUV09NSzA5NFkzMDUzMnNaMGZJcnhGRmxyZw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-28T01:53:53+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰总统表示首次成功攻击俄罗斯。",
+        "此次攻击仅使用了乌克兰国产导弹。",
+        "该新闻由路透社报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ、国産ミサイルのみで初めてロシア攻撃に成功＝大統領"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Russland will an Neujahrs-Waffenruhe festhalten",
+      "title_zh": "乌克兰战争：俄罗斯坚持新年停火",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQjlTVThub1puQjdpS1NDTDd1ZjJWRkU3MURiV3BKLWt3TEltVnFQTEZZUE51RF9zaU5FM2lDVGd1MkxSQlZiVTBiWS0tV0VDUWJIMF9ZYjRRS0JldjBlOUhJajZ5QzB5SHpKX29xQjhxdTFCcnV2N2VmZmVVaWM1NEF1Tl9WbXY0eVRObGYxOGFVRk5KUGZVVlg2eXdNU3lzT0d4TFh5VDBwOFNudDYyXzdBNHlrS3dQeEp6M21wdUY?oc=5",
+      "source": "Tagesspiegel",
+      "source_score": 75,
+      "published_at": "2026-12-28T01:33:05+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯表示将坚持新年期间的停火安排。",
+        "该表态涉及乌克兰战争局势。",
+        "该新闻由柏林日报报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "Tagesspiegel"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Russland will an Neujahrs-Waffenruhe festhalten"
+      }
+    },
+    {
+      "title_original": "España estrena en Zaragoza el «cerebro» antimisil de Indra bajo el paraguas de la OTAN",
+      "title_zh": "西班牙在萨拉戈萨启用英德拉公司反导“大脑”，在北约框架下",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblI5VUtVUFMta2lDWm0xUmpHVDFqQlZ5bDhHR1V2UzJmYXBfd0Z5ZDYtNVZoMm9YMFJSWENuTFRkTDNFcHhvcTV4ZGN2QVJ1T0tHcDhURk9xbC1McDRVTmtGQlZ1aXR6X3o1OHVLaFZJald3SkJmN3Flc3ZwbkxER2d5RlNyeHNnNHdLVDFXYXExR1Ywd2kwQkVqaXZVek8xQUpj0gGoAUFVX3lxTFBTSDNUVW9ibzVpbVA1bktNYlVpT0VhdDRoRHV4djAwbTRVM213bENtenhEM1daS3ROaDFtcXV2SkV5V1ZtcjJOTnRnRDRONlBVWkczQWRGYS10bUd0a1l4cF9xcS1XMkh0UV9ZT1pLb3ZfcDlxb0ZwRTVHbHdXc1BIdndwQ2FRTllfUGROeUxudTJjTXhCU0hUaTZfZXRYZnl2TG1kU1dFQg?oc=5",
+      "source": "ABC",
+      "source_score": 75,
+      "published_at": "2026-12-28T01:17:56+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "西班牙在萨拉戈萨启用了英德拉公司的反导系统核心部件。",
+        "该系统被称为反导“大脑”。",
+        "该启用行动在北约的框架下进行。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "ABC"
+      ],
+      "all_titles": {
+        "es": "España estrena en Zaragoza el «cerebro» antimisil de Indra bajo el paraguas de la OTAN"
+      }
+    },
+    {
+      "title_original": "ウクライナ製の弾道ミサイル、ロシア領内の目標を初めて攻撃 ゼレンスキー大統領が発表(1/2)",
+      "title_zh": "乌克兰制弹道导弹首次攻击俄罗斯境内目标 泽连斯基总统宣布(1/2)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2TUZZVnJBcHZjbVJMMWk2RmV1M3QzYkJfTlJKRElXdUJJVGJzUnhQQ2szTkFIVjJRT0J5R2xYU2ZzT3hnUnRhdXFjNVhrUTlWb2xZ?oc=5",
+      "source": "CNN.co.jp",
+      "source_score": 95,
+      "published_at": "2026-12-28T01:06:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰总统泽连斯基宣布乌克兰制弹道导弹首次攻击了俄罗斯境内的目标。",
+        "该事件标志着乌克兰使用国产弹道导弹对俄领土进行了首次打击。",
+        "消息由CNN.co.jp报道，发布时间为2026年12月28日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "CNN.co.jp"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ製の弾道ミサイル、ロシア領内の目標を初めて攻撃 ゼレンスキー大統領が発表(1/2)"
+      }
+    },
+    {
+      "title_original": "俄导弹横穿芬兰 北约称只是外溢 导航失误引关注",
+      "title_zh": "俄导弹横穿芬兰 北约称只是外溢 导航失误引关注",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfWWRTQWk5QXQtQnJSN1kyOEd1N2cwMU9IRTRfMVFoSEJweXBJVktuRHd1Qk10bDh2SjdwSjRwcENDWFFUc2Vpd0FHTG8zUXFlU0RaX1lyR0cyN29MajdNWVhPQ3dQYjdhOHNtTXhBcnY?oc=5",
+      "source": "中华军事",
+      "source_score": 40,
+      "published_at": "2026-12-28T00:47:27+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "一枚俄罗斯导弹横穿了芬兰领空。",
+        "北约方面表示该事件仅为冲突的外溢效应。",
+        "此次事件引发了外界对导弹导航失误的关注。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "中华军事"
+      ],
+      "all_titles": {
+        "zh": "俄导弹横穿芬兰 北约称只是外溢 导航失误引关注"
+      }
+    },
+    {
+      "title_original": "الذهب يتجه لأسوأ أداء سنوي منذ 2013",
+      "title_zh": "黄金正走向2013年以来最差的年度表现",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOV3BNRkg5UHlTSW12clRTNzlUVndheUg3RVNZVDJvV0dZNFJnc1I2aE14dFZadkdCRWtlTzladXlwSE5tZUVlRjNybU5QVzhkUW1KaTdwWkE3eHJXTUhnUmlrZ3Q2ZHhQN25PcnhpcnR3dDdOREZVRWVNZVRjWHRPa1BqY3VIYlVnejdIdzJXSi1FQ0xJeGlvMmFsVS1XLVBHS3JKal9FanBFSWRTaHhxOENkbVlPRF9PUk1GdHlONE5qd1JKczcyZTZqRVV4cHM3U0kwX0dYaUdEUDNMR1A1NU5jNEkzYkRDQnRIdjF6NHc?oc=5",
+      "source": "الشرق بلومبرغ",
+      "source_score": 40,
+      "published_at": "2026-12-28T00:35:42+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "黄金价格正在经历年度表现下滑。",
+        "当前的年度表现趋势是2013年以来的最差水平。",
+        "该消息由东方彭博（Al Sharq Bloomberg）报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "الشرق بلومبرغ"
+      ],
+      "all_titles": {
+        "ar": "الذهب يتجه لأسوأ أداء سنوي منذ 2013"
+      }
+    },
+    {
+      "title_original": "Education Committee Explores US-China Relations at the Subnational Level",
+      "title_zh": "教育委员会探讨美中次国家层面关系",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFVxNV9EN2N1cTR1clNkbmFoRXhkTE5EOEZ2TkRMbEt2UkZFRDBWbDJoSjRJRXc3c19CWDZjbjdmeE9oYlVNT3JTM1BQdE9YMzI3UE4xMk5mQV9QRDBaT3VXdlF1R0lwbU9PNUxaOHBjTXd0WE9ueWZWTDZmcXlzdmNtYmpFdjh6QVdENm4wUm4tajhDZzdQYTRtdUNkdjcxS3pj?oc=5",
+      "source": "AmCham China",
+      "source_score": 40,
+      "published_at": "2026-12-27T23:57:55+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "教育委员会正在探讨美中两国在次国家层面的关系。",
+        "该议题由美国商会中国（AmCham China）发布。",
+        "讨论重点集中在非国家主体之间的互动与合作。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "AmCham China"
+      ],
+      "all_titles": {
+        "en": "Education Committee Explores US-China Relations at the Subnational Level"
+      }
+    },
+    {
+      "title_original": "ウクライナ、国産弾道ミサイルで初のロシア領内攻撃 ゼレンスキー氏（ＡＦＰ＝時事）",
+      "title_zh": "乌克兰使用国产弹道导弹首次攻击俄罗斯境内 泽连斯基（法新社=时事）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKbjFxLXUxRVlNd1VMMnVLemY2V094ZFlXVkM1VTk5bVJpZC03RnRCQTkzbXdWaDktOU9LRTZzVDAtMWVUS1FEejRtdm9GNlQtdy1PTHZGbndxMmtGUGlHYjluZHpiR0htclhndklfMURXWktiWGpBQlU1R0FSNXc?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2026-12-27T23:46:28+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰使用国产弹道导弹对俄罗斯境内进行了首次攻击。",
+        "乌克兰总统泽连斯基对此事进行了相关表态。",
+        "该消息由Yahoo!新闻引用法新社和时事社报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ、国産弾道ミサイルで初のロシア領内攻撃 ゼレンスキー氏（ＡＦＰ＝時事）"
+      }
+    },
+    {
+      "title_original": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "title_zh": "泽连斯基赞扬使用纯乌克兰弹道导弹和巡航导弹对俄罗斯发动的打击",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-27T23:05:52+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰总统泽连斯基表示，乌军首次完全使用国产巡航导弹和弹道导弹对俄罗斯境内目标实施了打击。",
+        "此次行动的目标是位于布良斯克州卡拉切夫的Elektrodetal工厂，该工厂为俄罗斯导弹提供电子元件。",
+        "打击发生时，俄乌双方在第一轮短暂停火结束后恢复了战斗，且泽连斯基警告在第二轮停火开始前俄罗斯可能发动大规模袭击。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+      }
+    },
+    {
+      "title_original": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "title_zh": "特朗普称不会签署对AI芯片出口实施严格限制的法案",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-27T22:57:46+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国总统特朗普表示不会签署《出口管制现代化法案》，称该法案对美国国家安全有害且会严重损害美中关系。",
+        "该法案由美国国会一致通过，旨在限制向美国对手国家出售半导体制造设备，并要求盟友配合限制出口。",
+        "中国批评该法案性质恶劣，警告其将导致国际供应链大规模混乱，并声称将坚决采取反制措施。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Trump says he will not sign bill that puts tight limits on AI chip exports"
+      }
+    },
+    {
+      "title_original": "WAR IN INSTALLMENTS ⟩ How NATO Could De-escalate Its Way Into a War With Russia",
+      "title_zh": "分阶段战争：北约如何通过降级手段陷入与俄罗斯的战争",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYVRId0k4VVpwOTFQX1BYUVVIVE5XWWZQRF9VSXZqMjV5aGlIMmF6dWlrNGs2V0JTNEdteW5UY0ZUZklzWHVYTkNscmlTbkV6ZVhDbDhORXVGYlZkMjFIVGFjaW15UmRaR096UWQ4WmQ2aTJhVkhRd29jNnBRaFBUNi1RZWtESmgxeHBqb2NCVkxQZmQ1RVJfbmtHZlFiT3lvay1YNDcyNE9BVGRCcmk5TQ?oc=5",
+      "source": "The Baltic Sentinel",
+      "source_score": 40,
+      "published_at": "2026-12-27T22:32:40+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "新闻来源为The Baltic Sentinel，发布于2026年12月27日。",
+        "文章标题探讨北约可能通过降级策略反而导致与俄罗斯爆发战争的情景。",
+        "提供的正文内容仅包含标题和来源信息，未包含具体事实细节。"
+      ],
+      "credibility": "yellow",
+      "credibility_label": "🟡 多方报道（2源）但未证实",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "The Baltic Sentinel",
+        "The Objective"
+      ],
+      "all_titles": {
+        "en": "WAR IN INSTALLMENTS ⟩ How NATO Could De-escalate Its Way Into a War With Russia",
+        "es": "Trump dice en sus redes que Taiwán es parte de China"
+      }
+    },
+    {
+      "title_original": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+      "title_zh": "特朗普在遭到美国议员警告之际表示：“我们有机会解放古巴。”",
+      "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-27T21:47:29+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "据报道，在与福克斯新闻的通话中，唐纳德·特朗普声称古巴正在制造更多的无人机和导弹，对此他感到愤怒。据报道，特朗普在周日与福克斯新闻记者的通话中将古巴的无人机和导弹称为对美国的直接威胁，他还表示：“我们有机会解放古巴。” 福克斯记者特雷·英斯特（Trey Yingst）从特拉维夫发回的报道称，美国总统在一次20分钟的通话中声称，分钟的谈话中，他表示古巴正在制造更多的无人机和导弹，并称对此感到不满。",
+        "继续阅读。",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers"
+      }
+    },
+    {
+      "title_original": "Cómo un ataque chino a Taiwán podría afectar a las acciones estadounidenses mientras la Casa Blanca da la alarma",
+      "title_zh": "在白宫拉响警报之际，中国对台湾的攻击将如何影响美国股市",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONGNIa0VLZk12dVN2OFVfRVZvb205RUt4VTAxNTB2WEl1Mjl3QTMzeTEtaEZzMDJjV1laYm9vOG1sdnFWaV9pS2I1bnQya2tVMnFrSkRlZGFUcjIzMF9yZ1doaVZaQk05b3N4WURpZmdmWV9pekhid3dLSVVLSzFWdmxDUEhBak1WR1ozV0trbTVLWWRoby1pSVlB?oc=5",
+      "source": "Yahoo",
+      "source_score": 55,
+      "published_at": "2026-12-27T21:45:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "在白宫拉响警报之际，中国对台湾的袭击可能如何影响美国股市    雅虎",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "Yahoo"
+      ],
+      "all_titles": {
+        "es": "Cómo un ataque chino a Taiwán podría afectar a las acciones estadounidenses mientras la Casa Blanca da la alarma"
+      }
+    },
+    {
+      "title_original": "Serbia's student-led movement declares victory in presidential election",
+      "title_zh": "塞尔维亚学生领导的运动宣布在总统选举中获胜",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-27T21:08:48+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "塞尔维亚学生领导的运动宣布在总统选举中获胜\n- 已发布\n塞尔维亚的学生领导运动宣布在该国总统选举中获胜，初步结果显示，他们的候选人拉多米尔·萨伊契奇（Radomir Saičić）获得了超过80%的选票。",
+        "学生名单称，其数据显示赛契奇获得了86.6%的选票，而民意调查机构CRTA则称他的得票率为83.7%。",
+        "周日的投票旨在决定谁将接替长期担任民族主义党领袖的亚历山大·武契奇（Aleksandar Vučić），后者辞去该职务，参加10月的议会选举，但在选举中被学生名单党击败。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Serbia's student-led movement declares victory in presidential election"
+      }
+    },
+    {
+      "title_original": "Juego de guerra de la OTAN; el enemigo se hace el inocente y arrasa el país atacado",
+      "title_zh": "北约战争游戏：敌人装作无辜，摧毁被攻击的国家",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNVi01YWFOeHI5aHo4Y3o3MUFiT0dVb0J1YnRZOUI2MEhIU1dpdTdiNjhETmw4dEtGaDdZMWd4Szh1YTBYaHViRjBZNnhFRjBXR2Z3UWNHcDJqQmFtU1JxVGJJbGRaWXlHdFFuTjdtelY4THB0SFd3Y1h5Sk9hVXFnakFNSGNaa0xENWhWb1h5MFFyVFFjNjJyZWx5TXk0MXU3a0pHWENueVh0UWZqamZvTHU4ektNX19lVlZxSUFNWkJvZGJ6ZXlGT3NVUWc3QVBsZ09YT2w1emlVeUZzdGVULVFReWk5aEZ4NWpKcWJYQURPMDZENTJ0NlowdVhRWnJRMnpydmVmNXprVHlVV01WWl9EempsT1IzSDVxNdIBogJBVV95cUxNZmJPZnJDem5zWTc0VzU5ekdDZ2d4aWpyRXR4NVBiLWg0Q0tvZzVWbEpoRWZNVDlKWjFQbm41WnVMVTVXYTJ0SnZvZHZOR0JVdmpfSDl3SEVXbUxOVWkxemdaZTVxM0pnc213emh3ejZiTV9uajBEc2tPNWUxUzhyT2xlN3F4VHd0RlJGYUxKTnRETG5rbjJrUVlsOVNBYlF5RnJaZzdvWHJ5WHJwcnNVNzMwRlhMZkYwQjdmaVdxeGlDMzFNVlVMZ0tVblg5RThiQkN6NjJQTTZLUjhDWU1zbGlPUE9TbUdOLUR3V0lIMkRDVG02c3pnX0VJa1JJWkpQMVBCRzhOWndkYVlESk1zNW5WcHVKOUJGR0ZfeFZPaFhmZw?oc=5",
+      "source": "ANSA Latina",
+      "source_score": 40,
+      "published_at": "2026-12-27T20:20:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "北约战争游戏：敌人装作无辜，摧毁被攻击的国家   意大利通讯社拉丁美洲版",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "ANSA Latina"
+      ],
+      "all_titles": {
+        "es": "Juego de guerra de la OTAN; el enemigo se hace el inocente y arrasa el país atacado"
+      }
+    },
+    {
+      "title_original": "EE.UU. advierte de que restringir las exportaciones de chips a China hará \"inevitable\" un ataque a Taiwán",
+      "title_zh": "美国警告称，限制对中国的芯片出口将使对台湾的攻击“不可避免”",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMVl3Qlo1Ni1NcXR0b0FqalljMGNLZ3JEMEhhNnRFb2lOZVlJMU5xUUx3aXd0andjTy1SZTdnQ3hkdXFCTm44MEl3V2R5QmpxNWtncl9hUmNLeDF4MGhxdFZYUmlJZEdYQ1lWS3lYbk1DeVBiTWNFQ2FIY1FDUEJ2RlBrTG9ZRGxyY3liOG1WWEhKOC16b1ZfU201WGNTVmg2Tnh2Y1prOXpHOXVodjVNTVgzVHlsOTJtWGRLSEg5NVBORVJDeUMxanpvQk52OHdhZ1RldWdTdF9Hb190YjRCWjBR?oc=5",
+      "source": "El Nacional.cat",
+      "source_score": 40,
+      "published_at": "2026-12-27T20:12:20+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "警告称，限制对中国的芯片出口将使对台湾的攻击“不可避免”   El Nacional.cat",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "El Nacional.cat"
+      ],
+      "all_titles": {
+        "es": "EE.UU. advierte de que restringir las exportaciones de chips a China hará \"inevitable\" un ataque a Taiwán"
+      }
+    },
+    {
+      "title_original": "北约突然主动找上日本…",
+      "title_zh": "北约突然主动找上日本…",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tVzVya1RvZGFfYVJPV05UVXFvN0xObnlVY1dRWTEwdlNkWU9DQmpxeG9lTWU0eGh6LWJFUl9LX25NbHpFUHFDc1BKWEcxenZtbVBCUlY1S2JaR0w4WUJwV3pkNlhBdw?oc=5",
+      "source": "焦点新闻",
+      "source_score": 40,
+      "published_at": "2026-12-27T18:56:54+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "北约近期主动寻求与日本建立联系。",
+        "这一举动被描述为突然发生。",
+        "该新闻由焦点新闻发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "焦点新闻"
+      ],
+      "all_titles": {
+        "zh": "北约突然主动找上日本…"
+      }
+    },
+    {
+      "title_original": "Ukraine War Resumes as U.S. Forces Move Near Cuba",
+      "title_zh": "美军向古巴附近调动之际乌克兰战争重启",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcVRqZG9QMGhBcHdOSEtHdFpEeExiOGN6Wmh0VjVMblhPM1huc0FpS3dnQnRVODAxN1N1R2tMcnZVQWllWTY0LUVKa255YmFoSTJDTXNkTkNRZC1xV05OQ1RKLXpIZmNKbjJoOWFhS25qa3hkb0pHX042RmI2NWdZd2IyWU40bmVMM3JFNjBHNnVDRVpFeW50NzRPOXRDTGc?oc=5",
+      "source": "WHIO TV",
+      "source_score": 40,
+      "published_at": "2026-12-27T18:54:28+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰战争重新爆发。",
+        "与此同时，美军力量向古巴附近地区调动。",
+        "该消息由WHIO TV报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "WHIO TV"
+      ],
+      "all_titles": {
+        "en": "Ukraine War Resumes as U.S. Forces Move Near Cuba"
+      }
+    },
+    {
+      "title_original": "روبيو: حرب أوكرانيا تهدد بالامتداد إلى دول أخرى",
+      "title_zh": "鲁比奥：乌克兰战争威胁蔓延至其他国家",
+      "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxNRnBSMC1YTzJEMXNUVzF6ZmotRElySThwLVE1ak5qNnQ0Mnh3NWhiQVZpak5mRTExdTB3ZUpUeTJSMkp2TS14WGY0Y2pqMWlzMXdndTRiR2l3WWJMMGVfY016ZzFCSFZlVmc2Vno0RXdRVlRHak5oWFdodU1BeDRCV3BaLUVhWDNzcGRXRGxtSERPQ2VpRDBFcERQVkx0U21rLXluWkV6enY3MTdxNFhmSU5ubFh3R0VUanNndW1YcVJRZXh4Z0tYem1icS1aQTJXNlNKb1BnYkh6ZHJpMnhzb0JPM0QtdHJZNDF0Qzh5VVdkaXExajlJQTBmeXNwYlZ3STVZTlhSVDFZSDI4QzYzU2tUVk9NbUptMnpPWFVrSlRieGdMdzN6cXpvMmFKR2hJRkcxN3ViSXh3OVhLLU93RWJMb0NRTHZSbDR2SWZrODQwNUtiR3dYWHdQNy1jdHFhLXhxdmxBTlp1SUU4ZFZzckhSQkVVSElmZTZDWUdGX1hXakFjUEhIMGZnMzBuOFVkdDhUSndjaW5Eal9DU2wwbkdhNlhSclVfZzV1R0Q4TjhPdGNXeUc1eWlnNzQ1M2tvRF9xVXZUbWhBUFBUQ0oybUo4NFo0NnJxcFRpSGtZaWI1VHA2?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-27T18:39:46+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "鲁比奥指出乌克兰战争存在蔓延风险。",
+        "他认为该战争可能扩展至其他国家。",
+        "该观点由中东报报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "روبيو: حرب أوكرانيا تهدد بالامتداد إلى دول أخرى"
+      }
+    },
+    {
+      "title_original": "نظام أمنيّ أوروبيّ جديد لمرحلة ما بعد حرب أوكرانيا",
+      "title_zh": "乌克兰战争后欧洲新安全体系",
+      "url": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOV3laazl6ZzZHWUFpZWx2RVJYOHJ3b1Z2bW12M0pVbFBrT0EtVUp4YlZEU0hYVUtxZGhUM3IwSVNOQi11Tm04RnVmeFRaMkxzdDVOa2duZkl0Q1pKNFhnZ1VMcXlRWDlJY3JSeXQ5TnJXTDAySFFhQWEyYWpEQ25NT2o5Y05iTkxjYVBjRnpMRzBIYTVONnFaS2pULUZJY3dKelBfbzY1RXJHZUNteGRqN0J4Y1FFei01ZFRVR1JMeVNrbmNBaTVuUjhKWEhXVW93eWpvcnVYSnEwa3BiVEdsajB0NlY5RTdTMXhBanRkb1dxQnJNQU5KeFM4UTl4eXpZWmpSS3NYWHVKZjBGLU0xQ0NRazdzcEhWRWhsN1ZIM3lsMDBkSm1RSVZ3dnJJSDh5YWVVNHh4Q2xvYlJTOFFOaTFsN3FTZldKVk9KdE1iNzhheTJxTElVaHR3aGhwX09BUGFSZzNTSlowMkVGNERtU1p6ZHBnbUhtV3ktUGlLLUl0Z0QzZzM3QXFobzZnQUwtS1k1bUp3SW1hdjFMU2tleVp2U2pWcmh0QjAyRHNubUYtZGNGSVc0MGZlV2FEZXNEa19VSDUwblBfeGlPYXVveGFJWC1lYlRhMmlkTUQ2OUN6SUhVLWhUQmtST2JJVjloenpZRk9XdklZUW5Xcmc?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-27T18:30:39+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "欧洲正在构建新的安全体系。",
+        "该体系旨在应对乌克兰战争后的阶段。",
+        "该报道由中东报发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "نظام أمنيّ أوروبيّ جديد لمرحلة ما بعد حرب أوكرانيا"
+      }
+    },
+    {
+      "title_original": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "title_zh": "真主党指挥官在以色列袭击中丧生，葬礼举行",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-27T17:51:10+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "以色列国防军宣布在黎巴嫩南部击毙真主党参谋长比拉尔·阿布·伊萨，称此举旨在消除即时威胁。",
+        "黎巴嫩总统约瑟夫·奥恩谴责此次袭击违反了美国斡旋的停火协议，称其不可接受。",
+        "真主党执行委员会主席阿里·达莫斯在葬礼上警告，此次暗杀标志着美以升级行动的新阶段，将对整个地区产生危险后果。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Funeral held for Hezbollah commander killed in Israeli strike"
+      }
+    },
+    {
+      "title_original": "Finlande, Pologne, Moldavie... Poutine défie l'OTAN - 27/12",
+      "title_zh": "芬兰、波兰、摩尔多瓦……普京挑战北约 - 12月27日",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTEk5UGV6VnA5U202dGpCTFZBNVhnTjhZVTFNTmF4RUc5ek5TNERrQ2cwc1ZaZGMyUEkwanZVSWo0RFVZUjBJVUZVS1ZzXzFQcFc0ZnA5MjMwOXBUeEFNYm94bGhSS0R1SFJHdXJVaXp2cVJxdU9PVUNvRGJBaDhGb1RPZmtMWGFta21qLTRPdVpmQm94eTR1UTUtV3hUeTFzVVBZMER0XzFrMmRsR1p2QW1URUJiQlJrd2p0Rl90QTRfR1pxUGFfdzVrT0R1Nkpn?oc=5",
+      "source": "BFM",
+      "source_score": 40,
+      "published_at": "2026-12-27T17:39:02+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "新闻标题提及俄罗斯总统普京正在挑战北约。",
+        "报道涉及芬兰、波兰和摩尔多瓦等北约相关国家或地区。",
+        "该新闻条目发布于2026年12月27日，来源为BFM。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "BFM"
+      ],
+      "all_titles": {
+        "fr": "Finlande, Pologne, Moldavie... Poutine défie l'OTAN - 27/12"
+      }
+    },
+    {
+      "title_original": "Taiwán denuncia hostigamiento marítimo de China y detecta un presunto dron submarino",
+      "title_zh": "台湾谴责中国海上骚扰并发现疑似水下无人机",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSWplV0lVU2psOWpnSE1lN0d5dzNKS0ppVEo5VmZMX21VLW9BRHFudW1uLWc1R2RtSDZnc0JnMXBtX2JyVjYwcENvV2ZkZUhkSUZZZFVnMk5mZW1XX1RDM1ZTMXR4dFpKb2FYUjdjRHhIU1E2ZlI2TmtwQW8tdkRadmVnSUpqS1JWazV2NHZOcTB6R2hINnFmT3NQaUhuT1VHNWgwckwwU2FEaFBsZkJSZHJKM3lCRkt0enFTbEMzWnlnREFOQ1RMbUd30gHPAUFVX3lxTE9BdFVUZUdQU0RQZlJwWEQ0Z1B4NG9xWlpvVjllT3I0ckdQLVpVbVIyMmhRNWp0TC1TeC1jbmtIdDEtZjVxWHZXQVRNT1RXQjk1SnYtNVR3QVhuUmwxZll5djFWbTdIeDVycTZEdXF2Z0ItOW9BQXVEMTFPX2h5Nk90b04tWjZTYmFfSVBRZ2hxOHMtcGV2c2F3NU9OR0tWSk55ZWlpTXJzVXBrcjJxS2cxdGxWakxsQnVHU1U0SERZN1pwNHgyM3dSMFhpbmhVcw?oc=5",
+      "source": "Diario Las Américas",
+      "source_score": 40,
+      "published_at": "2026-12-27T17:23:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "台湾方面谴责了中国对其海域的骚扰行为。",
+        "台湾当局声称检测到一个疑似的水下无人机。",
+        "该消息由《美洲日报》于2026年12月27日报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "Diario Las Américas"
+      ],
+      "all_titles": {
+        "es": "Taiwán denuncia hostigamiento marítimo de China y detecta un presunto dron submarino"
+      }
+    },
     {
       "title_original": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
       "title_zh": "法国说唱歌手喀麦隆演出前体育场踩踏致至少21人死亡",
@@ -79,6 +706,31 @@
       }
     },
     {
+      "title_original": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+      "title_zh": "乌克兰战争最新：乌克兰首次完全使用国产导弹打击俄罗斯工厂",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYW9lcVlMb00zcjh0MXlRTDZUUG03NExQZG54bzRidC15T2FxSVZ1MUNTVmdZa3dEUnRyRkZtMDRxMEQ4YWFrWWlWQW9jNDVRaGU1TG9VZHoxX2EzZGM0NmI1Z3RhYlYwbjNIWGhfeHpuVElSNVBuc0xvTGZYbFJCaVBXcWdzZFJySzdaTk1PcEpGUFNhZGRURTlXa1lxTXc2eDJfVWdCZnEyVm8wc3MxNloxbjc3Qm8tX0FnZFdKVmV1cWpUX0dB?oc=5",
+      "source": "The Kyiv Independent",
+      "source_score": 40,
+      "published_at": "2026-12-27T16:34:37+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰军队首次完全使用乌克兰制造的导弹对俄罗斯境内的一处工厂发动了打击。",
+        "该事件发生在俄乌战争期间，由《基辅独立报》报道。",
+        "此次袭击标志着乌克兰在军事装备自主化方面取得进展。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "The Kyiv Independent"
+      ],
+      "all_titles": {
+        "en": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles"
+      }
+    },
+    {
       "title_original": "Historic Paris BHV department store closes after 170 years",
       "title_zh": "巴黎历史悠久的BHV百货商店经营170年后关闭",
       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
@@ -151,6 +803,56 @@
       ],
       "all_titles": {
         "en": "Record Himalayan snow and rain raises threat of avalanches and landslides"
+      }
+    },
+    {
+      "title_original": "Ukraine-Krieg: Selenskyj meldet Treffer mit neuer ballistischer Rakete in Russland",
+      "title_zh": "乌克兰战争：泽连斯基报告新型弹道导弹击中俄罗斯境内目标",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWDZZWVlyUGQxSHF6c2FWY1RRY2s3aEh3aFVjOTF0QlZlTnN0MThrbE1fbF96WG9xc0xNMWowWGtJY3ZMQUF2OEMyZ0x6UFEzbUhYVkhheEg5MkhYS3l0RmtSU3lQeWVWM1dMU2ZqQ2tBWUN5cjZHWXVSME0zZXkwMGhKaFZlZkdDaUdPOTNkNE9mMWVkclc4b0xwV1NqSTBEdF80ZXN5Vkx5ZU5INnB6VXRQcnBuT2taM2MzN3B3ZS02OUotY3Q3bGtjUGM0dzA3bHYyRHJheXFSZm1KNTJkbUVYZUw?oc=5",
+      "source": "Spiegel",
+      "source_score": 75,
+      "published_at": "2026-12-27T15:40:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰总统泽连斯基宣布使用新型弹道导弹在俄罗斯境内取得战果。",
+        "该事件发生在乌克兰战争背景下，涉及对俄罗斯领土的直接打击。",
+        "报道来源为德国《明镜》周刊，发布时间为2026年12月27日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "Spiegel"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Selenskyj meldet Treffer mit neuer ballistischer Rakete in Russland"
+      }
+    },
+    {
+      "title_original": "Osnabrück: Finnischer Luftraum verletzt: Die Nato hat den Schuss nicht gehört",
+      "title_zh": "奥斯纳布吕克：芬兰领空被侵犯：北约未听到枪声",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNekdpd1V3MGdaT2FuSkxybVlTcHVoZlBXclo0dG9ncS01VzV6aS1rcll4N3VfeUFyWGZjN1d6UmZMN01tazRpSUhEYjk0SWZjY01PblpzLWtTYlFKM0tYcHVyeXIxbEV2elJ0S0lGamlzZE9jVWtBX2xfdmg1TEdNX0ROcjFZNVJBZk1OaUJnblRsOGlDRUdLLVBhRlFiRGNXTDhzSVUxZ0x6VGc?oc=5",
+      "source": "OZ online",
+      "source_score": 40,
+      "published_at": "2026-12-27T15:30:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "新闻标题指出芬兰领空遭到侵犯事件。",
+        "标题暗示北约方面对该事件中的射击行为未做出反应或未察觉。",
+        "该报道由德国OZ online发布，地点关联为奥斯纳布吕克。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "OZ online"
+      ],
+      "all_titles": {
+        "de": "Osnabrück: Finnischer Luftraum verletzt: Die Nato hat den Schuss nicht gehört"
       }
     },
     {
