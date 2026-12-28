@@ -1,0 +1,859 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-28T21:32:23.346523+00:00",
+  "count": 34,
+  "articles": [
+    {
+      "title_original": "NYダウ、反落し57ドル安 地政学リスク高まりが重荷",
+      "title_zh": "纽约道指反弹下跌57美元 地缘政治风险加剧构成负担",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EUVFWM1UyeW5xRDBpQmw4em4tSVV2dDhObk9RcDE0bjdSQ0M5R2lCWG1KRl80Wl9UclpLOW5vZkdWTXRWMlNXWml2Rk1KTklDRGdKVFlsclRValBKT2VRQVM1akcyTzd6VnUzZg?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-28T21:19:28+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "纽约道琼斯指数出现反弹后下跌，跌幅为57美元。",
+        "地缘政治风险的加剧被视为导致市场下跌的主要负担。",
+        "该新闻由日本经济新闻发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "NYダウ、反落し57ドル安 地政学リスク高まりが重荷"
+      }
+    },
+    {
+      "title_original": "Taiwán rechaza la afirmación de Trump de que la isla es parte de China",
+      "title_zh": "台湾拒绝特朗普关于该岛是中国一部分的说法",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUkg0ejVJdUNLUzdpSk5CYnIwTkR4SkkwY2hXcjI3aFE0NU5famJVNG1hWUJka1k1NlNONDJzQ3k4QzlrT0k2Y0hmLTZWZ1ByYmYtUU9tell0enVmdFh1ZDdZYV9VV01BUS0tbjNBcnBZMnc3NjJiZDBVSFZCc29mNQ?oc=5",
+      "source": "The New York Times",
+      "source_score": 95,
+      "published_at": "2026-12-28T21:10:22+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "台湾方面拒绝了特朗普关于台湾是中国一部分的说法。",
+        "该消息由《纽约时报》报道。",
+        "这一事件涉及台湾与中国之间的地缘政治争议。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "The New York Times"
+      ],
+      "all_titles": {
+        "es": "Taiwán rechaza la afirmación de Trump de que la isla es parte de China"
+      }
+    },
+    {
+      "title_original": "Doce muertos en ataque aéreo a mercado en Yemen y otras noticias de Oriente Medio",
+      "title_zh": "也门市场遭空袭致12人死亡及其他中东新闻",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVlVSV2ZxME5NSEhxZjBULV9YWndpWGdsQXRYV0lVU2wwSW9uVHd1eU5VOFlyS0ZMTjdiNG9qZDVVQkJ2WUg0OG1mT0dQVExJd3ZxZ3M0QnBINDFtN3ZiVm8xMDBKeDhJNGgyX2wzbGhSc1R2RnNObFk1NGduVGludHJka1dZUQ?oc=5",
+      "source": "AP News",
+      "source_score": 95,
+      "published_at": "2026-12-28T20:00:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "也门的一处市场遭到空袭。",
+        "此次空袭导致12人死亡。",
+        "该新闻还包含其他中东地区的新闻内容。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "AP News"
+      ],
+      "all_titles": {
+        "es": "Doce muertos en ataque aéreo a mercado en Yemen y otras noticias de Oriente Medio"
+      }
+    },
+    {
+      "title_original": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "title_zh": "特朗普声称古巴对美国构成“直接威胁”以辩护空袭",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-28T19:50:09+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "特朗普在佛罗里达州海湖庄园举行的新闻发布会上为对古巴的空袭进行辩护。",
+        "特朗普声称古巴对美国构成了“直接威胁”。",
+        "特朗普表示所有选项都在桌面上，并警告官员们只准备与哈瓦那政权进行短暂对话。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes"
+      }
+    },
+    {
+      "title_original": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+      "title_zh": "特朗普声称古巴无人机对美国构成威胁 并非所有人都信服",
+      "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-28T19:30:29+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "特朗普将古巴的“进攻性无人机和导弹计划”作为对古巴海军船厂进行夜间轰炸的理由。",
+        "特朗普描述该计划对美国构成潜在的海上和空中威胁。",
+        "有分析指出，几乎没有证据表明哈瓦那对美国构成迫在眉睫的危险，且展示的无人机和导弹图像令人信服度较低。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced"
+      }
+    },
+    {
+      "title_original": "ليبيا: جدل ديمغرافي بشأن حقيقة وصول السكان إلى 9 ملايين نسمة",
+      "title_zh": "利比亚：关于人口是否达到900万的统计争议",
+      "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxNUEl3UG5lT3FIbF9ZclM5aFdzdVBfdzBkbmFYQnlsYkhGd2FyTmpSUkduZjFfcUN4dlJWaENUZUQ5TDhvVVU4UFVJSWlRaXl6QjhFU2J3c1ZrUTBkWHdFZ0wtZ3VRNkdIczh2QUhBbzVTeVFsd0VWcUFOZUZnczBESzcwR1RMQlo1UlJSbjFLZUJVcF84WmRvRXRzVC02Z0JHb3Rham1NUlZaVGFUdjNhckZkb2dqTDV1dzJhWlRKZmd6a21PSTRXdDJ3TE1DakpVa2dHN2NBZFZ2QUFtWEpUeThNaGRzMDRaX1FuRkdNU2pfYXF0Tm9XbmpqemYzcy1uVS1XbGQ3SEpFbHQwTU9rejV1djRXR2ZWTWtCNTFmQlpPQWx1aHVQNVdYUVZaZ3UzaGZsT3lsMkFKY0RFWE9BaV9UcF9uZDhMRTVJemI1Mi1LVHV6RkU3ZEM0ZTJmNWd5Qm96SnVyQlZ6cUZrVVlaVXlqbGxBS2JQZkdMVWN5SG9aY25Mck1QTkx3Q1EtN3RId2dySGV6c3pIOU9tazdGcnlaNWF2bmVfTlZnZ2JGSUdaaGdRWUREanRSUUx2Zk9jSDZ1VHBHRkxrcWlfM29NZWtKdEtuNVptdFE2S1pnUTRwWVo2RDcxdWtpanlnUUVoLUltNzY4c2R0a1NjdnhSOHhoQ1BpeUVDalRjM0szSXFZeHFtSkhjX2d0ZTBhV3BZbUY1dGE5YmM2Rk0zT2IyamViLWJCUDVsYjcyUkk1cUUzQzVYYUZpTnpPeVRVaEVqMWRyZGhYRjVJX1o1Tmlqelkzc1pvS2NVZHBwZVdLa0h6aG9FMmVMcDNjWUNfUGdBa1FXM3NENzEwRWxh?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-28T19:25:55+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "利比亚国内就人口总数是否已达到900万存在统计争议。",
+        "该争议涉及对利比亚实际人口规模的评估。",
+        "这一人口数据问题引发了关于利比亚人口结构的讨论。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "ليبيا: جدل ديمغرافي بشأن حقيقة وصول السكان إلى 9 ملايين نسمة"
+      }
+    },
+    {
+      "title_original": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Montagabend mit roten Vorzeichen",
+      "title_zh": "台积电股票新闻：台积电周一晚间出现下跌迹象",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUlwSmVQNXFTaXVDbVU3TjVDOHpzUEpxbE5BcUZtWXhsQ0FjWWJrVzZpV0VjWmlPWXp0MnBjb1BjUE5oMXl2Xzlib2xvd3RmcVptemc2MHJYdEFQWXhMRzVaQ2dUYkF4NGZDVlpWVHBiQXowcmtKY1Q0WmRHNTZfcFBuODFtS3MyWUNPMW9BelpwSDFLdE1lZnFUaVdwY0U3OW1BOXpmX2lwdHBOUkVhampkaWUyUQ?oc=5",
+      "source": "Finanzen.net",
+      "source_score": 40,
+      "published_at": "2026-12-28T19:23:27+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "台积电股票在周一晚间出现下跌迹象。",
+        "该新闻来源为德国财经网站Finanzen.net。",
+        "报道指出台积电股价在特定时间段内呈现负面走势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "Finanzen.net"
+      ],
+      "all_titles": {
+        "de": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Montagabend mit roten Vorzeichen"
+      }
+    },
+    {
+      "title_original": "At least 3,459 Russian troops from Crimea-based units killed in Ukraine war",
+      "title_zh": "至少3459名驻克里米亚俄军部队士兵在乌克兰战争中阵亡",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQk54TXpxRk5VUmcwRG9EcEo5ei1zekM2QmtiU3FRVk85T1JIMXh2UlIyWnV0OEJPLXBoY0Nrd1cxX3VTTThwLXprbm8yQ1BHOVQwMl9vNkxtSC1wdExCcGFEemFZclZhbG9DTmVjY0JYb29EdUYtWEYwUUNNUWt6ODM1cWlvUlJlVW9HMWdEamxXVTlyZ2pPVjZtZ1ozbzhwejZSQ0hEaWJHTm5WaUFYT1VzVlhDcmpLS1pGck5UdE_SAcYBQVVfeXFMUGdiekFmMUxwUmVPajMwZEFPT2hqMUM2ME55RXptM05BSmRJWFVEUUFvUHNpcnZlcElIaDlJUjhyQ3VEZjlwYzlvRVdDd0RsSW12MW50V3FOZFdPSkJsRGxyd3hSdksxRVdtcWxUWS1nMHV1aWFpUC1DaWR5YmpTRnR6SklHbkdDMUhibG1wcGEtYkIzMjNWQnhzTzFTall3SUE4dmVBWGFmZWlVc1RGdGRsdnptMGVkd3ozQXNmVy1hcGMtWll3?oc=5",
+      "source": "Ukrinform",
+      "source_score": 40,
+      "published_at": "2026-12-28T19:21:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "在乌克兰战争中，至少有3459名俄罗斯士兵阵亡。",
+        "这些阵亡士兵隶属于驻扎在克里米亚的部队。",
+        "该数据由乌克兰新闻机构Ukrinform发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "Ukrinform"
+      ],
+      "all_titles": {
+        "en": "At least 3,459 Russian troops from Crimea-based units killed in Ukraine war"
+      }
+    },
+    {
+      "title_original": "Putin calls Russian missile crossing into Finland an ‘unintentional’ incident",
+      "title_zh": "普京称俄罗斯导弹飞入芬兰为“非故意”事件",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS2J3RGoyb2QtNjZyZFhEWkl3dGoxQU5qUTRmeUxHNjlTaFpSS09NMU56UDVnV2dhNG1FWHlTVjdMS1dZQnlxTE03YjVPX2c2UjJJUzlIbnRlcXFIQUdBSVBqWU81eVVZRkxNblR1Ukg3bGNUaURLQjFOQTNPajJJWDZ3VjRTMGpYa1lfMFZkX3RySk5UcW9rVlZ1SUl4ZzhtWFpWNy1tM0Z3ZlFPd3FZ?oc=5",
+      "source": "PBS",
+      "source_score": 40,
+      "published_at": "2026-12-28T18:22:33+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "一枚俄罗斯导弹飞越边界进入芬兰领空。",
+        "俄罗斯总统普京将此次事件定性为“非故意”行为。",
+        "该事件涉及俄罗斯与芬兰之间的边境安全议题。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "PBS"
+      ],
+      "all_titles": {
+        "en": "Putin calls Russian missile crossing into Finland an ‘unintentional’ incident"
+      }
+    },
+    {
+      "title_original": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "title_zh": "迈阿密古巴裔美国人欢呼特朗普并庆祝美国对古巴的打击",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-28T18:20:10+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "数百名古巴裔美国人在迈阿密的小哈瓦那街区走上街头庆祝。",
+        "民众手持特朗普横幅并高呼口号，庆祝美国对古巴的军事打击。",
+        "许多庆祝者表示相信此次军事行动标志着古巴共产主义政权终结的开始。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island"
+      }
+    },
+    {
+      "title_original": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+      "title_zh": "巴西引领左翼拉美国家谴责特朗普对古巴的袭击",
+      "url": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-28T18:00:26+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "巴西政府发表声明，以最强烈的措辞谴责美国对古巴共和国实施的军事袭击。",
+        "巴西外交部称美国的行动是对国际法的公然违反。",
+        "拉丁美洲多个左翼政府和政客谴责了特朗普对古巴的打击，巴西总秘书处部长称其为针对整个大陆的帝国主义侵略。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack"
+      }
+    },
+    {
+      "title_original": "日经：即使没有爆发战争，台海“灰色地带”危机可能引发连锁经济冲击",
+      "title_zh": "日经：即使没有爆发战争，台海“灰色地带”危机可能引发连锁经济冲击",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40NTEzVmtZak95ZXA5TTJjQ1lFNHFoYzQ1QVJtSDc2NjA1Q21fSWQ2M0xYVWlreDQwOXJBVGhUTlhKdl9EdXRjQlV1SlNoXzBpY21jUTJTWUpVUQ?oc=5",
+      "source": "加美财经",
+      "source_score": 40,
+      "published_at": "2026-12-28T17:20:13+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "日经新闻指出，台海地区的“灰色地带”危机可能引发连锁经济冲击。",
+        "这种经济冲击的风险存在，即使该地区没有爆发全面战争。",
+        "该报道由加美财经转载，强调了地缘政治紧张局势对经济领域的潜在影响。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "加美财经"
+      ],
+      "all_titles": {
+        "zh": "日经：即使没有爆发战争，台海“灰色地带”危机可能引发连锁经济冲击"
+      }
+    },
+    {
+      "title_original": "هل تسعى إسرائيل إلى استنساخ «نموذج غزة» في لبنان؟",
+      "title_zh": "以色列是否试图在黎巴嫩复制“加沙模式”？",
+      "url": "https://news.google.com/rss/articles/CBMiyARBVV95cUxNWDRLMDBXemVuakV1bEo2WDI2VGJRVHc1aHBJTG01dDRUWnQ1R3JuMWR3MnNmV0Yyd2h6ZWJLbDJVcTlIc1FUZk9CbktlaVBhQnFUSFVWUE9wUmhxUkFCd2RNZTdaanMyUmRJYnVRc2pWZXlRQUFTYU8zM0RiUXBLcmNzU0c3dGNyYzJDNDZJVHg4T0JJUV9rNkJ0azBSaHh1WHctUWhnb3BPdWxVTHotVFpaczZFMDlaUFFQRmoyUnBwbWtIUzd1S2VlT01YVF9VeFlDM3FrSGhCOEhWSUd6Tl9KNUtXTk1raWM2YXpwVWpsNUJUQXRxZFF4NnVlQXc4Q3phOWp4dS1GeXVEWGZ1VVJxNC1WQlIzaW04VlVIZ29ncEhwY1AwcHNTbXoyX0h6ZWIwanNZQ1lrOW1GaW1TTHVMOTdhMTMxaFV1djhfdktsU2RqM1NQYUNRUlhsOEN6WExLMEp6dmZnQlpoQndzX2JLMjR0eGFvREc5XzRpdlBXVjhkZjlSeTdVUDdhR2JOWW9EZ0N1SW5iUFBObmJ4NnNLLUlhWTdoY3lQeXRoTi1taXg5cm9SUUt0bllzSTJLcm9Tb2kwbEx2QkRCakhiQ09ybUo5VHlreWxFYmZqdDlGWDdZX195d1IxN2xwZ19HenQ1a1lDZkJSMEd5MkJIb1JDTVJ5SEtkTkRQdkFveG1vdVFNUk1HMmJnLXNsVEEtSUQzZkJsRzZ0ZFZpMjhaS0xET0FoZE9NMkZZeXA3VHNtNmZCSzdGSA?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-28T17:18:04+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "中东报发表文章探讨以色列是否在黎巴嫩复制“加沙模式”。",
+        "该报道关注以色列在黎巴嫩地区的军事或政治策略。",
+        "文章标题暗示了加沙与黎巴嫩局势之间的潜在联系或相似性。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "هل تسعى إسرائيل إلى استنساخ «نموذج غزة» في لبنان؟"
+      }
+    },
+    {
+      "title_original": "Russia ready to talk to Europe about Ukraine war, Putin tells Fico",
+      "title_zh": "普京告诉菲科：俄罗斯准备就乌克兰战争与欧洲对话",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUm15UF9DYzRrX1E0THR6c1EwSmgyOTJWTVpZRXVGY0lxZ3VUV1c0cktuRTVEWExpN05iamVPLUlSb0ZzaUppUExvUHZFSmFSUmV2N2loQWhBWWloZHF5TzkxVmJETVQ2UU01cnJTUnY0ZGEtS3pHSFg5aXlVVGRLNlVfNmFNTTAzRW9vdXExQ095YXVLWU1uQS1odkRkdEY5OGVSbW95YTJBeW_SAbABQVVfeXFMTlV5Vl9wcVdqZ1JSYXF6SEdzZk9Wam9tMFNvT3h3NENVd052eVRRamJ1WXBuWC1Zd0o0eW5NOTJpdVhPZGIwY2VtcWE5bVpCZ1hKUGNHZ2QxYWJZMG1CTmY0ZmtfTVNlT3ptaU1lUjVSdU1GOVhFd0k0a1YtamlCaUFzV0NXel9XdENyNEVLZ0xkX1U5REhqWWlLcW4xU0RyTFVBNzJIOHNnNFVvN2s5MDI?oc=5",
+      "source": "A News",
+      "source_score": 40,
+      "published_at": "2026-12-28T17:10:46+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯总统普京表示，俄罗斯准备就乌克兰战争问题与欧洲进行对话。",
+        "普京向斯洛伐克总理菲科传达了这一立场。",
+        "该表态涉及俄罗斯与欧洲之间关于乌克兰冲突的外交沟通意愿。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "A News"
+      ],
+      "all_titles": {
+        "en": "Russia ready to talk to Europe about Ukraine war, Putin tells Fico"
+      }
+    },
+    {
+      "title_original": "«وول ستريت» تتراجع بضغط من قيود الرقائق على الصين وتصاعد التوترات مع كوبا",
+      "title_zh": "受对华芯片限制及与古巴紧张局势升级压力，华尔街下跌",
+      "url": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxQcFhhRkpKUi1IUmczYk4tUkl5WTBqb0xZdmhYYkRNdFA0bE1XOFFwdC1qd19lMzV4aUQ2OWtYczhVMFctNXI3U3VVRllPWEotRnF3VWVSYUxOYmwxMHdqR05KZ2NVRHFGRlJaSjh1d09abE0wZDZVOUZCeGpYdktlVm82aV81MWxXUHV4dUh6MFI5YVltelV4NUFnS0dyVHhjdGxwa3A2eHR6STlwRDRzRnZVdXJ5MmFLTW9OaHE0RnhZeGR5NnNoNUNqSUVTVFVCRlNLUHJxWmtDdDdDY1hXbklXV0RZeWpobm1kMWpRT0lCV2pLYld3clJ5cUo0b19VTkkzWDEzSzk2dDFqT2FaVGVYcUppSVFmQmZydHBrYVRqeWFzc2hBem5VTXhrOXBzNFJfSmFSWVVEMUg0V25fSFFRVFowTFg4ckI1VnFlUFFLQlBRci1CYjVZRTB1Mjk5NHJmZDFkQzFSckxqcHo1b0MxN1JXV0loX3hlVWx0MXJwYnJpQnBBbHV4a1lnT2tPam9OdDRhUi1tM2cxaGsyZTNSWHpzaEdaaE1MNy0xX0RPOXVqTERKOG5UQkdVdnNRNnlZMkR5RVkwcjk4ODhnelFETHJadUQ3bl9IYWk1aDdIVWZIeFd2cU9SRGx6bjUwazJOYWh2VFBBQzVwNWhFZXNXLUQ1YV8yLTRHUVJDSUZmMFdQX0QxZzFwYTlqUEFRNTNpVXN4S2d1eElzTzZmMVhCUXRiUXdfREdLOHpibGVGcVUtbFEyZjdZZnViTTBUUXhUVHQxZ2lUZ09hUmdmd1VaVGdJU1pVMUE?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-28T16:13:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "华尔街股市出现下跌走势。",
+        "下跌原因包括针对中国的芯片限制措施。",
+        "美国与古巴之间紧张局势的升级也是导致市场压力的因素之一。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "«وول ستريت» تتراجع بضغط من قيود الرقائق على الصين وتصاعد التوترات مع كوبا"
+      }
+    },
+    {
+      "title_original": "日本の経済安全保障は中東から始まる",
+      "title_zh": "日本经济安全保障始于中东",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQR0ZOUzJ5SmJfTEx5ZGdoZzRkNlY3d21BNjBLN3dRZGwwaVpoZk9wYTlnRm5VWGJzbkNaR2xWV2NoOXlob0EzTUFybENUYmNlVDN2eDBMb2F1MzdzNldfOXhZWnVWVllTMmVjbV90TE9RRURwa2FJcmdTSW5ta1JMUWlBUTZYaDlLc2U1eHdPYnhiNmxuSHE4TzhsWFpwNmJ1X2lObXhrQms0eG9hUTJsYjJQUndOakRIWVhfVlZwRmFSWktTZ1I3TmFsbV95Wk1vNmcwZDBJSXBGb1dSMFExOUc0ZkhWcUptOWhXaWU5OExWd2F5ZzhkSWtHblh4Tk5PZl9JaGJsbG93R2VCZlo4aVZfRlZ2bTlMQ2w4UnJn?oc=5",
+      "source": "アラブニュース",
+      "source_score": 40,
+      "published_at": "2026-12-28T16:03:17+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "该新闻由阿拉伯新闻发布。",
+        "文章标题指出日本的经济安全保障与中东地区有关。",
+        "原文正文仅包含标题和来源信息，未提供具体事实细节。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "アラブニュース"
+      ],
+      "all_titles": {
+        "ja": "日本の経済安全保障は中東から始まる"
+      }
+    },
+    {
+      "title_original": "Wall Street sous pression avec l'IA et la géopolitique...",
+      "title_zh": "受人工智能和地缘政治影响，华尔街承压",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWm9iLS1HNGY4eV9zazk4UGRjemtNT0JzZUROZTBBMzF6N0xDbDFIQ1o5Y1E5NjE5MXFaMTdFTEJLTF9RZzBIcEczVXhmQkJ6dHJXMHZEVlFsSEVrX1B2WWRUM25wTUVZZmItX2d0ZzRxREZKMHhTZVRjZlZ6TzZTQW9ZdVlQUG4xb0NlakhzaEpPb080X3lhWW82QndfZTlwUkHSAacBQVVfeXFMUFZUSkNiV1RFLUFpRzRsQVVGWDUyaUt6VjgxX2NYUmdSemFiQmN1RGRWZ3VfZy1GeXpNSnFQMUJhRmR0c255ekRkOXZCR0NmVEhsSkFGWGcyRGcyaXlUUGIwTnZkdkRlRTJBOEFwMXhaMkdTZlVVNXI2STdSSTVMSDFvSHNmMHJ1c0FNRFlDNkZWMWhEeHdkVGRzWEVLc3NNYUoxcGkzUlk?oc=5",
+      "source": "Fortuneo",
+      "source_score": 55,
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "该新闻由Fortuneo发布。",
+        "标题表明华尔街正面临来自人工智能和地缘政治的压力。",
+        "原文正文仅包含标题和来源信息，未提供具体事实细节。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "Fortuneo"
+      ],
+      "all_titles": {
+        "fr": "Wall Street sous pression avec l'IA et la géopolitique..."
+      }
+    },
+    {
+      "title_original": "NYダウ、反落で始まる キューバ攻撃で地政学リスク高まる",
+      "title_zh": "纽约道指低开 古巴遇袭致地缘政治风险上升",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ueW9zWXVmLVRLT05nT1pLMVFNcmFGLXN6VVlwb3FvakFzbERSOHlTaVU1RXFCb1R1N1RaWnZIRDJCNlhXVHdaMzJ3UExWRS1LUGo0emZTV21Sd1lqLVNrc2Ezei1LdnljbnRpMQ?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-28T15:25:47+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "该新闻由日本经济新闻发布。",
+        "标题指出纽约道琼斯指数以反落（低开）开始交易。",
+        "标题提到对古巴的攻击导致地缘政治风险升高。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "NYダウ、反落で始まる キューバ攻撃で地政学リスク高まる"
+      }
+    },
+    {
+      "title_original": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+      "title_zh": "分析师称美国分享的古巴无人机照片“令人失望”",
+      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-28T14:47:15+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国总统唐纳德·特朗普宣布周一凌晨对古巴实施了打击，并声称古巴正在该地点建造、组装和测试攻击无人机。",
+        "《经济学人》华盛顿分社社长分析美国分享的无人机照片后，形容其内容“令人失望”。",
+        "古巴政府表示此次攻击“完全不合理”。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Cuban drone pictures shared by US 'underwhelming' - analyst"
+      }
+    },
+    {
+      "title_original": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+      "title_zh": "“毫无喜悦”：俄罗斯加大对乌克兰民众及经济的攻击",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0lsNzdWWFRnRVVOVnk1c0dDYWdwTFNGMWVFNjFzN1pMUFZwQVFtNFI3emJ0ek1lVXUyYlNjYWhHRHFHZmRmaFQ5eUQxUEdodm01S3NkVjhxUUZMYkdjUEFva2Q3cDF2TG9PVnRFa1A5QlFNYlFrWEVadHNIV2pzbDk0X3pzZ3FpYjd1dVRRTFhPdF9nRkQ2bzRR0gGfAUFVX3lxTE1SLXM5RUdnb0FxQVhYaXMwazd4VENJSVQ4NUhBdEdmSkZOS1hZSTZWYjdkNjd4ZmM1VnptMnJYNTVHRmkyaXM2dXlUZExxbTAwV0wza2FiNnFtc2ZlWEczVWtzTnRXdnpDNGxnaWlMd3NKd01hMkVERHc1TVQ4WkZzMk1VeWJONC1nS0QxSVB6UnNsZ0ZuekZLcnVKRmhnQQ?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-28T14:33:56+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "该新闻由半岛电视台发布。",
+        "标题指出俄罗斯加大了对乌克兰民众的攻击力度。",
+        "标题同时提到俄罗斯加大了对乌克兰经济的攻击力度。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "‘No joy’: Russia steps up attacks on Ukrainians, economy"
+      }
+    },
+    {
+      "title_original": "Frappes à Cuba : pourquoi la Chine n’en profitera pas pour attaquer Taïwan",
+      "title_zh": "古巴遭打击：为何中国不会借此机会攻击台湾",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR3d0S2taa0VhWkZNWHFMSW5RYUMyM3A1WDdvSnNqVjljdXo5VjNrREZJRHpka2VoMTc4NUdmb3ptSjVhbmpOWmxXVWYwUDZHX3daRG5MU3YwWUo2MWVnQ1JDQ1NTZU5BZGhyZkI4WTYzRDFNNnk2Y3Y3anRnZ1VLNFpFU3Q2QjFhNG5sTVh6bTIzYXBaSDl4QUhta1V0OGoyVk5FMEo0Qy1ZOEJaaHFhWQ?oc=5",
+      "source": "l'Opinion",
+      "source_score": 40,
+      "published_at": "2026-12-28T14:28:25+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "新闻标题指出古巴近期遭受了打击。",
+        "文章探讨了中国在古巴局势下的战略考量。",
+        "观点认为中国不会利用古巴局势作为攻击台湾的契机。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "l'Opinion"
+      ],
+      "all_titles": {
+        "fr": "Frappes à Cuba : pourquoi la Chine n’en profitera pas pour attaquer Taïwan"
+      }
+    },
+    {
+      "title_original": "Putin will Tausende Soldaten entsenden: NATO-Spezialeinheit wappnet sich für spontanen Einsatz",
+      "title_zh": "普京将派遣数千名士兵：北约特种部队为即时行动做准备",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTjFNZ0pHanZDZF8zSVVfanMwLWlGVjBydTRfQ091eWxjQkI2R1RuMDBpUHBGRkdRT2VlMVNfeGVSWXJoVkZFWjBnamNpSlVaQ0ZQbENsUkZUQUtwSEkwSW1xMEI3OFNVejBuYmMtN1hCbjh1d2NEWHBKUEJ2TzZFbEI0NWtpRWpXNGkybXpVVWxZQk9EaXhPN09zaUNGVk5sUHU3ZW5aOWtiTmhWVzlB?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-28T13:48:33+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "普京计划派遣数千名士兵。",
+        "北约特种部队正在为可能的即时行动进行准备。",
+        "该新闻来源为法兰克福汇报，发布于2026年12月28日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "Putin will Tausende Soldaten entsenden: NATO-Spezialeinheit wappnet sich für spontanen Einsatz"
+      }
+    },
+    {
+      "title_original": "In „bemerkenswerter Geschwindigkeit“ setzt Putin seine Pläne an der 1300 Kilometer langen NATO-Grenze um",
+      "title_zh": "以“惊人的速度”普京在1300公里长的北约边境实施其计划",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeld2czZMWUQ2UzZLN2NHX1d2UDh3SG9SYngwdjc4b21VazFlNmh3dW9ONjJ1WE14NmVtSDBJeFV1WE9haDdfM3l1UkR1X2tiR0p3a3lxdEVfVE1qQlJYTnlBT3VOeU10MWplOEoxVUFrMTF2OVpWVTdlc0xqVkQ4WHhKZFNJLUNYRjdtVkhsdUkzRm8?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-28T13:45:42+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "普京正在北约边境实施其计划。",
+        "该北约边境长度约为1300公里。",
+        "报道称普京实施计划的进程具有“惊人的速度”。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "In „bemerkenswerter Geschwindigkeit“ setzt Putin seine Pläne an der 1300 Kilometer langen NATO-Grenze um"
+      }
+    },
+    {
+      "title_original": "معركة الرقائق الذكية: قرار مفاجئ من ترامب يستدعي ردا عاجلا من تايوان",
+      "title_zh": "智能芯片之战：特朗普的突发决定迫使台湾紧急回应",
+      "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxNemQ5MEdCMGdRUG0xdE5mS0JpLVY5SjhJWFBpQ0hNWXNXSHBDXzNSd2twc1dOSWg1MUV0NlRGZ3BlbEVjbUJkVnhkTGZLaS1Yek53Vm4xWVFSa00wZ3hVQWhDcXcwanVBMnBjXzloaENIRGFsaldFYzV3OW1OLTZHZWdGaEJieVZuRWhGOWtpbXlia2plUWVaMk5RWkh1NUVvYTU4ekRRSG5xNTNaRnM4S3BxX3NiWnhGTldsblBKN0FNb3ZQS0VUeVlMTTBIRFRQRWtieHhaMWdIU3N4TDVUdHlabVkyOURyN1YxRndNcG1LUEtrMk9HZEUtR190LUhuMUR4MUphT0tnU1N1STRaUjF4c3VVVmNpQXAtLWVhbmtxbHR2N2pub005cENZa21LYml0UTBkMkRTOVdyYzFLR2F6bzVLNVNnV29jb3prZ2FCbjFoTmRxR3M3amRiY2hPQ1ZySk9sck5keFZOVnQ3bmVkSFN0Z3pIYmZia2o0b0NmOEJYSG1NZG9UTl9RWS1BR1JpcGx5X1g0VWtnTHptZ3lwSlVvUkVIRE9XTGYxbUNjSjVSbEFKX01xbzJCaC1SckEtaTNad2loT3lCT0I2LS1BVW9QSi1SUFhBQllTM0RzWXRncVZGOVZOWWJIckVWZkEtTjRzWlV4QVozVjlQR0hsNXJfNHh1Y2x4cFEyazAyTmxjSTJN0gGXBEFVX3lxTE5fV2xhVC04TUZDTVBIZlNjY3BQclhDT1p5WWloUmhzX2Zlek1oM3BGNGRSMjZIQW8wWF90YkRpSTQyYVVNS1h5MmozYVNWcWdPbG1lV1NjTFJ5bjhxcDlRT1FsdzREWFRSRVR2by1VSElEbU5HNDQ1R08tWnVXYW5EUklib2NxSUxqdEhXSS0xeUgtSFZQMDk1OU4weUE4VUdyekcxX1A5WE8tZ3E0bjVaWWdsN2VoQkVDYklGNU5MckRKRDZVOFpkeUJxeF9rcGQ2UHdoWEROSGlvM0JvaS1qRDMzUHd1VGF2ZUh3aUdZS0NZajNDMkFHYVFkcnJpSUkxMXUzSVJDTFZQQTl1eTRqVmc1b3RRNHl4U1RTQ2V4dVJsdkgxcXFUU2RlMkplbVNWWHJTc1FvQ3N2N1E1ai1MYmJaWUZzNFdOeVp5b0o2a1VJWndjRlV4czdHQnpsclBXdWxIVEJyWHpxb3d2azJ1akF2M0U2dkl6NzQwR0lpRHZEVmJYMlNrYXJHT2p4WFVFODdESDJuTU9CQWY1U1EyazVkOHY2VjljUktKb1FyTHNGUnZ5SUlGWUI1OVp4STNleUhlVEI0VDJBVkg4MEF5SU04VjlzQ3czMXVrNUh0Z2NFckFFV0RjTlp5NElKMjM1ZHVRcHROXzkxWlFSUk1MblliLXpQcXVNN1VrQ01Rc1ZIeDl2OVk?oc=5",
+      "source": "DW.com",
+      "source_score": 95,
+      "published_at": "2026-12-28T13:14:12+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "新闻聚焦于智能芯片领域的竞争。",
+        "特朗普做出了一个突然的决定。",
+        "该决定要求台湾方面做出紧急回应。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "DW.com"
+      ],
+      "all_titles": {
+        "ar": "معركة الرقائق الذكية: قرار مفاجئ من ترامب يستدعي ردا عاجلا من تايوان"
+      }
+    },
+    {
+      "title_original": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "title_zh": "“从未结束”：前帝国强国被指控延续殖民主义",
+      "url": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-28T13:00:20+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "一本新书认为殖民主义并未随独立而结束，而是通过国际债务和经济关系延续。",
+        "该书指出当前的全球经济体系继续使前帝国强国受益。",
+        "作者阿马尔·查特吉在书中考察了当今全球经济与殖民主义之间的联系。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "‘It never ended’: former imperial powers accused of perpetuating colonialism"
+      }
+    },
+    {
+      "title_original": "بعد الهجوم الأمريكي على كوبا.. هل تتحرك الصين عسكريا ضد تايوان؟",
+      "title_zh": "美国袭击古巴后……中国会对台湾采取军事行动吗？",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQY1JBek9UVVNaT2RXQTRKS3prNzNuZFZHdXJMMjEwTkliZVV5aGNyRVpjeUxLWXNxSUhmbjdQNWhBVU1JVWZoVTRtemJENTJmNWZWcWRuYzhyMjdGbU1yUWZIRnAyMl9YbUNoblVCMk95R2cyNGJYQTJWZUM0d0VYSVc5RHUtTk1JQ2xHbmdkdmpldFd6T1lJNTF3Vml2NDJadDl2YkM2UnJkVk9JSUJCaE16SUMzQ3hlMGRNYW9pVWZ2U3k1bjdRZ2htZXZ2emZFZnVpeEozbGJKajBIcVI0TUFyY3FOaTRobnVxc0hFT3NCb0J4SXZHcWZMZTIydWtHMkdzMGZhc1BjVkRMOTF0WVRobVViS2E4Rm43ZEh1UkhQUDZyVnc4bjFoUE44MHFUWE8yVE1ZUk9QOWRfaEVqeTBhaDNBZDhrOS16UENJTnUtVmlFTi1aTkh3?oc=5",
+      "source": "الجزيرة نت",
+      "source_score": 95,
+      "published_at": "2026-12-28T12:32:54+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "半岛电视台报道了关于美国对古巴发动袭击后的地缘政治影响。",
+        "文章探讨了此次事件是否会导致中国针对台湾采取军事行动。",
+        "该报道发布于2026年12月28日，聚焦于中美及台海局势的潜在变化。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "الجزيرة نت"
+      ],
+      "all_titles": {
+        "ar": "بعد الهجوم الأمريكي على كوبا.. هل تتحرك الصين عسكريا ضد تايوان؟"
+      }
+    },
+    {
+      "title_original": "Die Nato muss aufpassen, dass ihre Fähigkeit zur Abschreckung nicht erodiert - Meinung - SZ.de",
+      "title_zh": "北约必须注意其威慑能力不要受到侵蚀 - 观点 - SZ.de",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdmhMUU9CaFlWTmRSTnhtRGlCUi1Xa21NSGtrNXRWTGZZQllxcDRRbTNoWVdxR0M1d0ZFTG11SU1LdzBtVXVwRXJFOWttcHF5ZXBxajBOdXZXdDU1eXRyQnhuUEFXNnNHVFY4MWRpWHBNVE52NG9DMnJUS3p2TV94WGxkYnZleUZfeUNaWFhRMWM?oc=5",
+      "source": "SZ.de",
+      "source_score": 40,
+      "published_at": "2026-12-28T12:03:48+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "德国《南德意志报》发表了一篇关于北约威慑能力的观点文章。",
+        "文章指出北约需要警惕其威慑能力出现侵蚀或减弱的情况。",
+        "该评论发表于2026年12月28日，关注北约的战略稳定性。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "SZ.de"
+      ],
+      "all_titles": {
+        "de": "Die Nato muss aufpassen, dass ihre Fähigkeit zur Abschreckung nicht erodiert - Meinung - SZ.de"
+      }
+    },
+    {
+      "title_original": "美国空袭古巴加剧地缘政治紧张局势华尔街期货周一盘前下跌财经新闻Financial News",
+      "title_zh": "美国空袭古巴加剧地缘政治紧张局势华尔街期货周一盘前下跌财经新闻Financial News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZk5ZRnEwZzhRVFBJOG5qUmlEUWI5UGxEZk1WTl9Id2RDdE9DbzBSVnVXYVVmdjhCY1haeUo5ZjJqNEdKU1o3VWotbUNsckhYNmxJQ01zTmFoMmNoMjNlSVlDS3JqWEpteDVXcENJTDdxdXhKckJLQXRVUlpweE5YUURNcWpzUQ?oc=5",
+      "source": "AASTOCKS.com",
+      "source_score": 40,
+      "published_at": "2026-12-28T12:00:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国对古巴的空袭行动加剧了当前的地缘政治紧张局势。",
+        "受此消息影响，华尔街期货在周一盘前出现下跌。",
+        "该新闻由AASTOCKS.com于2026年12月28日发布，关联了地缘政治事件与金融市场反应。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "AASTOCKS.com"
+      ],
+      "all_titles": {
+        "zh": "美国空袭古巴加剧地缘政治紧张局势华尔街期货周一盘前下跌财经新闻Financial News"
+      }
+    },
+    {
+      "title_original": "Irritationen über Post auf Truth Social: Trump bezeichnet Taiwan als Teil Chinas",
+      "title_zh": "Truth Social帖子引发不满：特朗普称台湾是中国的一部分",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNGo1WVo4Uk5pcjFleTJSemRJUjNLNVI1WHdobndFbFRPekQzMC1Gb0I4QjUxbVRlM21uYU93M0l4Wm9qTS0tWWliemlySkJvR1hBOTZKeFFYSks5azRsbExEaEpfOUs3QzBXT3IxWEFPVHJMOWNkVHlYc3JHV09TUmIxSDhvTW9DXzhfRGtweWp4aEkxbXNMd3Q5YVJvM1hHLWFDZFBEbkJXT0g1WXNXUzQ3U2QtMUJiNDBn?oc=5",
+      "source": "Spiegel",
+      "source_score": 75,
+      "published_at": "2026-12-28T11:43:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "特朗普在Truth Social平台上发布了一条关于台湾的帖子。",
+        "他在帖子中将台湾描述为中国的一部分，此举引发了外界的不满和争议。",
+        "德国《明镜》周刊于2026年12月28日报道了这一外交风波。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "Spiegel"
+      ],
+      "all_titles": {
+        "de": "Irritationen über Post auf Truth Social: Trump bezeichnet Taiwan als Teil Chinas"
+      }
+    },
+    {
+      "title_original": "How the Russia-Ukraine War Has Shifted",
+      "title_zh": "俄乌战争如何发生转变",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaU9kNldHTG9jaFI4c1kyWkhXUjNTS3YtVmlKd2dqQnVkS0xoYmdfS2FHc2MtNTBxWEttUC1IMEhxbi1DQ01XQkZaUzdLNkRyTDR1Y1NlczlfMkNUUHUzaUZPMGlnQzJwc2JLZ0tOVk5ROU1uanl4TnAySE9mWFpQbHprYU1HSkR6QTJxVGt3ZUh0UEpGdnc?oc=5",
+      "source": "Foreign Policy",
+      "source_score": 75,
+      "published_at": "2026-12-28T11:02:31+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "《外交政策》杂志发表文章分析了俄乌战争的最新动态。",
+        "文章重点探讨了战争局势发生的转变及其具体表现。",
+        "该报道发布于2026年12月28日，旨在解读冲突演变的趋势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "Foreign Policy"
+      ],
+      "all_titles": {
+        "en": "How the Russia-Ukraine War Has Shifted"
+      }
+    },
+    {
+      "title_original": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "title_zh": "被罢免的总理谢赫·哈西娜在返回孟加拉国失败后誓言再次尝试",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-28T10:58:53+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "被罢免的孟加拉国前总理谢赫·哈西娜在试图从印度边境返回本国时受阻，称边境大门被锁链和集装箱阻挡。",
+        "哈西娜于2024年辞职并流亡印度，此前因大规模抗议活动爆发，她随后被判处死刑，罪名是下令进行导致约1400人死亡的残酷镇压。",
+        "孟加拉国现任总理塔里克·拉赫曼召集主要政党领导人举行紧急会议，以应对哈西娜返回可能引发的广泛动荡。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh"
+      }
+    },
+    {
+      "title_original": "Meet the 2028 holiday power brokers",
+      "title_zh": "认识2028年假日期间的权力掮客",
+      "url": "https://www.politico.com/video/2026/12/28/meet-the-2028-holiday-power-brokers-2262222",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-28T05:45:00-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "该新闻条目来自Politico，发布于2026年12月28日。",
+        "标题提及2028年假日期间的权力掮客。",
+        "提供的正文内容为空，无法提取更多具体事实。"
+      ],
+      "credibility": "yellow",
+      "credibility_label": "🟡 多方报道（2源）但未证实",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "Politico",
+        "风闻"
+      ],
+      "all_titles": {
+        "en": "Meet the 2028 holiday power brokers",
+        "zh": "中美关系新定位下的“金砖中国年”"
+      }
+    },
+    {
+      "title_original": "تراجع طفيف لعقود برنت وسط آمال بانفراجة دبلوماسية في الشرق الأوسط",
+      "title_zh": "中东外交突破希望令布伦特原油期货小幅回落",
+      "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPZDhBSVhicXBDLXZuSDdvUWpPQVY3Q1NFclpuRnNHNnlqWEN5eUVzbWRUZDc0a0REbWVWbUViQVJqeEs3MnQteGV4NlRJaUJLWTJfZXVFWXlLRng3cU5TQWUtS0pmUVVhZDk3VVZzWFJ1d2dJRVREd0x4cU5nS3lQSG5YSUFoU2xKWFJpei03dVROREU5ZHhraWcxaWtmR1RIMzZ6QlZYaTQzaGh2UE9JM003SnNoMzA5ZkdLRFBlZTVpRlFRT2lPaUJ4a1g2enRsOS1fRVRpa3JFaGJkN3oxLW4wa0R4WmoyWXl0T1J0RGhoZnVnMUNrWjktNW5YM2M5Qm9GbHRTRGpTTXlydURsSU5BeENYU0NxN3ZjNElkekxHSWhyNF9TXzdrdk50NUNxTl9lN29FS1FiaXYyV0Vab2s1c0NaeWRPVGdJSmkwLU0teTM1bTVsTE43LUp5eW4zcVBfbFRhTDMtWnZHeUxqUVJNS1dGZmc2WHl3c3hIWnlNVGdId3h1ZXR3WFVDYXFYZ24wSGZlN1Y5THB1OTcwX2QzV3puNm1wa2NlWTlLejdiUmVZZF9qSVVtMGx0dzU2UVN0eXo0Z2xDUk5kV1JTS2FVZlZBNGdBdkhackpqVlRWZldoLWpFUExrMVVzQVpwS3NKcTVVaU80X1ZhUG9JYnRaMkYwLW1XMlR0LWpMZ3ktWFdsVFdJU2lMMXdDRE56a2pUaDdOdXYxdkltZ3QxZy1VNGw2V2tHWklkOThoS21vS3dla0ZB?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-28T10:20:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "该新闻条目来自《中东报》，发布于2026年12月28日。",
+        "标题指出布伦特原油期货价格出现轻微下跌。",
+        "下跌背景是市场存在中东地区实现外交突破的希望。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "تراجع طفيف لعقود برنت وسط آمال بانفراجة دبلوماسية في الشرق الأوسط"
+      }
+    },
+    {
+      "title_original": "Extreme snowfall kills at least nine in Kashmir region",
+      "title_zh": "克什米尔地区极端降雪致至少九人死亡",
+      "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-28T09:36:50+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "克什米尔地区近日遭遇极端降雪，导致至少九人死亡。",
+        "高达2米的积雪引发了雪崩和落石，造成广泛破坏。",
+        "此次极端降雪是由起源于地中海并向印度次大陆移动降雨的西风扰动天气系统引起的。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Extreme snowfall kills at least nine in Kashmir region"
+      }
+    }
+  ]
+}
