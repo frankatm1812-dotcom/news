@@ -1,8 +1,658 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-29T18:51:37.595612+00:00",
-  "count": 34,
+  "generated_at": "2026-12-30T03:32:05.168774+00:00",
+  "count": 62,
   "articles": [
+    {
+      "title_original": "Google says cutting-edge AI code stolen in Christmas hack",
+      "title_zh": "谷歌称尖端AI代码在圣诞黑客攻击中被窃取",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-30T03:24:29+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "谷歌表示，黑客在圣诞节期间入侵其测试平台，窃取了Gemini 4 Hydrogen和Gemini 4 Carbon两款先进AI模型的代码。",
+        "谷歌正与美国联邦调查局（FBI）合作调查该事件并试图确定攻击者身份。",
+        "谷歌安全团队已阻止攻击者进一步访问，目前未发现模型被篡改或客户数据被非法访问的迹象。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Google says cutting-edge AI code stolen in Christmas hack"
+      }
+    },
+    {
+      "title_original": "イタリア、ウクライナ支援を延長 武器供与は総選挙まで見送り",
+      "title_zh": "意大利延长对乌克兰支持 武器援助推迟至大选后",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSUdDVVdLNEZNRTJJdWphQ1o1aTVtQlplQkkyNkZQc1lNMmtGTllSX1N5aWRpd2daamJhSUF6R0VzTE5ZTkRrRGkzaVBxbUNyc01HY3RYX3ZVUVpIazdwUzBNVWtiNUt1ZkQ3TEhMVjgxcjVzYVIwaEMwUTVkTWdoY2tfa0lGUQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-30T03:01:43+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "意大利决定延长对乌克兰的支持措施。",
+        "意大利将武器援助计划推迟，直至全国大选结束。",
+        "该决定由路透社报道，涉及意大利政府对乌克兰军事援助政策的调整。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "イタリア、ウクライナ支援を延長 武器供与は総選挙まで見送り"
+      }
+    },
+    {
+      "title_original": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "title_zh": "美国东北部风暴致四人死亡 西海岸严阵以待应对恶劣天气",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-30T02:28:36+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国东北部地区在遭受严重风暴后，已有四人死亡。",
+        "受上周及最新恶劣天气影响，美国东部部分地区出现停电和道路洪水。",
+        "美国西海岸正在为即将到来的严重天气做准备。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Four dead after storms in US northeast as West Coast braces for severe weather"
+      }
+    },
+    {
+      "title_original": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "title_zh": "11岁男孩成为蒙古最高佛教领袖",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-30T02:07:07+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "一名出生于美国的11岁蒙古男孩在乌兰巴托的一座寺庙被加冕为第十世哲布尊丹巴呼图克图（Bogd）。",
+        "达赖喇嘛于2023年公开承认该男孩为博格德转世，此举激怒了长期视达赖喇嘛为分裂主义者的中国。",
+        "中国政府警告蒙古尊重其立场并抵制干涉，强调下一任达赖喇嘛必须在中国境内产生并经政府批准。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Eleven-year-old becomes Mongolia's top Buddhist leader"
+      }
+    },
+    {
+      "title_original": "Cuba backlash puts distance between US and European allies",
+      "title_zh": "古巴问题反弹加剧美国与欧洲盟友间距离",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-30T01:33:11+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "在联合国安理会紧急会议上，美国因对古巴的打击行动遭到盟友及其他国家的强烈反对。",
+        "俄罗斯和中国谴责美国违反国际法，英国和法国代表也批评了美国的打击行动。",
+        "美国特使迈克·沃尔兹辩称打击是必要的，旨在保护美国领土和国际航运通道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Cuba backlash puts distance between US and European allies"
+      }
+    },
+    {
+      "title_original": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "title_zh": "在联合国紧急会议上遭到中国和俄罗斯的严厉批评后，美国为对古巴的袭击进行辩护",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-30T01:21:28+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "在联合国紧急会议上遭到中国和俄罗斯的严厉批评后，美国为对古巴的袭击进行辩护\n- 已发布\n在联合国受到世界大国的严厉批评后，美国坚持认为古巴构成“日益严重的进攻性军事威胁”，这些大国敦促美国停止对该加勒比国家的进一步打击。",
+        "俄罗斯在联合国安理会紧急会议上表示，对于其所称的周一对哈瓦那造船厂的“完全无端且非法”的袭击，“没有任何理由”。",
+        "中国也谴责了此次袭击，并表示古巴有正当理由捍卫其独立。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire",
+      "title_zh": "乌克兰战争简报：俄罗斯在新年停火前对基辅发动空袭",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSW1aOGprV3JlVGlsdkpla0h5Y043SUFhTWt6Mk1jdzJBWEpTX2NMQnJHRnV1VWNjdjBDMmVSRXlNMlV2M1prN2h2ek5RQXRDRnZ2cE45dllFeURNQjhpcTlMVm1aVEc2RWEtOEFVMmljenFnc0l5UmNIRFRmbnFCTzVhdUM0aXJCVXBtMUhhMFNJdm0xRnVQWWE1dlFYczF5NG9IZjlOYk5WMHp3Q2NMa09UWGxNd0hDMUw0c01TUy0?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-30T01:16:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰战争简报：俄罗斯在新年停火前对基辅发动空袭  《卫报》",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasefire"
+      }
+    },
+    {
+      "title_original": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相",
+      "title_zh": "“俄罗斯正试图破坏北约的团结。”——波兰总理",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tQW1FNFlkdHd5c0ptSkVxdlVYV2xKLURycVZ5TFZlS3RKYUE3TzBMcUxXTjJNdFdMNmdpelpIWGF1U1NjSkdQM0VwcFd4VFpCR2M5UkNraVR0ZkJoQjdJ?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-30T00:42:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "“俄罗斯正试图破坏北约的团结”——波兰总理  NHK新闻",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "「ロシアがNATOの結束を乱そうとしている」 ポーランド首相"
+      }
+    },
+    {
+      "title_original": "La complicada situación geopolítica de la sal rosa del Himalaya",
+      "title_zh": "喜马拉雅粉盐的复杂地缘政治局势",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObDYyTUZMbWcyNV9jWm4tMnplcWFKMGZyQWxjekJDMGhJQXp1T3lSSEJXZk4zRTB3bVYwVEJ2WmdKVWdLTk00S1hnSXJldE05UFhwc0NyRUNmMjQ4d1ZqVTVzSjZnbTVZczRzeHNHc0RUd09BSnVaeXl0RHpZRTVrS1N6MGlJLTZTUEY5eE5NYkJOejFwU1JUSjFSYXlucFBZY0RrRUZ5RVZFUdIBrwFBVV95cUxPMlh4T3pQcnlVbnhySWRXMHlnYjZkeDZLYlJac0ZmWEk3U0laajR4VWFVanZHbkVrRkxmZ0JhRWRkOE9HWTlJbjBTZUJzejJmVk42QmwydWc1MWJPQzQzblRjc0Fpd1ZZU3VBWUhvLVozcW5iUU5RRUN2WDkwRHRXbXV6MzNpY2UyV2w2YXcyVUVxV3oxejloLWpTTWRUTENhMEV1dTF1WXRlZHptR0M4?oc=5",
+      "source": "ABC",
+      "source_score": 75,
+      "published_at": "2026-12-30T00:10:01+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "喜马拉雅粉盐的复杂地缘政治局势    ABC",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "ABC"
+      ],
+      "all_titles": {
+        "es": "La complicada situación geopolítica de la sal rosa del Himalaya"
+      }
+    },
+    {
+      "title_original": "ザポリージャでロシア軍の攻撃続く、少なくとも5人死亡",
+      "title_zh": "俄罗斯军队在扎波罗热的袭击仍在持续，已造成至少5人死亡",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDBtdkZ6M2I4c2pySFZVRUwxcUUxSVZPeUtrYXpUV3Q5UmtNQW9PMkVVR29JWW5seGNmSk5uMlBscmRRdXRLNUVaME9CX0RHeHBUTHo2cVVQbms2aWdVSFpwS2N4X19yQUVQTnNyT3A5Yi1zN0RValA5UkFkdUttWnM4Q3haQQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-30T00:08:57+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "俄罗斯军队在扎波罗热的袭击仍在持续，已造成至少5人死亡    路透社",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ザポリージャでロシア軍の攻撃続く、少なくとも5人死亡"
+      }
+    },
+    {
+      "title_original": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+      "title_zh": "泽连斯基警告俄罗斯计划在新年夜发动大规模导弹袭击",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWWtmRkM4d3lfazJlUjhEUzdvd1gxNEx5a0J6Nl8wLWxrQnhYd0ZrVXgzbUVPaWlwSWt5Um9WQlBtT2lEYnRnTFNjbDVsVUM3aUJRY2lGYjE1VU9SdmRLazhjWHdYazc1SzhoeUFlMGc4QUUwWGpaLVJOSnNueDY1N1Boamt5bzI0WE4zV3lKWnJ0NHBmZU43QzdmTjlQcE9DTVZmYUdyTWpJR20wdFNB0gG0AUFVX3lxTE1ORjl0SHhNeVpZTnN4R0QzSTU0V2RqTmNUcVJMNDhuZVBMRWM1OVN2XzdlN0NneDQtay1OQkpIM1J0VTlKaVRtX2dGamVOenFrcko2WmpIOFloUkR6aEJtSW5fUDRKcXBGMElFNjZrVW1xS0MyYzVOMGpiZVVhd1FlclYtTzlxeVROYjRwRVVBRGZ3U0Jjcmk4RUZpMHpuM19wakRNRGYtaTBjLXlwVk56VUltSg?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-29T23:33:49+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰总统泽连斯基发出警告，称俄罗斯正在策划一次大规模行动。",
+        "该计划涉及在新年前夕对乌克兰发动导弹袭击。",
+        "此消息由半岛电视台报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack"
+      }
+    },
+    {
+      "title_original": "ウクライナ、防空用迎撃ミサイルの供給で複数国と合意",
+      "title_zh": "乌克兰与多国就防空拦截导弹供应达成协议",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcnBrRGJINTNnQlJWSEJUbVEwdnNjOE01b3gwSU1KT0pmclJaZldfZ0M0MzBfTEd0OXVtWThWVVdGR3QyZWxFall0djE5WEFyaHlqb0VPN3B4cU5Tc3NFS3o5bTVPc3NTbHhZOEZGWWRzUlBqU0gzVjVGd0xtTDJCZkxZeVF0Zw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-29T23:24:39+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰与多个国家就防空拦截导弹的供应事宜达成一致。",
+        "该协议涉及向乌克兰提供用于防空目的的拦截导弹。",
+        "此消息由路透社报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ、防空用迎撃ミサイルの供給で複数国と合意"
+      }
+    },
+    {
+      "title_original": "La insólita disculpa de Putin: por qué el Kremlin admite por primera vez el fallo de un misil sobre la OTAN",
+      "title_zh": "普京的罕见道歉：克里姆林宫首次承认导弹在北约上空故障",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWnIzN3JNbGxpOTVpZ01xR3pjMFRRRDhodUpUc19jZnlrUWpMSHVFTVExWmxRanhxVDNzd1l1bFFsRm9vaTVra3M4dzZCUFp0WHVIbkJrQTVPYkJ2NjBBTTV3S05kQm5mZnRwQ3E1ajVWOEtHTlRpY3Z3U2VfUFAxbUNQZ9IBgwFBVV95cUxQaHpqcndpdU9CYkFKdW1RVWdBNmQtYTFfUUZWa1JnbklZUnE5aVZ5UTdJbXBCLWxwbjVtSHp2RDJFM0duVk03TjhJbmItNGVoOEpoOEhhQ1pRYWdsekFfd1NHM2lCdm5iN2pnQndLckUwR1V1a0dVaE9FY1RNTlBBbmFzSQ?oc=5",
+      "source": "El Mundo",
+      "source_score": 75,
+      "published_at": "2026-12-29T23:02:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "克里姆林宫首次承认一枚导弹在北约领空发生故障。",
+        "这一承认被描述为普京方面罕见的道歉或承认失误。",
+        "此消息由El Mundo报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "El Mundo"
+      ],
+      "all_titles": {
+        "es": "La insólita disculpa de Putin: por qué el Kremlin admite por primera vez el fallo de un misil sobre la OTAN"
+      }
+    },
+    {
+      "title_original": "¿Por qué Vladimir Putin ha reconocido que uno de sus misiles ha cruzado la frontera de la OTAN?",
+      "title_zh": "为什么弗拉基米尔·普京承认其中一枚导弹越过了北约边境？",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdV9SUlZYZGVXc0wwVFNGRmk5R25wenliRkJyQllDQTBCdVp1SFU4b2I1aUVwUmozUkQ2SjNJdmQ5MGNjVUNTcDllTFdLTkNjX09zRjFWZFlrVmFIaG10MEJDZXRNRlVnVWVQMTdMX1ppb005UkZKVmxoY3RQRktiMU9TWG1zQjNOeXQ2dW5pYlByUUhrTDFGWlJDNmI3b3hnSV9RcjZwYzlVRlpMV0VWaGhCMU9ZSXI0ZHllNlk3MzVZenNXbTZ4bmJBcW9XRmZwZzVseFJNOEVrZw?oc=5",
+      "source": "France 24",
+      "source_score": 75,
+      "published_at": "2026-12-29T22:39:14+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "弗拉基米尔·普京承认其中一枚导弹越过了北约边境。",
+        "该事件引发了关于导弹为何会越过边境的讨论。",
+        "此消息由France 24报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "France 24"
+      ],
+      "all_titles": {
+        "es": "¿Por qué Vladimir Putin ha reconocido que uno de sus misiles ha cruzado la frontera de la OTAN?"
+      }
+    },
+    {
+      "title_original": "Putin will Tausende Soldaten entsenden: NATO-Spezialeinheit wappnet sich für spontanen Einsatz",
+      "title_zh": "普京拟派遣数千名士兵：北约特种部队为突发行动做准备",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQXZ5N2hJV19JZzQ5enpxMmpZR1RNSEgtMm5tNUpDQ2oyV3Y4cWc2b0xvbEFHWS1UMHdmS0dvZTNHbFJtQW5ZM3g0Q2FNMW9GbzVWQ2R6SlJoc0VLZVVOTmFkSVFYR1hERGU1Zlg4MjlZc2t4MURIQWg1WGcxMGtCa2tPYTZfb1M4Vk9rX0JvUnNxdzNIUGlnMkVfUWEtUHZPMkh4dXdIZVhGZ3M3QmFZ?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-29T21:49:59+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "普京计划派遣数千名士兵。",
+        "北约特种部队正在为可能的突发行动做准备。",
+        "此消息由Frankfurter Rundschau报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "Putin will Tausende Soldaten entsenden: NATO-Spezialeinheit wappnet sich für spontanen Einsatz"
+      }
+    },
+    {
+      "title_original": "US isolated as UN security council members condemn attack on Cuba",
+      "title_zh": "美国因联合国安理会成员谴责对古巴的袭击而陷入外交孤立",
+      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-29T21:44:29+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "联合国安理会召开紧急会议，盟友及其他世界强国谴责美国对古巴哈瓦那的军事打击违反国际法。",
+        "与会各方要求美国提供证据以证明其轰炸行动的正当性。",
+        "全球多地爆发抗议活动，示威者谴责华盛顿并焚烧美国国旗。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "US isolated as UN security council members condemn attack on Cuba"
+      }
+    },
+    {
+      "title_original": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "title_zh": "古巴民众讲述对美国打击后局势的焦虑与恐惧",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-29T21:34:32+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国对哈瓦那港仓库实施空袭后，古巴首都街头部署了更多士兵和警察，安全存在显著增强。",
+        "古巴总统迪亚斯-卡内尔宣布与美国断交，并指责特朗普政府编造借口发动军事行动。",
+        "古巴知名异见人士曼努埃尔·库埃斯塔·莫鲁阿在空袭后失踪，其组织称不知其下落。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Cubans tell of anxiety and fears over what could follow US strikes"
+      }
+    },
+    {
+      "title_original": "France, UK make rare break with NATO-ally US over Cuba strikes at UN",
+      "title_zh": "法国和英国在联合国就古巴打击事件罕见地与北约盟友美国决裂",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWEwa3kxOVdmQkllUmZaSkxaemZxeGNCOTlHMlFDZUhmQl81WWgzal93b1RySWNXZFNNZFNtd19EYzdHeUdJLU43UEdjZ211V2Z2TDNjZ0R4UGxWNW0ySXcxUUhzQmRUYkhoTVcza29hNEZEMjV0aFhnZHBzSUlLSUdoaGUtVWFqVFotd21nb1prUnNUVWFldFZyQTdoVkRvV2tDTDc5OVk1bmljT1pablRyMnRTdw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-29T21:28:34+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "法国和英国在联合国会议上就美国对古巴的打击行动与美国采取不同立场。",
+        "此举标志着这两个北约盟友在外交立场上罕见地与美国发生分歧。",
+        "该事件发生在联合国讨论美国军事行动的背景下。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "en": "France, UK make rare break with NATO-ally US over Cuba strikes at UN"
+      }
+    },
+    {
+      "title_original": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "title_zh": "宇航员通过第三次太空行走修复空间站冷却系统并恢复国际空间站功能",
+      "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-29T21:03:34+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国宇航员阿尼尔·梅农和加拿大宇航员约书亚·库特里克完成了国际空间站的第三次也是最后一次太空行走。",
+        "此次太空行走持续6小时27分钟，旨在修复空间站两个外部冷却回路中的一个。",
+        "宇航员连接了四条流体管线，完成了备用泵模块的安装以恢复温度调节功能。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system"
+      }
+    },
+    {
+      "title_original": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war",
+      "title_zh": "在俄罗斯，美国对古巴的打击迅速成为乌克兰战争的谈资",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUstRGpNOXEyMGtyVi1kSFR3cGRiZUpBeDB6NW1TRW11RGRUZHhtVG5xTkNvZnlfWUZmbWFCZDl2azk4YWtoRS1KRkpUSXgwUzJRQjBZMXN4TjllUTdPelVJcURETW9hd056dXZBUUtGQS04dlBOcEpYWWZ0VXdyelJBdlZpY3A4ajhhZE9TSVQtSFM5dm1ULWFPREk1V0pGZ3lNazZ3UF9oSU1SanREZ0JR?oc=5",
+      "source": "The Washington Post",
+      "source_score": 75,
+      "published_at": "2026-12-29T20:42:37+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "美国对古巴的军事打击在俄罗斯国内引发了广泛讨论。",
+        "俄罗斯民众和媒体将这一事件与正在进行的乌克兰战争联系起来。",
+        "该事件迅速成为俄罗斯社会舆论中关于地缘政治冲突的焦点话题。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "The Washington Post"
+      ],
+      "all_titles": {
+        "en": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war"
+      }
+    },
+    {
+      "title_original": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+      "title_zh": "哈基姆·杰弗里斯和即将上任的民主党人准备就古巴袭击事件向白宫施压",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-29T20:16:21+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "“坚决派”民主党人一旦掌控国会两院，将有几种选择可供其使用。在民主党于1月3日掌控国会两院之前，特朗普政府对古巴哈瓦那港的军事打击已招致民主党议员的铺天盖地批评。",
+        "据一位参加会议的众议院民主党人匿名透露，在周一由包括即将上任的议长哈基姆·杰弗里斯在内的党内领导人召开的众议院民主党核心小组会议上，议员们“坚定地”认为，今后他们“需要强有力的回应”。",
+        "“[罢工]让人们感到愤怒。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes"
+      }
+    },
+    {
+      "title_original": "عقود مشروعات الكهرباء في الشرق الأوسط تتجاوز 315 مليار دولار",
+      "title_zh": "中东电力项目合同额超过 3150 亿美元",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWGdoMXdVVkpVWXBzcXRQZUNpSEQyWUtCNTdjM19kUUdTYzFWbnYyOHRnbmw0R0Z2VmVlYXVSQ01lcXZ1ZVRXV0U2Z29xMVdaRUk0emtUeEhVLVBvdkxtQzFwWkpkd3hIZkhRa1VXaUprTk5uZlpvMGszUV85T05rS0FaY0lBLTc4RUkxQS1ZT2NTY21wU0tpaFBSeEdCZ2NVcVFUZWVuTGNNc0ZueUc3Ylg4QUdjb3hPLWhNb3Ewc3BJZ0JqaFhLdnRSY0lfVlNjTFFINFZvSk55UTNfYWNrTUxGZVNBVU5aUWZqa0gwM1lLa0dac1ZucUc2RQ?oc=5",
+      "source": "Forbes Middle East",
+      "source_score": 55,
+      "published_at": "2026-12-29T20:02:53+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "中东电力项目合同额超过3150亿美元   《福布斯》中东版",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "Forbes Middle East"
+      ],
+      "all_titles": {
+        "ar": "عقود مشروعات الكهرباء في الشرق الأوسط تتجاوز 315 مليار دولار"
+      }
+    },
+    {
+      "title_original": "قلق الكوبيين والإشارات غير المريحة لتايوان وما يخطط له ترمب",
+      "title_zh": "古巴人的担忧、对台湾的不安暗示以及特朗普的计划",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOc1lMQmNZZDBZaVl3QVFfTmJBc19WNUxLUE9INUstZF9TT2lBZXlIUUZxRnh5cWxTYV82NlA0M3BNeDBpWm83TTF0elZ4dDVkQnV5UE52NUJjSmVJdVVPQ0N0WTFsZU9HUHB5TGMxcVY3b3NBcURpZG80ZWRqZllHSUhUVkxLTGhrZFZCbC13ejU4VDhQZFd3ZDdkd3BDdW9aTkVBMkhyeDF6Yy1pQWtxbUVrNFBQdkQ3OHdEeWJLbmlxRHpPVDFNWThMRXVuSm4wOEVOX2pMREpmS1BrLVhGVl9wcGFjYnhRZ3J0WmN1ZDhjdzZmOXVTQ2sxYTZkVzEzLWRpRVNBWmplcks1aEhUaE04V1pjSE5vTzFwMVJadG5DdmxWV1hHYUlQenc4LWlSSDNIeDdkTHBYQ2x6blBGV1ZOYUhHdm1hUnlJY3lfRQ?oc=5",
+      "source": "الجزيرة نت",
+      "source_score": 95,
+      "published_at": "2026-12-29T19:44:11+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "古巴人的担忧、对台湾的不安暗示以及特朗普的计划  半岛电视台",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "الجزيرة نت"
+      ],
+      "all_titles": {
+        "ar": "قلق الكوبيين والإشارات غير المريحة لتايوان وما يخطط له ترمب"
+      }
+    },
+    {
+      "title_original": "La OTAN refuerza la vigilancia de su flanco oriental ante las incursiones y amenazas híbridas rusas",
+      "title_zh": "北约加强对其东翼的监视，以应对俄罗斯的入侵和混合威胁",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQamtaWXROMzdxczBHQ3c2RXZtaEVFY0l3cjF2UTNINVppYXBTaUN3ekRlUFMzSmtKOUVRZzBGLVpIdzdsd2hCVjZsWHVqM1pod0huNDVQRzhPMk5jaTBaRDZpTHdDY1ZPMXJtQjlTSFZoeFM4MnVTZTBjZU43Ym5vTGpUdnlnNDB5RWZaQnNGNUt1enRQZG1jWmJ4S1dqdFFsUC1BTjVBcXQxNXYzeGdOaUJ0Wm9JM19rRDR3eUhFOFA4dWVTQnpnekJhZEtRWEcyQTBFTkp1aGNPR2k2UFI4aUpMWVBjUdIB-gFBVV95cUxQMnJWdkhCNUJaNUdCU3d3UGdyTlVSRHo2MkRJd0d2RUt2MGtzN3VOZHNSbFFnN05NUGRCanhKT0VPVE83MFNteWV2ZW5Tb013ajNwMDVWVEw0aUdscW1wNzNQWE5kZDF1cXB3UnptSUlVRm5IdER2SVNSQVlJVnd2N05NVGlSY01HV2dhYm1VMi1MX2gxOVJESGNKS0prbWRkZVd5N25HdlhlZDB0dm45WlV2V3dKV19mVmFieEJfYmRIZGY1X0JBZGRkallqckpwRHBHTC1YUTJGdjBNNFBuTjQ1QkJ2TnlqWVR2em1FWW9jalpVdkIteU53?oc=5",
+      "source": "La Razón",
+      "source_score": 40,
+      "published_at": "2026-12-29T19:00:13+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "北约加强对东翼的监视，以应对俄罗斯的入侵和混合威胁  《理性报》",
+        "",
+        ""
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "La Razón"
+      ],
+      "all_titles": {
+        "es": "La OTAN refuerza la vigilancia de su flanco oriental ante las incursiones y amenazas híbridas rusas"
+      }
+    },
+    {
+      "title_original": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says",
+      "title_zh": "乌克兰战争最新：乌克兰无人机部队指挥官称普京无意在未来两年结束战争",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON2FXWHZzd3BacUFrcklQU2RQN1RqUHNaLUc2OWhnN3VndDNMejdaS0M5WEVaUGgtZkNsdll3bFVPc2dfV2F4bHhVVWxKNWZYTExqeUNqM0doenIxWWF2eGxQVFV6akJ4OXU3dFhrS1V0Q194NHhsQlBMZnV5RWx5ZjRpOVRIYU5tWkpzYnRfQTBrQk5yWDFkMnRVRDhpOHUxeFFNa1E2eWgtY1hKcW1KWk5Sa3FRMkI1MlFvQkI1Rnoxb08wNnVoTE0xUmlQdmF5bjBv?oc=5",
+      "source": "The Kyiv Independent",
+      "source_score": 40,
+      "published_at": "2026-12-29T18:54:59+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰无人机部队指挥官表示，普京没有意图在未来两年内结束战争。",
+        "该声明由乌克兰无人机部队指挥官发表。",
+        "此言论反映了当前俄乌冲突中关于战争持续时间的最新评估。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "The Kyiv Independent"
+      ],
+      "all_titles": {
+        "en": "Ukraine war latest: Putin has no intention of ending war in next 2 years, Ukraine's drone forces commander says"
+      }
+    },
+    {
+      "title_original": "Trump irritiert mit Taiwan-Aussagen: Empörung in Taipeh und Kritik in den USA",
+      "title_zh": "特朗普因台湾言论引发争议：台北愤怒及美国国内批评",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWURzRS1tMnpVdk5HSTBrYkNyWHFKM0VvR3JIS1lyTFNiY24yTW1SaGtBVHNKc2dvYW9vWTcyOWVQNERoVDJBVmtIVXFVUDRvaUFEU21JcHMyYUtrOEVBLXMyLTd0d0Y5QW9sMVE2ZERUbndvZ0hFX3ZFZzUyaDF0WUx2WmVMRkRVX0wwWjNQNFJKek51WXJuN0RUTEQwX2lvY2c?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2026-12-29T18:23:25+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "特朗普发表了关于台湾的言论。",
+        "这些言论在台北引发了愤怒情绪。",
+        "这些言论在美国国内也遭到了批评。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "Trump irritiert mit Taiwan-Aussagen: Empörung in Taipeh und Kritik in den USA"
+      }
+    },
     {
       "title_original": "ロシアによるクリミアの軍事利用「大幅減」＝ウクライナ軍高官",
       "title_zh": "乌克兰军方高官：俄罗斯对克里米亚的军事利用“大幅减少”",
@@ -104,6 +754,31 @@
       }
     },
     {
+      "title_original": "Ukrainekrieg - Der Job als Kriegsreporter",
+      "title_zh": "乌克兰战争 - 战地记者的工作",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tR3RjZUlmZXVHZmMwNmVWLVZCV0ttYkVQRklOQm9CMXdHZDJfREdWNGwyTEdtOUxLbGpOLVByTGFxMVlBNHVuUU5yaWFURFJ0SnBGZ0lzRWRZaFpmODhGczhhWGFLNTA?oc=5",
+      "source": "MDR.de",
+      "source_score": 40,
+      "published_at": "2026-12-29T17:19:41+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "该新闻条目来自德国媒体MDR.de。",
+        "文章主题涉及乌克兰战争背景下的战地记者工作。",
+        "正文内容仅包含标题和来源信息，未提供具体事实细节。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "MDR.de"
+      ],
+      "all_titles": {
+        "de": "Ukrainekrieg - Der Job als Kriegsreporter"
+      }
+    },
+    {
       "title_original": "El ataque de Trump contra Cuba y su respaldo a las reivindicaciones de China alarman a Taiwán",
       "title_zh": "特朗普对古巴的打击及其对中国主张的支持令台湾感到警惕",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUHFxNWFHRjdqaFdxX3VGTEhjcGxvampwSzdRaDdqcHF1NVBhRkxNLWpKZy1IVFkwWDhwOGp3S3kzaWtYQlVERjFWZ2lzcjdLU3p1WXQxY2tmSXk2RURqZWV2a3NYdEhrTFNfOHhxZVNRZzNCZTRZSTFscU0xWFo5M1VwV2ZzWXB4Q0VONFNpckpSZGM1dGFkQWRxOU0yTkYxVzE0c0N0c3daOXVURHl0MlczLTA1ZE93Y3Q3OEprd1V1aXJ1UGc?oc=5",
@@ -126,6 +801,31 @@
       ],
       "all_titles": {
         "es": "El ataque de Trump contra Cuba y su respaldo a las reivindicaciones de China alarman a Taiwán"
+      }
+    },
+    {
+      "title_original": "USA und China: Im Schatten seines Kuba-Angriffs verrät Donald Trump Taiwan",
+      "title_zh": "美国与中国：在古巴袭击的阴影下，唐纳德·特朗普背叛台湾",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMzFWQUZYTWIxOHZaSUhQay1TQ1ZTbzBkS2Q5eEQwcnZwa0ZxRzZ0ZGh4QmhGZ1U5NnpRcmRwajRjc3U5V2FjN3ZjOFdPRVJuMXJhMFk3VTNWTGMzVzkzSmw1YmlWREtiSVpmZlg1eHZRQ1VqX2wxZU1wQmNLS2t4cGhaYTVRMDlsNTlvLWRTX2RCUnFmVWlaTXV0WDlqR3RObk96YWZrYU9nVzl3TVdSbDQzcW52Q2N2UGZIR2RqY19SX2xzNXZVbUJwazVPUkwzeEhPWEprM0dOSGZQ?oc=5",
+      "source": "Spiegel",
+      "source_score": 75,
+      "published_at": "2026-12-29T16:12:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "该新闻条目来自德国《明镜》周刊（Spiegel）。",
+        "文章标题提及唐纳德·特朗普在涉及古巴的袭击背景下对台湾的态度。",
+        "报道暗示特朗普的行为被描述为对台湾的背叛，涉及美、中、台及古巴之间的地缘政治关系。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "Spiegel"
+      ],
+      "all_titles": {
+        "de": "USA und China: Im Schatten seines Kuba-Angriffs verrät Donald Trump Taiwan"
       }
     },
     {
