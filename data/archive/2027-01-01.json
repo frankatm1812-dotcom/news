@@ -1,0 +1,882 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2026-12-31T18:46:32.880312+00:00",
+  "count": 35,
+  "articles": [
+    {
+      "title_original": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
+      "title_zh": "古巴当局释放在美国袭击哈瓦那基地后不久被捕的异见人士",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-31T18:24:38+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "古巴当局释放了本周早些时候被捕的著名政治活动家曼努埃尔·库埃斯塔·莫鲁阿。",
+        "该活动家被处以罚款并处于软禁状态，此前其被捕引发了对当局加强镇压异见人士的担忧。",
+        "古巴民主过渡委员会确认了这一释放消息。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Cuban authorities release dissident arrested shortly after US attack on Havana base"
+      }
+    },
+    {
+      "title_original": "Cinco Continentes - Último programa del año 2026: El año de la geopolítica sin reglas",
+      "title_zh": "五大洲 - 2026年最后一期节目：无规则地缘政治之年",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV3o3UUtzWFI4Vk9iT0RTbzlsS1ZNLXZZenpvZXE2Sk9ZWEJPVGVLZkNsakZFMFMxMFBCcmMzUGpCdVJIQjE5VzFSejc1MXNXVlhOSUxzN1pMUTZNQklnSW9wWlN1eEl2bG1QSThHVC15WjRtejBGS1AxWWlVQTRFRzVSVl9qdkgyM3otWlNfak5SUE1XbmV0akIyUzNiMjFvWThBWFp6bzBpRHpkTXBkczJ4Rk5oU25qNWtqV3hFVUFsaGhubVZZRmhlZ1RUUQ?oc=5",
+      "source": "RTVE.es",
+      "source_score": 55,
+      "published_at": "2026-12-31T17:58:42+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "RTVE.es发布了名为《五大洲》的2026年最后一期节目。",
+        "该期节目的主题聚焦于2026年被称为“无规则地缘政治”的一年。",
+        "节目内容旨在回顾和分析当年缺乏既定规则的地缘政治局势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "RTVE.es"
+      ],
+      "all_titles": {
+        "es": "Cinco Continentes - Último programa del año 2026: El año de la geopolítica sin reglas"
+      }
+    },
+    {
+      "title_original": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "title_zh": "雪崩掩埋克什米尔村庄，至少31人遇难数十人失踪",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T17:53:40+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "印度管辖的克什米尔地区古雷兹山谷发生大规模雪崩，掩埋了GG Sheikh村庄的多处房屋。",
+        "官方通报称至少31人遇难，25人失踪，初步迹象显示死亡人数可能达到60人左右。",
+        "由于道路受阻、通信不畅及大雪天气，救援直升机无法降落，救援工作面临极大困难。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "At least 31 dead and dozens missing after avalanche buries Kashmir village"
+      }
+    },
+    {
+      "title_original": "NATO prepares for possible Russian nuclear weapon in orbit as expert warns of “catastrophic” consequences",
+      "title_zh": "北约准备应对俄罗斯可能的轨道核武器，专家警告后果“灾难性”",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5jVHdqYnlyOEdZdUcyeEVSZTRuZ29JMmlHSG9JbWF0LTczYjdvZ0FfWWFOTC04U1A3bGt6SVE4a2RjbkRBOUZNM1Rmcw?oc=5",
+      "source": "https://theins.press/en",
+      "source_score": 40,
+      "published_at": "2026-12-31T17:30:32+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "北约正在为俄罗斯可能在轨道上部署核武器的情况做准备。",
+        "专家警告称，若俄罗斯在轨道上部署核武器，将带来灾难性的后果。",
+        "该新闻来源为theins.press，发布于2026年12月31日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "https://theins.press/en"
+      ],
+      "all_titles": {
+        "en": "NATO prepares for possible Russian nuclear weapon in orbit as expert warns of “catastrophic” consequences"
+      }
+    },
+    {
+      "title_original": "米株・国債が下落、中東情勢緊迫やテック先行き不安で－162円台後半",
+      "title_zh": "美股及美债下跌，中东局势紧张及科技股前景不明，日元升至162后半段",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRc2NIbUlRNS1paC1LWDlMVDg0X2RYSlJqZFF6LXdwanRYczlaR3BQbWRkVWlQQXBUTFhrelJhYWoxQXVzLTdWc05rbmx4d3dTV1RYQVlfMW1ua0NSYWhITDBiSjNDMVk?oc=5",
+      "source": "TBS NEWS DIG",
+      "source_score": 40,
+      "published_at": "2026-12-31T17:30:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "受中东局势紧张及科技股前景不明朗的影响，美国股市和国债价格出现下跌。",
+        "日元兑美元汇率升至162后半段水平。",
+        "市场担忧地缘政治紧张局势和科技行业不确定性对金融市场造成压力。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "TBS NEWS DIG"
+      ],
+      "all_titles": {
+        "ja": "米株・国債が下落、中東情勢緊迫やテック先行き不安で－162円台後半"
+      }
+    },
+    {
+      "title_original": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "title_zh": "演员起诉《侠盗猎车手6》角色与其相貌相似",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T17:09:13+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "演员乔治·安东尼·理查森起诉《侠盗猎车手6》开发商，称游戏中角色“布比·艾克”的图像与其面部及身体特征高度相似。",
+        "理查森声称他参与了该游戏的动作捕捉扫描和录制工作，但游戏制作方否认使用了他的肖像，并指出该角色由另一位演员饰演。",
+        "理查森寻求赔偿，理由包括合同违约、商业利益受损以及未经授权使用其肖像对其身份造成的伤害。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Actor sues over Grand Theft Auto 6 character's resemblance to him"
+      }
+    },
+    {
+      "title_original": "تصعيد يختبر هدنة رأس السنة في أوكرانيا",
+      "title_zh": "局势升级考验乌克兰新年停火协议",
+      "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQa3BRYk95clliTnNhUEFsYkdhZExDeDl2R2ZOMVpoWFBsaldyZy1xdFhoSUI2R0NOc2x2QS1pYVlsRi1PWHc1S253N25scEJnSjZpY2pNX2JzTlFuMzJFTGI1aWpYU0ZENG1ndm0xQ2QzOFZmNFF3NHlObHJxeGl4VmkxR24wMzFqeW1HXzZWV0pINnRrZnd6el9HWjljU0w5U1N4QUFlZFJRUkVxUlJKNmNHS1ZUTGIzcVpaZDE1TFdfNTIxaDg0azFnUnRGWUMzaDMwWWVzbXB5NWdIbWxmYkpaNF9oSjdyTG8xZWFRSVdMZzVKMVNXMHc5WlB2OTNpRERrLUg3YzVFaWxDYjNDSVBVVFJ4R2tEc2wtYUlLV0g3cUhKRmxzRTZBZTA4VmlpVTFaNmo3cFhZR1Q4cmQ0ckRxaGU1Y0s5bldfaERYNTZSQjVldkdtRGdRb0xDcVNPX1MyU1JES21RT29fY3J5eFVnTFpvNGY4NmFJaDRFdDZCTDVJYkdBMllZUmtyVVBUS3l1V3RBYUhlcS1pZE9kS1ZQSEFNOVpYSkow?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-31T16:37:56+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰局势出现升级迹象，对新年期间的停火安排构成挑战。",
+        "该新闻由中东报报道，反映了当前冲突地区的紧张态势。",
+        "停火协议的稳定性正受到近期军事或政治动态的考验。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "تصعيد يختبر هدنة رأس السنة في أوكرانيا"
+      }
+    },
+    {
+      "title_original": "مؤشر «فوتسي 100» البريطاني يختتم 2026 بأفضل سلسلة مكاسب سنوية منذ 1989",
+      "title_zh": "英国富时100指数以1989年以来最佳年度涨幅收官2026年",
+      "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxNM3l0ZE1xYjF6alEwdFJrZDlaNUlnZmhyNkFob0RaSHpzQ3hueFVjazJKdFpKMXNPb3VKWmxsa1JBdGc5RVlYMWZjQ2VoQmFseTlfcGo0clBZeU9yOE5pUmJ2X3pHZzQ4YTRzMHNzR0xjLUZzRy0wa0owbmhZcmlvWU5VVWdSSWt5WmZaWTBXWldnWXVlVm5PUXVISENlRlV2RnJYVTFsQk04ci1MWmFIbUhLOWNTQzRkandCUXdYc3ZISUFTMy15eGdQS2NtdXg0MTNJcWt1dUlkcENNbS12eEtXeDhiSXZZYzM0V2hNV21mTmVTbFJkLVVKX3JjMkUwNF92R0ctNkUtdEFLZzREVUg0VkdPWXgzcXlVMFpDZkJ2ZWxkTlR6R1BJU3M3elBtd3RsY0NsT0hlOHlQYzJsa1BFYnNRLXdWLVpmZnRkaEViNkxQd043ajJ4cDlLSnNVdGhrZWxrcGdhbWM4R3A3ZkhUUTZVeGUtLUU2bkpIRjRCRmZnRFlFT2dhdjZhT0lpSE03WGJhX1VkamNzS3FkM3lQZlBTU3p6VnI3TVpSUGpkSlNzRnJXR0JnY1VhY2ZpNk1UeTMwcnhjcWxEQzJ1OGpycFZuWXpHekVmdkg0TC1FdjFzZFpzQmtrd1MwYzdnaXNnQzd1VW9qOTNoMHdYcDVDOHN5dTdCUFYyRkFYMA?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-31T16:27:21+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "英国富时100指数在2026年结束时录得显著上涨。",
+        "该指数实现了自1989年以来最佳的年度连续盈利表现。",
+        "这一市场表现由中东报报道，反映了英国股市在2026年的强劲走势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "مؤشر «فوتسي 100» البريطاني يختتم 2026 بأفضل سلسلة مكاسب سنوية منذ 1989"
+      }
+    },
+    {
+      "title_original": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
+      "title_zh": "普京为何最终承认俄罗斯巡航导弹进入北约领土",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMHNpY3NoMURZbFpWekhkZ0ZyTk9kdEdjcFJmUDJ2RVIxdFg2OF92ekRQSWp1SEJ5eVpCdjJVRkR0dzBFWW52ZlE1WEZ3UTB5WkZxeXhxbW9oemhiaGRlUjRwMDlyZkxEQThaWXp2TkVJcEN1WjRBYmxyNEtoSnpJRjh4dTlfUWNiOE4xYXFTRmJWMU1fZUdiOVFqR21hY19vbi1takREVUZ0dlEzMVRCWWd0Sl96MEI4a1YteG9WSm0?oc=5",
+      "source": "France 24",
+      "source_score": 75,
+      "published_at": "2026-12-31T16:26:03+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯总统普京承认一枚俄罗斯巡航导弹进入了北约领土。",
+        "该事件涉及俄罗斯与北约之间的地缘政治紧张关系。",
+        "法国24台报道了这一承认行为及其背后的原因。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "France 24"
+      ],
+      "all_titles": {
+        "en": "Why Putin finally admitted that a Russian cruise missile entered NATO territory"
+      }
+    },
+    {
+      "title_original": "Rusia exige que la OTAN retroceda a 1997 para poner fin a la guerra",
+      "title_zh": "俄罗斯要求北约退回1997年状态以结束战争",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcS1nNWhTaFBNU1lzX0ljZEtENlpYejlabnJ1TlU3UzZicTg0ckZUOERZLVY1OVBzak5UU1BobnZJUUVFbVFDZHAwZ2RxMmVJRG9ldFNqUTI4QjZnb1UxZFJwdmZRXzhmY2hfZXhIQnBPSUc4WllEa3R6TjVuWWlmb2JuNTRkZ25DcGI5dnVhMWtBVlpwYTNycUZqSlhsSWZWQjk1elZ6cFdIenIweXl3RWhxekZWOTRwY2M5RUpFOFBxS1U?oc=5",
+      "source": "Euronews.com",
+      "source_score": 75,
+      "published_at": "2026-12-31T15:17:58+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "俄罗斯提出结束战争的条件之一是要求北约退回1997年的状态。",
+        "这一要求涉及北约东扩及军事部署的历史问题。",
+        "欧洲新闻台报道了俄罗斯提出的这一外交与安全诉求。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "Euronews.com"
+      ],
+      "all_titles": {
+        "es": "Rusia exige que la OTAN retroceda a 1997 para poner fin a la guerra"
+      }
+    },
+    {
+      "title_original": "ロ・ウクライナ、年末年始の停戦違反で非難応酬 捕虜700人交換も",
+      "title_zh": "俄乌就新年停火违规互相指责 同时交换700名战俘",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWUl5bU1ScmotWUN6LWpveE5nS2ZRc0N0QWowYWxLUUdnRE8yX2ttSUhhaUtVQ2syc0NhMWs1UWRKaWJlR1BzUFh5NDZfNmNQX1o2QkxUTlExa0Q2RWNHSERWOVZlUGl4eklUX2Z3R083RTRZN1JDdEo1dVhCTFVHd0F4R3V4UQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-31T15:02:07+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯和乌克兰就新年期间停火协议被违反一事互相指责。",
+        "双方在此期间交换了700名战俘。",
+        "该新闻由路透社报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ロ・ウクライナ、年末年始の停戦違反で非難応酬 捕虜700人交換も"
+      }
+    },
+    {
+      "title_original": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "title_zh": "新年停火期间俄乌再次交换数百名战俘",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T14:55:56+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "在新的一年停火协议生效首日，俄罗斯和乌克兰交换了数百名战俘，这是在美国主导的谈判后完成的迄今最大规模交换。",
+        "尽管双方均指责对方多次违反停火协议，包括对哈尔科夫的无人机袭击和前线射击，但停火总体保持相对稳定。",
+        "俄罗斯总统普京与特朗普通话，讨论了1月举行和平会谈的可能性，而此次停火是节日期间达成的三次48小时休战中的第二次。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way"
+      }
+    },
+    {
+      "title_original": "China accused of crackdown on unofficial Christian groups in 2026",
+      "title_zh": "中国被指控在2026年打压非官方基督教团体",
+      "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-31T14:18:30+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "人权组织和教会指控中国在2026年全年持续打压未注册的基督教团体。",
+        "据《卫报》对权利组织报告的审查显示，今年每月都有导致至少一人被拘留的事件发生。",
+        "1月6日，位于四川西南部的“初雨圣约教会”表示其领导层在一次联合行动中被拘留。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "China accused of crackdown on unofficial Christian groups in 2026"
+      }
+    },
+    {
+      "title_original": "الرئيس الصيني يدعو إلى علاقات سلمية مع تايوان بعد تصريحات ترامب",
+      "title_zh": "中国总统在特朗普发表言论后呼吁与台湾保持和平关系",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44aFc1YjZUeldVTEduaVpWaWlXN2M0cURwWlJqd3NxclB2VjdoMmRZOWNFZ3dIZjVQTW0tTzdoUkxOaDVDZDJtWGF2TWRVMnpIOWxmLThjNmVHVF9TUjQtRk1ab1dlSW1lYXFrRjJKR0pOb193U3hEQ1lVUQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-31T14:18:25+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "中国领导人在特朗普发表相关言论后，呼吁与台湾保持和平关系。",
+        "该消息由路透社报道。",
+        "此事件涉及中美及台海地区的地缘政治互动。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "الرئيس الصيني يدعو إلى علاقات سلمية مع تايوان بعد تصريحات ترامب"
+      }
+    },
+    {
+      "title_original": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
+      "title_zh": "民调：民主党选民有一长串不可妥协的议题，共和党选民则没有",
+      "url": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-31T09:00:09-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Politico最新民调结果显示，民主党选民拥有一长串不可妥协的议题（deal-breakers）。",
+        "相比之下，共和党选民没有类似的长列表。",
+        "这一发现给寻求在拥挤的初选中脱颖而出且不疏远大量初选选民的民主党总统候选人带来了挑战。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "Politico"
+      ],
+      "all_titles": {
+        "en": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t."
+      }
+    },
+    {
+      "title_original": "ロシア西部に攻撃、２３人死亡 ウクライナ軍、一時停戦前と知事",
+      "title_zh": "俄罗斯西部遭袭致23人死亡 州长称系乌克兰军队在临时停火前所为",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0xVHQwY2h2dGFMSTlEOGtfZGZOSjZhZ2VUcVBTQzR0ZVlzYkZma0tYSEFIbjAwN3ZxMFVvc2I0aXpPTUxnSjhzM2xBbDBIY3VJRWU5UHBwZERmdzRreFE?oc=5",
+      "source": "沖縄タイムス社",
+      "source_score": 40,
+      "published_at": "2026-12-31T13:35:16+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯西部地区遭到袭击，造成23人死亡。",
+        "当地州长表示此次袭击是由乌克兰军队实施的。",
+        "州长指出袭击发生在临时停火协议生效之前。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "沖縄タイムス社"
+      ],
+      "all_titles": {
+        "ja": "ロシア西部に攻撃、２３人死亡 ウクライナ軍、一時停戦前と知事"
+      }
+    },
+    {
+      "title_original": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+      "title_zh": "内阁文件显示澳大利亚曾推动主导2006年东帝汶军事行动",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-31T13:05:51+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "内阁文件显示，霍华德政府曾游说联合国，要求澳大利亚主导2006年东帝汶政治危机期间的军事和警察行动。",
+        "尽管东帝汶总理对此表示反对，澳大利亚仍寻求在该国面临内战风险时介入。",
+        "这一事件发生在澳大利亚与东帝汶签署关于Greater Sunrise气田收益五五分成协议后的几个月内。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show"
+      }
+    },
+    {
+      "title_original": "Lawrow fordert NATO-Rückzug auf 1997 – Sikorski kontert mit 1994",
+      "title_zh": "拉夫罗夫要求北约撤至1997年边界 西科尔斯基以1994年回应",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZm1kbDkwU2hmUFozZWNTS0ZCb3FJYk02YzF2Y2pyWkdLcG5ZZTlRdzdibzV3eURpbmRyNldwSjlhUGlkYWVWcVJCU3RKTjZiNTMyeHJLQUxFa2hVdkY5cGI1V1FEd3ZPb1EyWmotQmRTOEhyZFBWc0I5b0NmQzBYRGJRZXNGMXF2Y24xVWlkb0Y1THFscngyTlhCNkxKMlBlcWIwTHAtVXREWExYYm5JUGdR?oc=5",
+      "source": "Euronews.com",
+      "source_score": 75,
+      "published_at": "2026-12-31T12:59:20+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "俄罗斯外长拉夫罗夫要求北约军队撤回到1997年的边界位置。",
+        "波兰外长西科尔斯基对此作出回应，提及1994年的相关时间点。",
+        "双方就北约在东欧的军事部署范围及历史边界问题展开外交交锋。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "Euronews.com"
+      ],
+      "all_titles": {
+        "de": "Lawrow fordert NATO-Rückzug auf 1997 – Sikorski kontert mit 1994"
+      }
+    },
+    {
+      "title_original": "ロシア軍、停戦期間中にウクライナ東部ハルキウで車両を無人機で攻撃、児童１名死亡",
+      "title_zh": "俄军在停火期间用无人机袭击乌克兰哈尔科夫车辆 致1名儿童死亡",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTVVsRnE3NGtjcXpKNTJTSk5wT29lWGkyckJkMUFEWXlncU8ydld3M2ptZUlreTN2aERQanlTN1RldE9DeDg3dDU5RS1pZlRTd2g0OFVTMnA1elpnVTNHRFdyR3NJcWdSWWFUQm8wSGNqaDVwcWpVSlZjY0F5RGo3UHlQY1Jwdm0tMnNZaDNFeU9tVmtSUG5MbTd3bnF4enY1cUFxaS1nUFlZWWpRbjl2cThXemthSzRldE1BQldaTDdneFBYdEFLNy1qejktYWxuVG5kWlRtM3E0OE8wd3NFX1pnRUZsUUJWRkIxSWVWcnBhYVFW0gH6AUFVX3lxTE91eHZMbUZxeHYtUHFUcERMTnhFcnhRTXlFSmF3SFQtd1F6Y2FIcVF4QlI3RFR0TlMzVGR4cTQ4RVo0UEtFeFBFd29WQ0lIYm0yU2VyNlp5ZDdGcy1mZDJRbzV2Yl9KOXdNSUJvUldTWXYxSVdnLVpvYlBPUTdiX1U0WVpZcTVSZzRMalB0MHRCMVRURW9WU2kxU3A3cktDQ2l1RjBzbmRxUlREN3VxSnNJMllxVXBlcFFQQVA5YnpycXJfa1prbWllTFNDRzlBX2FEaENBSnNUblZCTV9wTkozc0JHY25IYmRScW5INGNqSlFSaFhWbVNZNEE?oc=5",
+      "source": "ウクルインフォルム通信",
+      "source_score": 40,
+      "published_at": "2026-12-31T12:40:41+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯军队在停火期间对乌克兰东部哈尔科夫地区的车辆发动了无人机袭击。",
+        "此次袭击导致一名儿童死亡。",
+        "袭击发生在双方约定的停火时段内。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "ウクルインフォルム通信"
+      ],
+      "all_titles": {
+        "ja": "ロシア軍、停戦期間中にウクライナ東部ハルキウで車両を無人機で攻撃、児童１名死亡"
+      }
+    },
+    {
+      "title_original": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "title_zh": "特朗普据报权衡对伊朗发动重大打击 伊朗警告已“严阵以待”",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T12:33:17+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "伊朗外长阿拉格奇表示，伊朗武装力量已做好应对任何新侵略的准备，处于“严阵以待”状态。",
+        "据《纽约时报》和Axios报道，特朗普总统与国家安全团队讨论了是否恢复对伊朗的重大军事行动，但尚未做出最终决定。",
+        "受相关报道影响，国际油价大幅上涨，布伦特原油价格升至每桶89.46美元。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes"
+      }
+    },
+    {
+      "title_original": "ドル買い先行も一服、ドル高材料に中東地政学リスク加わる＝ロンドン為替概況",
+      "title_zh": "美元买盘先行后企稳，中东地缘政治风险加剧美元上涨因素＝伦敦外汇概况",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9SdG9hUTJ4S245Mmd1bkl3N1p1c2ZZX3pfR05JbEFnSDJsUldWMkZiOTlJSmZrcUhualRidjlkcURQemhlNUlwRQ?oc=5",
+      "source": "みんかぶ FX/為替",
+      "source_score": 40,
+      "published_at": "2026-12-31T12:17:11+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "伦敦外汇市场显示美元买盘在先行后出现企稳迹象。",
+        "中东地区的地缘政治风险成为推动美元走高的额外因素。",
+        "该新闻摘要主要概述了伦敦时段的汇率市场动态及影响因素。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "みんかぶ FX/為替"
+      ],
+      "all_titles": {
+        "ja": "ドル買い先行も一服、ドル高材料に中東地政学リスク加わる＝ロンドン為替概況"
+      }
+    },
+    {
+      "title_original": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "title_zh": "土耳其旅游巴士坠崖，致23人死亡25人受伤",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T11:08:35+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "一辆载有45名乘客和3名工作人员的旅游巴士在土耳其东部结冰的山路上失控，坠入约50米深的斜坡。",
+        "事故造成至少23人死亡、25人受伤，其中3人伤势危重，遇难者包括20名现场死亡者和3名医院死亡者。",
+        "土耳其内政部长确认已指派官员对这起悲剧性交通事故进行行政调查，总统埃尔多安表示将“细致”开展调查。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Tour bus crashes in Turkey, killing 23 and injuring 25"
+      }
+    },
+    {
+      "title_original": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+      "title_zh": "佛罗里达共和党人：特朗普无法在古巴复制委内瑞拉策略",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-31T11:00:49+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "佛罗里达州资深共和党众议员马里奥·迪亚斯-巴尔塔表示，他认为特朗普无法在古巴复制其在委内瑞拉的策略。",
+        "迪亚斯-巴尔塔指出，古巴政府内部没有类似委内瑞拉临时总统德尔西·罗德里格斯那样愿意听从华盛顿指令的人物。",
+        "尽管对策略复制表示怀疑，该议员仍坚信古巴的共产主义政府将在特朗普总统任期的剩余两年内倒台。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican"
+      }
+    },
+    {
+      "title_original": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "title_zh": "半岛电视台摄像师在苏丹酒店遭无人机袭击身亡",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T10:52:37+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "非洲",
+      "facts_zh": [
+        "半岛电视台摄像师阿尔-泰伊卜·哈桑在苏丹杰济拉州杰达雷夫市的阿尔-拉瓦酒店遭无人机袭击时死亡。",
+        "据半岛电视台援引苏丹军方消息人士称，袭击哈桑的无人机属于准军事组织“快速支援部队”（RSF），该组织尚未对此指控作出回应。",
+        "此次袭击中，哈桑所在的房间被第一架无人机击中，随后第二架无人机再次击中该房间导致其死亡，其他半岛电视台工作人员所在房间受损但无人受伤。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Al Jazeera cameraman killed in drone strike on hotel in Sudan"
+      }
+    },
+    {
+      "title_original": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "title_zh": "尼日利亚歌手因缺席演唱会引发致命骚乱后向警方自首",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T10:26:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "非洲",
+      "facts_zh": [
+        "尼日利亚歌手塞伊·维贝兹（Seyi Vibez）因未出现在拉各斯的演唱会上，导致失望的粉丝发生暴力骚乱，造成3人死亡、5人重伤。",
+        "警方在歌手被通缉后，于周三晚间将其拘留，歌手本人表示对事件感到“心碎”并向遇难者家属致哀。",
+        "歌手称其团队已按时到达现场，但指责主办方未提供必要的屏幕和化妆间等基础设施，导致现场环境不安全，警方已逮捕演唱会组织者。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage"
+      }
+    },
+    {
+      "title_original": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "title_zh": "新墨西哥州调查称英国女子被贩运至爱泼斯坦牧场",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T10:11:44+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "新墨西哥州幸存者真相委员会发布的最终报告指控，一名英国女子被杰弗里·爱泼斯坦贩运至其位于新墨西哥州的佐罗牧场并遭受虐待。",
+        "报告指出，尽管有证据显示虐待行为发生，新墨西哥州当局未充分调查爱泼斯坦在该地的活动，而是将调查权移交给了纽约联邦检察官。",
+        "该报告还包含前王子安德鲁·蒙巴顿-温莎曾作为客人停留于该牧场的指控，但安德鲁已否认与爱泼斯坦有关联的任何不当行为。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges"
+      }
+    },
+    {
+      "title_original": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+      "title_zh": "GPS受阻、逮捕与潜水取消：俄乌战争如何干扰海上科学工作",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTURFOVdYOTdxUy03VVVFbDNyQVNuWDhpR3ZjLWxONHpud1BHNHIyVlF4YWd0MXo0REt3T1FtY1BCcWFfWF9uMEdfMkpvZkZXOFhnZTc4ZWo0T0thVmtvd2FySjJuaGtYSlJpLVlXTmxST2dRSThqRHIyZTNrRkFjY3JFMzhrUkRqN2lMZDdzSklVWm4wdnc1WDRfamM3eVUtM25NZ1Y4aFRRYVpQS1IwMFJ0bDJTOXM?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-31T10:00:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰之间的战争正在对海上科学研究工作产生干扰。",
+        "这种干扰具体表现为GPS信号被屏蔽、研究人员被逮捕以及潜水任务被迫取消。",
+        "该报道出自《卫报》，分析了地缘政治冲突对海洋科学领域的影响。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea"
+      }
+    },
+    {
+      "title_original": "Expect Putin to test Nato’s Article 5 in 2027. Europe needs to be ready",
+      "title_zh": "预计普京将在2027年测试北约第五条，欧洲需做好准备",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ0dycmRsVXFoZGpNYW82cmljaVVSWGF2VllENjNCZ3FkXzhxNnJMcTRiYnRWNXZ4eFdIdVc0TU5sT3YyV0k1ZWEzTlI2SDN5c2tsd3FqRU95X09hbWt0b0hLMC03b2JkN01PbUwyX2dwZ2ZSZzRlUkpQN182akFGOE1KM2o0V0lncW5ORUVIZHRxbjltMFE?oc=5",
+      "source": "The Independent",
+      "source_score": 55,
+      "published_at": "2026-12-31T09:15:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "《独立报》发表文章预测，普京可能会在2027年测试北约第五条集体防御条款。",
+        "文章认为欧洲需要为应对这种潜在的安全挑战做好准备。",
+        "该观点基于对当前地缘政治局势及俄罗斯军事意图的分析。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "The Independent"
+      ],
+      "all_titles": {
+        "en": "Expect Putin to test Nato’s Article 5 in 2027. Europe needs to be ready"
+      }
+    },
+    {
+      "title_original": "OTAN en el Báltico: 17 aviones rusos en diciembre",
+      "title_zh": "北约在波罗的海：12月出现17架俄罗斯飞机",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMVNpYkExengtQTZyS0JoNjBSX3pKa3EwQVJEY1d3VjVpbk9hRkJCR2NmZkZZZ1lkcnpwTG0xSS1na3BrbmhGZjNDcXRrQjRBSG9LTmtmQ1B1ZndrSmdqczFaUjFtYUNyLUtMbzdPdHpwUFg2TWhvMWFodWdWTS1iSW40WWhPLTVzYkkzMExhQQ?oc=5",
+      "source": "MiGFlug",
+      "source_score": 40,
+      "published_at": "2026-12-31T09:04:04+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "来源为MiGFlug的报道指出，12月在波罗的海地区监测到17架俄罗斯飞机。",
+        "这些活动与北约在该地区的存在或行动相关。",
+        "该新闻条目反映了俄罗斯与北约在波罗的海地区的军事动态。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "MiGFlug"
+      ],
+      "all_titles": {
+        "es": "OTAN en el Báltico: 17 aviones rusos en diciembre"
+      }
+    },
+    {
+      "title_original": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "title_zh": "古巴人在哈瓦那告诉BBC希望生活改善，但质疑美国打击是否有效",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T08:35:33+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "古巴民众向BBC表示，他们希望生活得到改善，但认为特朗普政府针对古巴船厂的军事打击对此无济于事。",
+        "2026年初，委内瑞拉领导人马杜罗被美军推翻，随后美国对古巴实施了一年期的石油禁运。",
+        "古巴总统迪亚斯-卡内尔在国营电台上强调，面对美国的侵略，古巴人民必须保持坚定的革命决心，并称美国对古巴的关注体现了其霸权地缘政治。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help"
+      }
+    },
+    {
+      "title_original": "ウクライナ政権幹部、ロシアとの民間人被拘束者の交換協議の進展に言及",
+      "title_zh": "乌克兰政府官员提及与俄罗斯关于平民被拘押者交换协议的进展",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZzVITmNEcWYtVHlPT0Nzd0tONU94TFBaeE9aOUstbXRHQXgyT184ZmtMYkc4YjdVQ1V3ZTMtem9sV1RSSHE3ZzNwSFBRdDYyaURIbFJ3WHFrVjlzaERLRURmRzhEQVQzeHR1dUR6QXNpTFNpQ0N2X3ItekV1akFLbzJzLXhUR1lxSXpYeE4zQjQ1OW54OHktQUZvWkQ0QXk1b0ZFc3VYYlVCZlktYWpEOUd4TXVHNGJfMXN2Y29TeFNQOGw3UXFyYTA4UzVVeFJVaUk2X3Q0M1FjV2FnMDJWR2Z6QUVrX1FyT2FaWjlR0gHzAUFVX3lxTE5fdkNiSjFfdHNqVTBtc1hsaVM1dG9WTVZKZVNFalVIRC1mYkd3ckxCYS1GeE9tM21mVTA0TEZMWktDWE56ZkxYb2VhTHFoV1RBUlBYQkZlVHRFMlp6WlVJZm5OblJ2UVlpVWt0bXJaUmVXYkpqWlIzS2M3SkQxYnB4cWZCbDJoY0RZX0JHM0ZUcmhWYVJBZ3lwQmRvbXhGbWdqUmtkMkpaNjNuVEFlRlpzWE5ocjZJT3Zqa1c4UW4zM1ptbGxTNzgzUGZ4OWRVSjlWYmdmS2FkY05qM2dCa1Bic2ltczB6VndiMFFMekZXdkJCdw?oc=5",
+      "source": "ウクルインフォルム通信",
+      "source_score": 40,
+      "published_at": "2026-12-31T08:16:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰政府官员就与俄罗斯进行平民被拘押者交换的协议进展发表了评论。",
+        "该新闻由乌克兰信息社（Ukrinform）报道。",
+        "报道时间显示为2026年12月31日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "ウクルインフォルム通信"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ政権幹部、ロシアとの民間人被拘束者の交換協議の進展に言及"
+      }
+    },
+    {
+      "title_original": "OTAN, COP31, G20 y pacto de La Meca: Erdogan sitúa a Türkiye en el centro de la diplomacia mundial",
+      "title_zh": "北约、COP31、G20与麦加协议：埃尔多安将土耳其置于世界外交中心",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NclhGdzUwN2UtNjJ4dmNwMVBDU1I4dU53NFEwRU5ibnR5ZzNYZTRGNmpHa09KcEdaTUZqY1NNX1ZiNk1oZlN3YUs5WjloSS1GcElkejFhbzVSVWs?oc=5",
+      "source": "TRT Español",
+      "source_score": 55,
+      "published_at": "2026-12-31T08:02:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "土耳其总统埃尔多安通过参与北约、COP31、G20及麦加协议等事务，提升了土耳其在国际外交中的地位。",
+        "该报道由TRT西班牙语频道发布。",
+        "文章标题指出土耳其正成为世界外交的中心。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "TRT Español"
+      ],
+      "all_titles": {
+        "es": "OTAN, COP31, G20 y pacto de La Meca: Erdogan sitúa a Türkiye en el centro de la diplomacia mundial"
+      }
+    },
+    {
+      "title_original": "Trump signs legislation to ban Chinese cars from US market",
+      "title_zh": "特朗普签署立法禁止中国汽车进入美国市场",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T07:20:23+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国总统特朗普签署了《联网汽车安全法案》，禁止进口、制造和销售中国汽车及相关技术，禁令至少持续至2042年。",
+        "该法案同样适用于来自朝鲜、伊朗和俄罗斯的汽车，并允许商务部无限期延长禁令。",
+        "中国外交部发言人毛宁表示，美国违反了市场经济规律，将经贸问题政治化和武器化，中方对此表示强烈不满并坚决反对。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Trump signs legislation to ban Chinese cars from US market"
+      }
+    },
+    {
+      "title_original": "美国观察｜一年四会：世界如何看待中美关系的迈阿密时刻？",
+      "title_zh": "美国观察｜一年四会：世界如何看待中美关系的迈阿密时刻？",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84U2NvSHBxMEU3dkRBV3REOXZnUGlIVHFyd1JoMFBtUFYxWTRselZrZmNzYVNjLXFSS1VxWi1MaWNXQzU1dXR1U0Z6OENXTG1tV01lRDlYTXdoanhtREhEQkRpREk?oc=5",
+      "source": "复旦发展研究院",
+      "source_score": 40,
+      "published_at": "2026-12-31T07:02:54+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "复旦发展研究院发布了一篇关于中美关系的观察文章。",
+        "文章标题提及“一年四会”以及“迈阿密时刻”。",
+        "该报道探讨了世界对当前中美关系动态的看法。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "复旦发展研究院"
+      ],
+      "all_titles": {
+        "zh": "美国观察｜一年四会：世界如何看待中美关系的迈阿密时刻？"
+      }
+    },
+    {
+      "title_original": "Former Liberia vice-president ordered back to prison over drug charges",
+      "title_zh": "利比里亚前副总统因毒品指控被命令返回监狱",
+      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T06:48:52+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "利比里亚法院命令前副总统朱厄尔·霍华德-泰勒（Jewel Howard-Taylor）返回监狱，理由是检察官称其健康状况已改善，不再符合居家监禁的医疗条件。",
+        "泰勒因涉嫌贩毒和洗钱罪被捕，警方将其与7月一起价值3.17亿美元的毒品查获案联系起来。",
+        "泰勒的律师和反对派人士称此案具有政治动机，而利比里亚总统约瑟夫·博阿基（Joseph Boakai）则誓言要揭露并摧毁毒品贩运网络。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Former Liberia vice-president ordered back to prison over drug charges"
+      }
+    }
+  ]
+}
