@@ -1,8 +1,635 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-30T18:30:21.135727+00:00",
-  "count": 34,
+  "generated_at": "2026-12-31T03:43:57.570503+00:00",
+  "count": 61,
   "articles": [
+    {
+      "title_original": "Die Lage im Überblick: Zweite Feuerpause im Ukraine-Krieg läuft",
+      "title_zh": "局势概览：乌克兰战争中的第二次停火正在执行",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSjJIRHhodkxRTkk5OWxyZjc0b0V0MWF2SjBuM0o4NzZ5R3R3VTlQR0trYkhzMndWVTdJWUF5TUFxYkZfQ0ZDSUplMkFwTi1jc05icmpWUFpRYnZMUVJQQXZZNUNYRkRITW1fVFNKUXZ5cExtQ2djUHN1UFB2YVpYQ0diWGxiX0NaajhkQmJra1NYelNWMGRGQmFQUG9CTnNSdW92WE9RckpoNlpCYzJwZ1NOX29iQS0zQkxkeWtDbk9idw?oc=5",
+      "source": "Der Tagesspiegel",
+      "source_score": 75,
+      "published_at": "2026-12-31T03:04:30+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "乌克兰战争中的第二次停火协议目前处于执行状态。",
+        "该新闻条目由德国媒体《柏林日报》发布。",
+        "报道发布时间为2026年12月31日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "Der Tagesspiegel"
+      ],
+      "all_titles": {
+        "de": "Die Lage im Überblick: Zweite Feuerpause im Ukraine-Krieg läuft"
+      }
+    },
+    {
+      "title_original": "意大利暂停对乌军援 北约首例冻结援助",
+      "title_zh": "意大利暂停对乌军援 北约首例冻结援助",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wdU1ZTEtJTVlsQTBUMHFCOEhZeHljZjdMbWNvdFQzcDNZdlNSS1BsMFNHek1vMjEzOXU5a3FVOU5JMnJuNzBxeE9mNGlJNTl4Z1FIS2lDaURpcklrMmRDeGQ5WUZCdW5TeGs0dUxHYUc?oc=5",
+      "source": "中华军事",
+      "source_score": 40,
+      "published_at": "2026-12-31T03:03:11+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "意大利宣布暂停向乌克兰提供军事援助。",
+        "此举被视为北约成员国中首例冻结对乌援助的案例。",
+        "该消息由中华军事网站于2026年12月31日发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "中华军事"
+      ],
+      "all_titles": {
+        "zh": "意大利暂停对乌军援 北约首例冻结援助"
+      }
+    },
+    {
+      "title_original": "California's Rose Parade postponed for first time ever over relentless storm",
+      "title_zh": "加州玫瑰游行因持续风暴首次推迟",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T02:19:56+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "加利福尼亚州的玫瑰游行因恶劣天气在其137年历史上首次被推迟。",
+        "主办方咨询国家气象局后决定，因持续暴雨和强风，当天举办游行不安全。",
+        "风暴已导致疏散、水上救援以及海滩码头倒塌，并迫使其他新年庆祝活动取消。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "California's Rose Parade postponed for first time ever over relentless storm"
+      }
+    },
+    {
+      "title_original": "26 Wuerker cartoons that defined 2026",
+      "title_zh": "定义2026年的26幅Wuerker漫画",
+      "url": "https://www.politico.com/cartoons/2026/12/30/matt-wuerker-cartoons-year-in-review-2026-01224260",
+      "source": "Politico",
+      "source_score": 75,
+      "published_at": "2026-12-30T21:03:23-05:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "其他",
+      "facts_zh": [
+        "Politico网站回顾了过去一年中由编辑漫画家Matt Wuerker创作的漫画作品。",
+        "文章列出了26幅被认为定义了2026年的漫画。",
+        "该回顾性内容发布于2026年12月30日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "Politico"
+      ],
+      "all_titles": {
+        "en": "26 Wuerker cartoons that defined 2026"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes",
+      "title_zh": "乌克兰战争简报：在战俘交换和致命打击后，新年停火开始",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2xUeVZQYU5IRXBBUHNFR1FZTm8xM0dHOTVUWWRfZ1RYalpfOVJVeVVYZnBoeG5VMGtIMHVLTC1Qcm1qVzJieVZpQ21ZLWRTWl9Kd1pqMGlrcjF2dW9fOVV1eS1henEzRmFzNlVyTFdSX2dnMFB3bHNUMjR4bHRJVFFoZ2lWWElBeFlnUWVzdER6enVvcTYtLTZUWQ?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2026-12-31T01:39:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "在发生战俘交换和致命打击后，乌克兰战争进入新年停火阶段。",
+        "该新闻简报由《卫报》发布，旨在更新乌克兰战争的最新局势。",
+        "此次停火是在近期激烈的军事冲突和人员交换事件之后达成的。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: New Year truce begins after prisoner exchange and deadly strikes"
+      }
+    },
+    {
+      "title_original": "俄导弹差点炸了北约弹药库，普京致电诚恳致歉，芬兰总统痛快翻篇",
+      "title_zh": "俄导弹差点炸了北约弹药库，普京致电诚恳致歉，芬兰总统痛快翻篇",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KM3c4SGU2cWhZM3p5eFdBM3Q1X2JXeUJleW9SemVIWmRRNVJIUVlLQ2FDdU5CVVdpdkFybVZhQzJST095UEtzTE5hSQ?oc=5",
+      "source": "凤凰网",
+      "source_score": 40,
+      "published_at": "2026-12-31T01:31:21+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯导弹袭击险些击中北约弹药库。",
+        "俄罗斯总统普京就此事件致电芬兰总统表示诚恳致歉。",
+        "芬兰总统接受了道歉并选择不再追究此事。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "凤凰网"
+      ],
+      "all_titles": {
+        "zh": "俄导弹差点炸了北约弹药库，普京致电诚恳致歉，芬兰总统痛快翻篇"
+      }
+    },
+    {
+      "title_original": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "title_zh": "主教称莫桑比克有30多名基督徒被斩首",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T01:16:09+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "莫桑比克北部尼亚萨省一名主教表示，在12月20日教堂祈祷期间，武装分子绑架并杀害了多人，目前已发现34具被斩首的尸体。",
+        "此次袭击导致三座小教堂被烧毁，超过1800人流离失所，莫桑比克政府谴责了这种暴力行为和宗教迫害。",
+        "联合国秘书长古特雷斯谴责了该地区非国家行为者暴力升级，包括此次教堂袭击及卡波德尔加省一起造成8人死亡的市场袭击。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Bishop says more than 30 Christians beheaded in Mozambique"
+      }
+    },
+    {
+      "title_original": "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap",
+      "title_zh": "致命袭击和战俘交换后，俄乌停火开始",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2026-12-31T00:22:10+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "在发生致命袭击和战俘交换后，俄罗斯与乌克兰之间的停火协议开始生效。",
+        "该消息由半岛电视台报道，标志着冲突局势出现暂时缓和。",
+        "此次停火是在近期一系列军事行动和人员交换事件之后达成的。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Russia-Ukraine ceasefire begins after deadly attacks, prisoner swap"
+      }
+    },
+    {
+      "title_original": "ロシアとウクライナが新年停戦入り、捕虜交換新たに1400人",
+      "title_zh": "俄罗斯与乌克兰进入新年停火，新交换1400名战俘",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yQXJfd2t5LVBjR2NSQlIzWWQycXRZOHNDa2ZDX1R1TTJOMFhjOHZyeGtqVEZjU0J1ZDdOOUJuYXFTNnNJbFBzbFllVWxkSEE2X25aUm1iZUhscUJIQzFJVFZwS3hVS0lQY1NfZg?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2026-12-31T00:07:43+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰正式进入新年停火状态。",
+        "双方进行了新一轮战俘交换，涉及人数为1400人。",
+        "日本经济新闻报道称，此次停火和交换是近期俄乌冲突中的重要进展。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "ロシアとウクライナが新年停戦入り、捕虜交換新たに1400人"
+      }
+    },
+    {
+      "title_original": "ロシア・ウクライナ、新年の停戦発効 直前まで攻撃応酬",
+      "title_zh": "俄乌新年停火生效 此前双方持续互相攻击",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjExLV9CVF9HQXVnak45TUZqdzYyM3B6cmlndTk3X21IWmp3RUsxTzlNRUo2dGFVLXdLVmJsNzh3TjhMdkJEekNXNkU2ZHBacV9uOGJId09LUDl6VXcxUzFVbjdDMkR2V2JOTTdQRkxZNVRpZl9xY2dNMWFJQ2REQndhTXhWdw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-31T00:05:43+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰之间的新年停火协议已正式生效。",
+        "在停火生效前的最后时刻，双方仍进行了激烈的相互攻击。",
+        "该新闻由路透社报道，发布时间为2026年12月31日。"
+      ],
+      "credibility": "green",
+      "credibility_label": "🟢 已确认（2个来源）",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "all_titles": {
+        "en": "Russia-Ukraine brief ceasefire takes effect after prisoner swap",
+        "ja": "ロシア・ウクライナ、新年の停戦発効 直前まで攻撃応酬"
+      }
+    },
+    {
+      "title_original": "اتصالات أميركية - كوبية على وقع التهديد بتجدد الضربات",
+      "title_zh": "美古在打击威胁下保持接触",
+      "url": "https://news.google.com/rss/articles/CBMi4gRBVV95cUxNdVJSSndfRm1lOF83NUFpbWVhOHFZWjA3MkhYZXhvdXM0MjF4bWJQREwtVGVRSFpxR3htR1BSUkRfWlhMVVI4VHZ4VlpCMC1Qank5ckQ1RGRncVEwUC1tSko1b0tETDQ1blJVSEJma2dKbm1xNHVzNFVWYk1CMzFpdFozVzBkOTJYN2xPR0tzSnBiTkpKend1WG85d2luRllWLWFJemxTTnBHUjRrckZGSklLU3NBWDlkeDBndllwWTBQZk5nOWZDVnJad3JGb011dlVadnZWdkJLNlRoQnhWdGxaNVpZazVqSkNORGZ6eUhJRVZYWFlmcUF6RWczU2lMWXBLTTJSdmlHeWQwMTNvLXZacS0ydU9qMTVwWnN2dmd4cWhTWkdxNVB1R2hYemgtTGJ6YVNFSTRHUWFXU1NTWURkOWhRRy0zRDhMRnd3Qk15WUV4Q0ZUUlFWaFZGTnZmRDdjeTdyVi13OVdRZkl5bndoZzZPcnBURmJIbWwyYlE3a28yVFJFWm9PRmRiUFMxQlBNWkxQZHBBQ1poVmQtZVhZSUFWNS1TUFQtdUhub2wtY3QtQlp2eEJXNG5fM2VmTlVpWlVfWGd5dnVEWlRTQzVGWkhvdHQxejlPenBXdGxubmNiblJYRnpCQldQaVRUdkdYMVdlSVFSZ01YdWVXQ3lDRmVhemRXSDF0VnhVdU5VMUxZQ1Y2SFpMQ3RwbFlZRVQxNTRZQXo1UW1aY1U5VTlsZ0lvaEpMMDNvcXI5TjBjc2ttTEY2NGtHSlZrUE02a3EwRnpGNS1EOWVSYlJISGVn?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-30T23:40:03+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "美国与古巴之间正在进行外交接触。",
+        "这些接触是在面临打击行动可能恢复的威胁背景下进行的。",
+        "该消息由中东报于2026年12月30日发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "اتصالات أميركية - كوبية على وقع التهديد بتجدد الضربات"
+      }
+    },
+    {
+      "title_original": "10 portadas de Vida Nueva para entender 2026: del “abismo” de Oriente Medio a los abusos, pasando por la IA, África y el viaje del Papa a España",
+      "title_zh": "《新生命》杂志2026年十大封面：从中东“深渊”到虐待、人工智能、非洲及教皇访西",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeGNkeVRpMUkydHNVY3RSUkd1TVpLanRoaEd5TUFLSmczbWhCWnRpazQyeDM3RFMxbE1LUVQycGVYSFlkOGZsZWJYNTFUOFY5N3FwNERxUHNxR1hLdFBpbUttZmtTdDZ2emlXOTAzeTdmaENGSkRmMTVfdXNrSEdMaU9KMG5UcGU3c1hxOFhUMG4wR0RYdm1sbHBFZFBaUm04cXExWjEtN3VfY05lZ0hZcTBKT3FqbEtsdXBFbG9mR2t4aFlLUFJ6T2hsLS1oYmdKMlZV?oc=5",
+      "source": "Vida Nueva",
+      "source_score": 40,
+      "published_at": "2026-12-30T23:17:54+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "《新生命》杂志总结了2026年的十个重要封面主题。",
+        "这些主题涵盖了中东局势、虐待问题、人工智能、非洲事务以及教皇访问西班牙。",
+        "该文章于2026年12月30日由Vida Nueva发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "Vida Nueva"
+      ],
+      "all_titles": {
+        "es": "10 portadas de Vida Nueva para entender 2026: del “abismo” de Oriente Medio a los abusos, pasando por la IA, África y el viaje del Papa a España"
+      }
+    },
+    {
+      "title_original": "ロシア・ウクライナ 年末年始にあわせ48時間の一時停戦始まる 開始直前にはキーウなどへ弾道ミサイル攻撃で大規模停電 捕虜350人ずつ交換",
+      "title_zh": "俄乌实施48小时临时停火 基辅等地遭导弹袭击致大面积停电 双方各交换350名战俘",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PMW00b243b2RyeGtvY0hqQndEOG1lb0twb0Z1eTNwUkVjaXFOQkp0MUxrZlhseGlIWklFZDhOdmFSZC05ZUNkLXNiMW9GZ3g3UlgzRnBHbw?oc=5",
+      "source": "TBS NEWS DIG",
+      "source_score": 40,
+      "published_at": "2026-12-30T23:16:21+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯和乌克兰为配合新年假期开始了为期48小时的临时停火。",
+        "在停火开始前夕，基辅等地遭到弹道导弹袭击，导致大规模停电。",
+        "双方同意交换战俘，每方各释放350人。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "TBS NEWS DIG"
+      ],
+      "all_titles": {
+        "ja": "ロシア・ウクライナ 年末年始にあわせ48時間の一時停戦始まる 開始直前にはキーウなどへ弾道ミサイル攻撃で大規模停電 捕虜350人ずつ交換"
+      }
+    },
+    {
+      "title_original": "The 2027 Market Calendar Has a Geopolitics Problem",
+      "title_zh": "2027年市场日历存在地缘政治问题",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkVxSEFrcHUzYU5XMVVNR2N5NGtTUG92QnRWWnh6V3VTeGRmSmJJcng0TnBxS2Q0cTJBNUk3TEszVFRXdHJyOGhrU0J6OTdObll6VVpkWHJRaGM5VG5Zd2JUOUI2a1R5LW9ILWJmeUxwX2xtSFVua1MydWFuMHFjVm5nZkw1S056MGN3Y0FLR1hVZnpsNXk4?oc=5",
+      "source": "Barron's",
+      "source_score": 40,
+      "published_at": "2026-12-30T22:36:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "巴伦周刊指出2027年的市场日历面临地缘政治挑战。",
+        "该文章探讨了地缘政治因素对市场预期的影响。",
+        "报道发布于2026年12月30日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "Barron's"
+      ],
+      "all_titles": {
+        "en": "The 2027 Market Calendar Has a Geopolitics Problem"
+      }
+    },
+    {
+      "title_original": "\"لعبة الانتظار\".. ماذا يخبئ 2027 للشرق الأوسط؟",
+      "title_zh": "“等待的游戏”……2027年对中东意味着什么？",
+      "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9lNkwxZHV0SnBHRmdCbHhDOVpjaVNBSDVJa1pkSTZTRHZHRkFoZS1ONnNpamE0X1BDbGFtVTF3?oc=5",
+      "source": "الحرة",
+      "source_score": 40,
+      "published_at": "2026-12-30T22:22:41+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "阿拉伯自由电视台发布了一篇关于中东局势展望的文章。",
+        "文章标题将当前局势描述为“等待的游戏”。",
+        "报道探讨了2027年可能给中东地区带来的变化与挑战。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "الحرة"
+      ],
+      "all_titles": {
+        "ar": "\"لعبة الانتظار\".. ماذا يخبئ 2027 للشرق الأوسط؟"
+      }
+    },
+    {
+      "title_original": "年末年始の停戦始まる ロシア、ウクライナ4州制圧の方針変えず",
+      "title_zh": "年末年初停火开始 俄罗斯不改变控制乌克兰四州方针",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iN0NmR3l4cjBjRTFaUm5hU2NoaXo5b05UUVFSRkZJZVZxTEg1UmgyWENXVzQyUDl5N3pPU0ZMcmNLVTJUNGJ2RkpSMmJUVDVUZ3VrSDA0YVZZaHJ0UVI1bjlTV3dDbU5n?oc=5",
+      "source": "毎日新聞",
+      "source_score": 40,
+      "published_at": "2026-12-30T21:35:12+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰之间的年末年初停火协议开始生效。",
+        "俄罗斯方面表示不会改变其控制乌克兰四个州的既定方针。",
+        "该新闻由日本每日新闻报道，反映了当前俄乌冲突中的军事与外交动态。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "毎日新聞"
+      ],
+      "all_titles": {
+        "ja": "年末年始の停戦始まる ロシア、ウクライナ4州制圧の方針変えず"
+      }
+    },
+    {
+      "title_original": "Where the Russia-Ukraine war stands as Trump holds call with Putin amid prisoner exchange",
+      "title_zh": "在特朗普与普京通话及战俘交换期间，俄乌战争现状如何",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYTN5MVlFNXpGay1sRkRmQkRoMGVORUprNGVzakVvbFFlazlycXhfVjBMbC1tNXdNUEUwNlBpU29CQjFsTHo4WGE4dzZRNVNtZ2FXbXJXN3UzbmYwT2llN2FoQnlpdm5BNzh2R1M0YjFYcjRJZU9kc1FuMXVrTzFTM054OXZJREtwbXQ5US1iUGJLSDUzbS1SNWtXU1hwLTlFM2ZPaVoyYnlkNk82TXMzSjY0WGJHUzZnZFdVQQ?oc=5",
+      "source": "CBS News",
+      "source_score": 75,
+      "published_at": "2026-12-30T21:32:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "美国总统特朗普与俄罗斯总统普京进行了电话通话。",
+        "通话发生在俄乌双方进行战俘交换的背景下。",
+        "CBS新闻分析了在此外交互动期间俄乌战争的当前局势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "CBS News"
+      ],
+      "all_titles": {
+        "en": "Where the Russia-Ukraine war stands as Trump holds call with Putin amid prisoner exchange"
+      }
+    },
+    {
+      "title_original": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "title_zh": "乌克兰与俄罗斯之间第二次48小时停火生效",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-30T21:03:27+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "莫斯科与基辅之间的第二次48小时停火于周三23:00生效，将持续至1月1日晚。",
+        "在停火生效前，乌克兰无人机袭击俄罗斯库尔斯克州勒格沃镇致18人死亡，莫斯科对基辅的大规模袭击致1人死亡并造成数千户断电断水。",
+        "第一阶段战俘交换在白俄罗斯进行，两天内共交换1400名战俘，其中700人已在周三完成交换。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Second 48-hour ceasefire between Ukraine and Russia takes effect"
+      }
+    },
+    {
+      "title_original": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+      "title_zh": "“对家庭的关注是刻意的”：卡斯特罗家族或决定古巴危机走向",
+      "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-30T19:58:33+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国战斗机周一轰炸古巴军事基地后，国务卿马可·鲁比奥致电前总统劳尔·卡斯特罗的孙子劳尔·吉列尔莫·罗德里格斯·卡斯特罗。",
+        "华盛顿方面的简报显示，鲁比奥在通话中传达了“达成协议或将有更多袭击”的强硬信息。",
+        "美方提出的协议条件包括古巴向美国开放经济以及重组古巴政府高层职位。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out"
+      }
+    },
+    {
+      "title_original": "Pentagon sieht China für Taiwan-Invasion zunehmend gerüstet",
+      "title_zh": "五角大楼认为中国正日益做好入侵台湾的准备",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb2k2RlJlMGVWQ251OEY1MVFjM1JWLUlmb2s2d1c4NUVXQUw1dmxJLVJpY1lRTWQ3enVzQzBlVUZnN3ZodnExX0NjN3g1RXhHUkRjWnRqaTY2MHNkdnBTNzQ3TEtWdzRZQjJZeElnRmVzdWhpcnliN3Y3WS1UMkNfU3lScXA3YW80YnZjWGY0T2pXUnFkUnpPM1pxY3RFSXVVT1B5RnpmMnFFZ1RhaEpwWUlRUHBmSmN1cG5uM1RLQkZrMlB3NkxPUEtXaw?oc=5",
+      "source": "Spiegel",
+      "source_score": 75,
+      "published_at": "2026-12-30T19:58:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "美国五角大楼评估认为中国正在为入侵台湾做日益充分的准备。",
+        "该评估由德国《明镜》周刊报道。",
+        "新闻发布于2026年12月30日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "Spiegel"
+      ],
+      "all_titles": {
+        "de": "Pentagon sieht China für Taiwan-Invasion zunehmend gerüstet"
+      }
+    },
+    {
+      "title_original": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+      "title_zh": "古巴总统誓言永不投降，世界领导人谴责特朗普的空袭",
+      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-30T19:22:49+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "古巴总统米格尔·迪亚斯-卡内尔表示，古巴永远不会向“帝国”下跪或投降。",
+        "迪亚斯-卡内尔称轰炸哈瓦那海军造船厂是“完全荒谬”的，因为古巴对美国不构成安全威胁。",
+        "全球领导人纷纷谴责特朗普政府针对古巴的空袭行动。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes"
+      }
+    },
+    {
+      "title_original": "La insólita disculpa de Putin: por qué el Kremlin admite por primera vez el fallo de un misil sobre la OTAN",
+      "title_zh": "普京的罕见道歉：克里姆林宫首次承认导弹在北约上空故障",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWnIzN3JNbGxpOTVpZ01xR3pjMFRRRDhodUpUc19jZnlrUWpMSHVFTVExWmxRanhxVDNzd1l1bFFsRm9vaTVra3M4dzZCUFp0WHVIbkJrQTVPYkJ2NjBBTTV3S05kQm5mZnRwQ3E1ajVWOEtHTlRpY3Z3U2VfUFAxbUNQZ9IBgwFBVV95cUxQaHpqcndpdU9CYkFKdW1RVWdBNmQtYTFfUUZWa1JnbklZUnE5aVZ5UTdJbXBCLWxwbjVtSHp2RDJFM0duVk03TjhJbmItNGVoOEpoOEhhQ1pRYWdsekFfd1NHM2lCdm5iN2pnQndLckUwR1V1a0dVaE9FY1RNTlBBbmFzSQ?oc=5",
+      "source": "El Mundo",
+      "source_score": 75,
+      "published_at": "2026-12-30T19:21:43+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "克里姆林宫首次承认一枚导弹在北约领空出现故障。",
+        "这一承认被视为普京方面罕见的道歉或解释。",
+        "该事件由西班牙《世界报》报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "El Mundo"
+      ],
+      "all_titles": {
+        "es": "La insólita disculpa de Putin: por qué el Kremlin admite por primera vez el fallo de un misil sobre la OTAN"
+      }
+    },
+    {
+      "title_original": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "title_zh": "咬伤俱乐部：你希望永远不要加入的鲨鱼袭击幸存者团体",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-30T19:17:46+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "澳大利亚冲浪者戴夫·皮尔森在15年前遭遇牛鲨袭击后，因缺乏心理支持而创立了名为“咬伤俱乐部”的幸存者互助团体。",
+        "根据澳大利亚鲨鱼事件数据库，该国过去十年平均每年发生27起鲨鱼事件，位居全球鲨鱼致死人数之首。",
+        "皮尔森在袭击后六个月出现严重的心理崩溃，意识到尽管身体恢复，但周围人更关注其幸存的轰动效应而非其心理健康。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Bonding at Bite Club: The shark attack survivor group you hope to never join"
+      }
+    },
+    {
+      "title_original": "ロシアとウクライナ、停戦控え攻撃続く 捕虜交換は実施",
+      "title_zh": "俄乌停火前夕攻击持续 已实施战俘交换",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZzVyUzlSd1BlekFMY1Eyc2hydmZpVFpSNUQxTHhubFJVbV9ObndzU2xhbENQN2FES1AwZnl2RWt1UlN1YlVqd3I0MklGb29tTUJVWklfcEIySWNrcG5nQUg1SmlmeVFZQ1pMQTNlTFM4cWd6VnFMUUYzQUtVOFdwWl9HXzh1Zw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-30T18:24:09+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰在停火协议生效前继续相互发动攻击。",
+        "双方已实施战俘交换行动。",
+        "该新闻由路透社报道，发布于2026年12月30日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "ロシアとウクライナ、停戦控え攻撃続く 捕虜交換は実施"
+      }
+    },
+    {
+      "title_original": "Ukraine war: New Year ceasefire begins after POW swap",
+      "title_zh": "乌克兰战争：战俘交换后新年停火开始",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUNudFROZk1fWldQNDFDa2Q0QlYzU2toQmc5Y1A0V0lWbWUzMTV1cUN6ZVJQdjgtSjJreThvTHFydDBlaUNFcmpQNGx6Y0Y1LWtsVlBmQkR6WW1lUjNBZzZXcC1qX1N4eUVqMWM4b1pkMlBTaWJUdVl5bFI5S2VHTS1GM1ZaaHlnS2x4NzUyeEpadw?oc=5",
+      "source": "DW.com",
+      "source_score": 95,
+      "published_at": "2026-12-30T18:21:16+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "乌克兰战争中的新年停火协议已经开始生效。",
+        "此次停火是在双方完成战俘交换之后启动的。",
+        "该消息由德国之声（DW.com）报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "DW.com"
+      ],
+      "all_titles": {
+        "en": "Ukraine war: New Year ceasefire begins after POW swap"
+      }
+    },
     {
       "title_original": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "title_zh": "Snapchat母公司同意支付高达5亿美元以达成美国儿童安全和解协议",
@@ -79,6 +706,31 @@
       }
     },
     {
+      "title_original": "Telefonat mit Putin: Trump sieht Friedenswillen im Ukraine-Krieg",
+      "title_zh": "与普京通话：特朗普认为乌克兰战争中存在和平意愿",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdXRCVGhQVzNCSTMzYnpTczVYd3NGb2M5eXFRd0xFTVgwTTJhUkh2a0NsZGVrTFdPT0VGWlBDN2VtWFdsMjJDVElOT0tlWmdscU9kclZlRzV0RWVDXzZwM2s0ZFl2cDY5U2FpWjQ4dk5VSVZka1VRc0NEanBXOWVWdWcwa0ZxVUxKMTUwdG9DQTJmckNxaDYtalNubWptZS1wUGw1bHhPaWI1QmlGUDZvVmhpcWw?oc=5",
+      "source": "WirtschaftsWoche",
+      "source_score": 55,
+      "published_at": "2026-12-30T16:49:17+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "特朗普与普京进行了电话交谈。",
+        "特朗普表示他在乌克兰战争中看到了和平意愿。",
+        "该新闻由《经济周刊》报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "WirtschaftsWoche"
+      ],
+      "all_titles": {
+        "de": "Telefonat mit Putin: Trump sieht Friedenswillen im Ukraine-Krieg"
+      }
+    },
+    {
       "title_original": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
       "title_zh": "特朗普暗示鲁比奥与古巴未具名官员进行“极好的会谈”",
       "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
@@ -101,6 +753,31 @@
       ],
       "all_titles": {
         "en": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials"
+      }
+    },
+    {
+      "title_original": "Attaques américaines : à Cuba une jeunesse à bout de souffle",
+      "title_zh": "美国袭击：古巴青年精疲力竭",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWHNIRVBSRTM1VFpscmVpZ0Fna2R4NXlnSV9sM09QUnRoOEwzQ0JXb3NxbjFLN3VfQkZsQWJZc2VZQ3lVNW90cVlQVkctZnAzZ01PVWt2eU5xRXVPQm5CWVZ1bl9hbVllSWhtZVhZQUJONWxYRWl1SXNuUHZEYy1oWU5aQTUtNGR0ZTBweHc4X0taQ1NGWmdGeU1Yc1NFLTlUTDhRYXctSWctWnZMLTYxU1Y2QQ?oc=5",
+      "source": "La Vie.fr",
+      "source_score": 40,
+      "published_at": "2026-12-30T16:38:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "新闻标题指出美国对古巴发动了袭击。",
+        "报道描述了古巴年轻人在袭击后的状态为精疲力竭。",
+        "该内容由La Vie.fr发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "La Vie.fr"
+      ],
+      "all_titles": {
+        "fr": "Attaques américaines : à Cuba une jeunesse à bout de souffle"
       }
     },
     {
