@@ -1,0 +1,882 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-01T18:54:39.901341+00:00",
+  "count": 35,
+  "articles": [
+    {
+      "title_original": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
+      "title_zh": "乌克兰战争：尽管有新年停火，至少六人死亡",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWGxwTjFpZXJMVF95bExtTlkyNzZoQlkwLXc5OTlPUDNBcmthdXgxQmRzZ2ZodGJ4a0VOSENGaUxJcE5wYXZTT3Rza093ZlRwakNPWThnV3VDSUkxWDJ3M1Bqd0VDbnhXOEdHNm15S0RqZjBwWnVfWEZubFJoYldXcFFNaFdfT0FGaVVjeDlYTE9velB5bmR5RG1nYkFBOHpzdjNETkRaeXo1Z1RRLWlhbnpya2NKdVBVMDNrSDBldmpQZDQ4bndpVEFWYw?oc=5",
+      "source": "Spiegel",
+      "source_score": 75,
+      "published_at": "2027-01-01T18:41:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "尽管实施了新年停火协议，乌克兰战争期间仍有人员死亡。",
+        "据报道，此次冲突中至少有六人丧生。",
+        "该事件发生在2027年1月1日的新年期间。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "Spiegel"
+      ],
+      "all_titles": {
+        "de": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe"
+      }
+    },
+    {
+      "title_original": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "title_zh": "古巴称美国打击的目标无人机仅用于“防御”目的",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-01T18:18:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "古巴军方官员表示，被美军轰炸的哈瓦那军事工业综合体内的无人机仅用于防御目的，不具备进攻性。",
+        "美国情报部门解密文件显示，古巴自2019年起发展无人机系统，并警告其可能对美国利益构成威胁。",
+        "法国总统马克龙和英国首相安迪·伯纳姆均批评美国的打击行动，认为其缺乏证据支持或违反国际法。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Cuba says drones targeted in US strikes were for 'defensive' use"
+      }
+    },
+    {
+      "title_original": "„Taiwan ist Taiwan und China ist China“ Präsident Lai betont bei Neujahrsansprache Eigenständigkeit seines Landes",
+      "title_zh": "“台湾是台湾，中国是中国”赖清德在新年演讲中强调其国家的独立性",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQTy1lc0JOZ1lMSDJ4VmZTSFo0QkI0VWlwOFNFWUtZMWVCZnY3R3RSZm5KVmRKbmxnNjJUSjA2RTFpYVRhclRncUhSSXJHY1d3VmgteGpEYjZPU0ZLNVd2aUZOcFpfZWoyNFMyOXZVbGpsSnBZWGVpTlpydDNBUFNhZXV4RW1wYWdQZmdiLVRHNWxkNnhCc2RESkEwY2FBSnZaTDVKYm96Wmk1WGNkR1FrYVg3aDlmOWxpVzMxeHZFb0VaVlJ1Umw0QlhBcmJER1ZpUTZiQjBfR3l6LXNLM095WGw1eDV5amlGdGtIQUpISThua1dsUm9IQ1JhOFF1Zw?oc=5",
+      "source": "Tagesspiegel",
+      "source_score": 75,
+      "published_at": "2027-01-01T17:56:00+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "台湾地区领导人赖清德在2027年新年演讲中发表了关于台湾与中国关系的言论。",
+        "赖清德在演讲中强调“台湾是台湾，中国是中国”，以此凸显台湾的独立性。",
+        "该演讲旨在向外界传达台湾方面的政治立场和身份认同。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "Tagesspiegel"
+      ],
+      "all_titles": {
+        "de": "„Taiwan ist Taiwan und China ist China“ Präsident Lai betont bei Neujahrsansprache Eigenständigkeit seines Landes"
+      }
+    },
+    {
+      "title_original": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "title_zh": "克什米尔村民告诉BBC他们徒手挖掘寻找雪崩幸存者数天",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-01T17:37:50+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "印度控制的克什米尔地区古雷兹山谷发生雪崩，导致至少72人死亡，10人失踪。",
+        "由于道路中断和移动网络瘫痪，外界无法及时获知灾情，当地村民在数天内自行组织救援。",
+        "村民Abdul Qayoom等人徒手挖掘积雪，从雪下救出被困人员并提供热水和毯子。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Kashmir villagers tell BBC they dug for avalanche survivors for days"
+      }
+    },
+    {
+      "title_original": "مصريون يراجعون خطط الادخار في الذهب مع استمرار تراجع المكاسب",
+      "title_zh": "埃及人随着收益持续下降重新审视黄金储蓄计划",
+      "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxPZllsWkNXZVRLcXlpb0J1NW9LN2h2TWRjTUNXWDMzS1k3MWE1MGlXaWY0R01yS0RvMUNIRmNBX3duODZsNndTY0FrVl9Jd2l0bmJNa3JzTGgwQUJlUlVHWm0tS3ExekluLWIwMUFyQl94bDhLa1lQTjgtUVFBamFtYTZFVUpFZWNmaUZXVUc4RkxqMjlJcm1pVy10QTZwNG5xX01SRzlLa0hrQXVmZFhEWkF6dzd1QzhDb2ZBb2xlMDcxOW52SzRjT3d2YmRIMmNGcG1tTS1oeUF3c3RINTZqNExPYTZzazdBcFYwamVmcXFMeTJXOUI0YVppUmZ0ZjhaSTNFMkdQdTJDRXluQlFxSTJfM1dmZ1RqbTk5VHdlUmJwQWg5ZWR5WGdyUkZjVWpCZER3Um9pR3ZqS3lfajVCbms1cDJ3bldJS3ViRHpIb05QXzJoNnpnNjQ4LVZMQVUyekkxdFQ0YzJJTG9FZE9IeHhEeWJ3R1lGVDNsN1owaHo0cVJ3a1NZTGtfLXI4NUlVbmZVYklKdW5HWkNQMlIwRDQzMEw0eTBueWViYlVTQkxSLU9zSnI5M1p6Tmk3bjl5ZUZrd1dWcktIbUZNeWItOEZUeFpQZzZWSVJIY19BOUQ5ckJUaEdhUzdZaTdLcWpfMHVuRWJ6THllNlJBSDJtbEE2a0JaM0J4VkJtSTVFalJwR2VPUDliaWdlLV9RSUh6Z0lYX250Skt2OGZ6SktzbjN5aFdpdWkwRXZNQWVOWWRkUEQ0SkxaaVpPTDlMb1dWeHF1X1ZTRUhsSnduVzNIcGdaa1VKRXIxVE1fNDZZb1lkYVJPX3A3Y1ZER1d2clpKVXVZRmZTM1Q5MkxKdmZucmZPbFQ0Nl94Mk5Eczc0bENLdw?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2027-01-01T17:36:55+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "埃及民众正在重新评估其黄金储蓄策略。",
+        "这一调整是由于黄金投资的收益持续下降所致。",
+        "该新闻反映了埃及国内投资者对当前黄金市场表现的反应。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "مصريون يراجعون خطط الادخار في الذهب مع استمرار تراجع المكاسب"
+      }
+    },
+    {
+      "title_original": "«SRMG» تطلق «GOAT360»... تجربة رياضية يقودها الذكاء الاصطناعي",
+      "title_zh": "SRMG 推出 GOAT360：人工智能驱动的体育体验",
+      "url": "https://news.google.com/rss/articles/CBMijARBVV95cUxPQ2J2NWNBRF9PZ19wbWtablVIMUpjQ3N3SmpTN2w2RElrdzVZWUFqSTFaTjltNnhqN0h3ZTl4YjZXQmJvVEtNamZ1SjJ3VTRWLTVxcFJXOFlUWlVUdHQ1RHhFOUJtZk83bXpGMDVUbUJqQUNDQ1BFYllkbUtCenNRekJNRkJOc1RTeVNMM2VOVEZoaTF5T2hJa2Jzb2JmR0ZHdkNwMHB0cHNqTkVpWVJYS1JqTWxFLXJFRE84ZG5ETDYyZG16VmZ4eTlfZVhjZHctSFpTREpiTjVKeVN6V1gxTmVyMzZjTG5jSGthM1B4a1hDTUFvNFNnQTEtYWVGdzN4S0JyU3RwWHhhX2ZIdFRDY3ZaRWU2RkFhdWlPVExHSWFZakd6RDRMVXVrSzJjd05ZWHhOVlZqQlEwRXk1ZExPem04MFZtTnJmby1xaVdWUUVReHZ4UThXemZJY0Q3RDQ4RzNITWdYWkFPZmRmWU1ReHk5bEhVVkdCRl84VDU1UGxqenJSQldkVUVVSUxRdGN6Rkh5NXUwZnNiS1ZIeDVSWno2aXNPTGdIRTVhVmN0Y3Jvc09JcHAzUEV5UE9QMTdsV2FmUlVFN0tqbHVCbWpOSTJoWGxuQmFnZXRuMG40Q1F4Vi1HQkZOakhYTFpnbjdiN0w3OVlEakFPemxrQUpQYkFYWVNQSVJ3U0E1WA?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2027-01-01T17:34:47+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "SRMG 公司宣布推出名为 GOAT360 的新产品。",
+        "该产品被描述为一种由人工智能驱动的体育体验。",
+        "该新闻由《中东报》报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "«SRMG» تطلق «GOAT360»... تجربة رياضية يقودها الذكاء الاصطناعي"
+      }
+    },
+    {
+      "title_original": "Powerful storm threatens second tornado near Los Angeles",
+      "title_zh": "强风暴威胁洛杉矶附近出现第二个龙卷风",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-01T16:37:30+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国国家气象局对洛杉矶县发布龙卷风预警，警告该地区可能遭受第二次龙卷风袭击。",
+        "此前一天，一个风速至少为每小时75英里的龙卷风已袭击了洛杉矶东北方向约15英里的阿尔塔迪纳市。",
+        "自周三以来，该风暴系统引发强风、暴雨、山洪和泥石流，导致部分社区实施疏散并造成道路关闭。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Powerful storm threatens second tornado near Los Angeles"
+      }
+    },
+    {
+      "title_original": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "title_zh": "医护人员和目击者称以色列袭击致加沙18名巴勒斯坦人死亡",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-01T16:22:45+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "据医疗来源称，以色列在新年伊始对加沙发动的空袭和炮击导致18名巴勒斯坦人死亡。",
+        "其中一次最致命的袭击发生在加沙城，导致一个家庭的七名成员（包括两名儿童和一名妇女）在住所被炮击后死亡。",
+        "以色列军方表示其针对加沙城、贾巴利亚和扎韦达地区的“恐怖分子”实施了打击，而哈马斯指责以色列利用停火作为进一步袭击平民的掩护。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say"
+      }
+    },
+    {
+      "title_original": "الشرق الأوسط في2027.. كيف ستعيد التحولات الإقليمية رسم خريطة النفوذ ومستقبل علاقات إسرائيل بجيرانها؟",
+      "title_zh": "2027年的中东：地区转变将如何重塑影响力地图及以色列与邻国的未来关系？",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZEJtYTdvRUhuMk9hMVVPVWw4djRsZ3JnVzhfc3dOX2ZUaWVwMmh0VFd0czB5c0Z5M001VXQyWDhPQnR6QkFMczdOMXdfUVZibl9nY2tLcWdWUjRyMVNMMl9GYjVlYkw1SUxTd1ZZRnJaTWJkaDBQRWhpVVhrQnBqbnN1TVZfc0owWXFuN29pLTZlUHc3Um5SZUJkUWpwSkNWYksyQ3gyeV96LTdqYmJOTk1nWGtiU04xdU94ZndiLVRVS0h4Rk00?oc=5",
+      "source": "Euronews.com",
+      "source_score": 75,
+      "published_at": "2027-01-01T16:00:57+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "该新闻条目由Euronews.com发布。",
+        "文章探讨了2027年中东地区的政治转变。",
+        "内容涉及地区影响力地图的重塑以及以色列与其邻国关系的未来走向。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "Euronews.com"
+      ],
+      "all_titles": {
+        "ar": "الشرق الأوسط في2027.. كيف ستعيد التحولات الإقليمية رسم خريطة النفوذ ومستقبل علاقات إسرائيل بجيرانها؟"
+      }
+    },
+    {
+      "title_original": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "title_zh": "刚果（金）与反政府武装达成一个月“人道主义”停火协议",
+      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2027-01-01T15:49:49+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "非洲",
+      "facts_zh": [
+        "刚果民主共和国政府与反政府武装联盟“国家重建阵线”（FRN）同意在东部地区实施为期一个月的停火。",
+        "该停火协议被称为“人道主义暂停”，于周四晚生效，覆盖北基伍省和南基伍省的部分地区。",
+        "该地区持续的冲突使得遏制致命的埃博拉病毒爆发变得更加困难。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups"
+      }
+    },
+    {
+      "title_original": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "title_zh": "“我们迈出的每一步都是胜利”：瑞士滑雪场致命火灾一周年",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-01T15:21:46+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "2026年1月1日，瑞士克兰蒙塔纳滑雪胜地的Le Constellation酒吧发生火灾，造成41人遇难，其中超过半数死者未满18岁。",
+        "火灾起因是庆祝新年时香槟瓶上的火花棒距离天花板过近，引燃了上方的易燃材料。",
+        "目前共有17人包括酒吧老板和市长在内正接受正式调查，但尚无任何人被正式追究责任。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire"
+      }
+    },
+    {
+      "title_original": "London offers ‘message of togetherness’ as world welcomes in new year",
+      "title_zh": "伦敦在迎接新年时发出“团结”信息",
+      "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2027-01-01T14:59:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "伦敦市长萨迪克·汗的办公室表示，年度新年烟花表演旨在传达“强大的团结信息”。",
+        "该活动被视为对包括唐纳德·特朗普在内的批评者的回应，市长办公室正花费700万英镑开展宣传活动以挑战关于伦敦的不实信息。",
+        "表演中包含了大卫·爱登堡发出的“严重警告”旁白，市长在旁白中呼吁“伦敦属于每个人，请亲自来看看”。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "London offers ‘message of togetherness’ as world welcomes in new year"
+      }
+    },
+    {
+      "title_original": "Taiwán responde a Trump por los microchips y reivindica su industria frente a China",
+      "title_zh": "台湾就微芯片问题回应特朗普，并在中国面前主张其产业地位",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM3lEMHZIUkFhckNWT09iU2pkSUJ2aWIwQ0taWWl4cGZja1g3dHNBZ0dYcTAyNEdHWVlnM1V1Z00zZUFLc2hKLUhieWVRRWNET0owT2h5ajZvSW1CVmlWNlNreHZ2Nzl3enhjYlZVUXdHOEV2ZE5LVk01cW9mcUg0alRTaGw3VG8wWjVpd2w3WmZpRUNsT3RjOTI1NTlxX0VyV01meTBMeDFqZWloTVh1b3VlRlNXZnZtdEHSAb8BQVVfeXFMTkdMRnlIeHgwWllpNzNKaGExM0hjSHlQcC1STFNkeGJxc0dsc25kTm1OOF9VeWN5VVBmVkl2Q2lwMXZ2Z3lmWTR3LWVYTnVDczNxNGxOb29xOEFSOHB0OVBUeVJOVXRpdUJoY05WY2RvdXZYbGJPOE5nUUZZdUthRnRtbW5sRVdMSXlXTm8yQm9MZ1lFMkFVS1NDaElIQmMwWlBmbW51YUVLZ0VweERlZDlkVW1SN0pHRGpDajdiLWc?oc=5",
+      "source": "Demócrata",
+      "source_score": 40,
+      "published_at": "2027-01-01T14:47:41+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "台湾针对特朗普关于微芯片的言论作出了回应。",
+        "台湾方面在回应中强调并主张其半导体产业的重要性。",
+        "该回应是在面对中国竞争或压力的背景下提出的。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "Demócrata"
+      ],
+      "all_titles": {
+        "es": "Taiwán responde a Trump por los microchips y reivindica su industria frente a China"
+      }
+    },
+    {
+      "title_original": "Jacky Liang funeral, Labubu under fire: 7 US-China relations reads",
+      "title_zh": "梁朝伟葬礼、Labubu受争议：7篇关于中美关系的阅读推荐",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeXh1aElRdG9CNGFQNHFtLVJ3RlhJOFFCNjlOdjFvTGxlYnl6SVhGWlNoblJ1eUhoOEpPZTIybnQ1UjBNYUJFTFdqNDFhdlVWejdnaE9nVC1oaElSOWRVSkxuRzVGSDJxWUh1ZFg2TTBGdkhybHhxMHd0aUFkaml6ekJ5NmlhWi1SZ3hHR1l6ZWFNQlpsTjVhWTE0WjVIcmpBRkdGc0s4WjRIekxZMXFoT3VtcnBXQmN6aWJZd0Npam9yS3ppX2NGSFU2TE9VV08wbGRhQ2ZSUEVxQdIB2gFBVV95cUxOTE5GNHhRc1U3N1VoOFhXUjVBRlc2b0d5TV9MY0VLWnRhMXdaNHVPaXRzLW4wS0xqQzVYWi1FZTI3SlJHOEozd19LczNfNUJOZmdwNmFxa2lfWXhrZk94R0lXRlN6N3BQWkZqMFFhOWhqbHBKTDNmYlBOUHo5VFM0dTJPcmtsUnlsV0NSYlR3b3lDWVpmNUpKT2I5Q1Rjam9nd19uV05ZeTc4MGE0MGpTZmVEYWFRRE0ySmVZUWpJSk9sT2lPZGVmcVdvMldFWU5GaFRDOFJERUVDZw?oc=5",
+      "source": "South China Morning Post",
+      "source_score": 55,
+      "published_at": "2027-01-01T14:00:17+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "南华早报发布了一组关于中美关系的阅读推荐文章。",
+        "推荐内容涉及梁朝伟（Jacky Liang）的葬礼相关话题。",
+        "推荐内容还涉及Labubu这一IP形象引发的争议。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "South China Morning Post"
+      ],
+      "all_titles": {
+        "en": "Jacky Liang funeral, Labubu under fire: 7 US-China relations reads"
+      }
+    },
+    {
+      "title_original": "Love, death and money: exiled novelist explores impact of Ukraine war on Russian society",
+      "title_zh": "爱、死亡与金钱：流亡小说家探讨乌克兰战争对俄罗斯社会的影响",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWjZZUTkyMDVlWldZRlhiTnFiVFlfdk4wWl9SY2xvVWNKUDZIYUNTd05yOGdhVlRvLVhYUUE0RTQyTV9OYmdTSXc0OTFXSnZfZnVMV21aLUM2ZXV5U1hUVk9ONUtsN0YzQVc1ZWFXTHVGallFM2Q4WWxydlVaY2NLOGpzWTRHTkp0cS1XLV9nTGY0ZUxIM3dBamdtbw?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2027-01-01T14:00:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "一位流亡小说家创作了关于乌克兰战争的作品。",
+        "该作品探讨了战争对俄罗斯社会产生的影响。",
+        "作品主题涵盖了爱、死亡和金钱等元素。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Love, death and money: exiled novelist explores impact of Ukraine war on Russian society"
+      }
+    },
+    {
+      "title_original": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+      "title_zh": "劳尔·卡斯特罗表示确信古巴人能够“克服所有障碍”",
+      "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2027-01-01T13:24:26+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "劳尔·卡斯特罗在美国对哈瓦那发动军事打击后发表了首次公开声明。",
+        "这位前总统在周五由官方媒体发布的新年致辞中表示，一个“由责任和原则团结起来”的民众可以向前迈进。",
+        "劳尔·卡斯特罗表达了对古巴人能够克服所有障碍的信心，并认为2027年可以成为美好的一年。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’"
+      }
+    },
+    {
+      "title_original": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+      "title_zh": "俄罗斯在停火前后发动袭击，使乌克兰无法获得喘息之机",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb2R4dUMwT3BTUl9WbWR5TnFzNG1yNWlEcEpVclBWcG5CZkFqcGVSX1d6bFhHNTFWUWVYaDlTd3EzNlhTYmhtU2pKeGg5SXZFMXNpZmtRakdGVXktcHdoQnJXN2o1VTRtMGl1WXZic2Q3cmtnOFdMYlZjRnlpNlQtT3VrdWZ1d2J5N1JvM0tjSEppSGo3M0ZIcHVUNUw3RnRYQ2xyWTgzbmFvd9IBrwFBVV95cUxNV21nREY2dGItVzhjc3ZYQ0M1RUxLNDd1bGFGZVFKemY2WG9ESTNtV09CSC1MSnZKRE5VMnBLbjE1Nzg1a1NjSlZzUWhId25ibnFjR3ZBaVRXX2x5LWhDMDZBb05SUWg4RThsc29NaG9FLU9CYWh5aEFPZVptNVh0V0lLbjhkMHhXQ1lzVHQ1MnRKVC0xcUdWMEozSFRGa25fRnUycVljOGFLR2ZPTmlV?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2027-01-01T13:04:35+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯在停火协议生效前后对乌克兰发动了袭击。",
+        "这些袭击行动旨在阻止乌克兰获得暂时的休战或喘息机会。",
+        "该报道指出俄罗斯通过这种策略维持了对乌克兰的持续军事压力。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Russia bookends ceasefires with attacks so Ukraine gets no respite"
+      }
+    },
+    {
+      "title_original": "تحليل: من تايوان إلى إيران وأوكرانيا.. كلمة واحدة قد تحدد من يملك زمام القوة في 2027",
+      "title_zh": "分析：从台湾到伊朗和乌克兰，一个词可能决定2027年谁掌握权力",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeUxyYkM5b0ZGM2JEUC1oRF9nTHdYeHEzWXFIaWZ1MVhhV1I2M3ZOeDRiMF8yRlVtREFJZWMzN3lFNWstUXotQ0Nva014M09Hc2FXT0FDV18zRV9vUVBSMk12RFdmZHd1a056RVk0Ylo4cHFIcVZSZWRjX3dodHdseEN3cXFwUGVGYXFR?oc=5",
+      "source": "CNN Arabic",
+      "source_score": 95,
+      "published_at": "2027-01-01T12:56:58+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "CNN阿拉伯语频道发布了一篇关于2027年地缘政治格局的分析文章。",
+        "该分析涵盖了台湾、伊朗和乌克兰三个关键地区。",
+        "文章指出某个特定的词汇或概念可能决定2027年国际权力结构的归属。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "CNN Arabic"
+      ],
+      "all_titles": {
+        "ar": "تحليل: من تايوان إلى إيران وأوكرانيا.. كلمة واحدة قد تحدد من يملك زمام القوة في 2027"
+      }
+    },
+    {
+      "title_original": "«Taiwán es Taiwán»: Lai Ching-te desafía a Pekín y corrige a Trump",
+      "title_zh": "“台湾就是台湾”：赖清德挑战北京并纠正特朗普",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVpqVVMyVjA1R0dUaHdpckNPNE9sU1NkYVBjRlo2V2M1bkNwbnhodDJPVlVVRXZhbjM3TG9DRWxzc0lmc0d1ZEVPSS1EcFkwRGV4Z1BkTlh6ampHWnhvNXZQVVZzdVdBMF9HTHVLVkJiUXR1VUtQMTI4U1pWUmNzeWoyMEJwU1NoUEZGdGZCMA?oc=5",
+      "source": "Silere Non Possum",
+      "source_score": 40,
+      "published_at": "2027-01-01T12:21:57+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "台湾领导人赖清德发表了“台湾就是台湾”的言论。",
+        "这一表态被视为对北京方面的挑战。",
+        "赖清德的言论同时也被描述为对特朗普相关说法的纠正。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "Silere Non Possum"
+      ],
+      "all_titles": {
+        "es": "«Taiwán es Taiwán»: Lai Ching-te desafía a Pekín y corrige a Trump"
+      }
+    },
+    {
+      "title_original": "４８時間の一時停戦中のロシアとウクライナ、双方が停戦違反と主張…ウクライナでは６人死亡か",
+      "title_zh": "48小时临时停火期间俄乌双方均指责对方违反停火协议……乌克兰可能有6人死亡",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UNFdpNW9PN2h3SW9PbkVHTnAtM010SEVwOEVrRURTNE9YdThUQmdqVThISWhBbjZIc2Vzak1Td29LTl9LczNBQ2JHTVhsV3BHMnIzWUZaNmtiUmtkZWlIc1dB?oc=5",
+      "source": "読売新聞",
+      "source_score": 40,
+      "published_at": "2027-01-01T12:19:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯和乌克兰在48小时临时停火期间均指责对方违反了停火协议。",
+        "据日本读卖新闻报道，乌克兰境内可能有6人在停火期间死亡。",
+        "双方对停火期间的袭击事件责任归属存在争议。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "読売新聞"
+      ],
+      "all_titles": {
+        "ja": "４８時間の一時停戦中のロシアとウクライナ、双方が停戦違反と主張…ウクライナでは６人死亡か"
+      }
+    },
+    {
+      "title_original": "Ataques israelíes matan a 14 palestinos y otras noticias de Oriente Medio",
+      "title_zh": "以色列袭击致14名巴勒斯坦人死亡及中东其他新闻",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaUNNR051aThDdmJkNkt4b250XzlfZnBDQVRlaFI4cVl5VGhFc3p5X0cyOVdsZkdoNmhiaHVabDhyWUdReGRXQzRodTFGR21YWlhoVFVTcThNOVpPeXRMdFBlS0xES0NUay0ycmRZc01xTmZOdTAxdktKSjBFdGltUVpPUjZxQ2lmSkZTOXlETHozUk83OFJ1V25qQ20?oc=5",
+      "source": "AP News",
+      "source_score": 95,
+      "published_at": "2027-01-01T12:15:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "以色列发动的袭击导致14名巴勒斯坦人死亡。",
+        "该新闻条目来自美联社（AP News）。",
+        "报道内容涉及中东地区的其他相关新闻。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "AP News"
+      ],
+      "all_titles": {
+        "es": "Ataques israelíes matan a 14 palestinos y otras noticias de Oriente Medio"
+      }
+    },
+    {
+      "title_original": "In pictures: World rings in new year with spectacular celebrations",
+      "title_zh": "图片报道：全球以壮观庆典迎接新年",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-01T11:47:07+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "全球数百万人通过烟花、无人机和敲钟等方式庆祝2027年的到来。",
+        "伦敦泰晤士河畔约有10万名持票观众观看了欧洲最大的年度烟花表演。",
+        "在乌克兰首都基辅，由于与俄罗斯在新年期间维持停火，市民得以探索城市圣诞树的内部。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "In pictures: World rings in new year with spectacular celebrations"
+      }
+    },
+    {
+      "title_original": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes",
+      "title_zh": "加沙：以色列空袭致15人死亡，其中包括两名儿童",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcUs2QXQ3NXl5Wm1JQWoyYktYRzBOd2htTFR4N2p2MW1ZenVPc3gzZE5TcTBtcW85UG80aEFKNGd5UjlpTlpNM3lxR1Yxb0pwRVpuMUhyXy1qVlFKdmY2Y3RHRmJsdjdOWThBYV9iQks3NTRCNDVwb0pDc0I3YTM0WS1xZ0ZESDJCRE9PQ25HLTFNUFFrTzh4VWRSTV9QQmJWQmlLekRjcGNvQWJ6b0NWRlRkdWNaNDQ?oc=5",
+      "source": "France 24",
+      "source_score": 75,
+      "published_at": "2027-01-01T11:44:17+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "以色列对加沙发动的空袭造成15人死亡。",
+        "遇难者中有两名儿童。",
+        "该消息由法国24电视台（France 24）报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "France 24"
+      ],
+      "all_titles": {
+        "fr": "Gaza : 15 morts dont deux enfants dans des frappes israéliennes"
+      }
+    },
+    {
+      "title_original": "EU opposes any unilateral change across Taiwan Strait, spokesperson says",
+      "title_zh": "欧盟发言人称反对任何单方面改变台湾海峡现状",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRXpqR182dVFEZVB5ZEVjYjJCMF9tZkp2dkM1ZXVublNBaXdhMWlmSXppWTQ2ZFhCTHlDcHc0M3MzT2ZPLXY4ejZKcE85UFF2S1lIUl9XcTM4SzRxNVJZbV9FTWJjdGtSUElpYzVZa2hMMEhuVXhiMFptZUhYWmt6ZjFFSmp0dVdweGFPLXVkSW9USk9UNzhuX3lJZXpfQ1d6cGJEWkN0TUtEb3JIU2NqblNqVkpJSGtuajk4?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2027-01-01T10:57:43+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "欧盟发言人表示反对任何单方面改变台湾海峡现状的行为。",
+        "该声明由路透社（Reuters）报道。",
+        "欧盟明确表达了对台湾海峡局势的立场。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "en": "EU opposes any unilateral change across Taiwan Strait, spokesperson says"
+      }
+    },
+    {
+      "title_original": "Drones, inflation and anxiety: Inside Russia as Ukraine war nears 5th anniversary",
+      "title_zh": "无人机、通胀与焦虑：乌克兰战争临近五周年之际的俄罗斯内部状况",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1pxOG5FaDdwc1dJS1IyMDNkY3BTLWR5WVdFME00bDQyZjBzdl8yMzNyc3JtdVpFc3hxV3o3SkpRT2hPajhGRWxYYjY2RGp3cHRqZmtDYmpWUUN1c25ZWXdhSmFUZVZqQUI0OXFnY1owT0ZISVR4eGU4QVRZY3FybkxJclZDTEQ5RU5kdkhEeGNWUjhDMDBVM2VHQWNJczRvWGZiYXlUenRYdw?oc=5",
+      "source": "NBC News",
+      "source_score": 75,
+      "published_at": "2027-01-01T10:15:34+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰战争即将迎来五周年纪念日。",
+        "俄罗斯国内面临无人机威胁、通货膨胀和社会焦虑等问题。",
+        "该报道由NBC新闻发布，聚焦战争持续对俄罗斯内部的影响。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "NBC News"
+      ],
+      "all_titles": {
+        "en": "Drones, inflation and anxiety: Inside Russia as Ukraine war nears 5th anniversary"
+      }
+    },
+    {
+      "title_original": "El presidente taiwanés responde a Trump: “Taiwán es Taiwán y China es China”",
+      "title_zh": "台湾总统回应特朗普：“台湾是台湾，中国是中国”",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcVVST09DTVNKTG04YjJnVGktaVdEOXY3YnZfLU5FcUJ2b1ZtRURCTnpJdnRKR0I4LUNySy1qV2g0am9yaXhSSlVjVkJsbzhOYzRBSzZRdjZfbnZWa0NBMXdRQ0RPeDZBaHUxZ1VLRGNUM3NaaFpwcVpMQ2ZPYXpsY0hMZU42T1EwZW5XRk9nLWE5bDN1VFlRWVBLT3VFWXdnNHdFUFVnVm45WHJHc0FUVy1fVFRzb1NuTGdhMVgyb9IB0wFBVV95cUxNYmhvTHJ3ZTcwQVYtMGpoU0xjUnBsNWdiT3VqR0ZOa2xxeWxQSTM1czd6UzhvbkMwZ1g4bEZ5S0kyX0tNYVJ1VU56WkZXaUZNQ1hYdVZtbjY0Q2FOakpxanNHS0FDU1RzV2hONnBYRm5CTVUtYWp0aXhVblR3dVpET2pna0ZzN09YcldsUm1SV1Q1MzVKVFhzZUZTRm9VQW9taVB0VThsY0RTa2szUEFEOW9oOVlwM0d4U0pseFpZaDhpbmtyeHJYRllGdDFldFBWaHc0?oc=5",
+      "source": "EL PAÍS",
+      "source_score": 95,
+      "published_at": "2027-01-01T10:15:15+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "台湾总统针对特朗普的言论作出回应。",
+        "台湾总统在回应中强调台湾与中国是两个不同的实体。",
+        "该回应旨在澄清台湾的政治地位与身份认同。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "EL PAÍS"
+      ],
+      "all_titles": {
+        "es": "El presidente taiwanés responde a Trump: “Taiwán es Taiwán y China es China”"
+      }
+    },
+    {
+      "title_original": "\"تايوان هي تايوان\".. تايبيه تجدد رفضها تصريحات ترمب عن تبعيتها للصين",
+      "title_zh": "“台湾是台湾”：台北重申拒绝特朗普关于其隶属于中国的言论",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNcUxkbDBSeVJKWXZNNE5oaFFQWjVoWHdQczUyOFN6aHVYZFVwem5tN0JrdXdlWE5WaXh0aDY5c0w1SlF2ZE5Xa09NZVNWaGI5UkFhU0lEdTJFSXpZYnVFeFkzbmNBSTYzYWF4S1dFbU96em02ZjM2Y2hCWk5DaklMM0lKTVdVY1NfNEtyQjNKZVdiNTNWUXNZOEtBMFpQRjVUUnFwbzlGUWdFUnBlWnpDX2pWdFRHWXBPWlhGWm9SM2Q4em9kMEdBUWt5bnpHU1lHZV9mSWVnSHNzS2ctakppdWtOSlh3SHF0bWZNdDA1WUJ0X1lqM2JZQWZSc2lGVWZ1VTVReC1acHAxZVV3ZGVULWhKY3NHV2UwRF9XYUhVTkpZTXZEVHhfWFYtVmxrcmZ6cEs3N0VXNFpsNWwta2lxYQ?oc=5",
+      "source": "الجزيرة نت",
+      "source_score": 95,
+      "published_at": "2027-01-01T10:08:01+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "台北方面重申拒绝特朗普关于台湾隶属于中国的言论。",
+        "台北方面强调台湾是台湾，以此回应相关争议。",
+        "此举表明台湾当局对特朗普相关表态持反对态度。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "الجزيرة نت"
+      ],
+      "all_titles": {
+        "ar": "\"تايوان هي تايوان\".. تايبيه تجدد رفضها تصريحات ترمب عن تبعيتها للصين"
+      }
+    },
+    {
+      "title_original": "米国欧州軍、ウクライナとロシアの年末年始２回目停戦の状況を評価",
+      "title_zh": "美国欧洲部队评估乌克兰与俄罗斯第二次新年停火情况",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcFRlZmVWeUdRUEttQzctWlhFR3p4VUJBQ05uUjBoVUgtN1JWS3l5Um41a1FZYVZwc0JQTlFBd0otQ0dwbDh0dm9fQ08xb1RDREpUbU9waHBBVmwwWTczeUctd1FJVkJxMkFEa0kzSDR5eVp5dWFBeUdXTy03U3NybHdRSURpVzAtSTB1WHdGd1NISUdnM2s2UHk4S3RyaGYzUW03QUUwdEhtYnROd3pyaklhcDFTbXN6NkZHR2pIbzd0Nl9YYXlvc0s5b2dsWEZRUTV2VTliVWMwUDDSAeABQVVfeXFMTlpodXdOcmV0dmFJWWNmV254VHBPaUZ6Wk9PaW4waHkyd3MtZk9reG9BVjlIeE1uOExKdUt2SXl4RDhrdGs4NlRrSEJzbFZEVHlYQlVMbnJ5YzRiZGJqRC1VeWRrU095WmxHa0ZOcV9VVGNheGhWSXVlaHBxOVMtWGV0aF9uVkVvYXVlSjl6MU1YUWlCOHo0Z21SdDM5eWpFVS1MWTMtQXVScDF2QkliYm5DMzJGUVdVRTFMYzNlQW82MDB1S29hQlFvekpSODlFWTN1OTVIVERWYmhmMnItVi0?oc=5",
+      "source": "ウクルインフォルム通信",
+      "source_score": 40,
+      "published_at": "2027-01-01T09:41:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "美国欧洲部队正在评估乌克兰与俄罗斯之间的停火状况。",
+        "此次评估针对的是双方第二次实施的年末新年停火。",
+        "评估旨在了解停火期间的实际执行情况。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "ウクルインフォルム通信"
+      ],
+      "all_titles": {
+        "ja": "米国欧州軍、ウクライナとロシアの年末年始２回目停戦の状況を評価"
+      }
+    },
+    {
+      "title_original": "Prix de l'énergie: la guerre au Moyen-Orient a fait bondir les prix du pétrole de plus de 40% en 2026",
+      "title_zh": "能源价格：中东战争导致2026年油价飙升超过40%",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWVh1OEhMb1h0U1R3QjI3enhldDR3UVdXU3lmLWM3WVJxOXRWM3NLVTFfN2pEejl4eWlHV2NZQ21ITWdOQ0Fydnh0cTZrczQ4bmg3bkctQzZCQzdyWXQ3cjRfX3d5bHl1Z2JuTnN3YzQybFJoczAyeGkyWVV5bnp4dUxWNWR5a1dwLWtpSWhha2FLWF96NFc5OXVYbEVjYnljblJvcUpVUnNTcnNTMHdsVjV1TTljeV8ySlFUZEx5MFFlT3JOVkdvS3NjSjVUZTRZY2pjRkZxVW5YTXlSZDR3RG54RE1uZTZfMzJGd0IxSzhacThKMUZzY3VHT0I1djVsdGtKMjAwaUtPWTFhOUE?oc=5",
+      "source": "La Libre.be",
+      "source_score": 40,
+      "published_at": "2027-01-01T09:33:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "中东地区的战争对全球能源市场产生了显著影响。",
+        "受战争影响，2026年石油价格大幅上涨。",
+        "2026年油价涨幅超过40%。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "La Libre.be"
+      ],
+      "all_titles": {
+        "fr": "Prix de l'énergie: la guerre au Moyen-Orient a fait bondir les prix du pétrole de plus de 40% en 2026"
+      }
+    },
+    {
+      "title_original": "赖清德元旦谈话吁维持台海和平现状",
+      "title_zh": "赖清德元旦谈话吁维持台海和平现状",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRjdqSnBPTGx3b3VYQ2pTTkc5SkVOYmhUTW5IRkd4VXJTMnpBWjlQUkY3c01MOFVCRWNCWjdGcU9ySnhHMTM0SFE2WnVFNno1dzVraE1ET3g4SEh0QUlvTFJwemxDTXowc0I4OXRTY2hacFE0TF9LMlByX0pBc01OblNRRTBsQlcybnNNQm4tbG1mekR5SVRZbDNBZ1B1MTFpNUl6NG5SWHVjMWdxUFFnZjlLaXdxSi03WXJtaXhCamQ3bFl5MWhJVWY3anZWYkNmT0dxejBLUE5xZXB3VmdHTks2RzNrTlJiWEtzclowRHJvY05lelNINmc2dndsRHdFVUhhQlV3WkROVEx3X0VRNDdwN01qejEybXVKQ2psTDczbUs2Szc0NVo1MA?oc=5",
+      "source": "RFI",
+      "source_score": 40,
+      "published_at": "2027-01-01T09:08:37+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "赖清德在元旦谈话中发表讲话。",
+        "他在讲话中呼吁维持台海和平现状。",
+        "该谈话发生在元旦期间。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "RFI"
+      ],
+      "all_titles": {
+        "zh": "赖清德元旦谈话吁维持台海和平现状"
+      }
+    },
+    {
+      "title_original": "إقامة «مسيرة فلسطين الكبرى» في إسطنبول التركية",
+      "title_zh": "在土耳其伊斯坦布尔举行“巴勒斯坦大游行”",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNODgzTUZNd3k2RXFzdmZTNjRiNGFESVd5RGlYdEpmQUJUOVJIdjlLSjgtOU91c3c1a3lzSTVvU3ZadFJLTndhdnRNWU1kd1l6ZGxmbWZtZnlYWWt0M1BWaXpfNVZQXzZjcUVFTG9tamJfNlBUR3k3OVJfb25QNW9PTWs4VHhXTS1Qemg0cUFRTmtOa01ybG53WTRJS0wydDdtMTI1SGNtS0pJUGp0Um80MUlBZWJPaWFuUjRqbnE2amdhdnlCUktnc05CN29wX2I3OXhMTU5HTG8zLWJ2eGxWYmJGVU1NU1VIQkFoSk1TenlEOUlWUHg5cHdmRW43c2dINEk4ZUtCWEtRcjg0c1JTV2g3a0xkTTRIakpqRmFiUXU1RDVUbkJwYU85dnlaSEw4Y0YyUE8zS04tWHpJZ0dhVW8xOHJYQThTUnVKSEtmSmhWc0ZFamRySU03ci1CTllBeXAyVDBOeFJzLXZ6d3JjRmE4cGszSjFNUTRWaU1GdHFaYTE2ejdnb3N2YzAySlNGMzZTQmVPNklsLTDSAaADQVVfeXFMUGJ2bGRNdXkwcVpTR01xbGpITmlsN3hKb2dma003Y0UxTnROUGtiQkxoQjBEVVZ3OWFrU0ZNaU4ybHd3MGRiQ1N1THhRT0N2bFM1SG5XLXpCMmlWbFJwOGF6U3Y0OWdPdC1kVzJDRlBUYWJ4cDhKb2NvZmctUkQzSHVWUlpvLTVNVVRwZTFVcTRrbUdsMWhRMlJaUGxEYVQ4b0VSU3E0UzhnNzVoNlQxeWZJVzZsZkVkRzUwNlNlVW8ycFJoRXhHUnhsbjd6elBGLUx2OGNmTmNIUzlRa2NVd2xWQ3pEbmJzWUhqcFF0WnJCcmRHVzZTUEpaVGdNSnRPVEwyLUlWV19tM0h1NFJPQUM4RkxDQ3ZENUR6bl8yRHdtczBaVXFleXBKZlNwMXpNN2RNdzEwbHpzN2JMUTVTN2IwRWN6UUtjT3FiNGlhXzlrbEhzRG5SOElWcTZNMkwtTDVyVkZhWkZNQ3A1Q0FkN1VNS1pZYkFuVkNqS1h1ZnhobWw0TFBSZFRBajZaZzFpSVR3LTFUeFl6MnpBbUdqaUQ?oc=5",
+      "source": "Tasnim",
+      "source_score": 40,
+      "published_at": "2027-01-01T08:33:40+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "“巴勒斯坦大游行”在土耳其伊斯坦布尔举行。",
+        "该活动由Tasnim新闻社报道。",
+        "新闻发布时间为2027年1月1日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "Tasnim"
+      ],
+      "all_titles": {
+        "ar": "إقامة «مسيرة فلسطين الكبرى» في إسطنبول التركية"
+      }
+    },
+    {
+      "title_original": "Dudu Tassa et Jonny Greenwood: le Moyen-Orient en plein cœur",
+      "title_zh": "杜杜·塔萨与乔尼·格林伍德：中东核心议题",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1IyOVZkVVRqNmxVS1Ywa0RObkxYcEJHa2NBWkQ1QVdNR3ZkRG0wSUN4d2ZBQldudE9TRWk0bzR4UFZYY0RQRTRhZHB4LS1DRDFrSk1hLWdUSzQ4c1REQzhoaW9oTkJYY283dm1MZmNHbXlPUE9CWGc0TWZZLWxxS29UWUdtZkpKYnotbkFmMVZiaE52Y3VuT2ZGakJ4ZlI5WjRrYnpR?oc=5",
+      "source": "RFI",
+      "source_score": 40,
+      "published_at": "2027-01-01T08:00:56+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "RFI报道了杜杜·塔萨和乔尼·格林伍德的相关内容。",
+        "报道主题聚焦于中东地区局势。",
+        "新闻发布时间为2027年1月1日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "RFI"
+      ],
+      "all_titles": {
+        "fr": "Dudu Tassa et Jonny Greenwood: le Moyen-Orient en plein cœur"
+      }
+    },
+    {
+      "title_original": "Guerre au Moyen-Orient: Trump affirme qu'il n'y a \"rien d'imminent\" concernant de nouvelles frappes contre l'Iran",
+      "title_zh": "中东战争：特朗普称针对伊朗的新打击“迫在眉睫”之事并不存在",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOR2stZ0F1R2dGQmtVOXk2ckJvUE00RmE0TEUzNE5hem02aWg2cG9jVFlnRTdreHlJVVNWakZ6QS1iZ1h5MWdIaTczNldNVEpWVDJQYURUTVdiMHJXME11WWhXRGFxWHowRnViTlRVMHF4MnpaTW5MUUs3Y2dHMDNzRXZjeGlWaFR1bUpLUHBqWVBYNHdrR3pKR0I3ajh3c21mLWZMZ2ZjdjhwcjFkWEsxdEJKTnY2LXdHODJDODV4RjFmZGJoSHF5QllYeUNPWnlQc2pXWkpGT1dSanNYS1NjZkZza2c3VEtUUlBKU2VpaS1RVm5HQ0h0RENKejJrdm9RTXZwaFlub2swamxNYTViMWdYUTVLRGV5aUJSSEpKUk8?oc=5",
+      "source": "La Libre.be",
+      "source_score": 40,
+      "published_at": "2027-01-01T07:48:00+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "特朗普就中东战争局势发表声明。",
+        "特朗普表示针对伊朗的新打击行动并非迫在眉睫。",
+        "该消息由La Libre.be于2027年1月1日报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "La Libre.be"
+      ],
+      "all_titles": {
+        "fr": "Guerre au Moyen-Orient: Trump affirme qu'il n'y a \"rien d'imminent\" concernant de nouvelles frappes contre l'Iran"
+      }
+    },
+    {
+      "title_original": "NATO und Russland: Warum Litauen mehr Schutz für die Ostflanke fordert",
+      "title_zh": "北约与俄罗斯：立陶宛为何要求加强东翼防护",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNkVDVTlKZE5zV2xtNE5VcmFxeGRmcjlDMms4ODZuWTdvQzRzTmVQRzdic3pjZTlZQjJWcFdJRGRhM3dqVlJpSUlfWUpDc0VFbHpueXZGWk05UXgwNXJ6aEd3OXE0SWtpanM3REROTm9xSjlXa2lIdUJua0ZJczhJVFBmRVVVbmE3YWxabVZ3eHhTQkd1UjJEOUxHNldjSGItT2xoejhna2hhR0xzWHhpNFlWMA?oc=5",
+      "source": "ZDFheute",
+      "source_score": 40,
+      "published_at": "2027-01-01T07:47:55+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "立陶宛要求加强北约东翼的安全防护。",
+        "该要求涉及北约与俄罗斯之间的地缘政治关系。",
+        "ZDFheute于2027年1月1日报道了此事件。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "ZDFheute"
+      ],
+      "all_titles": {
+        "de": "NATO und Russland: Warum Litauen mehr Schutz für die Ostflanke fordert"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
+      "title_zh": "乌克兰战争简报：分析显示俄罗斯在2026年战场推进甚微",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTFCbFhoX2tzeWxXRGJFODlGLVB5dzJMSlhFQnB4NHV3dmdMdHB4T1h2VkNLUmV4MWladVBXM0J5cTBkZkpNNGg4Qm1oN2tiMS05WkEzT0NpbDhJYVhoVHZrMG5VSnZ0eDBrQmNpSU84OHJGY3Z1NC1oS09UQjBQSUtXaGRSWDRzUUVNX28zSHliNVFoRnloeFh2NnZLSktCWENxQUFid2hOS2EzdWFoNGdvLU1rOVFGenlsbXVtOXVQWGRMWW9PR25n?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2027-01-01T07:47:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "分析显示俄罗斯在2026年几乎没有取得战场推进。",
+        "该分析涉及乌克兰战争的军事态势。",
+        "《卫报》于2027年1月1日发布了这一战争简报。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows"
+      }
+    }
+  ]
+}
