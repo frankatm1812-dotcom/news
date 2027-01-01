@@ -1,8 +1,634 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2026-12-31T18:46:32.880312+00:00",
-  "count": 35,
+  "generated_at": "2027-01-01T03:50:04.361113+00:00",
+  "count": 63,
   "articles": [
+    {
+      "title_original": "イラン、中東全域に広がる「痛みを伴う」戦争警告 トランプ氏が攻撃再開を検討する中",
+      "title_zh": "伊朗警告中东将陷入“痛苦”的全面战争，特朗普考虑重启攻击",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5KN09wTHpzQmZHeGNNeV9OZHZlV1lNOG1PZTZSbUk3NUk2WDV1ZTdybnlrSlc0bHRzdDA4T09PMGlmOWVjaHdub2FyN3hicWZ4?oc=5",
+      "source": "CNN.co.jp",
+      "source_score": 95,
+      "published_at": "2027-01-01T03:13:08+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "伊朗发出警告，称中东地区可能爆发一场“痛苦”的全面战争。",
+        "这一警告是在特朗普总统考虑重启对伊朗攻击的背景下发出的。",
+        "该新闻由CNN.co.jp报道，反映了当前中东局势的紧张态势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "CNN.co.jp"
+      ],
+      "all_titles": {
+        "ja": "イラン、中東全域に広がる「痛みを伴う」戦争警告 トランプ氏が攻撃再開を検討する中"
+      }
+    },
+    {
+      "title_original": "仏大統領 任期最後の年末演説 ウクライナ支援継続と「国際法の尊重」を訴え",
+      "title_zh": "法国总统在任期最后一次新年演讲中呼吁继续支持乌克兰并尊重国际法",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YdzV4YVBFMmhxcmJQOC00RDZpMkI3Nl9FVEgtaXlQMEhvd0djcDVxUjk1Ql9mRDYtMWZrT3FjV3dSeTJxNTlId1otS3JST2FFcGFXUkNVM1FKWUU1SzFQUUh5dGZob29kQl8yYWFISHV3ZHVqd05WaUdR?oc=5",
+      "source": "テレ朝NEWS",
+      "source_score": 40,
+      "published_at": "2027-01-01T03:10:21+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "法国总统发表了其任期内的最后一次新年演讲。",
+        "他在演讲中呼吁继续支持乌克兰。",
+        "总统在讲话中强调了尊重国际法的重要性。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "テレ朝NEWS"
+      ],
+      "all_titles": {
+        "ja": "仏大統領 任期最後の年末演説 ウクライナ支援継続と「国際法の尊重」を訴え"
+      }
+    },
+    {
+      "title_original": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "title_zh": "龙卷风袭击洛杉矶，强风暴扰乱加州新年庆祝活动",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-01T02:52:11+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "一场强风暴在跨年夜期间增强，导致洛杉矶地区出现龙卷风。",
+        "美国国家气象局确认，阿塔迪纳市遭受了风速至少为75英里/小时的龙卷风袭击。",
+        "风暴已引发疏散、房屋和企业洪水以及部分道路关闭，预计2027年元旦凌晨天气将达到最恶劣状态。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Tornado hits LA as powerful storm upends California New Year celebrations"
+      }
+    },
+    {
+      "title_original": "Russia-Ukraine War: 1,400 Prisoners Swapped as New Year 2027 Truce Frays. Why No Peace Deal?",
+      "title_zh": "俄乌战争：2027年新年停火破裂之际交换1400名战俘，为何未达成和平协议？",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUDV2LS1wMW1kWkY0bEI5cy10SnQ3eWdWc01iMjhSZGwxWEE4QW1KSmJwY3llVERSN2J1d0Iwbkc5cDNXa2h6NUcxSXhEZURsWk9UTUtneWYtbno4UGhwd0RlNW5yQ2hBVnNzUWxqLXFzYl82WmZzczNGWkdEbWpMYWpqWDF5NEt4TlFnU0I3b1BDLWh2SW1oSlg0Q1RJWDJiWmhqMElhRkdtOTRZc1EyLTBMYjA2dGpBVmZwbnowbw?oc=5",
+      "source": "Open Magazine",
+      "source_score": 40,
+      "published_at": "2027-01-01T02:33:05+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "在2027年新年停火出现裂痕的背景下，俄乌双方交换了1400名战俘。",
+        "新闻标题指出目前尚未达成和平协议。",
+        "该报道由Open Magazine发布，关注俄乌冲突的最新进展。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "Open Magazine"
+      ],
+      "all_titles": {
+        "en": "Russia-Ukraine War: 1,400 Prisoners Swapped as New Year 2027 Truce Frays. Why No Peace Deal?"
+      }
+    },
+    {
+      "title_original": "Les actions indiennes devraient ouvrir en baisse, les inquiétudes au Moyen-Orient poussant le pétrole au-dessus de 90 dollars",
+      "title_zh": "印度股市预计低开，中东担忧推动油价突破90美元",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeFdfZ2cyclc3ZEk3TVZwX0w2R2pvYnYwUTNtY0xqNVRBWFpnWVUtOGVoNUNTLWNab2NsazRZbkZtbk1DZGVobnNoSDFBLUgtcnlJVWRSUUt1MmlzVTdtdGJDYTVJczNlUDF0TXl1NkhaY1pGc3hNYnVQcnJzdlVuSm9rTnB2RjZFYmc0QXBvQjdOdjRVMkFVRFN6UkM0ZnJOQVpFNmcyZnVqZ3BwMFh6YXFFYWx4TTFtRk1oWHlnRHdibWJMQWlqcC1zRnFlV1NYNTRtVU0zNHdoc1Y1cU5WTFdNaEZjOENTd1FveG56N0Y?oc=5",
+      "source": "Zonebourse Suisse",
+      "source_score": 40,
+      "published_at": "2027-01-01T02:32:19+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "印度股市预计将在开盘时下跌。",
+        "中东地区的地缘政治担忧导致石油价格上涨。",
+        "受此影响，油价已突破每桶90美元。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "Zonebourse Suisse"
+      ],
+      "all_titles": {
+        "fr": "Les actions indiennes devraient ouvrir en baisse, les inquiétudes au Moyen-Orient poussant le pétrole au-dessus de 90 dollars"
+      }
+    },
+    {
+      "title_original": "Taïwan: les relations avec les États-Unis restent «solides», assure le président Lai Ching-te",
+      "title_zh": "台湾：赖清德总统称与美国的关系依然“牢固”",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdG9PbkdSOEFwWWM5ejI3VmNUZjduYkV2cEx0dWh3OTBhVV8tQkd5X19qbVh2ZmhCSXJ0SnpJN3lSVUd1TEhLMTctbmppdGYxYmpEZFlzQk55eGhNX0t2X1EwT0dhWkdIS1FqTGN5WEVuRExFNDl6azlpMDZZRjY0OWNuVXJNb0NIUmM4dDB6d3ZCU1VZaDV4NWF5ZFdFWFBRblJWZzVLSFNuN3RJVWs2aVVRZWUxQXpWY0htbVBVZ04yNk4yU2pWTm5iMTY0SGtyWEtTMHJCRUhrQ3c?oc=5",
+      "source": "RFI",
+      "source_score": 40,
+      "published_at": "2027-01-01T02:31:28+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "台湾总统赖清德表示，台湾与美国的关系保持牢固。",
+        "该声明由法国国际广播电台（RFI）报道。",
+        "新闻发布于2027年1月1日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "RFI"
+      ],
+      "all_titles": {
+        "fr": "Taïwan: les relations avec les États-Unis restent «solides», assure le président Lai Ching-te"
+      }
+    },
+    {
+      "title_original": "At least 60 dead after avalanche buries Kashmir village",
+      "title_zh": "克什米尔村庄被雪崩掩埋，至少60人死亡",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-01T01:43:18+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "印度控制的克什米尔地区古雷兹山谷的GG Sheikh村发生大规模雪崩，导致至少60人死亡，联邦部长称死亡人数可能达65人。",
+        "极端天气条件阻碍了救援工作，道路被阻断，直升机无法降落，军方和国家灾难响应部队正在协调救援。",
+        "此前数日内喜马拉雅地区连续发生雪崩，导致至少23人遇难，并扰乱了冬季旅游季节的交通，超过1000名游客被困后获救。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "At least 60 dead after avalanche buries Kashmir village"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
+      "title_zh": "乌克兰战争简报：分析显示俄罗斯在2026年战场推进微乎其微",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTFCbFhoX2tzeWxXRGJFODlGLVB5dzJMSlhFQnB4NHV3dmdMdHB4T1h2VkNLUmV4MWladVBXM0J5cTBkZkpNNGg4Qm1oN2tiMS05WkEzT0NpbDhJYVhoVHZrMG5VSnZ0eDBrQmNpSU84OHJGY3Z1NC1oS09UQjBQSUtXaGRSWDRzUUVNX28zSHliNVFoRnloeFh2NnZLSktCWENxQUFid2hOS2EzdWFoNGdvLU1rOVFGenlsbXVtOXVQWGRMWW9PR25n?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2027-01-01T01:13:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "《卫报》发布的乌克兰战争简报指出，分析显示俄罗斯在2026年几乎没有取得战场进展。",
+        "该报道发布于2027年1月1日。",
+        "此分析基于对2026年战场局势的回顾。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows"
+      }
+    },
+    {
+      "title_original": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "title_zh": "演员基弗·萨瑟兰因涉嫌袭击优步司机面临指控",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-01T01:08:55+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "演员基弗·萨瑟兰因被指控在好莱坞威胁和袭击一名优步司机而面临多项刑事指控，包括刑事威胁、殴打和可能造成严重身体伤害的袭击。",
+        "洛杉矶市检察官办公室告知BBC，萨瑟兰在2026年1月被捕后保释金为5万美元，且此前曾否认指控称其行为属于自卫。",
+        "事件发生在日落大道与费尔法克斯大道交叉口附近，优步司机未受伤，萨瑟兰此前曾有多次被捕记录。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver"
+      }
+    },
+    {
+      "title_original": "«الشرق الأوسط» تكشف عن نسختين متباينتين من «وثيقة حصر السلاح» في العراق",
+      "title_zh": "《中东报》披露伊拉克“武器垄断文件”存在两个不同版本",
+      "url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxOczZXbjZodExYaVNXZGVpUFJZcDRpUDJPNHZsUzNLdW9ZVmpjaUNfbjgzQm9uNmpzVE4xSXhYbDVaczdiRUVCcHJNSGJMcnA3cDNQVVNsTWZsQWE5cmVDMTZyME9qRVNCNTNvRUREWTFpRlRucHI0Ulh1N2JkYWszVktyOXM3eDloVTFWcXlQQWE0WXlaYW94eUtSdHJhaWdBc1Y3Q2plSXUxVE1LZ19VVHBHQ1NWLTRmN185YWV3OUNfV1g1LVhlNWtOOG8tM0x3WWxDdGl5SkpQQmphd2xMVnFicEZyWlU4VVZyLUxkTUhYVlZZWU1fSThQNzhFN19MWVNtVjFuS1lfRlF0NW9PSWNucFNaZU5aR3RVdUF6eFlJUlNWa2hkaVV5ekpTYjRqUUs3aXRfRUtkUFh5T2RNaVZkZjVKTEh4MnNjeGNDRUtKWGZoemNPaG9MbFBZaUQyMjdFWllvZFlST1dmMzU4b1BhWnh0SXRYczBiaDNBWUtWdWc2THFLaHFvSjYzZm1IM3NBcS1lOUJWNUdraGx0WjZPWmxjb3VDQ045RkxpTE55TndqTnpvbTVMdnFRY3pXaDVQM3lRcnpZMC12THFjbzloRVBRcUh3MnpVZl9HdEdESlpXMkEzbG8waWRaS1g2SnE3ZE9SdUo0RDdRYmFWX2pNbEstM2QtRkZWUmREQVFkaDN3ZXRiRXJ6cmRCVlRHdXVrUEhOWHZFLXJtUXl3N2FuMUZ5Q2RzTElSS3BIYmRrSkhCUDJzdGVFOXFTS2JwV3pRaDJuQ0JnbUUwWThCcU52WjlMZ19wUVRpcHpmSnEtT0JJQWlKbzBNWkRWZWc1ajZDZ3ZiUmxZdkpWQWFxb1NqbTAwVzdJU1BNdWpuT0M0TWs?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2027-01-01T00:36:32+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "《中东报》报道了关于伊拉克“武器垄断文件”存在两个不同版本的消息。",
+        "该新闻由阿拉伯语媒体《中东报》发布。",
+        "报道发布于2027年1月1日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "«الشرق الأوسط» تكشف عن نسختين متباينتين من «وثيقة حصر السلاح» في العراق"
+      }
+    },
+    {
+      "title_original": "أوروبا والشرق الأوسط وإفريقيا تستقبل عام 2027، وتواصل احتفالات العام الجديد في جميع أنحاء العالم",
+      "title_zh": "欧洲、中东和非洲迎来2027年，全球继续庆祝新年",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LREcxUVNDUERzWWtGR1h6eU1Vd1pPWTRjTTJDQjR6UHZFQ2doZ0lRcG1NczdUdjBERkhzbVktVVFPUE1WcnNMeE5nUkVCTTBOV0pWQ3RZb0Z0NHk4ZFHSAWNBVV95cUxQVG5oVnNKWmNiUDVsSlhfSlhEVm56Q1QtbVIxMkdueTQ0MTF1QXAxSEZ1dHBsYzJDUHNRS2hjS1JTUk9OM1ZVdjkyOS1adGx3bUxLN29hT1p6Ynp1d2lTRWJmQWs?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2027-01-01T00:09:57+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "欧洲、中东和非洲地区正在迎接2027年的到来。",
+        "全球各地的新年庆祝活动仍在持续进行。",
+        "该新闻由BBC发布，报道了不同地区进入新年的时间节点。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "ar": "أوروبا والشرق الأوسط وإفريقيا تستقبل عام 2027، وتواصل احتفالات العام الجديد في جميع أنحاء العالم"
+      }
+    },
+    {
+      "title_original": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "title_zh": "特朗普提高美国对加拿大汽车关税，贸易战升级",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T23:49:15+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国总统特朗普签署公告，将对加拿大进口汽车的关税从25%提高至35%。",
+        "加拿大总理马克·卡尼谴责此举完全不合理，并指出其违反了《美加墨协定》。",
+        "专家警告称，这一措施可能扰乱北美汽车产业，该产业在加拿大、美国和墨西哥之间高度整合。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Trump raises US auto tariffs on Canada in trade war escalation"
+      }
+    },
+    {
+      "title_original": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+      "title_zh": "特朗普将对加拿大汽车及零部件关税提高至35%，重燃贸易战",
+      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2026-12-31T23:20:27+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "白宫宣布将对加拿大乘用车和汽车核心零部件的关税从25%提高至35%。",
+        "对于符合《美加墨协定》优惠待遇的加拿大产品，关税仅适用于非美国内容的价值部分。",
+        "此次关税调整未达特朗普此前威胁的将关税翻倍至50%的水平。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war"
+      }
+    },
+    {
+      "title_original": "戦時下の成果に「誇りを」、ウクライナ大統領が新年メッセージ",
+      "title_zh": "乌克兰总统发表新年致辞，对战争时期的成果表示“自豪”",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZkVmN3lqamxuWmhBWUpKT3dNaUk5Y0J2a051VnNWUEc4cjhkeWZRYXYtZzZtM3hmRkxqUC0tVGx1OVVkeDU1VEdtZURKRXNSdVBHcGZaaXd5Z2JTaXQ3dUpRLWZRaHVtdW43TlB4NFRTTEhxV1Y3NVQtYk9YbmI0Nm9nakRuZw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2026-12-31T23:02:09+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰总统泽连斯基发表了新年致辞。",
+        "他在致辞中表达了对战争时期所取得成果的自豪感。",
+        "该新闻由路透社报道。"
+      ],
+      "credibility": "green",
+      "credibility_label": "🟢 已确认（2个来源）",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "ウクルインフォルム通信",
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "戦時下の成果に「誇りを」、ウクライナ大統領が新年メッセージ"
+      }
+    },
+    {
+      "title_original": "\"نقاش الساعة\".. حرب إيران ورهانات الشرق الأوسط في 2027",
+      "title_zh": "“焦点讨论”：伊朗战争与2027年的中东赌注",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPUEp0VVQyRF9QTmZwNGRBNVEwQWVWTHZhTV9YeGVxVXNxWkp4U3Zjal8wZ2ZyYVE0OVZjOEF1TlVqXzY5Tm9ZbHpsVEJHTjZBOUJqV1IyU0VXZnlid1B1UzhiZWpKNjlaX3NlNEdRQWFVZXVVM1ZibmZ5T2FxMGI3SWJOV1hja3Q5REpiNEVDb0tnZ2VuN3NqU0ZpenN6bGV6dURfSUZpaExiTVBQcmQ2QTk5MDZESkluU3RyaVFmakJOZHpzdFFIaUV4c0ZUQnVFU1d3TkcyR2ptMm5MbXd0U0E2dm9SdEhfYVI0LVl1QTNWMFcxV0IzRUhZbzExUW9GcEpPMDBZZGM4c1d3OXVVSDBTR0N2Ymx4aExMdFFvLXgxT3BEWGMtemZMR0ZYY1BzOEVGRTRFUGI3bEUzNkctLUJXU3pjTWNsV1lqaUFSRV9mX3ZnNnVMdzFmXzVEQQ?oc=5",
+      "source": "الجزيرة نت",
+      "source_score": 95,
+      "published_at": "2026-12-31T21:57:33+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "半岛电视台发布了一期名为“焦点讨论”的节目。",
+        "节目内容涉及伊朗战争的相关议题。",
+        "讨论聚焦于2027年中东地区的局势与赌注。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "الجزيرة نت"
+      ],
+      "all_titles": {
+        "ar": "\"نقاش الساعة\".. حرب إيران ورهانات الشرق الأوسط في 2027"
+      }
+    },
+    {
+      "title_original": "Trump says US working to get stranded Americans out of Cuba",
+      "title_zh": "特朗普称美国正致力于将滞留在古巴的美国人接回",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T21:46:27+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国总统特朗普表示美国正在努力将滞留在古巴的美国人接回。",
+        "特朗普称他已听取关于以色列情报的简报，该情报称古巴可能针对他在佛罗里达州的庄园。",
+        "以色列前总理否认知晓这一情报。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Trump says US working to get stranded Americans out of Cuba"
+      }
+    },
+    {
+      "title_original": "هل ينقذ إسقاط النظام الشيوعي في كوبا شعبية ترمب السياسية؟",
+      "title_zh": "推翻古巴共产主义政权能否挽救特朗普的政治声望？",
+      "url": "https://news.google.com/rss/articles/CBMihAVBVV95cUxPeEQ3aWlDZnpJWkJ1dXRlenZvbFlMT2F1R2lxOEIyV003bnVZcm9OdnFwNXhKUkkwQnYwMDBmUlNydTU0ajR2cmFNU2xiTHpGT0t5U3hMazRJSnpKa3N2d3NvUGM0Qll3QWctcERwUmowUmI0dUhBeHQzck5DOU5lQUxXUW00empBQllBbmwwY0NtNjlUZHdUaHcwTHdUZW44RmlKRk1EemZZdVBCRXlmdXIxYnlLQmRhcmFGSkZxZGphd0xyd0wyNGFOUklaZ3NkS3NEckZMYlRhSVRmUFhUbGhHZFhRQUxteG5sVmZfZDNvMUpmVFJrZllfTEhuYlJzSDhMMnlTSS1uU1ptbVVsUnQ2b21VcjZsamQtM2xHZ2pqRVdySXJYTHo1LVdkTHBGakJVVkNoWmxRZ3oyV09nTHA4WlFzWFRnU3ROZWlqVWI1ZUVFdm1sWUR3eHFkT1dYUlpTNVd2VktoVDJsRDBPSXZRTjV5TlgtWFhYYWZrR3dVaVl3R0tSU2ExU2ozOEtRLXdiM1J3UEdLSTlCX2ZWVzR1elJVeXQ4eU8xUlBOUzliV1NmUTRyaDhSMndIdmU4bVNuaEhISnFKSHJnZS1XQXZjTkJLbUFQTDh0a29GakZNOWNqdW5YZjd2b0tNdFh0X1gwYkg4THI5N0lYWUJjN096aDNmV1pqWG9IcHpaZnZwXzFWeFM3ZHAtWFhJaXVzOFZXRmxOb1M1UGZVWldnd0ZIdTVRQVpOV1RtTGk0cGNfN0pXbzZDc3dmRnRRek1SNDB6ancwWUxLTkt6a0VnbVBFTU5VY0Zhb3pmbU4xMXhEaW9FSG1mcG1xY0FwdGh3YnhDXw?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2026-12-31T21:26:47+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "《中东报》发表文章探讨推翻古巴共产主义政权的影响。",
+        "文章分析了这一事件与特朗普政治声望之间的关系。",
+        "该报道发布于2026年12月31日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "هل ينقذ إسقاط النظام الشيوعي في كوبا شعبية ترمب السياسية؟"
+      }
+    },
+    {
+      "title_original": "'The toughest year for Cubans' - BBC reports from Havana",
+      "title_zh": "“古巴人最艰难的一年”——BBC从哈瓦那发回报道",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2026-12-31T21:09:02+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "BBC记者Will Grant从古巴哈瓦那发回报道，描述当地街道的氛围。",
+        "报道指出这是在美国对一处军事设施和造船厂发动打击后的几天。",
+        "美国总统特朗普称打击目标是威胁美国的武器，而古巴否认了这一说法。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "'The toughest year for Cubans' - BBC reports from Havana"
+      }
+    },
+    {
+      "title_original": "ウクライナ侵攻から約5年、終わらない消耗戦…ロシア死傷者160万人超にも揺るがぬプーチン氏",
+      "title_zh": "乌克兰入侵约5年，消耗战未止……普京在俄方伤亡超160万人面前依然不动摇",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDYjBJWncxRnNjNHBXbnRPamVlQ2FXU1ZaakhqV3NGNnFSZmFnb2Vnam1RTGZOUkNzajByRzdxWnNZaUFGeGtCeEFsQzRuR0lfZ1Fv?oc=5",
+      "source": "東京新聞",
+      "source_score": 40,
+      "published_at": "2026-12-31T21:00:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "距离俄罗斯入侵乌克兰已过去约5年，战争仍处于持续的消耗战状态。",
+        "俄罗斯方面的伤亡人数已超过160万人。",
+        "尽管面临巨大的人员损失，普京的立场并未因此动摇。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "東京新聞"
+      ],
+      "all_titles": {
+        "ja": "ウクライナ侵攻から約5年、終わらない消耗戦…ロシア死傷者160万人超にも揺るがぬプーチン氏"
+      }
+    },
+    {
+      "title_original": "ロシア・ウクライナ 年末年始の停戦続く 双方が違反行為を主張",
+      "title_zh": "俄乌新年停火持续 双方均指责对方违反协议",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04NUI5ZUp6WXd5LWF2eXlrTjNSS3ZyeFhjT0NwT2JUNXR2NXNGeE1VN2lqTGEwSHVOYndyNEZoOW5rRXZEaDg1R3d5UjF5b1lsNkljNUhldjF1M2pYMnlr?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2026-12-31T20:34:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰在新年期间的停火状态正在持续。",
+        "冲突双方均声称对方存在违反停火协议的行为。",
+        "尽管有违规指控，目前的停火局面尚未破裂。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "ロシア・ウクライナ 年末年始の停戦続く 双方が違反行為を主張"
+      }
+    },
+    {
+      "title_original": "Les prix du pétrole ont bondi de plus de 40 % en 2026, principalement en raison de la guerre au Moyen-Orient",
+      "title_zh": "2026年油价飙升超40%，主要归因于中东战争",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQN3lhVmJfSnN6dDZldWVWcG4tcUdDV0FtSUlONXhtZ1JzdFBnWFpWX0Y3SzZTZUdUX2o4aXRLV0hKdlhDMVlZQ3VOeW9xcU9iZklYczdNeVE0b3l4Rll3ZmVhblladUhMdUd6SEplSXRDb0NxNzM5eGVTUTJ4RHV0aE1IY3JwRXlvaG45d2tSdlpyVVAzd1llTlFFSEhVZmEzc0ZYUVVxRlh5TW93WlYySExLdzY3dmswTWpoYzFmb0JFQnc1SkhvUWhVS0hlNkZUOUppR1ZXTGlhM2JxSXpialZn?oc=5",
+      "source": "Le Figaro",
+      "source_score": 40,
+      "published_at": "2026-12-31T20:27:19+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "2026年石油价格出现了超过40%的大幅上涨。",
+        "中东地区的战争是导致油价飙升的主要原因。",
+        "地缘政治冲突对全球能源市场产生了显著影响。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "Le Figaro"
+      ],
+      "all_titles": {
+        "fr": "Les prix du pétrole ont bondi de plus de 40 % en 2026, principalement en raison de la guerre au Moyen-Orient"
+      }
+    },
+    {
+      "title_original": "南海与台海危险关联美专家：美国不应陷入台海漩涡- 中国评论新闻",
+      "title_zh": "南海与台海危险关联美专家：美国不应陷入台海漩涡- 中国评论新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByRVVreFRQUFI0THlsM0Q4MzVDbElNcXZYNW1LOTdWTU5hQ0U1d2wwendEUlkzcWV4UHhrSFRkMUJ0TENBRm9tTnpPS2xMaDR5RGVwa3dDLUNZWFBSUk13S0Jn?oc=5",
+      "source": "中國評論新聞",
+      "source_score": 40,
+      "published_at": "2026-12-31T19:45:36+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "美国专家分析了南海局势与台海局势之间的危险关联。",
+        "该专家建议美国不应卷入台海地区的冲突漩涡。",
+        "这一观点旨在探讨美国在亚太地缘政治中的战略选择。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "中國評論新聞"
+      ],
+      "all_titles": {
+        "zh": "南海与台海危险关联美专家：美国不应陷入台海漩涡- 中国评论新闻"
+      }
+    },
+    {
+      "title_original": "شي يدعو إلى علاقات سلمية مع تايوان ويتمسك بـ\"إعادة التوحيد\"",
+      "title_zh": "习呼吁与台湾建立和平关系并坚持“重新统一”",
+      "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxOb1ozZXJ4NEtWZGF4bXNJenZEdFBINXN0YjhqWHJ2Rkc3QTUzN0xZeDR2dUpUZ21XVW1VQ2RKRkhVakNDeEZmc29SVVpoZnMxZC0wRGNiZF9yMUc2R0J3aW12YlRERFRxQ1RNNGdMcHBGdlZOMnB5eDA1d3hvNl9TMHlOc3dua2UwR1o4bzFaVDZod1RWel90TzlERm11QThZVlRHeUVoT2dEZkc1TjFVMjRMYlNkdGlJZmxRcnZmbDhoN0NvRlc3aS12c2I5WWdzcV9fbzZnbGpNN1RMalRzb0VITWRTZFVVZ00xQW5XNnlFOUVETEMteHBKbjI5WlFUTjlObktjdHYxYTVzYk9IS0U2cC01NFdrRHJwbzVfYl9JTlRiaHRzbWZ6X1dmaDI0OHVram9vbU9UQkRWd0piN3Nuck4wTTc0dzU0MERFX1FiU0VoenF3MElLblZQWUdDcFFBSm4ybnB4N2hXR1ZpX3RvbVFzODdKT2ZOMy1rR0tCNHpNaVJOb1Z1dDdQYXd0c1ZBV3ZzWmZnaFo4NVRscjU1VXh0SXhSak9nQ0p1OWhiMk5nYTQ0NGx6aWxCa1E2dnBEYklZWXZmcmpBMzU1bVBn?oc=5",
+      "source": "الشرق",
+      "source_score": 40,
+      "published_at": "2026-12-31T19:45:17+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "新闻标题指出中国领导人习呼吁与台湾建立和平关系。",
+        "报道提到该领导人坚持“重新统一”的立场。",
+        "该消息由中东媒体《东方报》于2026年12月31日发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "الشرق"
+      ],
+      "all_titles": {
+        "ar": "شي يدعو إلى علاقات سلمية مع تايوان ويتمسك بـ\"إعادة التوحيد\""
+      }
+    },
+    {
+      "title_original": "温天纳：美国利率和地缘政治继续影响市场 预计2027年港股先低后高｜港股微策略",
+      "title_zh": "温天纳：美国利率和地缘政治继续影响市场 预计2027年港股先低后高｜港股微策略",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QV3VBZGdIYUFVeW9qSHZDUFdXNzhrOFlURERWSzEtWTlBdmNESGJGYjQzTnVHQnJ6OUF5VG52MUVaSERlUXY5cnplQVdzaHRBcUp5Rg?oc=5",
+      "source": "第一财经",
+      "source_score": 40,
+      "published_at": "2026-12-31T19:34:43+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "第一财经报道了温天纳关于市场影响因素的观点。",
+        "温天纳表示美国利率和地缘政治局势将继续对市场产生影响。",
+        "他预计2027年港股走势将呈现先低后高的态势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "第一财经"
+      ],
+      "all_titles": {
+        "zh": "温天纳：美国利率和地缘政治继续影响市场 预计2027年港股先低后高｜港股微策略"
+      }
+    },
+    {
+      "title_original": "Ukraine War, Day 1,771: New Year’s Ceasefire Begins",
+      "title_zh": "乌克兰战争第1771天：新年停火开始",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hOUxybzlqNDRGZmlGOXBYZ3pMclFDM1ozTDJrOTA2czB4ZVJpYm0xWFU1STlOc3dMTHZXTmtNTkJMOVJjdmw0eE1iMFpWUlFXSS1kUHAyUG51N0xSMnhScGtIcFdYaEVJNTM2UElmRXotdExQV2NucjBB?oc=5",
+      "source": "EA WorldView",
+      "source_score": 40,
+      "published_at": "2026-12-31T18:27:32+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "EA WorldView报道了乌克兰战争进入第1771天的情况。",
+        "新闻标题指出新年停火协议已经开始生效。",
+        "该报道发布于2026年12月31日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "EA WorldView"
+      ],
+      "all_titles": {
+        "en": "Ukraine War, Day 1,771: New Year’s Ceasefire Begins"
+      }
+    },
     {
       "title_original": "Cuban authorities release dissident arrested shortly after US attack on Havana base",
       "title_zh": "古巴当局释放在美国袭击哈瓦那基地后不久被捕的异见人士",
@@ -154,6 +780,31 @@
       }
     },
     {
+      "title_original": "Pentágono advierte de una posible escalada militar entre China y Taiwán",
+      "title_zh": "五角大楼警告中美之间可能爆发军事升级",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5VdTJ4cXFBdDIwcDZqUncyeVVLZW1IeDVSVm9MNGxaRnp5ay1tMGsxZ3FMbTRaTl9CU3FLSzRPS0RtRUM5SWdKUQ?oc=5",
+      "source": "سانا",
+      "source_score": 40,
+      "published_at": "2026-12-31T16:51:19+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "美国五角大楼发出警告，指出中国与台湾之间可能存在军事升级的风险。",
+        "该警告由美国国防部发布，旨在提醒关注台海地区的潜在冲突局势。",
+        "新闻来源为叙利亚阿拉伯通讯社（SANA），报道了美方关于台海军事紧张局势的官方表态。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "سانا"
+      ],
+      "all_titles": {
+        "es": "Pentágono advierte de una posible escalada militar entre China y Taiwán"
+      }
+    },
+    {
       "title_original": "تصعيد يختبر هدنة رأس السنة في أوكرانيا",
       "title_zh": "局势升级考验乌克兰新年停火协议",
       "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQa3BRYk95clliTnNhUEFsYkdhZExDeDl2R2ZOMVpoWFBsaldyZy1xdFhoSUI2R0NOc2x2QS1pYVlsRi1PWHc1S253N25scEJnSjZpY2pNX2JzTlFuMzJFTGI1aWpYU0ZENG1ndm0xQ2QzOFZmNFF3NHlObHJxeGl4VmkxR24wMzFqeW1HXzZWV0pINnRrZnd6el9HWjljU0w5U1N4QUFlZFJRUkVxUlJKNmNHS1ZUTGIzcVpaZDE1TFdfNTIxaDg0azFnUnRGWUMzaDMwWWVzbXB5NWdIbWxmYkpaNF9oSjdyTG8xZWFRSVdMZzVKMVNXMHc5WlB2OTNpRERrLUg3YzVFaWxDYjNDSVBVVFJ4R2tEc2wtYUlLV0g3cUhKRmxzRTZBZTA4VmlpVTFaNmo3cFhZR1Q4cmQ0ckRxaGU1Y0s5bldfaERYNTZSQjVldkdtRGdRb0xDcVNPX1MyU1JES21RT29fY3J5eFVnTFpvNGY4NmFJaDRFdDZCTDVJYkdBMllZUmtyVVBUS3l1V3RBYUhlcS1pZE9kS1ZQSEFNOVpYSkow?oc=5",
@@ -226,6 +877,56 @@
       ],
       "all_titles": {
         "en": "Why Putin finally admitted that a Russian cruise missile entered NATO territory"
+      }
+    },
+    {
+      "title_original": "Impossible de dissocier l'année géopolitique 2026 des décisions de Donald Trump. Le président des Etats-Unis, battu sèchement aux élections de mi-mandat du 3 novembre, a continué de façonner le monde à son image. A charge pour les Européens de payer une partie de l'addition\n\n👉 Retrouvez l'article complet : https://c-de.co/ftfRV",
+      "title_zh": "2026年地缘政治年无法与特朗普的决策分开。这位在11月3日中期选举中惨败的美国总统继续按自己的形象塑造世界，而欧洲人不得不为此买单的一部分",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdFktQjhaeWd0OTRoVTdmYmV1UDFkMm05dTdIazBraG5TU2hLT2FWZ3d6X01EQmZIOUdpSWtlQjJScWh6SU0wbWhxVE9Zdml3U094ZzdsOTI1c1FSNGM4MzR3NnNqV0hpMEhSLXlhSWF6NDljRWdteUlCaDJJcDBSbk5ZTmVVNkRwbzZOam9id2N3UkxlMnJRM3hwY3h5S3VudkNJa2ZOLWMyRUhtWEIxaUJ6MlV3MlFsa2NET25zeXJKMTZLLXdXenVCWUpIYURrYTBGM0tHOTMxY0hnbkN1T1VWVlYwVkE?oc=5",
+      "source": "Facebook",
+      "source_score": 40,
+      "published_at": "2026-12-31T16:00:45+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "文章指出2026年的地缘政治格局深受美国总统唐纳德·特朗普决策的影响。",
+        "特朗普在11月3日的中期选举中遭遇惨败，但仍继续主导全球事务并塑造世界秩序。",
+        "欧洲国家被认为需要为特朗普的政策后果承担部分代价或责任。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "Facebook"
+      ],
+      "all_titles": {
+        "fr": "Impossible de dissocier l'année géopolitique 2026 des décisions de Donald Trump. Le président des Etats-Unis, battu sèchement aux élections de mi-mandat du 3 novembre, a continué de façonner le monde à son image. A charge pour les Européens de payer une partie de l'addition\n\n👉 Retrouvez l'article complet : https://c-de.co/ftfRV"
+      }
+    },
+    {
+      "title_original": "La velada amenaza de Xi Jinping a Taiwán en su mensaje de Año Nuevo",
+      "title_zh": "习近平在新年致辞中对台湾发出的含蓄威胁",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbGE1Z3lUOUhFNEdQa3ltdHlUV3Bqc1ZNVmxoblZtd0xvNklaSlU5ZGxJR1ljaFBlcHUtUUo2TzNYXzZycHFKcFJhb1I5Ql9XODNleVByQUowbzlxX0lRUUJ5X1lsQU1sTDNXeU83dnlLTmFXcmM3MVc0TTlacTZnMkN3LVZoeGJGcWNjWEJZMjlyQzRSX210aWhhUW1fajJ2Y2Q5aGUwdFc4NnU4NkI2aWtwc2pRaDFB0gHTAUFVX3lxTFAyOHFfNkxRTE1MSXZmeXFyam9kN2dnQTNpeTNtc2xwSTAzbVh4VklyczhsQ1pVSGpUN1dIdVJmQjYyeHk4N19iSm9GTmw0RWZjN2xuWDFnLWp6LWE0S09zaU1Kc2JEUFJKRjdTVWpiVlB0V3pWWlJ1UVF6STJWOFcxNkVsbUgwY1UteXJrWm9zdERWcmg5QUZVaXRsTVN6TUpTYlc5ZkM4QmpGTGdjM05qZzZ6bVFfVjJiSmVmcFh5aXVLQUY2SGt0dkF6ZmZpRkNqU00?oc=5",
+      "source": "Infobae",
+      "source_score": 40,
+      "published_at": "2026-12-31T15:55:00+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "中国领导人习近平在新年致辞中向台湾发出了含蓄的威胁。",
+        "该致辞被媒体解读为包含针对台湾地区的政治或军事警示意味。",
+        "这一表态发生在2026年12月31日，反映了两岸关系的紧张态势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "Infobae"
+      ],
+      "all_titles": {
+        "es": "La velada amenaza de Xi Jinping a Taiwán en su mensaje de Año Nuevo"
       }
     },
     {
