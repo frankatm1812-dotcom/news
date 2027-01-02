@@ -1,0 +1,859 @@
+{
+  "date": "2027-01-03",
+  "generated_at": "2027-01-02T17:26:12.254755+00:00",
+  "count": 34,
+  "articles": [
+    {
+      "title_original": "What we know about US and Israel's latest strikes on Iran",
+      "title_zh": "关于美国和以色列对伊朗最新打击的已知情况",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-02T17:18:38+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "美国和以色列对伊朗发动了一系列打击，导致去年2月开始的战争重新爆发，德黑兰随后袭击了中东多个国家的目标。",
+        "伊朗方面称，针对民用、经济和军事设施的袭击已造成161人死亡，最高领袖穆吉塔巴·哈梅内伊也遭到袭击。",
+        "美国中央司令部表示已对伊朗伊斯兰革命卫队发起主要作战行动，以色列国防军则确认打击了纳坦兹核设施，国际原子能机构证实伊斯法罕和福尔多核设施也遭到攻击。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "What we know about US and Israel's latest strikes on Iran"
+      }
+    },
+    {
+      "title_original": "En raison de la guerre au Moyen-Orient, Laurent Nuñez appelle les forces de sécurité à la \"vigilance\" concernant les ambassades américaines, israéliennes et iraniennes en France",
+      "title_zh": "因中东战争，洛朗·努内兹呼吁安全力量对法国境内的美国、以色列和伊朗使馆保持“警惕”",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNZmdwZnI5VmZsZWZTRXVlMmhnM1kyMXNNVUhVOTQtbzdIYm5mSkJtR0FZUTJ1ZF9FSlAtaHNUWjMxSmNjNFJfbmV1RU82aTVwQVpXSTBESTdvZklMRlNfeHNTOGstQjNJdW9INnN0ZWIyclpSeEM1MTVTb0RoOXhoMk5iNnlwVGw1TnhyaEhqajdtbXBZZzZUR2VVWkJqSkp0R3EtakFadDlqM3FpUlpsV0RGb2J5Y0hfQm1Ra3RyRE1YSWQ4R2pRd0w3bDdWVF9HM2VGekZzd3NqR2lXaVprUDZBWTIyS1RSdnM0REhRZFFlTFRZcEwyNl9xLWQwMGg2TEZzUExhTVduRWlXbW9qRW9uYzk2cXZ2em13UnZ5cmwzb1NGcFBrYWlZcUtPWU1ObUU5VFF2bk9CRXRJQVNpbTJMN19ZZ2lMRm5OZFBWM19RcW9LZzd5RV9QbHFjOXQza3g5eXFMTkJLVzgyLWhKd29uOHM1RHFadWNXWTJLLVI2UQ?oc=5",
+      "source": "franceinfo",
+      "source_score": 40,
+      "published_at": "2027-01-02T17:14:01+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "法国内政部长洛朗·努内兹因中东战争局势，呼吁安全力量保持高度警惕。",
+        "该警示特别针对位于法国的美国、以色列和伊朗大使馆。",
+        "这一措施旨在应对中东地区冲突升级可能带来的安全风险。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "franceinfo"
+      ],
+      "all_titles": {
+        "fr": "En raison de la guerre au Moyen-Orient, Laurent Nuñez appelle les forces de sécurité à la \"vigilance\" concernant les ambassades américaines, israéliennes et iraniennes en France"
+      }
+    },
+    {
+      "title_original": "الشرق الأوسط: إلغاء وتأجيل أكثر من ألف رحلة جوية إثر تجدد الحرب على إيران",
+      "title_zh": "中东报：伊朗战争重燃导致超过一千架航班取消或延误",
+      "url": "https://news.google.com/rss/articles/CBMikgVBVV95cUxPZ0tKZzk1N0dfMldFdUdibmlJNF80Ni1VblFxZDFDNTFUZUdfclhTMDdmN2NYX0d2RHk4NVo0UGt2aHlhTDVyNlZDZkI5QmpRZUVKcmNCU0pXRWpudFFHZEpRbUd0Nk5SYVVuNUFFUkFicVFZb0lqMjZRY0g5NFNLYkRubE9KZm9KYTItbnFoY0tjbzExTGJvV085ZUtkTDNHbEVHcFI5cEFZTzh4RGVTMWVwd1RjbVZJRXRjeF8zMTZsbkZ5bDlYdWlCTE1mLUZwdXY5ZldLR3RFRnpRODI5a3l5Y3dtV2JkRDFMQi1Vc3RubDk1dm4yakNnMWNFRlFLeGU2Yk1RUjljWjZGa2JIeWxtVmtaaUpGcjdySGpMRXBoZkRXYmc4QnVwbVZ3MTFnZnlFaEJjMWdCeE1PYlJacGh5TlF3TGxLQXBzYVdlQzdVdUpqcEFPMnQ2QmJKNFJlcnEyWE5pTDBIdlcxUWtwZFU5Q3FnSW94bldjd3ZCWkJZTnEzc1didmIxTk1hTVpnSzZyUkZ1dFA3VHd4ajNLZ3hvTm8yQjFYdmJGTnBzUXZ3WVU1aGtRZDZwVU5xZ1ozdWxmS21JRzE2YVpiaEhUWm9oSkNUUmpLSi02Q3JZamZDNF9Nb2xXQ0JKbzRoajVGVmJtUndTeDgwVjIxQ1VWQ1NlSFBjSV9IUi10MEpBdEpSV0FWcWEwVGJJcWxkVkk0YzFLU2UtYTJNb0FJdnJZcS0yUkxCTzR5cnp5eVJISzdwNXV4LUwtMHZ1blZuekh1NVZpTTVhYzg3bnpXXzdXN3lfWEFtNmlLRllsQXdKRkJLazVrUW90bW1ZV3BiRTM5Q3ZhTFhfTFdkVy1DZHY3VXln?oc=5",
+      "source": "France 24",
+      "source_score": 75,
+      "published_at": "2027-01-02T17:03:54+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "随着对伊朗的战争重新爆发，中东地区的航空交通受到严重干扰。",
+        "据报道，已有超过一千架航班被取消或延误。",
+        "这一情况反映了地区冲突对民用航空运营的直接影响。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "France 24"
+      ],
+      "all_titles": {
+        "ar": "الشرق الأوسط: إلغاء وتأجيل أكثر من ألف رحلة جوية إثر تجدد الحرب على إيران"
+      }
+    },
+    {
+      "title_original": "حرب إيران تربك أجواء الشرق الأوسط وتلغي وتؤجل 1179 رحلة جوية",
+      "title_zh": "伊朗战争扰乱中东空域，导致1179架航班取消或延误",
+      "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxPZ2VxeEhKYWd2NmhORXY0VGY5a0s1cDB3d2lKcldQT3VsWjhCcTVKSnhsU0k5R00tS1I2T0NQbUlWSzNSS21xMXhTN19yT0NXVkd4SS1QV2dmRmllXzNfR0VqcVdhVG9xQWlmM1RYdEUyTm5uWTdtYnNmWngxbnBhZTNOSHlLOGExaldTS2NQcHZ6YTBxZ2ZyTXNnN0VyQ1lLb3Atc3cwU0U0S2EzV1RBZkFmVjEyWUNZMjlQQWlWT3N2YnJtTnkwOFNTVEM4QjJtSXk4eTR0TkRraFlVOXBoczJMSEI5d0VuaXBZVkt5clVqWkludlFOems5Ulh5QXlwRmlSU1R5cENNcnpPLVBfWktRX3FlTDlmRjlkemUtLVkwSWpyTVZ6dHpJb204ZHJsb04xc2tLMFVqLWFkZnl5NnJndURDQzYtRlZWb3YyM1BMd0hELW1MRVM5LUZWM2JNd2V0LVF0S09RRWlraXlsd2xFR05rX1p2NDA4b2hwN2k2dG4xXzFMbVp2NHE2TmJRcENaelRRUnprc1hpUUh6bnZZN1FoMTJrbms2YXgzN0Iybm1ZMjlhalY2TFM5TE5adERpcnlwZ3NPN2Rvd25wdEFkVl9tLWE0WGgwZE9oSFZJS0RvSjVIbmRTMzNqV0toaUk0TmZVWlQ3MUZlcnN3R0JnR08wR0NmZ0NXY0lseGdxZEowRXJlY0VkNE5pbmU3UVRZY2MzaUczZHNzVVVWdzVpWWlGZw?oc=5",
+      "source": "CNBC عربية",
+      "source_score": 75,
+      "published_at": "2027-01-02T16:17:32+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "伊朗战争导致中东地区空域秩序混乱。",
+        "具体数据显示，共有1179架航班被取消或延误。",
+        "地区军事冲突显著影响了该区域的航空运输网络。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "CNBC عربية"
+      ],
+      "all_titles": {
+        "ar": "حرب إيران تربك أجواء الشرق الأوسط وتلغي وتؤجل 1179 رحلة جوية"
+      }
+    },
+    {
+      "title_original": "Guerre au Moyen-Orient : la France et l'Italie envoient des navires de guerre à Chypre",
+      "title_zh": "中东战争：法国和意大利向塞浦路斯派遣军舰",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYklBMi1KdzBuZ3RucXU1c1FtRElWa0JVellkZWN1cHU5QVFqREtVUVEwVTdDMS13LVRIcVEyY3ZsQ0pOdFBfRlVtNHVfVkstbHBROWJpUW5vRnBONHEyZ0xPa09MY1JNNDFKOFpDYjFfaHExb1AzbGFBRDVRaTlHT2dITmRaNmdTQU9IXzNLa1FOVzBkTXQtNlJ0R1AxaDFLblZlaWNBclNDMFBMUXU1bm9wWVlYVm5MVmc?oc=5",
+      "source": "Euronews.com",
+      "source_score": 75,
+      "published_at": "2027-01-02T16:15:46+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "受中东战争影响，法国和意大利采取了军事部署行动。",
+        "两国向塞浦路斯派遣了军舰。",
+        "此举旨在应对地区局势变化带来的安全挑战。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "Euronews.com"
+      ],
+      "all_titles": {
+        "fr": "Guerre au Moyen-Orient : la France et l'Italie envoient des navires de guerre à Chypre"
+      }
+    },
+    {
+      "title_original": "中東主要港が船舶に退避指示、イランが攻撃警告 サウジで製油所被害",
+      "title_zh": "中东主要港口指示船舶撤离，伊朗发出攻击警告，沙特炼油厂受损",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWXhTQkFSWXhITXFGZTl6Zjkzd2IyMXZkYjktRmpGWG8zX3lSN1Vzd0hRTnBmWWw3S3dyS3U3bFhoU1VzN1dLdVhUTW92TklJUU1IRjlNOU1Ib0huOW9VY01iYWJLYkV1NWVXUHFXWmJUbndPR1pibVpDR1BScXpUTEN6ZUUtSVU?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2027-01-02T15:49:46+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "中东主要港口向船舶发出了撤离指示。",
+        "伊朗方面发出了攻击警告。",
+        "沙特阿拉伯的一处炼油厂遭受了损害。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ja": "中東主要港が船舶に退避指示、イランが攻撃警告 サウジで製油所被害"
+      }
+    },
+    {
+      "title_original": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "title_zh": "什么是“炸弹之母”？这款美国武器威力如何？",
+      "url": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-02T15:20:32+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国在针对伊朗的最新打击行动中，于波斯湾的Farsi岛使用了被称为“炸弹之母”（GBU-43）的武器。",
+        "美国中央司令部确认该武器旨在打击伊斯兰革命卫队在该岛的存在，该岛被用于威胁地区邻国及霍尔木兹海峡的商业航运。",
+        "“炸弹之母”是一种重约9800公斤的GPS制导非核弹药，此前仅在2017年阿富汗行动中针对ISIS使用过一次。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "What is the 'Mother of All Bombs' and how powerful is this US weapon?"
+      }
+    },
+    {
+      "title_original": "Trump says Iran also targeted him at NATO and G7 summits: Killing me was a regime objective",
+      "title_zh": "特朗普称伊朗在北约和G7峰会上也针对他：杀死我是政权的目标",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTjdlc0xYcUFTdjZucW9OX2MwdTJyeTVkcTNBaTh3eVYzOUVfelE2WGxvVTV5bjdlWXVNOXl2VE1rakNuZUxNVktHS2N4YVYxUktFNTMxb3BMb2tteHdqanJUc2FCT0NfWUJ4LVBXMmhoaG41ZmlPSFk1RXpzX2xERE40R1p5OXlJcGxPVkN5Smc0a3M?oc=5",
+      "source": "Nacionale",
+      "source_score": 40,
+      "published_at": "2027-01-02T15:17:30+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "特朗普声称伊朗在北约和七国集团（G7）峰会上也对他进行了针对。",
+        "特朗普表示，伊朗政权的目标是杀死他。",
+        "该声明由Nacionale报道，涉及伊朗与美国领导人之间的敌对关系。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "Nacionale"
+      ],
+      "all_titles": {
+        "en": "Trump says Iran also targeted him at NATO and G7 summits: Killing me was a regime objective"
+      }
+    },
+    {
+      "title_original": "French NATO troops shoot down drone after Romanian airspace breach, authorities say",
+      "title_zh": "当局称：罗马尼亚领空被侵犯后，法国北约部队击落无人机",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFN0eFpNLW5MdnVDazM1dU80SEVqZGNyeWd3XzI1aW0tRnFzV0JidDN1ZzB4eWpMZlpyaUlOQnFTbU9QRlBnaUdWWW9ROWxfYTNKdERqdnZOLWV1bVdWWlFsTmJOV3FlbC00TXlIejFZZExnR3AxSm5oRlQ2amVVQzNQTnNZNXBVY19wY1BXSHlZekZoa2ZINjhBMGVqbU9pcTZXYnJnOE1iN2Q2MWZBYk9Rd2lsQTk5R3c?oc=5",
+      "source": "Euronews.com",
+      "source_score": 75,
+      "published_at": "2027-01-02T14:56:32+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "一架无人机侵犯了罗马尼亚领空。",
+        "法国驻北约部队随后击落了该无人机。",
+        "相关当局确认了这一事件的发生。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "Euronews.com"
+      ],
+      "all_titles": {
+        "en": "French NATO troops shoot down drone after Romanian airspace breach, authorities say"
+      }
+    },
+    {
+      "title_original": "【速報】「停戦合意が機能」とウクライナ大統領",
+      "title_zh": "【快讯】乌克兰总统称“停战协议正在发挥作用”",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HOWdCY2lhUDlSc3h3aXlTNUk4S3NvSmZrMWVqdUtCSG8xaEg3MWVybHVVVHdPZ3NXQ0ZMTmFWcWctd1ZZclRqQXlfZw?oc=5",
+      "source": "47NEWS",
+      "source_score": 40,
+      "published_at": "2027-01-02T14:20:19+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰总统发表声明。",
+        "总统表示当前的停战协议正在发挥作用。",
+        "该消息由47NEWS作为快讯发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "47NEWS"
+      ],
+      "all_titles": {
+        "ja": "【速報】「停戦合意が機能」とウクライナ大統領"
+      }
+    },
+    {
+      "title_original": "\"إلغاءات وتأخيرات\".. كيف أربك استئناف الحرب على إيران مطارات الشرق الأوسط؟",
+      "title_zh": "“取消与延误”：对伊朗战争的恢复如何扰乱中东机场？",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQNkFPclhZNHVUSU91WXo3Y2FZTl9qVi1jdG1YS1dyeW1xUkdYQUd2c29ROUFzSXFYakNTd0JWcjExa09PcElkSlptalBLYnlmU1ZBZlc1SU5HZmI4VFRmclM1cXZvVklLalZmTkdJWTU4TjhhNWd5SmIyUDc4RnJYT1BfbVI5WG9ndDFPUzlCUHpqcWU4WnZFdGxGRW5Xbi15OXZwWVdpNlZ3SkF3Q1UzN1NnQXJnNGtFVGJnUGxqS3ptY05GX0lpekdEcGpkUnZnNzJWN2xvWTVzUWU0d21icGF4UHhLRGFTNTZMVmNWUHk3QWpZU1lIWmNwalBoVDZQcEJDQmpvUUMzbDFfdm9hM1E3TnAtNlJwXzZvNTNxVjB3UVI5dWlDNF9JWldFRXdqVFFZcFJqZ3IxblZhUFJn?oc=5",
+      "source": "الجزيرة نت",
+      "source_score": 95,
+      "published_at": "2027-01-02T14:18:35+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "对伊朗战争的恢复导致中东地区机场出现航班取消和延误。",
+        "该新闻条目来自半岛电视台网。",
+        "报道发布于2027年1月2日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "الجزيرة نت"
+      ],
+      "all_titles": {
+        "ar": "\"إلغاءات وتأخيرات\".. كيف أربك استئناف الحرب على إيران مطارات الشرق الأوسط؟"
+      }
+    },
+    {
+      "title_original": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "title_zh": "杰里米·鲍恩：成功的战争有明确的战略目标——这场战争没有",
+      "url": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-02T13:33:15+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "美国和以色列于2027年新年伊始对伊朗发动新攻势，试图刺杀伊斯兰共和国最高领袖。",
+        "去年2月28日战争爆发后，伊朗前最高领袖哈梅内伊及其主要助手被杀，政权由更激进的强硬派接管。",
+        "分析人士质疑白宫关于紧急攻击理由的说法，并指出目前缺乏明确的战略目标，战争可能演变为另一场“永久战争”。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't"
+      }
+    },
+    {
+      "title_original": "En direct Guerre au Moyen-Orient : Donald Trump prévient qu'elle se poursuivra jusqu'à la «destruction de la machine de guerre iranienne»",
+      "title_zh": "中东战争直播：特朗普警告战争将持续至“摧毁伊朗战争机器”",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeUJfTFN5amhzNkl5Rm9YbE90dmZPNVdMa2FJQnFKRlJ3aXpHZG1fOGJrd09fempuMmdmbjl2SWc5QnNxYWttMldYRkhvMGIxTVZFaXUtQ3hZRS11RVppeVAtbzJYQnBQUzBIekNLdTRXNzJmMmRJVkZZdFphUWEyWk5LSHVOZXVZcy1WUDJ1LU83UDg1ZWFGLVlqOWJMZm5ORUNJNTlhaXNCX0ZRdVQyUkFGMA?oc=5",
+      "source": "CNews",
+      "source_score": 40,
+      "published_at": "2027-01-02T13:03:25+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "该新闻条目来自CNews电视台。",
+        "报道发布于2027年1月2日。",
+        "标题指出特朗普警告中东战争将持续直到伊朗的战争机器被摧毁。"
+      ],
+      "credibility": "yellow",
+      "credibility_label": "🟡 多方报道（2源）但未证实",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "صحيفة الخليج",
+        "CNews"
+      ],
+      "all_titles": {
+        "ar": "كوركيل: دبي مهّدت الطريق لنمو الجولف في الشرق الأوسط",
+        "fr": "En direct Guerre au Moyen-Orient : Donald Trump prévient qu'elle se poursuivra jusqu'à la «destruction de la machine de guerre iranienne»"
+      }
+    },
+    {
+      "title_original": "中東9カ国・地域の危険レベル引き上げ 外務省、渡航中止を勧告",
+      "title_zh": "中东9国及地区危险等级上调 外务省建议中止旅行",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00MEhFRklLb1N2dDhPMWl3NnhBWTA3SDc4YkJXckZEVi1fa3FwV19kc09JT3FxRnVOUlUyOHpTWG9rNDRJbGJ6QUN1dmMtQVQxQ2ZFTGFKSV9XUW1oOVRNdXZPbmwwemgyQlhYUA?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2027-01-02T12:37:59+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "日本外务省上调了中东9个国家及地区的危险等级。",
+        "外务省建议日本公民中止前往这些地区的旅行。",
+        "该新闻条目来自《日本经济新闻》，发布于2027年1月2日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "中東9カ国・地域の危険レベル引き上げ 外務省、渡航中止を勧告"
+      }
+    },
+    {
+      "title_original": "إغلاقات الأجواء في الشرق الأوسط وتعطّل الرحلات.. ما الذي يجب أن يعرفه المسافرون؟",
+      "title_zh": "中东空域关闭与航班中断：旅客需要知道什么？",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM3lpMU1Hd2l3MkIyaUg2Z2l2SmphcjZjVkhRdW5DbTN4bHZPNHdTaUthV0JDcWVDX1ozZHE1UkhQcTk5VG4wdWY5SjY0RmlpZzY0TnR5QngxcmxmTDFRajVkLVU0WFRaQmgzdHNSdElUUU1VMThyZHRrSUs4eThxN2Z0RmhoUkh5VWd0VDM5Y180eWtEWTRuWVhoNjNUXzF2dDVfcGpNS1o5bXFZTUVKM0t6bXduWTVJZXlHdUlRWQ?oc=5",
+      "source": "Euronews.com",
+      "source_score": 75,
+      "published_at": "2027-01-02T12:00:21+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "中东地区出现空域关闭情况。",
+        "该地区航班运营受到中断影响。",
+        "新闻内容关注旅客在此情况下需要了解的信息。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "Euronews.com"
+      ],
+      "all_titles": {
+        "ar": "إغلاقات الأجواء في الشرق الأوسط وتعطّل الرحلات.. ما الذي يجب أن يعرفه المسافرون؟"
+      }
+    },
+    {
+      "title_original": "Vols vers le Moyen-Orient durement perturbés après les frappes américano-israéliennes contre l'Iran",
+      "title_zh": "美以打击伊朗后，飞往中东的航班严重受阻",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQ3U4akdpWVlXS1c4c3NxNWNtR3EwTFJuNlloSl81ZU9SWjBXSzVYZDBCb3NtWUVuOWl5RkpKc3JyZkNfbElKODkxOWQ5SDhtOFBINWlORUFGanJ4MFN4TnZUSER4bGl3NzZSa00yemUxSklHRWFHUDFNNkVldC1XVXIyXzF2a0xwdHI2RVVWeW13VmpiOXAxclZqU1h1SzR6bE9HOVZSMjZNU21hb24tR3Z2UXBHbjFjUFh6azRDdC0xYzg?oc=5",
+      "source": "Euronews.com",
+      "source_score": 75,
+      "published_at": "2027-01-02T12:00:04+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "美国与以色列对伊朗实施了打击行动。",
+        "飞往中东地区的航班受到严重干扰。",
+        "航班中断与美以对伊朗的军事行动直接相关。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r15",
+      "cluster_sources": [
+        "Euronews.com"
+      ],
+      "all_titles": {
+        "fr": "Vols vers le Moyen-Orient durement perturbés après les frappes américano-israéliennes contre l'Iran"
+      }
+    },
+    {
+      "title_original": "فوضى تضرب السفر الجوي بالشرق الأوسط عقب تجدد حرب أمريكا وإيران",
+      "title_zh": "美伊战争重燃后，中东航空旅行陷入混乱",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tZWM1eGFIeFF2RHlXZm1udUdncE1CSzFxTk1iR2I0ZUgwakstRDVGODNtUDZZdlJNOWhmWkRUODlrcHZxbjRmQ056YV9QY3p5UjNpc0laWGpHYnN2Z0pxZERUY3Y1bDBqVi0wdUhOdC1qaF9uNlhSY0ppRGh2Y2s?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2027-01-02T11:48:44+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "美国与伊朗之间的战争局势重新爆发。",
+        "中东地区的航空旅行秩序陷入混乱。",
+        "航空混乱是美伊冲突重燃后的直接后果。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r16",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "فوضى تضرب السفر الجوي بالشرق الأوسط عقب تجدد حرب أمريكا وإيران"
+      }
+    },
+    {
+      "title_original": "Middle East conflict could tip world closer to recession, economist warns",
+      "title_zh": "经济学家警告：中东冲突可能使世界更接近衰退",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40cU45WlE1RnVhanR5dTktQy1aaHRLWW8wSVNGbWlPTzlxQU5ZcW92akxOWi1jWC1ibmphc3hQeGYzMnRyNUpya1NES1BTbl9VUGh3dGtDQU1CUms?oc=5",
+      "source": "BBC",
+      "source_score": 95,
+      "published_at": "2027-01-02T10:51:56+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "经济学家对中东冲突的经济影响发出警告。",
+        "该冲突可能导致全球经济状况恶化。",
+        "警告指出世界可能因此更接近经济衰退。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "BBC"
+      ],
+      "all_titles": {
+        "en": "Middle East conflict could tip world closer to recession, economist warns"
+      }
+    },
+    {
+      "title_original": "إير فرانس تعلق رحلات في الشرق الأوسط إثر تجدد الهجمات على إيران",
+      "title_zh": "伊朗遭新一轮袭击后，法航暂停中东航班",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtSVRNSGRKc0ZMcWVZa3BSMjJzLVZtQVNEeGFmX05ydEN2VlNYZlh1SXpWRHhEU2QtUmJfdkFFSW0wSzlLclFJelJlT3djWFFDeUlqZkFkMlFKdWFiazNiRm82T19JRV9HOFZpOWdOb3BwSm5NSk1sYTNXRXdackU?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2027-01-02T10:43:59+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "伊朗遭受新一轮袭击。",
+        "法国航空（Air France）暂停了中东地区的航班。",
+        "航班暂停是伊朗局势升级后的应对措施。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "إير فرانس تعلق رحلات في الشرق الأوسط إثر تجدد الهجمات على إيران"
+      }
+    },
+    {
+      "title_original": "الاتحاد الأوروبي: التصعيد في الشرق الأوسط يهدد السلم العالمي",
+      "title_zh": "欧盟：中东局势升级威胁世界和平",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zRkh6M05CLW45Ul9aVE5Hd0JkZy1KSGpUenRTbHhDNXAxdEtIcjl5ajQyZHFpRm1MMmlZV0xlUWUyZlZjVzM2cDBwdU1ZXzh0Z3RYY0NSTTJLTnNROUhyUjE2d1ZpTC1lZ3N6Nl9weGdWQmtBb0ZCZkl6TQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2027-01-02T10:36:24+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "欧盟表示中东地区的局势正在升级。",
+        "欧盟认为这种升级对全球和平构成威胁。",
+        "该声明由路透社报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "الاتحاد الأوروبي: التصعيد في الشرق الأوسط يهدد السلم العالمي"
+      }
+    },
+    {
+      "title_original": "法国航空：因中东局势，暂停往返迪拜、特拉维夫和贝鲁特的航班。",
+      "title_zh": "法国航空：因中东局势，暂停往返迪拜、特拉维夫和贝鲁特的航班。",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Sc0IxNHhRaHVaYWlDZjZ3OHZ0M1RfaWQ3cThQMkthd19SN0NxWEktM2Q1VmVOYWxhbXc4czUyWXBtbGctMW9nVnlvWQ?oc=5",
+      "source": "新浪网",
+      "source_score": 40,
+      "published_at": "2027-01-02T10:22:32+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "法国航空宣布暂停部分国际航班。",
+        "暂停的航线包括往返迪拜、特拉维夫和贝鲁特的航班。",
+        "法航表示此举是由于中东局势所致。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "新浪网"
+      ],
+      "all_titles": {
+        "zh": "法国航空：因中东局势，暂停往返迪拜、特拉维夫和贝鲁特的航班。"
+      }
+    },
+    {
+      "title_original": "イラン、中東の米軍拠点に報復攻撃 サウジは外交での解決を要求",
+      "title_zh": "伊朗对中东美军基地发动报复性攻击，沙特要求通过外交途径解决",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iOXBoc1gyOEljdHJMOHUydnkxWWhTa0dvNDVUWDZkZk96SHZWeEN1cXNzRUZGcVZFME1sZFdtT0lKckVnYWZaWUxPYnl2QXg3dTR2dFJJMkNlbEZOZjUwSnRrVDVuaWkwU2UwbA?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2027-01-02T09:28:52+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "伊朗对位于中东的美军基地发动了报复性攻击。",
+        "沙特阿拉伯要求通过外交手段解决当前局势。",
+        "该消息由日本经济新闻发布。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "イラン、中東の米軍拠点に報復攻撃 サウジは外交での解決を要求"
+      }
+    },
+    {
+      "title_original": "米・イスラエルのイラン再攻撃、中東情勢への影響は 識者の見方",
+      "title_zh": "美以再次攻击伊朗，专家分析其对中东局势的影响",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qMk5IR2lqamtNU2JkT0dNblFvVVNEX3B4clRRZ0JndUFPQjkxcFN6LXFON1F3VTQtNm1vNFUxX2o3NGVuLWpVRXBvSkY4MWZ5NFZIRHZvc0h6ZGJJWTZ2dlBLX1NITjVFUnZEbA?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2027-01-02T09:25:59+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "美国和以色列对伊朗发动了新一轮攻击。",
+        "日本经济新闻刊发了关于此事件的报道。",
+        "报道中包含了专家对中东局势影响的看法。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "米・イスラエルのイラン再攻撃、中東情勢への影響は 識者の見方"
+      }
+    },
+    {
+      "title_original": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency",
+      "title_zh": "对古巴和伊朗的打击证明了特朗普跛脚鸭总统任期的危险性",
+      "url": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2027-01-02T09:01:35+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "特朗普下令对古巴哈瓦那港和伊朗发动空袭。",
+        "这是65年来美国首次对古巴采取军事行动。",
+        "这些军事行动发生在共和党在国会选举中历史性失败之后。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Strikes on Cuba and Iran prove the dangers of Trump’s lame-duck presidency"
+      }
+    },
+    {
+      "title_original": "Does NATO Article 5 guarantee real military assistance?",
+      "title_zh": "北约第五条是否保证真正的军事援助？",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSGdyWnljSWNzUjZ3OXJ4MVF0eV80MG9pbVJQRzRaSExHMmJzcDJ1V0FqWk5PYlpoMm1KWi10c05NSU5iNWJLM2V5VVMtVkVQVk5MTFFlNnFHbTRhc2pHLTdtQ08ySFhNTjdpMTVxanByeGtvdkNwUTFDX1VSakxPVS1zcDRVWkdNUGtrQTRHMlN3UVFOQlE?oc=5",
+      "source": "Defence24.com",
+      "source_score": 40,
+      "published_at": "2027-01-02T09:00:05+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "Defence24.com发布了一篇关于北约第五条的文章。",
+        "文章探讨了北约第五条是否能够提供实际的军事援助。",
+        "该新闻条目仅包含标题和来源信息，未提供具体正文内容。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r24",
+      "cluster_sources": [
+        "Defence24.com"
+      ],
+      "all_titles": {
+        "en": "Does NATO Article 5 guarantee real military assistance?"
+      }
+    },
+    {
+      "title_original": "中東危機再燃、年明けの株式市場に高まる警戒 4日に東証が大発会",
+      "title_zh": "中东危机重燃，年初股市警惕情绪高涨，东证4日开市",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxVllqMXJmNE9pemEyT0ZEUDdqUzM5UHpLT2NMY0hqWXhDMC1yUEJ4cEFTOWk2aTQ1a3lMcWxlX0J3ZHF0SWJfU1JvZkl1LWlKYWo5dGprc1k2VENYNHpBeWpoaUJUaU1KWmQzag?oc=5",
+      "source": "日本経済新聞",
+      "source_score": 95,
+      "published_at": "2027-01-02T08:31:17+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "日本经济新闻报道称中东危机再次爆发。",
+        "年初的股市因局势变化而警惕情绪升高。",
+        "东京证券交易所将于4日举行新年首次开市仪式。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r25",
+      "cluster_sources": [
+        "日本経済新聞"
+      ],
+      "all_titles": {
+        "ja": "中東危機再燃、年明けの株式市場に高まる警戒 4日に東証が大発会"
+      }
+    },
+    {
+      "title_original": "Iran sped up chemical warheads, plotted to kill Trump at NATO summit in Türkiye: US intel",
+      "title_zh": "美国情报称伊朗加速研发化学弹头并策划在土耳其北约峰会刺杀特朗普",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMXdCQ1dSV25oTXpkWG1Mb3V6akJhbTFIZ3dzbnVJeFZiUTNoanZLajVST25BcVBVUWhHcGdudXUyYmR0UzFwbXc3bVNWMFRBRlk0NF9XSHlpb2oyU3JjeE1jVGV1S3hXekIzMk5rcjhJTGNCaXRKazNsYU8tUGh2Z29XaC1xblpaM3VhUno1d2VqTXlnbk5pRGJpVTFXVWh1M0d5X2ZhSE5sZlotUXQ5elBmZ25UYmV6VkhnQ2xFNXRtNGtHWFJz?oc=5",
+      "source": "Türkiye Today",
+      "source_score": 40,
+      "published_at": "2027-01-02T08:13:23+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "美国情报机构指出伊朗加快了化学弹头的研发速度。",
+        "情报显示伊朗曾策划在土耳其举行的北约峰会上刺杀特朗普。",
+        "该消息由Türkiye Today报道，来源为美国情报部门。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r26",
+      "cluster_sources": [
+        "Türkiye Today"
+      ],
+      "all_titles": {
+        "en": "Iran sped up chemical warheads, plotted to kill Trump at NATO summit in Türkiye: US intel"
+      }
+    },
+    {
+      "title_original": "Trump incendia Oriente Medio y lanza junto a Israel un gran ataque contra Irán",
+      "title_zh": "特朗普点燃中东战火，与以色列联手对伊朗发动大规模攻击",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR09uUzVEUEpQVU9DUTRxcEFjdm9wTFU2cS12OVBKSDQ0MTVLRGdDWVhHT2VDVF8zZmpubzBIRHQ0bGszM3ZRTUJfTWhFb19LV0Zyb0diT0pnWU5fNmtmeWR4cG9oeEZ1QlVJeFk4OUhkUW80SXRmbWEwLXQxQkNDNng2RXV1eUJwUGVjVUlETUZOOFpyS1Uzem1xNlhtR09NRFHSAacBQVVfeXFMTThEOVJWanpHUW9lTWtSdktRc01yVHZiNHpYRHphMWZqUG9VdC1uY2Jpc2wxN05UaGpWM0N5d3lXNGZxeXFHcWVEd09mcVNRZUlwZm1JZTZpLVd3TmRLSGczb2gxT3NJOERzV3pzcmVqRXVtVzdjd0hjcDlGVFA3NGFwNVd6QnotU3lETU5yeWRlbk5Gb0F2eEhCT2VXMXBZMGsyTHU0RGs?oc=5",
+      "source": "Diario Público",
+      "source_score": 40,
+      "published_at": "2027-01-02T07:59:11+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "Diario Público报道特朗普引发了中东地区的冲突。",
+        "特朗普与以色列共同对伊朗发动了大规模攻击。",
+        "该事件导致中东局势进一步紧张。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "Diario Público"
+      ],
+      "all_titles": {
+        "es": "Trump incendia Oriente Medio y lanza junto a Israel un gran ataque contra Irán"
+      }
+    },
+    {
+      "title_original": "外務省「中東情勢が急速に悪化する可能性」 周辺に注意喚起",
+      "title_zh": "日本外务省：“中东局势可能急剧恶化” 向周边地区发出警示",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1waV9ybUNReEJTaWd4cnFaenF3YUQxRHZXaERTazFQSEl0cnhRclBudG43d3BoY1M3S0dhbHN2ejY5ZldPdEUtOFhTX0FQYUV4cnRwT0tyQTBvdUdMazA4T3gwcE1uNGJL?oc=5",
+      "source": "毎日新聞",
+      "source_score": 40,
+      "published_at": "2027-01-02T07:49:37+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "日本外务省表示中东局势存在急剧恶化的可能性。",
+        "外务省向周边地区发布了安全警示。",
+        "该消息由每日新闻报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r28",
+      "cluster_sources": [
+        "毎日新聞"
+      ],
+      "all_titles": {
+        "ja": "外務省「中東情勢が急速に悪化する可能性」 周辺に注意喚起"
+      }
+    },
+    {
+      "title_original": "比特币、多只个股暗盘直线跳水 中东局势突变引发市场动荡",
+      "title_zh": "比特币、多只个股暗盘直线跳水 中东局势突变引发市场动荡",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BNXVrNWNmcmNvb2xQd0UycGE2TG1VSWZQVFpEdDBBU2lDTjBKQnVjOWs3UkVFZEtRbUYybl9jV1cwNEFLNF9EMUF0N2hJbmZ2dllBbE92S2x3V09zU0p1U055REhRMUZFYU1idnM2cUo?oc=5",
+      "source": "中华网",
+      "source_score": 40,
+      "published_at": "2027-01-02T07:15:50+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "比特币价格在暗盘交易中出现直线跳水。",
+        "多只个股在暗盘交易中价格大幅下跌。",
+        "中东局势的突变被指为引发此次市场动荡的原因。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r29",
+      "cluster_sources": [
+        "中华网"
+      ],
+      "all_titles": {
+        "zh": "比特币、多只个股暗盘直线跳水 中东局势突变引发市场动荡"
+      }
+    },
+    {
+      "title_original": "رئيس الوزراء الهندي يحث على ضبط النفس في الشرق الأوسط",
+      "title_zh": "印度总理呼吁中东保持克制",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mWUxyZ0tNUExINk0wc1JUSmRhbzlXVF9NZVBSdTlMeFprRk5xNllFeGdtUlkwdVFJeGJ4bzR3LVAwSUs4RXlDeW56ZFVjcnZOSDhoRHJhSnJxbmc?oc=5",
+      "source": "البيان",
+      "source_score": 40,
+      "published_at": "2027-01-02T07:11:00+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "印度总理针对中东局势发表了公开声明。",
+        "该声明呼吁相关各方在中东地区保持克制。",
+        "此言论旨在应对当前中东地区的地缘政治紧张态势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "البيان"
+      ],
+      "all_titles": {
+        "ar": "رئيس الوزراء الهندي يحث على ضبط النفس في الشرق الأوسط"
+      }
+    },
+    {
+      "title_original": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "title_zh": "米利班德警告2027年世界因“无人真正掌权”而危险",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-02T06:01:22+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "前英国外交大臣戴维·米利班德警告称2027年对世界而言是危险的。",
+        "他指出在一个“没有警察”的世界里，局势非常危险。",
+        "他引用了美国对古巴的打击以及俄罗斯入侵乌克兰作为例证。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'"
+      }
+    },
+    {
+      "title_original": "专家：中国核力量扩张及台海军事活动凸显美国面临的威慑挑战",
+      "title_zh": "专家：中国核力量扩张及台海军事活动凸显美国面临的威慑挑战",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnBmUllpTGZXeG1XY3JXYkRwZW16cTNvNUZDUU84SG9oYTQzbGZjVXhiVmZLeE1lcHRGMUhzTXliTWlnUUJRVGk4b0tGM1ZUVERPTjVEV1RfSnRWRGIwUllpU1BoRWNWVV8tNHB4dkwwREtPR2E2M0JXd1B6RlpMRG9nS2lmbVhm0gGLAUFVX3lxTFB0WlRtVzlJc0F1S3dPVTlyQVhmM1A4bkdlQ2xJM250cU4tV1ZGb3pxb1BCZHZSZWtpdFNlU3RxVW1ZOHRHVDlmR2IyLWwyUks2Qmpxa1dPX1N2TFByRWxTV0tRak5zeWhCZG81T1dhTXJ2VHhxS0xTRkpJX0gzU2VYbFBHTkVXdWxEWDg?oc=5",
+      "source": "美国之音",
+      "source_score": 40,
+      "published_at": "2027-01-02T06:00:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "专家指出中国的核力量正在扩张。",
+        "专家同时指出中国在台海地区的军事活动增加。",
+        "这些动态凸显了美国在威慑方面面临的挑战。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "美国之音"
+      ],
+      "all_titles": {
+        "zh": "专家：中国核力量扩张及台海军事活动凸显美国面临的威慑挑战"
+      }
+    },
+    {
+      "title_original": "¿Puede la OTAN contener la escalada rusa?",
+      "title_zh": "北约能否遏制俄罗斯的升级行动？",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUGtsTGVuekRkekRuTTdIY0R3RE1YTktUR1JQRGxtVTRMVEZfTzg5NVhqLXNWS3Y4RnQ1ZkdkaHh1OVg0cElMeHk3d040bkxOUlRuMXltMmV1a1kwbE9kZ3JKckUzeEI0Q3lxWnNsRXR4SEw5dXR0My0telRjUVFjdUpqR1V0c2pHdXctdF9GY29DNVhN?oc=5",
+      "source": "Infodefensa",
+      "source_score": 40,
+      "published_at": "2027-01-02T05:30:28+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "媒体文章探讨了北约应对俄罗斯局势的能力。",
+        "文章核心议题是北约能否遏制俄罗斯的行动升级。",
+        "该讨论聚焦于北约与俄罗斯之间的地缘政治对抗。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r33",
+      "cluster_sources": [
+        "Infodefensa"
+      ],
+      "all_titles": {
+        "es": "¿Puede la OTAN contener la escalada rusa?"
+      }
+    }
+  ]
+}
