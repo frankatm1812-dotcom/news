@@ -1,8 +1,558 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-01T18:54:39.901341+00:00",
-  "count": 35,
+  "generated_at": "2027-01-02T03:27:26.577616+00:00",
+  "count": 62,
   "articles": [
+    {
+      "title_original": "ウクライナとロシアの年末年始の停戦終了、この期間のロシアの攻撃で6人死亡とウクライナ政府（BBC News）",
+      "title_zh": "乌克兰与俄罗斯新年停火结束，乌政府称该期间俄方袭击致6人死亡（BBC News）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9keEN3NklnOGJ0R0dzUHA3Q2VYbDRuSm1SR1FrLXRobVR4T1dvOE94MmF1MjNBMGJWaUNIVWItdkhPck5DeE9IMXZiQ1NRLTN0ZW80b0VJeDZjejhNSjMtbWZGQXpLSkNMWEZ4RnBmQkgzQkpNSkZZT2VaUUFwQVk?oc=5",
+      "source": "Yahoo!ニュース",
+      "source_score": 40,
+      "published_at": "2027-01-02T03:14:00+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰与俄罗斯之间的新年停火协议已经结束。",
+        "乌克兰政府表示，在停火期间俄罗斯发动的袭击导致6人死亡。",
+        "该消息由BBC News报道，源自Yahoo!新闻。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r0",
+      "cluster_sources": [
+        "Yahoo!ニュース"
+      ],
+      "all_titles": {
+        "ja": "ウクライナとロシアの年末年始の停戦終了、この期間のロシアの攻撃で6人死亡とウクライナ政府（BBC News）"
+      }
+    },
+    {
+      "title_original": "La visión geopolítica para 2027: El giro a la derecha, los 'hilos' Trump en Hispanoamérica y los planes ocultos de China",
+      "title_zh": "2027年地缘政治展望：右翼转向、特朗普在拉丁美洲的“线索”及中国的隐秘计划",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ0pmNm9idkF2MVlHZjQtWlFXTG5lRW9yVnVGR1d5R0ZwQXg4WGI1eDRjQUp0SGJmRmZyOHE0YVRGek5JNm5veElZaVhnVnBjME9lNURjM205R0xxQWY4RXdLOVlZZEl1NXJodlprM1NVamZjcXlucHlJSlNMMGlNTllvSGZrMHVjMDZXOV9rUk01YXhCSk9IMFBYLW1QalFEWXVMTUFrdGN3ZE9EOUZmbUdZbDRwalQxSWJOOTFSamFSek9v?oc=5",
+      "source": "El Cierre Digital",
+      "source_score": 40,
+      "published_at": "2027-01-02T03:00:02+00:00",
+      "language": "es",
+      "topic": "地缘政治",
+      "region": "东亚",
+      "facts_zh": [
+        "文章分析了2027年的地缘政治形势。",
+        "内容涉及政治右翼转向以及特朗普在拉丁美洲地区的影响。",
+        "文章还探讨了中国的隐秘计划。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r1",
+      "cluster_sources": [
+        "El Cierre Digital"
+      ],
+      "all_titles": {
+        "es": "La visión geopolítica para 2027: El giro a la derecha, los 'hilos' Trump en Hispanoamérica y los planes ocultos de China"
+      }
+    },
+    {
+      "title_original": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+      "title_zh": "特朗普在国内权力减弱之际，对伊朗发出疯狂而激烈的言论",
+      "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+      "source": "The Guardian World",
+      "source_score": 75,
+      "published_at": "2027-01-02T02:24:40+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "特朗普在Truth Social平台上发表了一篇572字的声明，宣布重启对伊朗的战争。",
+        "该声明发生在对古巴进行导弹袭击几天后，以及民主党控制的国会开始开会前几天。",
+        "文章指出，特朗普在国内权力正在减弱，同时其外交行为被描述为一种“疯狂理论”的体现。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r2",
+      "cluster_sources": [
+        "The Guardian World"
+      ],
+      "all_titles": {
+        "en": "Trump lashes out with madness and fire in Iran as his power grows weaker at home"
+      }
+    },
+    {
+      "title_original": "إيران تستنفر قبيل ذكرى الاحتجاجات الدامية",
+      "title_zh": "伊朗在血腥抗议纪念日前夕进入戒备状态",
+      "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNQjFfX0RRVjMxVF9PZWVuV1FZMHdnZk9vbjlLallJWXpxM3FtTmVtZ2NIYkxOeHJOc2xYUm41ODBGeGt4ZWEtUV8tbVE3NE5uZ0ZIVGZya3lhSy1hb0hRZnJXeWgwNUxmemNOYUdYOEE1Mm9YR3h2RWpfaGZNQ0JjWHhsU0pnVkhVNXFUS0dYTnQyX2lEV01NNjNheFpsckplVGtWR0htOWFFVlFuTmpzcHAySUZjMVk0OThXODdNejdHSVE2VzMwVHJmM2RJcFZxMVlmYUxsYW8xNC1nZWIwdjctZGlQejRUaDhmNnMySUVRZEpuWm1MU0QyRjRXQ2M5aUpUOG5BMDNicjlTYXRSelhidlF1NGxIajhKLU85UU45RG9yZEgweHJTTWlpRUJKRWE1U2Zjd01NVkdBeVkxbEVNQTRLZ09qMklMakpHYUVrbXVkaU1iSURJckpPN0drUVVnOE1UYmxlRzdjdWNCVVUyNGdWYm96N0JYLVo2R0VpMC1zMl9BUnRJOXBEMllfSFIxRTFfcmZNN1RXVVJ0RDRvZWxwU3BRRUU3QUNIZXdxMWc3Rk9vSmtJOXQ5SDZSemc?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2027-01-02T02:04:20+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "伊朗在血腥抗议活动的纪念日前夕进入了戒备状态。",
+        "该消息由中东报（Al-Sharq Al-Awsat）报道。",
+        "报道时间临近2027年1月2日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r3",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "إيران تستنفر قبيل ذكرى الاحتجاجات الدامية"
+      }
+    },
+    {
+      "title_original": "الأردن يتعامل مع صواريخ اخترقت مجاله الجوي",
+      "title_zh": "约旦应对侵入其领空的导弹",
+      "url": "https://news.google.com/rss/articles/CBMirgRBVV95cUxPVHVITFpNM3NGSlpnLU9SMWVPajVsdWZBSklVMk1fUDJUY2NFdHR0THUxZHI5QUx2TzBtN2sxbVd0enVmZ1pqZVY2QVhmSVVpblNBcGdvaUVXNnpCSThpcUhqdzZfQ25UWlJLWGZoN2VzQkRFOEEtT1NGYkpTRGVzdXBqdHYtT2NueGZIdzlZckNNdGEwbjlSX0I0NWVLdjI5bG9vTUgyd1lhVjZGVjAySlBDbDliQnlNRG9ERV9OemtoSzNyRHlVWUhtU1U3UkZoYmdCNmR5R3c2TG9adUpDTHc2VXB0UGlRaXE0MVR5dndTMFBrNTZSOUpHd2E3cmJQVEZJaTJDSGxWQjVCcVFxNjBBSHcxT2dhNnJRcndLbUg0Yi1ra1g3NzRaQU41NVJ4SEVCeENfSzU2dnhwRWc5UVh1VWdCNmNRV0tKYXpnQWhxUWhQcXN2blZFQ0VWVGh4SVQ1dnE3SDZKemMwUktmUXFLYXRpM0hTcjJ4dHUzUFlJNHFCbFVBa0Vwcy1CUGdFMXlvX2JlT0JhWGJfVVVJckxXXzkzMzFVSEJiM0pKNEZINU1WLUV5ejI3MHZ6a0tSWG51QW5LNUFFVURlT21BRU5Uemdzc0JkRTVndlhLR2g1NjhFTjd5MWtCbzN6LTJEV3lGbXRGWUxEMmlQSGRVdDI5WkQzRVVmTmhfQW8wR19OQ0JWWGctRzR0UlgwTUV6b3psZ2dnVENEWDFKRmc?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2027-01-02T01:49:58+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "约旦正在处理侵入其领空的导弹事件。",
+        "该消息由中东报（Al-Sharq Al-Awsat）报道。",
+        "报道发布时间为2027年1月2日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r4",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "الأردن يتعامل مع صواريخ اخترقت مجاله الجوي"
+      }
+    },
+    {
+      "title_original": "إيران تعلن بدء الرد على الضربات الأميركية - الإسرائيلية",
+      "title_zh": "伊朗宣布开始回应美以打击",
+      "url": "https://news.google.com/rss/articles/CBMilARBVV95cUxNcC1Ea3A1bGdiSnlSdmJ2Z09jUFp2T1NNRXlsdGF4bUd5eWpiRG12QTlma1U3VmZrMDJjSk0tcVQtS3hJRzB5LVU5MmlacjBlZi1DOTBralQ3OG4tR0lyWERIVzlVek0tZnRKekVFUkg0X0hGSGpGR2tOeVlVZzdubzE2clp0b2twdmt6c1NhZjJfSG1Uc1lGSHpxaktFdHhhVlBRbm1LbTE5eUxpaEw2WGNIN204eVNwN1YwWGxfRlBSdVhMNmE5YkJiRE9rNWoxN0tfSnMzOGNXYWV1aXZ3bU9CQ0VIcXFtME81aWhQNjNWTFRSVUNVU2dveWI0U2hkd2RSNV9LZ1UyOWxjZk9iRHp0M1ZXQ0NUTUhjRWRqMmJmeWJTVjdURXUzdVpvVzVJMFFndXRmWmVlOUg0NExMUk9RM1VHZDA0MHVURWc5UUZKd29jZndLam10ZWItMTJZM3ZaZ1JHbXd5aWhQcWJNaEszTkQ0N29MSTdBZHF4eC1lOGpUemNHbGVqUTlCTGx0Q3Nlc2pybmRDY1U5MVdFamFRakh6X3ZDYnhuajNja0FydXR1cUJKNnA3Y1Uzb2xRSzl2VzlrdFFWdWVpcmZPOXN3dXNYaEJwX2xfa3NzRklLaFV4aE5CNGJWTXpQZU94LUxxSnVOTVZEdVVXa1djeDVkNnItSm01Q2tObXBTc0h6Yl9l?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2027-01-02T01:49:40+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "伊朗官方宣布已开始对美国和以色列的打击行动进行回应。",
+        "该声明由伊朗方面发布，标志着冲突进入新的阶段。",
+        "消息来源为中东地区媒体《中东报》。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r5",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "إيران تعلن بدء الرد على الضربات الأميركية - الإسرائيلية"
+      }
+    },
+    {
+      "title_original": "«الشرق الأوسط» تكشف عن نسختين متباينتين من «وثيقة حصر السلاح» في العراق",
+      "title_zh": "《中东报》披露伊拉克“武器垄断文件”存在两个不同版本",
+      "url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxOczZXbjZodExYaVNXZGVpUFJZcDRpUDJPNHZsUzNLdW9ZVmpjaUNfbjgzQm9uNmpzVE4xSXhYbDVaczdiRUVCcHJNSGJMcnA3cDNQVVNsTWZsQWE5cmVDMTZyME9qRVNCNTNvRUREWTFpRlRucHI0Ulh1N2JkYWszVktyOXM3eDloVTFWcXlQQWE0WXlaYW94eUtSdHJhaWdBc1Y3Q2plSXUxVE1LZ19VVHBHQ1NWLTRmN185YWV3OUNfV1g1LVhlNWtOOG8tM0x3WWxDdGl5SkpQQmphd2xMVnFicEZyWlU4VVZyLUxkTUhYVlZZWU1fSThQNzhFN19MWVNtVjFuS1lfRlF0NW9PSWNucFNaZU5aR3RVdUF6eFlJUlNWa2hkaVV5ekpTYjRqUUs3aXRfRUtkUFh5T2RNaVZkZjVKTEh4MnNjeGNDRUtKWGZoemNPaG9MbFBZaUQyMjdFWllvZFlST1dmMzU4b1BhWnh0SXRYczBiaDNBWUtWdWc2THFLaHFvSjYzZm1IM3NBcS1lOUJWNUdraGx0WjZPWmxjb3VDQ045RkxpTE55TndqTnpvbTVMdnFRY3pXaDVQM3lRcnpZMC12THFjbzloRVBRcUh3MnpVZl9HdEdESlpXMkEzbG8waWRaS1g2SnE3ZE9SdUo0RDdRYmFWX2pNbEstM2QtRkZWUmREQVFkaDN3ZXRiRXJ6cmRCVlRHdXVrUEhOWHZFLXJtUXl3N2FuMUZ5Q2RzTElSS3BIYmRrSkhCUDJzdGVFOXFTS2JwV3pRaDJuQ0JnbUUwWThCcU52WjlMZ19wUVRpcHpmSnEtT0JJQWlKbzBNWkRWZWc1ajZDZ3ZiUmxZdkpWQWFxb1NqbTAwVzdJU1BNdWpuT0M0TWs?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2027-01-02T01:17:25+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "《中东报》披露了关于伊拉克“武器垄断文件”的两个不同版本。",
+        "这两个版本在内容上存在差异。",
+        "该文件涉及伊拉克境内武器管控的相关议题。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r6",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "«الشرق الأوسط» تكشف عن نسختين متباينتين من «وثيقة حصر السلاح» في العراق"
+      }
+    },
+    {
+      "title_original": "بعد اتهامات أميركية بمساعدتها عسكرياً... إيران تنفي تزويد كوبا بأسلحة",
+      "title_zh": "美国指控其提供军事援助后...伊朗否认向古巴提供武器",
+      "url": "https://news.google.com/rss/articles/CBMi7wRBVV95cUxON19XNFhkWDhtSDZkRW9PUTBZdEZSbHMwNWxqSTRWOENRREZvMVZrN2RaM0JJNVcwak5jU3NCUEk5NDJTb3lQZ2FHcVBldjFOQzhOTUNjT2JuM3VZWkdQQmRGZUNPczJLb0VXOGtTRHZ0aWZFem9oQzZQeGgyendLRWxzUHUyejdZaHgzbnZPLWJpWjFtSW13ckhIVTRnbXB6Ul9PRktZanJ1dEx6WjhSM1pCZ3RiSTdnM1djTFMzakxNVFYydUIwVmpIRkZ6ZzUycUE3TFhMOGdKdmlzUkpKdndVd2dvLTRUOVVoakJvdWhHMFJWVmJJZjNJNjdvOVFOc2NkaVhOUkxtYmJKTlBIUmI3eVkxYVlQZEV5RVloV2tsSXZPWXA1ZUVPc1FPZ1FmNEhBajE2ZEg3eVU1MVRJWm5kSU1hNzRyZTF1RUs5LXZrTDlVUFgxd3luNXBKUjltdllOU3Nad1lKazVucTFWVkFWZjRuNXFlZzNoeGRzVGtlT0dKcm1icGVkRjJpelR4RjM5VWtvTGRsS1BMX0xzOGlwVTdxSmU4czBTOEFPRlBJVEZUR0FoOGQ2cElWUXBVMmxhMy1uVmJrbGdEZ0RVb2pxQTdGaXRsekZzUjNLNlBMSWxtSmpQY1RBRnNfdUZadVJsM1AxRnlQQXZEeDhsX2FmT2lZWXMya0dVU3FNNmxwZFNSN094dkxmM3AxbFNYOXRJNWxMMVlzSC1WV1QzbUNuTnBNQkJNVVNBdHdLRTM0a2JOeEd3MTRnOWVHcHc2aFpJbVRPUkh0b0szYmtaWmRMOGp5cjNpRGQ3WUE1aw?oc=5",
+      "source": "الشرق الأوسط",
+      "source_score": 40,
+      "published_at": "2027-01-02T01:06:12+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国方面指控伊朗向古巴提供军事援助。",
+        "伊朗官方对此予以否认，称未向古巴提供武器。",
+        "该事件涉及美伊古三国之间的外交与安全争议。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r7",
+      "cluster_sources": [
+        "الشرق الأوسط"
+      ],
+      "all_titles": {
+        "ar": "بعد اتهامات أميركية بمساعدتها عسكرياً... إيران تنفي تزويد كوبا بأسلحة"
+      }
+    },
+    {
+      "title_original": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends",
+      "title_zh": "乌克兰战争简报：新年停火结束之际，基辅和莫斯科互相指责多次违反停火协议",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
+      "source": "The Guardian",
+      "source_score": 75,
+      "published_at": "2027-01-02T00:39:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "随着新年停火协议结束，乌克兰战争局势持续紧张。",
+        "基辅方面指责莫斯科多次违反停火协议。",
+        "莫斯科方面同样指责基辅多次违反停火协议。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r8",
+      "cluster_sources": [
+        "The Guardian"
+      ],
+      "all_titles": {
+        "en": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends"
+      }
+    },
+    {
+      "title_original": "بريطانيا تنصح بعدم السفر إلى دول بالشرق الأوسط",
+      "title_zh": "英国建议不要前往中东某些国家旅行",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JWS1LTjlwZzRGRE5DQWlYY245bXlhUWxpUlp1NlZ4Qjl0bThUM3lZTXlua0tES1ZZb2ZiYUhJbVZNMWNHTjU5UlBncG1fbDlvTExsLXF6NmpseU55Mm4xbzFWX2FTcjhnTnBMYWZNX0FPT1FoMlBRZExoWQ?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2027-01-01T23:51:46+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "英国政府发布了针对中东地区部分国家的旅行建议。",
+        "该建议明确指示公民不要前往这些特定国家。",
+        "此消息由路透社报道，反映了当前中东地区的安全形势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r9",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "بريطانيا تنصح بعدم السفر إلى دول بالشرق الأوسط"
+      }
+    },
+    {
+      "title_original": "رئيس وزراء بريطانيا بحث مع ترامب أوضاع الشرق الأوسط",
+      "title_zh": "英国首相与特朗普讨论中东局势",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QZnQxZEVJSjZpanByQjY0REQ1VEVPZWluSzRGcmp5LVVsS0F2TEJwQzE5d1NMMEVicU5OTVpFMGgzb0d3SjhPUERkTW5yeXFUM0s3cGhudzNaczVnX2VweGF6b1MzRjMydEtZNzdoejExSGl1OUwxSEo0Yw?oc=5",
+      "source": "Reuters",
+      "source_score": 95,
+      "published_at": "2027-01-01T23:46:11+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "英国首相与美国总统特朗普进行了会谈。",
+        "双方讨论的主题涉及中东地区的局势。",
+        "该消息由路透社报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r10",
+      "cluster_sources": [
+        "Reuters"
+      ],
+      "all_titles": {
+        "ar": "رئيس وزراء بريطانيا بحث مع ترامب أوضاع الشرق الأوسط"
+      }
+    },
+    {
+      "title_original": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "title_zh": "新年停火结束后乌克兰全境发布导弹警报",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlptQlNVZFZMQWg2YUV6VEh2TGlISmcxTm0xdjZuZHkwdG5sQTRCb2pLVFBXa2JTSUJKci1FemdxWnZJQ18wSHlZNUtfVmlJdjU0d0hfN1JDWnJta0J2NTN4cmRieXRoS0JJeC1CcFhLeC1ESV9iQnIyMUpoY2E0WUt3RWdVSTJMUUFleE1LSzdEVjJEQVdpT002aDFQOV9pcGJ6eTVNWjRZUdIBrwFBVV95cUxQWFJZRHVaZkNlbk1jRHllXzF4M3ZlMUFWdjRkS3Z4X3ByQmZDb1poY0tDQm5TTUhvSHNBMS1odFh5Z083MDhvUFNDbnI0TEd0cnJkWUlwRHFRRk9vN3RPNjhhamVJMmtGY2ZUSmR5d2NjbHkzOEE4eXhuaEZQd2g3VVdxbWYyeUZDMzdmckJ3MjdGbzVjTng5WXllcVZUZXFXUUtscmtRTnN4cnN1ODNF?oc=5",
+      "source": "Al Jazeera",
+      "source_score": 95,
+      "published_at": "2027-01-01T23:44:39+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "乌克兰全境发布了导弹警报。",
+        "这一情况发生在新年停火协议结束之后。",
+        "该消息由半岛电视台报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r11",
+      "cluster_sources": [
+        "Al Jazeera"
+      ],
+      "all_titles": {
+        "en": "Missile alerts issued across Ukraine after New Year ceasefire ends"
+      }
+    },
+    {
+      "title_original": "Ormuz et Moyen-Orient : l’OMI confirme 192 incidents maritimes",
+      "title_zh": "霍尔木兹海峡与中东：国际海事组织确认192起海上事故",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWDcwak5DaTFrZDRNVm5FMEVlR0hVUmpNYjdCaFJPbUplc21GdW93NHpVV0pEdE1hdjdueVpsaDBkRnNPb2ZrVlpMT2NpaHhaTlh5UjVMMEVDaTBrRTdqZW13S2FneExabUxvR2dPMjlNczZQS3RaN2Jma0dmUzdFdmVnZklVbkV2YlE?oc=5",
+      "source": "Libnanews",
+      "source_score": 40,
+      "published_at": "2027-01-01T23:19:39+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "国际海事组织（OMI）确认了相关海域的海上事故数量。",
+        "确认的海上事故总数为192起。",
+        "这些事故发生在霍尔木兹海峡及中东地区。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r12",
+      "cluster_sources": [
+        "Libnanews"
+      ],
+      "all_titles": {
+        "fr": "Ormuz et Moyen-Orient : l’OMI confirme 192 incidents maritimes"
+      }
+    },
+    {
+      "title_original": "Guerre au Moyen-Orient : les États-Unis et Israël frappent l'Iran selon des médias américains",
+      "title_zh": "中东战争：据美国媒体报道，美国和以色列打击伊朗",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPY2toWGZkTDJPMFhfV1RjX3Z5bWV3ZkwxRm1rYWxtZDN1SXJpRV9tZWl3ZEtqMHgyOTk0TzVQRjVmdlp4VXBCWXJqODI3dVY0N1VSVDN0V1l4d1JRYzVMTjZCbVpBZzhxRUhuMndxcFRYeUZtWmhwOFFSTk9RTFhGdEJ6eVhiQjQ5VGwyLTlsNERpUUdVVU1SLS1wQmtxd2FoUkNsUEFzOXZmUDZ1RnhrQlZrSVl5bzVUSXZLel81ZU15R0NWRHhVWWNyTzc3SkFySUczSkNlaGJDMG9vQnFqQzg2cWpSMENQU0pxS0xHSXJhSk5FM19zbUVzeXJXTlVYQ0E?oc=5",
+      "source": "BFM",
+      "source_score": 40,
+      "published_at": "2027-01-01T23:16:09+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "据美国媒体报道，美国和以色列对伊朗实施了打击。",
+        "该事件发生在中东战争背景下。",
+        "该消息由BFM电视台报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r13",
+      "cluster_sources": [
+        "BFM"
+      ],
+      "all_titles": {
+        "fr": "Guerre au Moyen-Orient : les États-Unis et Israël frappent l'Iran selon des médias américains"
+      }
+    },
+    {
+      "title_original": "Conflit au Moyen-Orient | Les États-Unis et Israël lancent de nouvelles frappes contre l’Iran",
+      "title_zh": "中东冲突 | 美国和以色列对伊朗发动新一轮打击",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYTI0Tm5aenVVR0sxSlVuUGFkdm5iQzhzS3dtaUN4VHh1U3QzVmZXYXdJaEMweFk3S2xCUVJBME1Ha1I3aVJWZFpRdU1XY1Vjckk3VXFBaEc0OUVMR0FRcUtaa3VBd05naG9MX1oyZXR5T2twSXpDX05BMmJyS0p6TjdFUTFIcmVGY0JlZFk4V2sxRkszUFpNTnROU2ozcEVaWTVadmNEa2htSFVTcWsyZjRGUUxTV3NkYngyUm41OWpjS29odmJRbTcwbEd4NDRVOHZuYXdVak1pNXB6a0I4X2VPbmw0Z0o2SmVlb3RR?oc=5",
+      "source": "La Presse",
+      "source_score": 40,
+      "published_at": "2027-01-01T23:09:18+00:00",
+      "language": "fr",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "美国和以色列对伊朗发动了新的打击行动。",
+        "该行动属于中东冲突的一部分。",
+        "该消息由La Presse报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r14",
+      "cluster_sources": [
+        "La Presse"
+      ],
+      "all_titles": {
+        "fr": "Conflit au Moyen-Orient | Les États-Unis et Israël lancent de nouvelles frappes contre l’Iran"
+      }
+    },
+    {
+      "title_original": "America Just Put Taiwan On The Same Fast Track As NATO Allies For Arms Sales. But A $14 Billion Deal Still Awaits Trump's Approval.",
+      "title_zh": "美国将台湾纳入与北约盟友相同的军售快速通道，但140亿美元交易仍待特朗普批准",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObEJobGJ0OHp4VlNRN3FQVlpEdnFmYkVNbjlDczhlZ29TRW14V0VMVG13T19hYXBOTlNEVjdJbXZmU0VqV2VicGUwcDJmbUxZN1pxYXZJMU00NnV1V3FRXzFDelRpVFRPZU5NTXUzd29senpkU1RXSU9xLXdmVVNRQg?oc=5",
+      "source": "International Business Times",
+      "source_score": 40,
+      "published_at": "2027-01-01T21:45:56+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "美国已将台湾纳入与北约盟友相同的军售快速审批通道。",
+        "一项价值140亿美元的军售交易目前仍在等待特朗普总统的批准。",
+        "该新闻来源为国际商业时报，发布于2027年1月1日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r17",
+      "cluster_sources": [
+        "International Business Times"
+      ],
+      "all_titles": {
+        "en": "America Just Put Taiwan On The Same Fast Track As NATO Allies For Arms Sales. But A $14 Billion Deal Still Awaits Trump's Approval."
+      }
+    },
+    {
+      "title_original": "رغم تصريحات ترامب.. زعيم تايوان: علاقاتنا مع واشنطن لا تزال \"متينة\" · شمس",
+      "title_zh": "尽管有特朗普的言论……台湾领导人：我们与华盛顿的关系依然“牢固” · 太阳电视台",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9DeU82SnQwWU1PMFB5WnU3bW44Wi1QRVFYNnZ5WkV0WVhpMjVVMUR4QjcwRnk4aUM0V1N1YUhTbG83ckkwZ3NQREhB?oc=5",
+      "source": "Shams TV",
+      "source_score": 40,
+      "published_at": "2027-01-01T21:18:22+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "台湾领导人表示，尽管有特朗普的相关言论，台湾与华盛顿的关系依然牢固。",
+        "该消息由太阳电视台（Shams TV）报道。",
+        "新闻发布于2027年1月1日。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r18",
+      "cluster_sources": [
+        "Shams TV"
+      ],
+      "all_titles": {
+        "ar": "رغم تصريحات ترامب.. زعيم تايوان: علاقاتنا مع واشنطن لا تزال \"متينة\" · شمس"
+      }
+    },
+    {
+      "title_original": "Truck explosion in New York City injures eight people",
+      "title_zh": "纽约市卡车爆炸致八人受伤",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-01T20:38:39+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "纽约市曼哈顿东村地区一辆卡车发生爆炸，导致八人受伤，其中两人伤势严重。",
+        "纽约市警察局表示，爆炸似乎是由卡车内简易炉灶上连接的丙烷罐引起的，目前看来是意外事故，没有恶意意图的证据。",
+        "爆炸造成周围约五栋建筑的窗户被震碎，消防部门部署了130名救援人员，并正在检查建筑物的结构损坏情况。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r19",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Truck explosion in New York City injures eight people"
+      }
+    },
+    {
+      "title_original": "【詳細】ロシア ウクライナに軍事侵攻（1月1日の動き）",
+      "title_zh": "【详细】俄罗斯对乌克兰军事入侵（1月1日的动态）",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EZ0lkY0I4eE1ZM1BBVkN1YkR5UnpjSWZ4SGlCZ3F3Y0J1M2hmT2liYXY2TENnc3NBQUFlZUJaUTlyUG5DeXBKdm55a3pINVJpMFlXZWk3S1puZWlxOTlF?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2027-01-01T20:23:57+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "该新闻条目由NHK新闻发布，标题指向俄罗斯对乌克兰的军事入侵行动。",
+        "报道内容聚焦于2027年1月1日当天的具体军事动态。",
+        "原文正文仅包含标题和来源信息，未提供具体的战场细节或伤亡数据。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r20",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "【詳細】ロシア ウクライナに軍事侵攻（1月1日の動き）"
+      }
+    },
+    {
+      "title_original": "ロシアとウクライナ 年末年始の停戦 双方が違反主張して終了",
+      "title_zh": "俄乌新年停火因双方均指责对方违规而结束",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kV2FtUVc3bC01LUJNRFVlVjBtVWdUOTI5dV9KTm8wY2xIN2VxeE5fY3JLYUNHZjJZLUlpWWZld3BRaHhvT1REYU1JbUhFdmFBbm1hajd6SmpOLTVDOThJ?oc=5",
+      "source": "NHKニュース",
+      "source_score": 95,
+      "published_at": "2027-01-01T20:21:24+00:00",
+      "language": "ja",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯与乌克兰在新年期间实施的停火协议已经结束。",
+        "停火结束的原因是双方均指责对方存在违反停火协议的行为。",
+        "该消息由NHK新闻发布，反映了冲突双方在新年假期后的紧张局势。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r21",
+      "cluster_sources": [
+        "NHKニュース"
+      ],
+      "all_titles": {
+        "ja": "ロシアとウクライナ 年末年始の停戦 双方が違反主張して終了"
+      }
+    },
+    {
+      "title_original": "中东局势紧张，英国驻伊朗大使馆人员已暂时撤离|英国外交、联邦和发展部|英国驻伊朗大使馆|中东局势",
+      "title_zh": "中东局势紧张，英国驻伊朗大使馆人员已暂时撤离",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9halUwTk1uS01lVXFjVmJVdjRTTEZDN1dCZXhQS1hscHE2QWVYU2I0WXJDTGhQRmRWY0RDUHU2dURkRFhIOGJhVGlaUUY0T182cFJNLWc5UzFGQ2RCaUdJak1YSQ?oc=5",
+      "source": "新浪网",
+      "source_score": 40,
+      "published_at": "2027-01-01T20:14:00+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "中东",
+      "facts_zh": [
+        "由于中东地区局势紧张，英国驻伊朗大使馆的人员已暂时撤离。",
+        "该撤离行动涉及英国外交、联邦和发展部下属的驻伊朗使馆机构。",
+        "此事件反映了当前中东地缘政治环境的不稳定性。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r22",
+      "cluster_sources": [
+        "新浪网"
+      ],
+      "all_titles": {
+        "zh": "中东局势紧张，英国驻伊朗大使馆人员已暂时撤离|英国外交、联邦和发展部|英国驻伊朗大使馆|中东局势"
+      }
+    },
+    {
+      "title_original": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "title_zh": "德克萨斯州新年庆祝期间的庆祝性射击致一人死亡八人受伤",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-01T19:52:32+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "欧洲",
+      "facts_zh": [
+        "德克萨斯州多个城市在新年庆祝期间发生庆祝性射击事件，导致至少一人死亡和多人受伤。",
+        "休斯顿警方称，一名嫌疑人向人群开枪，造成六人受伤，其中包括一名8岁女孩和一名14岁女孩。",
+        "圣安东尼奥也有两人因空中落下的子弹受伤，警方正在寻找休斯顿西北区袭击事件的嫌疑人。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r23",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt"
+      }
+    },
     {
       "title_original": "Ukraine-Krieg: Mindestens sechs Tote trotz Silvesterwaffenruhe",
       "title_zh": "乌克兰战争：尽管有新年停火，至少六人死亡",
@@ -51,6 +601,31 @@
       ],
       "all_titles": {
         "en": "Cuba says drones targeted in US strikes were for 'defensive' use"
+      }
+    },
+    {
+      "title_original": "„Du überlebst nur zwei Wochen“: Russland-Armee steckt an Ukraine-Front fest – und bezahlt mit hohen Verlusten",
+      "title_zh": "“你只能活两周”：俄罗斯军队在乌克兰前线陷入僵局——并付出惨重代价",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEpDdEJMX2FIdEFvcUNFWnpXSU1CaGpxOW9fX0NNZ3QtYjBiT2NQU1R2cHRIZHhTdHFUR3d4V1o3a0VJX2RneTUxbl9ObDl2ZnlNMHc1cHU4c3RJengyWGs0bDVweDVpWlhCblQxQnlZYlpNaEl0SHZWVlFrQVpMZmpPd19aeVYzNGtZcTU0eDFyOWFKcFA4SlJENndMTUFKU2Zj?oc=5",
+      "source": "Frankfurter Rundschau",
+      "source_score": 55,
+      "published_at": "2027-01-01T17:59:46+00:00",
+      "language": "de",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "俄罗斯军队在乌克兰前线陷入停滞状态。",
+        "俄军在此过程中遭受了高额的兵力损失。",
+        "报道标题引用了关于士兵生存时间极短的言论。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r27",
+      "cluster_sources": [
+        "Frankfurter Rundschau"
+      ],
+      "all_titles": {
+        "de": "„Du überlebst nur zwei Wochen“: Russland-Armee steckt an Ukraine-Front fest – und bezahlt mit hohen Verlusten"
       }
     },
     {
@@ -154,6 +729,56 @@
       }
     },
     {
+      "title_original": "Inside Havana shipyard targeted by US strikes",
+      "title_zh": "探访遭美军打击的哈瓦那船厂",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "source_score": 75,
+      "published_at": "2027-01-01T17:12:38+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "BBC记者威尔·格兰特在美军实施所谓“精确打击”数日后，从古巴被毁的军事设施和海军船厂内部进行报道。",
+        "美国总统唐纳德·特朗普声称此次打击针对的是威胁美国的武器。",
+        "古巴方面否认了美国关于打击目标为威胁性武器的说法。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r30",
+      "cluster_sources": [
+        "BBC World"
+      ],
+      "all_titles": {
+        "en": "Inside Havana shipyard targeted by US strikes"
+      }
+    },
+    {
+      "title_original": "乌克兰能走到今天，罪魁祸首不是北约，也不是美国，更不是俄罗斯",
+      "title_zh": "乌克兰能走到今天，罪魁祸首不是北约，也不是美国，更不是俄罗斯",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS3V0NUhhS2tldmNJQ1dEWmZPMV9DcW50ZkdRei1rblBmTkExZUVyMVIwNkJ1c0g2Xy1GdGp0bnI1TkhuTjQwamEtOVhDVkZIV3BpeVFrOWxyay0wUlBTMDBXdUlhUG9zZlZoRmJkWkNmQkFOTU9IdE1fYml0ZHkwUVRzRWY5aHotUVJiMw?oc=5",
+      "source": "搜狐网",
+      "source_score": 40,
+      "published_at": "2027-01-01T17:06:57+00:00",
+      "language": "zh",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "搜狐网发布了一篇关于乌克兰局势的文章。",
+        "文章标题指出乌克兰当前困境的责任方并非北约。",
+        "文章标题同时排除了美国是造成乌克兰现状的罪魁祸首。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r31",
+      "cluster_sources": [
+        "搜狐网"
+      ],
+      "all_titles": {
+        "zh": "乌克兰能走到今天，罪魁祸首不是北约，也不是美国，更不是俄罗斯"
+      }
+    },
+    {
       "title_original": "Powerful storm threatens second tornado near Los Angeles",
       "title_zh": "强风暴威胁洛杉矶附近出现第二个龙卷风",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
@@ -204,6 +829,31 @@
       }
     },
     {
+      "title_original": "تحذير أوروبي بشأن تايوان.. وترمب يثير تساؤلات حول موقف واشنطن",
+      "title_zh": "欧洲就台湾发出警告，特朗普引发对华盛顿立场的质疑",
+      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNZHdUNE1NY0RHX2t2eTh0RXJYcXo2RnVRTVpXZEtqTFVaU0ZkQVJFX2VKMWNSZlJxV1lsVWQzQlZDclVmV3NTcmM1UFFpeE12dzhka3RvSXhHSkJxQWpJRTQ5bG85azBxY2RkSXlBbWRwRGlFWTFneDNUZEx4b0gxRFdycWhqUjFYWHk1TVp2QWNUVG43cGVxcGdEbEppcHp4VXBsM2RXeFlWWVB6UkNmallSc3psT2pMbXlxeVRlemM3YllhVFdHM2hqVzVtRUdPMUF5ckYwSVNRbGhidTlVZHRzZlUxZHl4Vlo4OVN2bDZIUk1jRHRiYTdFMFdscHFiTW0weVg1eFozT0dsczFMaktTal9BS0xCU1lzaF94VVhQd20wTTdaZGIwWGt6cURXWmVuck5tRVpfSjdxeVF2Y1NQZC1IVU9JbGkxazBQRzB5Y2N3WW9FbHVRQWgtbEFRdnVaNmxJVTIwc1lBaGVVMTRmOHc3cnQ3SElSbVJWTGFZSEFaYW55QTFMTkpmZkppcnpkYjZZYzhTMjNWSzFQcG1QOG9vdHlMOE5za3VZbnROQVZrZWM2WklRNzl0Nmp5dDlFVmgwdw?oc=5",
+      "source": "الشرق",
+      "source_score": 40,
+      "published_at": "2027-01-01T16:14:57+00:00",
+      "language": "ar",
+      "topic": "地缘政治",
+      "region": "美国",
+      "facts_zh": [
+        "欧洲方面就台湾问题发出了警告。",
+        "特朗普的言行引发了外界对华盛顿立场的疑问。",
+        "该新闻由中东媒体《东方报》报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r32",
+      "cluster_sources": [
+        "الشرق"
+      ],
+      "all_titles": {
+        "ar": "تحذير أوروبي بشأن تايوان.. وترمب يثير تساؤلات حول موقف واشنطن"
+      }
+    },
+    {
       "title_original": "الشرق الأوسط في2027.. كيف ستعيد التحولات الإقليمية رسم خريطة النفوذ ومستقبل علاقات إسرائيل بجيرانها؟",
       "title_zh": "2027年的中东：地区转变将如何重塑影响力地图及以色列与邻国的未来关系？",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZEJtYTdvRUhuMk9hMVVPVWw4djRsZ3JnVzhfc3dOX2ZUaWVwMmh0VFd0czB5c0Z5M001VXQyWDhPQnR6QkFMczdOMXdfUVZibl9nY2tLcWdWUjRyMVNMMl9GYjVlYkw1SUxTd1ZZRnJaTWJkaDBQRWhpVVhrQnBqbnN1TVZfc0owWXFuN29pLTZlUHc3Um5SZUJkUWpwSkNWYksyQ3gyeV96LTdqYmJOTk1nWGtiU04xdU94ZndiLVRVS0h4Rk00?oc=5",
@@ -251,6 +901,31 @@
       ],
       "all_titles": {
         "en": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups"
+      }
+    },
+    {
+      "title_original": "Stubb sees no prospect of Russia-Ukraine war ending soon",
+      "title_zh": "斯图布认为俄乌战争短期内没有结束的前景",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdUl0TG02c0M0UGY2bWhnYV9YREFaT0IxeG9PTlN3RjNpaGxzNy1RQkE1aVN6Q05hSWQ1X05PMXJQZGVYeThiekIwZHNPc0hUb0xYanI3M1ktSTMyYlBqRGZwTXJMRVhndEc3RXNFRW83UmU4bzNoT0RtZHNiNktFU0RTY1N3U1h3U2xuV1B0LTRVdktCc0V4Z2hvZVMxaWZJNk9wNjhHWFQ1N19ueUJv0gG0AUFVX3lxTE9rSE55M2llYTVZMXgwdUhoa2o1TExaMDIwQnNXaWlRS21ycXFvNXRtLWMzdDR3WXh0UVpCbjJycmktV2Uwb2M5RXlkWFZmOFVaaTRIWFhtdW95UzRjeGtBM2RGUFBoWVhqVjRmNHVvVUJkMVgxZ05ZUXRqSWR2b3FnNW5jQ1BKbUtoZnp6TTZNbVBaR2RJLXB5UUpjSmpKRTlWMVFLc05JOGt6MTM4eDdUYW9jcA?oc=5",
+      "source": "Ukrinform",
+      "source_score": 40,
+      "published_at": "2027-01-01T15:37:00+00:00",
+      "language": "en",
+      "topic": "地缘政治",
+      "region": "俄乌",
+      "facts_zh": [
+        "芬兰总统斯图布对俄乌战争的结束前景发表了看法。",
+        "斯图布认为该战争在短期内没有结束的可能。",
+        "该消息由乌克兰国际通讯社（Ukrinform）报道。"
+      ],
+      "credibility": "red",
+      "credibility_label": "🔴 单一来源",
+      "cluster_id": "r34",
+      "cluster_sources": [
+        "Ukrinform"
+      ],
+      "all_titles": {
+        "en": "Stubb sees no prospect of Russia-Ukraine war ending soon"
       }
     },
     {
